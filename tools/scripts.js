@@ -286,12 +286,13 @@ function calcXP(char) {
     char.XPPericias = calcXPPericias(char);
     char.XPConhecimentos = calcXPConhecimentos(char);
 
-    //Antecedentes começam em 0 e a criação dá 5 pontos, + os pontos bônus que sobraram (BonusAntecedente)
-    //(Híbrido Animal ganha 2 pontos grátis em Mascote); 1º ponto mais caro: 1 em cada antes
+    //Antecedentes começam em 0 (Híbrido Animal ganha 2 pontos grátis em Mascote). Primeiro se gastam os 5 pontos da criação,
+    //depois os pontos bônus que sobraram (BonusAntecedente) e só então o XP; em cada fase, como nas habilidades (1º ponto
+    //mais caro), 1 ponto em cada antecedente antes de concentrar no maior
     const antecedentes = (char.Antecedentes || []).map(an => an.Valor);
     const hibrido = ehHibrido(char);
     const minimos = (char.Antecedentes || []).map(an => hibrido && an.Nome === "Mascote" ? Math.min(2, Number(an.Valor) || 0) : 0);
-    char.XPAntecedentes = calcXPGrupo(antecedentes, minimos, 5 + char.BonusAntecedente, calcXPAntecedente, true);
+    char.XPAntecedentes = calcXPGrupo(antecedentes, minimos, [5, char.BonusAntecedente], calcXPAntecedente, true);
 
     //Saúde começa em 10 (12 para Cibernético; +1 com o bônus de Saúde); o resto foi comprado com XP
     char.XPSaude = calcXPSaude((ehCibernetico(char) ? saudeInicialCibernetico : saudeInicial) + char.BonusSaude, Number(char.Saude) || 0);
@@ -406,9 +407,11 @@ function calcXPHabilidadesGrupo(valores, pontosCriacao) {
 //XP de um grupo de características que começam em <minimo> (grátis), com <pontosCriacao> para distribuir na criação; a
 //criação vem antes do XP. Distribuição da criação: com <umEmCada>, primeiro 1 ponto em cada característica que o personagem
 //tem (das maiores para as menores, enquanto houver pontos); depois, o máximo possível na maior, até o valor da ficha, e o
-//que sobrar na seguinte, e assim por diante. Na criação nada passa de <limite> (5 em atributos, habilidades, técnicas
-//e antecedentes; acima disso, só com XP). O XP compra o resto: custo(valor da criação, valor da ficha) de cada uma
-//<minimo>, <limite> e <custo> podem ser um valor para todas ou um array com o de cada característica
+//que sobrar na seguinte, e assim por diante. Na criação nada passa de <limite> (5 em atributos, habilidades e
+//antecedentes, 3 em técnicas; acima disso, só com XP). O XP compra o resto: custo(valor da criação, valor da ficha) de cada uma
+//<minimo>, <limite> e <custo> podem ser um valor para todas ou um array com o de cada característica.
+//<pontosCriacao> pode ser um array de fases gastas em ordem, cada uma com a mesma distribuição (ex.: antecedentes =
+//[5 pontos da criação, pontos bônus que sobraram]); o XP só compra o que as fases não cobriram
 function calcXPGrupo(valores, minimo, pontosCriacao, custo, umEmCada = false, limite = 5) {
     const min = i => Array.isArray(minimo) ? minimo[i] : minimo;
     const lim = i => Array.isArray(limite) ? limite[i] : limite;
@@ -416,17 +419,18 @@ function calcXPGrupo(valores, minimo, pontosCriacao, custo, umEmCada = false, li
     const ficha = valores.map((v, i) => Math.max(min(i), Number(v) || 0));
     const criacao = ficha.map((_, i) => min(i));
     const ordem = ficha.map((_, i) => i).sort((a, b) => ficha[b] - ficha[a]);//da maior para a menor
-    let pontos = pontosCriacao;
-    if (umEmCada)
-        for (const i of ordem)
-            if (pontos > 0 && ficha[i] > criacao[i] && criacao[i] < lim(i)) {
-                criacao[i]++;
-                pontos--;
-            }
-    for (const i of ordem) {
-        const gasto = Math.max(0, Math.min(pontos, Math.min(ficha[i], lim(i)) - criacao[i]));
-        criacao[i] += gasto;
-        pontos -= gasto;
+    for (let pontos of [].concat(pontosCriacao)) {
+        if (umEmCada)
+            for (const i of ordem)
+                if (pontos > 0 && criacao[i] === min(i) && ficha[i] > criacao[i] && criacao[i] < lim(i)) {//só quem ainda não tem o 1º ponto
+                    criacao[i]++;
+                    pontos--;
+                }
+        for (const i of ordem) {
+            const gasto = Math.max(0, Math.min(pontos, Math.min(ficha[i], lim(i)) - criacao[i]));
+            criacao[i] += gasto;
+            pontos -= gasto;
+        }
     }
     return ficha.reduce((total, v, i) => total + cus(i)(criacao[i], v), 0);
 }
@@ -436,8 +440,10 @@ function valoresHabilidades(char, campos, novas) {
     return campos.map(c => char[c]).concat((novas || []).map(n => n.Valor));
 }
 
-//XP gasto em Técnicas: começam em 0 e a criação dá 8 pontos; inclui as NovasTecnicas (Espada, Bastão...).
+//XP gasto em Técnicas: começam em 0 e a criação dá 8 pontos, com no máximo 3 em cada técnica (acima disso, só com XP);
+//inclui as NovasTecnicas (Espada, Bastão...).
 //antecedentesAnimais ganham 1 ponto grátis em Esportes, e Tarkatan também 1 em Garra (a lâmina retrátil)
+const tetoTecnicasCriacao = 3;
 function calcXPTecnicas(char) {
     const campos = ["Soco", "Chute", "Bloqueio", "Apresamento", "Esportes", "Foco"];
     const nomes = campos.concat((char.NovasTecnicas || []).map(t => t.Nome));
@@ -445,7 +451,7 @@ function calcXPTecnicas(char) {
     const animal = temNaturezaAnimal(char), tarkatan = temUnicoInicial(char, "Tarkatan");
     const minimos = nomes.map((nome, i) =>
         (animal && nome === "Esportes") || (tarkatan && nome === "Garra") ? Math.min(1, Number(valores[i]) || 0) : 0);
-    return calcXPGrupo(valores, minimos, 8, calcXPTecnica);
+    return calcXPGrupo(valores, minimos, 8, calcXPTecnica, false, tetoTecnicasCriacao);
 }
 
 //o personagem começou com o antecedente único <nome>? (regras de criação só valem para o inicial)
