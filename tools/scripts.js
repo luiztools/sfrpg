@@ -407,8 +407,8 @@ function calcXPHabilidadesGrupo(valores, pontosCriacao) {
 //XP de um grupo de características que começam em <minimo> (grátis), com <pontosCriacao> para distribuir na criação; a
 //criação vem antes do XP. Distribuição da criação: com <umEmCada>, primeiro 1 ponto em cada característica que o personagem
 //tem (das maiores para as menores, enquanto houver pontos); depois, o máximo possível na maior, até o valor da ficha, e o
-//que sobrar na seguinte, e assim por diante. Na criação nada passa de <limite> (5 em atributos, habilidades e
-//antecedentes, 3 em técnicas; acima disso, só com XP). O XP compra o resto: custo(valor da criação, valor da ficha) de cada uma
+//que sobrar na seguinte, e assim por diante. Na criação nada passa de <limite> (5 em atributos e antecedentes,
+//3 em técnicas e habilidades; acima disso, só com XP). O XP compra o resto: custo(valor da criação, valor da ficha) de cada uma
 //<minimo>, <limite> e <custo> podem ser um valor para todas ou um array com o de cada característica.
 //<pontosCriacao> pode ser um array de fases gastas em ordem, cada uma com a mesma distribuição (ex.: antecedentes =
 //[5 pontos da criação, pontos bônus que sobraram]); o XP só compra o que as fases não cobriram
@@ -482,16 +482,18 @@ const habilidadesGratisCibernetico = { Interrogacao: 1, Intimidacao: 2, Computad
 const habilidadesTeto2Cibernetico = ["Manha", "Investigacao"];
 
 //XP de um grupo de habilidades (campos fixos + habilidades novas): começam em 0, com <pontosCriacao> na criação e 1 ponto
-//em cada antes (ver calcXPGrupo).
+//em cada antes (ver calcXPGrupo); na criação, no máximo 3 em cada habilidade (tetoHabilidadesCriacao), o resto com XP.
 //- antecedentesAnimais: teto de tetoHabilidadesHibrido e XP de nível atual x 3 em vez de x 2 em todas
 //- Cibernético: habilidadesGratisCibernetico já começam com o valor grátis; habilidadesTeto2Cibernetico têm teto 2 na
 //  criação e XP de nível atual x 3
+const tetoHabilidadesCriacao = 3;
 function calcXPHabilidadesFicha(char, campos, novas, pontosCriacao) {
     const valores = valoresHabilidades(char, campos, novas);
     const nomes = campos.concat((novas || []).map(n => n.Nome));
     const animal = temNaturezaAnimal(char), ciborgue = ehCibernetico(char);
     const minimos = nomes.map((n, i) => ciborgue && habilidadesGratisCibernetico[n] ? Math.min(habilidadesGratisCibernetico[n], Number(valores[i]) || 0) : 0);
-    const tetos = nomes.map(n => Math.min(animal && tetoHabilidadesHibrido[n] || 5, ciborgue && habilidadesTeto2Cibernetico.includes(n) ? 2 : 5));
+    const tetos = nomes.map(n => Math.min(animal && tetoHabilidadesHibrido[n] || tetoHabilidadesCriacao,
+        ciborgue && habilidadesTeto2Cibernetico.includes(n) ? 2 : tetoHabilidadesCriacao));
     const custos = nomes.map(n => {
         const base = animal || (ciborgue && habilidadesTeto2Cibernetico.includes(n)) ? 3 : 2;
         return (x, y) => calcXPHabilidade(x, y, base);
