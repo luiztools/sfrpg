@@ -3,7 +3,7 @@ function SieKensou() {
     antecedentes[0] = newCaracteristica("Aliados", 3);
     antecedentes[1] = newCaracteristica("Recursos", 1);
     antecedentes[2] = newCaracteristica("Sensei", 3);
-    antecedentes[3] = newCaracteristica("Paranormal", 4);
+    antecedentes[3] = newCaracteristica("Psycho Power", 4);
 
     const personagem = {
         Nome: "Sie Kensou",

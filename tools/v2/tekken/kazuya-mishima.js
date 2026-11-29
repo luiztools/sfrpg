@@ -71,7 +71,7 @@ function DevilKazuya() {
     antecedentes[3] = newCaracteristica("Recursos", 3);
     antecedentes[4] = newCaracteristica("Staff", 3);
     antecedentes[5] = newCaracteristica("Sensei", 5);
-    antecedentes[6] = newCaracteristica("Híbrido Animal", 5);
+    antecedentes[6] = newCaracteristica("Darkstalker", 5);
 
     return {
         Nome: "Devil Kazuya",

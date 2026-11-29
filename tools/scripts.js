@@ -204,7 +204,7 @@ function usaPontosBonusChiFdV(estilo, chi, fdv) {
 const estilosArmados = ["Kenjutsu", "Bojutsu", "Maculelê"];
 
 //Pontos de Poder de uma Manobra Especial para o personagem, conforme o campo PP de manobras.js:
-//1. antecedente do personagem listado na manobra (Elemental, Híbrido Animal, Paranormal...) tem prioridade (menor custo entre eles);
+//1. antecedente do personagem listado na manobra (Elemental, Híbrido Animal, Psycho Power...) tem prioridade (menor custo entre eles);
 //2. senão, o menor custo entre os estilos do personagem (o estilo entre parênteses também vale, ex.: "Karatê Shotokan (Kenjutsu)";
 //   "Estilos Armados" vale para os estilos de estilosArmados);
 //3. senão, o custo de "Outros";
@@ -246,9 +246,21 @@ function calcXP(char) {
     const especiais = (char.ManobrasEspeciais || "").split(/[,;]/).map(m => m.trim()).filter(Boolean);
     char.XPManobrasSemDados = [];
     const centaurian = temUnicoInicial(char, "Centaurian");
+    //Darkstalker 3 ou 4 ganha 1 manobra básica de Híbrido Animal e Darkstalker 5 ganha 2; as demais custam 1 Ponto de Poder cada (post darkstalker)
+    const darkstalker = (char.Antecedentes || []).find(an => an.Nome === "Darkstalker" || an.Nome.startsWith("Darkstalker ("));
+    const nivelDarkstalker = darkstalker ? Number(darkstalker.Valor) || 0 : 0;
+    const temHibrido = (char.Antecedentes || []).some(an => /^(Híbrido Animal|Tarkatan|Centaurian|Shokan)/.test(an.Nome));
+    let basicasDarkstalkerGratis = temHibrido ? 0 : nivelDarkstalker >= 5 ? 2 : nivelDarkstalker >= 3 ? 1 : 0;
     const xpManobras = especiais.reduce((total, m) => {
         const nome = normalizarNomeManobra(m);
         if (centaurian && nome === "Double Hit Kick") return total;//Centaurian ganha a manobra na criação
+        if (nivelDarkstalker >= 3 && !temHibrido && typeof isBasicaHibrido === "function" && isBasicaHibrido(nome)) {
+            if (basicasDarkstalkerGratis > 0) {
+                basicasDarkstalkerGratis--;
+                return total;
+            }
+            return total + calcXPManobra(1);
+        }
         let pp = getPontosPoder(nome, char);
         if (nome === "Double Hit Punch" && pp !== null && nivelUnicoInicial(char, "Shokan") >= 4) pp = Math.min(pp, 1);//Shokan 4+ compra por 1
         if (pp === null) {
@@ -519,7 +531,8 @@ function calcXPConhecimentos(char) {
 function calcPC(char) {
     /**
      * Físicos, Percepção, Int e Rac = soma x2 (peso 2)
-     * Técnicas = soma x2 (peso 2; Elemental ou Cibernético substituem o Foco se forem maiores)
+     * Técnicas = soma x2 (peso 2; Elemental ou Cibernético substituem o Foco se forem maiores;
+     *            Híbrido Animal ou Darkstalker substituem o menor entre Apresamento e Esportes se forem maiores)
      * Manobras = PC de cada manobra especial e de cada manobra básica com arma (getPCManobra);
      *            só as 10 maiores contam (um combate tem 10 turnos); as demais são ignoradas
      * Combos = soma os 'para', '2x', '3x' (vale 2) e os dizzy (maiúsculo ou minúsculo)
@@ -533,8 +546,8 @@ function calcPC(char) {
     //Elemental e Cibernético substituem o Foco quando são maiores (não somam)
     const nivelAntecedente = regex => Math.max(0, ...(char.Antecedentes || []).filter(an => regex.test(an.Nome)).map(an => Number(an.Valor) || 0));
     const foco = Math.max(char.Foco || 0, nivelAntecedente(/^Elemental/i), nivelAntecedente(/^Cibernético/i));
-    //Híbrido Animal substitui Apresamento ou Esportes (o menor dos dois) quando é maior que ele
-    const hibrido = nivelAntecedente(/^Híbrido Animal/i);
+    //Híbrido Animal (ou Darkstalker, equivalente no PC) substitui Apresamento ou Esportes (o menor dos dois) quando é maior que ele
+    const hibrido = Math.max(nivelAntecedente(/^Híbrido Animal/i), nivelAntecedente(/^Darkstalker/i));
     let apresamento = char.Apresamento || 0, esportes = char.Esportes || 0;
     if (hibrido > Math.min(apresamento, esportes)) {
         if (apresamento <= esportes) apresamento = hibrido;
@@ -557,7 +570,7 @@ function calcPC(char) {
     const fdvChiPC = (char.ForcaVontade || 0) + (char.Chi || 0);
     const saudePC = char.Saude || 0;
 
-    //só Satsui no Hadou (ou Devil Gene, equivalente) e Sangue de Orochi somam (1 PC); Elemental, Cibernético e Híbrido Animal entram no lugar
+    //só Satsui no Hadou (ou Devil Gene, equivalente) e Sangue de Orochi somam (1 PC); Elemental, Cibernético, Darkstalker e Híbrido Animal entram no lugar
     //de técnicas (acima) e os demais antecedentes não contam
     const backgroundPC = (char.Antecedentes || []).some(an => /Satsui no Hadou|Devil Gene|Sangue de Orochi/i.test(an.Nome)) ? 1 : 0;
 
@@ -795,10 +808,23 @@ function GeraLinkValido(titulo) {
         "bite": "hibrido-animal#manobras-basicas",
         "claw": "hibrido-animal#manobras-basicas",
         "horn": "hibrido-animal#manobras-basicas",
+        "sting": "hibrido-animal#manobras-basicas",
+        "web": "hibrido-animal#manobras-basicas",
+        "slime": "hibrido-animal#manobras-basicas",
         "tail-slash": "hibrido-animal#manobras-basicas",
         "fin-slash": "hibrido-animal#manobras-basicas",
+        "wing-slash": "hibrido-animal#manobras-basicas",
         "quill-sweep": "hibrido-animal#manobras-basicas",
-        "tentacle-squeeze": "hibrido-animal#manobras-basicas"
+        "tentacle-squeeze": "hibrido-animal#manobras-basicas",
+        "tongue-slap": "hibrido-animal#manobras-basicas",
+        "tongue-hold": "hibrido-animal#manobras-basicas",
+        "tongue-disarm": "hibrido-animal#manobras-basicas",
+        //manobras básicas de mascotes
+        "mordida-jab": "mascotes-canideos#manobras-basicas",
+        "mordida-strong": "mascotes-canideos#manobras-basicas",
+        "mordida-fierce": "mascotes-canideos#manobras-basicas",
+        "bite-hold": "mascotes-canideos#manobras-basicas",
+        "mordida": "mascote"
     };
     if (secoes[titulo]) titulo = secoes[titulo];
 

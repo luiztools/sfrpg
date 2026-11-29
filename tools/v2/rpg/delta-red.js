@@ -225,7 +225,7 @@ function Ginzu() {
     antecedentes[1] = newCaracteristica("Aliados", 3);
     antecedentes[2] = newCaracteristica("Recursos", 3);
     antecedentes[3] = newCaracteristica("Contatos", 4);
-    antecedentes[4] = newCaracteristica("Paranormal", 1);
+    antecedentes[4] = newCaracteristica("Psycho Power", 1);
     antecedentes[5] = newCaracteristica("Mascote", 1);
 
     const tecnicas = [];
@@ -302,7 +302,7 @@ function Hanna() {
     antecedentes[1] = newCaracteristica("Aliados", 3);
     antecedentes[2] = newCaracteristica("Recursos", 3);
     antecedentes[3] = newCaracteristica("Contatos", 4);
-    antecedentes[4] = newCaracteristica("Paranormal", 1);
+    antecedentes[4] = newCaracteristica("Psycho Power", 1);
     antecedentes[5] = newCaracteristica("Mascote", 1);
 
     const tecnicas = [];

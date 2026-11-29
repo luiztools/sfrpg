@@ -2,6 +2,7 @@ function MiraKI() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 2);
     antecedentes[1] = newCaracteristica("Contatos", 2);
+    antecedentes[2] = newCaracteristica("Darkstalker", 3);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Garra", 4);
@@ -53,7 +54,7 @@ function MiraKI() {
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Throw, Air Throw, Flying Body Spear, Fireball, Repeating Fireball, Head Bite, Leech, Ghost Form, Regeneration, Flight",
+        ManobrasEspeciais: "Jump, Throw, Bite, Claw, Air Throw, Flying Body Spear, Fireball, Repeating Fireball, Head Bite, Leech, Ghost Form, Regeneration, Flight",
         Combos: "Flying Body Spear para Head Bite (Dizzy); Fireball para Flying Body Spear; Garra Jab para Leech",
         Gloria: 3,
         Honra: 2,

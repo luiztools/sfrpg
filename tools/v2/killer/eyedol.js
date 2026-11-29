@@ -1,12 +1,13 @@
 function EyedolKI() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Apoio", 5);
+    antecedentes[1] = newCaracteristica("Darkstalker", 5);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Bastão", 6);
 
     const armas = [];
-    armas[0] = "Clava";
+    armas[0] = "Clava Grande";
 
     const eyedol = {
         Nome: "Eyedol",
@@ -54,7 +55,7 @@ function EyedolKI() {
         Foco: 6,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Flying Heel Stomp, Fireball, Missile Reflection, Energy Reflection, Regeneration",
+        ManobrasEspeciais: "Jump, Horn, Claw, Flying Heel Stomp, Fireball, Missile Reflection, Energy Reflection, Regeneration",
         Combos: "Flying Heel Stomp para Bastão Strong para Bastão Fierce (Dizzy); Fireball para Flying Heel Stomp para Bastão Fierce (Dizzy); Bastão Jab para Bastão Strong para Bastão Fierce (Dizzy)",
         Gloria: 10,
         Honra: 0,

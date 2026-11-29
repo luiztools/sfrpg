@@ -69,7 +69,7 @@ function DevilJin() {
     antecedentes[2] = newCaracteristica("Devil Gene", 5);
     antecedentes[3] = newCaracteristica("Recursos", 3);
     antecedentes[4] = newCaracteristica("Sensei", 4);
-    antecedentes[5] = newCaracteristica("Híbrido Animal", 5);
+    antecedentes[5] = newCaracteristica("Darkstalker", 5);
 
     return {
         Nome: "Devil Jin",

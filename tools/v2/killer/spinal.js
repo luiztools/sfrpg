@@ -1,7 +1,7 @@
 function SpinalKI() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Arena", 2);
-    antecedentes[1] = newCaracteristica("Espectro", 5);
+    antecedentes[1] = newCaracteristica("Darkstalker", 4);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 6);
@@ -15,7 +15,7 @@ function SpinalKI() {
         Escola: "Desconhecida",
         Jogador: "NPC",
         Assinatura: "Gargalhada",
-        Conceito: "Espectro",
+        Conceito: "Guerreiro morto-vivo",
         Cronica: "Killer Instinct",
         Equipe: "Ultratech",
         Time: "Ultratech",
@@ -55,7 +55,7 @@ function SpinalKI() {
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Slide Kick, Fireball, Yoga Teleport, Missile Reflection, Energy Reflection, Repeating Fireball",
+        ManobrasEspeciais: "Jump, Claw, Slide Kick, Fireball, Yoga Teleport, Missile Reflection, Energy Reflection, Repeating Fireball",
         Combos: "Slide Kick para Espada Strong para Fireball (Dizzy); Escudo Jab para Espada Strong para Espada Fierce (Dizzy); Fireball para Slide Kick (Dizzy)",
         Gloria: 7,
         Honra: 0,

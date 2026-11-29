@@ -7,7 +7,7 @@ function Tanya() {
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Arremesso", 5);
 
-    const armas = ["Bumerangue"];
+    const armas = ["Bumerangue", "Bumerangue Arremessado"];
 
     const talentos = [];
     talentos[0] = newCaracteristica("Procurar", 2);

@@ -1,7 +1,7 @@
 function AzazelTk6() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Devil Gene", 5);
-    antecedentes[1] = newCaracteristica("Híbrido Animal", 5);
+    antecedentes[1] = newCaracteristica("Darkstalker", 5);
     antecedentes[2] = newCaracteristica("Elemental (Terra)", 7);
 
     return {

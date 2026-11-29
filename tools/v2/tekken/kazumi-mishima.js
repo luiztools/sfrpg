@@ -74,7 +74,7 @@ function DevilKazumi() {
     antecedentes[3] = newCaracteristica("Recursos", 4);
     antecedentes[4] = newCaracteristica("Sensei", 5);
     antecedentes[5] = newCaracteristica("Mascote", 4);
-    antecedentes[6] = newCaracteristica("Híbrido Animal", 5);
+    antecedentes[6] = newCaracteristica("Darkstalker", 5);
     return KazumiBase("Devil Kazumi", antecedentes, manobrasKazumi + ", Flight, Claw, Bite");
 }
 

@@ -14,6 +14,8 @@
 //   /tools/v2/_maneuvers.php?tecnica=foco&oficial=1
 
 const BASE_URL = 'https://www.sfrpg.com.br/';
+// as imagens das manobras ficam todas em wp-content/uploads/; o manobras-meta.js guarda só o resto (ex.: 2009/01/dragon-punch.gif)
+const UPLOADS_URL = BASE_URL . 'wp-content/uploads/';
 
 header('Content-Type: application/json; charset=utf-8');
 header('Access-Control-Allow-Origin: *');
@@ -113,7 +115,7 @@ function urlCompleta($caminho)
 {
     if ($caminho === null || $caminho === '') return null;
     if (preg_match('#^https?://#', $caminho)) return $caminho;
-    return BASE_URL . ltrim($caminho, '/');
+    return UPLOADS_URL . ltrim($caminho, '/');
 }
 
 $pasta = __DIR__ . '/..';
@@ -146,7 +148,7 @@ foreach ($manobras as $nome => $calc) {
     $oficial = isset($m['Oficial']) ? (bool)$m['Oficial'] : null;
     if ($fOficial !== null && $oficial !== $fOficial) continue;
 
-    $slug = isset($m['Slug']) ? $m['Slug'] : null;
+    $slug = isset($m['ID']) ? $m['ID'] : null;
     $item = [
         'Nome' => $nome,
         'Slug' => $slug,
@@ -154,12 +156,12 @@ foreach ($manobras as $nome => $calc) {
         'Oficial' => $oficial,
         'Tecnica' => $tecnica,
         'TecnicaDano' => $calc['Tecnica'],
-        'PreRequisitos' => isset($m['PreRequisitos']) ? $m['PreRequisitos'] : [],
+        'PreRequisitos' => isset($m['PR']) ? $m['PR'] : [],
         'PontosPoder' => isset($calc['PP']) ? $calc['PP'] : [],
         'Descricao' => isset($m['Descricao']) ? $m['Descricao'] : '',
         'Sistema' => isset($m['Sistema']) ? $m['Sistema'] : '',
         'Resumo' => isset($calc['Sistema']) ? $calc['Sistema'] : '',
-        'Imagem' => urlCompleta(isset($m['Imagem']) ? $m['Imagem'] : null),
+        'Imagem' => urlCompleta(isset($m['Img']) ? $m['Img'] : null),
     ];
     // modificadores e regras de cálculo do manobras.js (só os campos presentes)
     foreach (['ModVel', 'ModDano', 'ModMov', 'Chi', 'FdV', 'Alcance', 'Vantagens', 'Desvantagens', 'PC'] as $campo)

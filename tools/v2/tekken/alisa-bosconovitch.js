@@ -5,9 +5,9 @@ function AlisaTk4() {
     antecedentes[2] = newCaracteristica("Contatos", 1);
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Espada", 3);
+    tecnicas[0] = newCaracteristica("Serra Elétrica", 3);
     const armas = [];
-    armas[0] = "Espada";
+    armas[0] = "Serra Elétrica";
 
     const conhecimentos = [];
     conhecimentos[0] = newCaracteristica("Ciências", 2);
@@ -59,8 +59,8 @@ function AlisaTk4() {
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Kippup, Breakfall, Throw, Flight, Cannon Drill, Extendible Limbs, Fireball, Weapon Channeling, Spinning Weapon, Weapon Uppercut, Double Hit Kick, Cartwheel Kick, Handstand Kick, Backflip Kick, Stepping Front Kick, Foot Sweep, Dive Kick",
-        Combos: "Cannon Drill para Spinning Weapon, Double Hit Kick para Cartwheel Kick (Dizzy), Foot Sweep para Dive Kick, Espada Jab para Weapon Uppercut, Backflip Kick para Fireball",
+        ManobrasEspeciais: "Jump, Kippup, Breakfall, Throw, Flight, Cannon Drill, Extendible Limbs, Fireball, Weapon Channeling, Double Hit Kick, Cartwheel Kick, Handstand Kick, Backflip Kick, Stepping Front Kick, Foot Sweep, Dive Kick",
+        Combos: "Cannon Drill para Serra Elétrica Fierce, Double Hit Kick para Cartwheel Kick (Dizzy), Foot Sweep para Dive Kick, Serra Elétrica Jab para Serra Elétrica Strong, Backflip Kick para Fireball",
         Gloria: 2,
         Honra: 5,
         Chi: 3,

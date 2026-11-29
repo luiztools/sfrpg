@@ -2,7 +2,7 @@ function Kenshi() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Apoio", 4);
     antecedentes[1] = newCaracteristica("Aliados", 5);
-    antecedentes[2] = newCaracteristica("Paranormal", 4);
+    antecedentes[2] = newCaracteristica("Psycho Power", 4);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 6);

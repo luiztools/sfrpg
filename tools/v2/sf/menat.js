@@ -3,7 +3,7 @@ function Menat() {
     antecedentes[0] = newCaracteristica("Contatos", 2);
     antecedentes[1] = newCaracteristica("Arena", 3);
     antecedentes[2] = newCaracteristica("Sensei", 3);
-    antecedentes[3] = newCaracteristica("Paranormal", 4);
+    antecedentes[3] = newCaracteristica("Psycho Power", 4);
 
     const personagem = {
         Nome: "Menat",

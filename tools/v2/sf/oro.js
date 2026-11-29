@@ -3,7 +3,7 @@ function Oro() {
     antecedentes[0] = newCaracteristica("Contatos", 2);
     antecedentes[1] = newCaracteristica("Arena", 3);
     antecedentes[2] = newCaracteristica("Sensei", 3);
-    antecedentes[3] = newCaracteristica("Paranormal", 4);
+    antecedentes[3] = newCaracteristica("Psycho Power", 4);
 
     const talentos = [];
     talentos[0] = newCaracteristica("Instrução", 5);
@@ -70,7 +70,7 @@ function Oro2() {
     antecedentes[0] = newCaracteristica("Contatos", 2);
     antecedentes[1] = newCaracteristica("Arena", 3);
     antecedentes[2] = newCaracteristica("Sensei", 3);
-    antecedentes[3] = newCaracteristica("Paranormal", 4);
+    antecedentes[3] = newCaracteristica("Psycho Power", 4);
 
     const talentos = [];
     talentos[0] = newCaracteristica("Instrução", 5);

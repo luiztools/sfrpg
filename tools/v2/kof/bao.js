@@ -3,7 +3,7 @@ function Bao() {
     antecedentes[0] = newCaracteristica("Aliados", 5);
     antecedentes[1] = newCaracteristica("Recursos", 2);
     antecedentes[2] = newCaracteristica("Sensei", 3);
-    antecedentes[3] = newCaracteristica("Paranormal", 4);
+    antecedentes[3] = newCaracteristica("Psycho Power", 4);
 
     const talentos = [];
     talentos[0] = newCaracteristica("Empatia", 3);

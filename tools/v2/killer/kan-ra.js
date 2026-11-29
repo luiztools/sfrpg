@@ -3,6 +3,7 @@ function KanRaKI() {
     antecedentes[0] = newCaracteristica("Recursos", 4);
     antecedentes[1] = newCaracteristica("Contatos", 3);
     antecedentes[2] = newCaracteristica("Fama", 2);
+    antecedentes[3] = newCaracteristica("Darkstalker", 4);
 
     const ficha = {
         Nome: "Kan-Ra",
@@ -46,7 +47,7 @@ function KanRaKI() {
         Apresamento: 5,
         Esportes: 5,
         Foco: 7,
-        ManobrasEspeciais: "Jump, Throw, Fireball, Improved Fireball, Repeating Fireball, Shockwave, Yoga Teleport, Telekinesis, Leech, Regeneration, Cobra Charm, Extendible Limbs, Levitation, Mind Control",
+        ManobrasEspeciais: "Jump, Throw, Tentacle Squeeze, Fireball, Improved Fireball, Repeating Fireball, Shockwave, Yoga Teleport, Telekinesis, Leech, Regeneration, Cobra Charm, Extendible Limbs, Levitation, Mind Control",
         Combos: "Cobra Charm para Leech; Fireball para Extendible Limbs (Dizzy); Yoga Teleport para Fierce para Fireball",
         Gloria: 3,
         Honra: 0,

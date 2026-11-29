@@ -3,7 +3,7 @@ function JunBase(cronica, conceito) {
     antecedentes[0] = newCaracteristica("Aliados", 3);
     antecedentes[1] = newCaracteristica("Contatos", 3);
     antecedentes[2] = newCaracteristica("Recursos", 2);
-    antecedentes[3] = newCaracteristica("Paranormal", 1);
+    antecedentes[3] = newCaracteristica("Psycho Power", 1);
 
     const conhecimentos = [];
     conhecimentos[0] = newCaracteristica("Ciências", 2);

@@ -1,7 +1,8 @@
 function ElizaTk4() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Elemental (Sangue)", 4);
-    antecedentes[1] = newCaracteristica("Recursos", 2);
+    antecedentes[0] = newCaracteristica("Darkstalker", 4);
+    antecedentes[1] = newCaracteristica("Elemental (Trevas)", 4);
+    antecedentes[2] = newCaracteristica("Recursos", 2);
 
     const conhecimentos = [];
     conhecimentos[0] = newCaracteristica("Linguística", 3);

@@ -5,6 +5,7 @@ Complementa a skill `personagem-sfrpg`: o que estiver lá vale aqui, e estas reg
 ## Ficha
 
 - Antecedente "Pacto" da fonte → `newCaracteristica("Devil Gene", N)` (equivalente ao Satsui no Hadou).
+- **Darkstalkers de Tekken:** Azazel (`Darkstalker` 5, mais Devil Gene e Elemental (Terra)), Ogre e True Ogre (`Darkstalker` 5 nas duas formas) e Eliza (`Darkstalker` 4 e `Elemental (Trevas)` 4). As formas demoníacas (`age=devil`) de Kazuya, Jin e Kazumi também têm `Darkstalker` 5 (só nelas; as versões humanas ficam só com Devil Gene). Nenhum deles tem Híbrido Animal: tag `darkstalker`, banner do antecedente e lista do post `darkstalker` (as formas Devil como "Devil Jin", "Devil Kazuya", "Devil Kazumi").
 - **Versões e botões:** Tekken 1 e 2 → `age=tk1`, botão `planilha-tk1`; Tekken 3 → `tk3`; Tekken 4 a 7 → `tk4`; Tekken 8 → `tk8`. `Cronica` com o nome do jogo ("Tekken", "Tekken 2", "Tekken 4"...).
 - **Todo o elenco de Tekken 1 e 2 tem versão `tk1`** (a função própria ou a `age` padrão, quando o personagem só existe nessa era), com o botão `planilha-tk1` no post e um parágrafo "Crônica em Tekken 1 e 2 (1994 e 1996)" (ou parágrafos separados por jogo).
 - **Tekken 4 é a base e a verdade.** As versões de Tekken 1 e 2 (`tk1`) e as versões Tekken 3 (`tk3`) de personagens estreantes em Tekken 3 (King II, Eddy, Xiaoyu, Jin, Hwoarang...) partem da ficha de Tekken 4:

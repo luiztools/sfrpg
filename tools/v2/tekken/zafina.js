@@ -3,7 +3,7 @@ function ZafinaTk4() {
     antecedentes[0] = newCaracteristica("Aliados", 2);
     antecedentes[1] = newCaracteristica("Contatos", 1);
     antecedentes[2] = newCaracteristica("Recursos", 1);
-    antecedentes[3] = newCaracteristica("Paranormal", 2);
+    antecedentes[3] = newCaracteristica("Psycho Power", 2);
     antecedentes[4] = newCaracteristica("Devil Gene", 3);
 
     return {

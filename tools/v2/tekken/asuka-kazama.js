@@ -4,7 +4,7 @@ function AsukaTk4() {
     antecedentes[1] = newCaracteristica("Arena", 2);
     antecedentes[2] = newCaracteristica("Contatos", 2);
     antecedentes[3] = newCaracteristica("Recursos", 2);
-    antecedentes[4] = newCaracteristica("Paranormal", 1);
+    antecedentes[4] = newCaracteristica("Psycho Power", 1);
 
     return {
         Nome: "Asuka Kazama",

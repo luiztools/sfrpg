@@ -1,6 +1,7 @@
 function OmenKI() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 3);
+    antecedentes[1] = newCaracteristica("Darkstalker", 3);
 
     const ficha = {
         Nome: "Omen",
@@ -44,7 +45,7 @@ function OmenKI() {
         Apresamento: 4,
         Esportes: 6,
         Foco: 6,
-        ManobrasEspeciais: "Jump, Throw, Fireball, Flying Fireball, Dragon Punch, Hurricane Kick, Flying Body Spear, Flight, Deaths Visage, Leech, Yoga Teleport, Mind Control",
+        ManobrasEspeciais: "Jump, Throw, Claw, Horn, Fireball, Flying Fireball, Dragon Punch, Hurricane Kick, Flying Body Spear, Flight, Deaths Visage, Leech, Yoga Teleport, Mind Control",
         Combos: "Fireball para Dragon Punch (Dizzy); Flying Body Spear para Hurricane Kick (Dizzy); Deaths Visage para Leech",
         Gloria: 3,
         Honra: 0,

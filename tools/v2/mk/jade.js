@@ -7,7 +7,7 @@ function Jade() {
     tecnicas[0] = newCaracteristica("Bastão", 6);
     tecnicas[1] = newCaracteristica("Arremesso", 7);
 
-    const armas = ["Bastão Longo", "Bumerangue"];
+    const armas = ["Bastão Longo", "Bumerangue", "Bumerangue Arremessado"];
 
     const talentos = [];
     const conhecimentos = [];
