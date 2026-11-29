@@ -4,8 +4,8 @@ function RikuoDS() {
     antecedentes[1] = newCaracteristica("Aliados", 3);
     antecedentes[2] = newCaracteristica("Contatos", 1);
     antecedentes[3] = newCaracteristica("Híbrido Animal (Peixe)", 5);
-    antecedentes[5] = newCaracteristica("Fama", 3);
-    antecedentes[6] = newCaracteristica("Recursos", 3);
+    antecedentes[4] = newCaracteristica("Fama", 3);
+    antecedentes[5] = newCaracteristica("Recursos", 3);
     
     const talentos = [];
     
