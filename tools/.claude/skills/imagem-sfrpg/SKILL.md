@@ -125,6 +125,8 @@ Use `scripts/img.py`, que requer Pillow (sem Pillow no sistema, crie o venv de "
 
 Faça só se o usuário pedir ou se a imagem fizer parte do fluxo de um post (skills `personagem-sfrpg` e `manobra-sfrpg`).
 
+**Toda imagem de post (`<img src>` e link `<a href>` para imagem) vem de `https://www.sfrpg.com.br/wp-content/uploads/`**, com o `wp-image-<ID>` do anexo. Nunca use a pasta antiga `/img/`, outras pastas do site nem imagens hospedadas fora: os arquivos de `/img/` já têm cópia idêntica na biblioteca (a maioria em `2025/04/`, com o nome normalizado: minúsculas, sem acento, `+`/espaço → `-`). Ao copiar marcação de post antigo, troque o caminho pelo do anexo; se a imagem não estiver na biblioteca, envie-a e crie o anexo.
+
 - **Envio:** por FTP para `public/wp-content/uploads/AAAA/MM/` com `wp_upload_imgs AAAA/MM <arquivos>` (de `.claude/skills/personagem-sfrpg/scripts/wp.sh`), e confira HTTP 200.
 - **Anexo no banco:** um `wp_posts` com `post_type='attachment'`, `post_status='inherit'`, `post_parent=<ID do post>`, `guid=<URL do arquivo>`, `post_mime_type`. Mais `wp_postmeta` com `_wp_attached_file` = `AAAA/MM/arquivo` e `_wp_attachment_metadata` = saída de `scripts/wp_meta.py` (valide com `php -r 'unserialize(...)'`). Depois adicione `wp-image-<ID>` na classe do `<img>`.
 - **Trocar uma imagem que já tem anexo:** sobrescreva os arquivos com o mesmo nome e atualize apenas o `_wp_attachment_metadata` do anexo existente.
@@ -138,7 +140,7 @@ Conforme o tipo:
 
 ## Tabelas de personagens
 
-Os posts de franquia usam tabelas de bustos: `street-fighter-1`, `street-fighter-alpha`, `street-fighter-2`, `street-fighter-4`, `street-fighter-5`, `street-fighter-ex`, `art-of-fighting`, `fatal-fury`, `captain-commando`, `kung-fu-do-fighting`, `mortal-kombat` e `mortal-kombat-4`. Copie a marcação de um desses posts. São **6 personagens por linha**, em blocos de 3 linhas:
+Os posts de franquia usam tabelas de bustos: `street-fighter-1`, `street-fighter-alpha`, `street-fighter-2`, `street-fighter-4`, `street-fighter-5`, `street-fighter-ex`, `art-of-fighting`, `fatal-fury`, `captain-commando`, `kung-fu-do-fighting`, `mortal-kombat`, `mortal-kombat-4` e `darkstalkers-rpg`. Copie a marcação de um desses posts. São **6 personagens por linha**, em blocos de 3 linhas:
 
 1. **Nome** (linha com fundo amarelo): `<td><a title="Nome" href="/post/<slug>">Nome</a></td>`
 2. **Busto:** `<td><a title="Nome" href="/post/<slug>"><img class="size-full wp-image-<ID>" src=".../<nome>-face.jpg" width="72" height="96" alt="Nome" border="1" /></a></td>`

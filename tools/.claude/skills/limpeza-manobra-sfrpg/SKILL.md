@@ -1,6 +1,6 @@
 ---
 name: limpeza-manobra-sfrpg
-description: Remove uma Manobra Especial do sfrpg.com.br — manda o post da manobra para a lixeira do WordPress, tira a manobra da lista do post da técnica, das listas de Elemental/Sub-Elemental, dos posts de estilo dos Pontos de Poder, do Movimentos Comuns e das listas temáticas (Aéreas, Agachamento...), apaga a entrada em manobras.js, confere as fichas que a usam e levanta os links espalhados pelo site para decisão. Use quando o usuário disser que uma manobra foi excluída, removida, descontinuada ou fundida em outra, pedir para limpar/apagar/excluir uma manobra, ou pedir para conferir se manobras da lixeira ainda aparecem no site.
+description: Remove uma Manobra Especial do sfrpg.com.br — manda o post da manobra para a lixeira do WordPress, tira a manobra da lista do post da técnica, das listas de Elemental/Sub-Elemental, dos posts de estilo dos Pontos de Poder, do Movimentos Comuns e das listas temáticas (Aéreas, Agachamento...), apaga a entrada em manobras.js e em manobras-meta.js (API de manobras), confere as fichas que a usam e levanta os links espalhados pelo site para decisão. Use quando o usuário disser que uma manobra foi excluída, removida, descontinuada ou fundida em outra, pedir para limpar/apagar/excluir uma manobra, ou pedir para conferir se manobras da lixeira ainda aparecem no site.
 ---
 
 # Limpeza de Manobra Especial (SF RPG Brasil)
@@ -46,6 +46,7 @@ Trabalhe numa pasta própria no scratchpad (ex.: `<scratchpad>/limpeza-<slug>/`)
    wp_ftp_put v2/_framework.html public/tools/v2/_framework.html
    wp_ftp_put gerador.html public/tools/gerador.html
    ```
+   Apague também a entrada da manobra em `manobras-meta.js` (mesma chave; ver "manobras-meta.js e API" na skill `manobra-sfrpg`), tire o nome dela dos `PR` (pré-requisitos) de outras entradas se a manobra deixou de existir (troque pela sucessora quando for fusão), envie com `wp_ftp_put manobras-meta.js public/tools/manobras-meta.js` e confira que a API não a devolve mais: `curl -s "https://www.sfrpg.com.br/tools/v2/_maneuvers.php?nome=<Nome>&exato=1"` deve trazer `"total": 0`.
 7. **Varredura do site** (ver "Links espalhados"). Apresente os posts encontrados para decisão.
 8. **Conferência final:** repita a busca de links no banco e confira as páginas alteradas no ar (ver "Conferência"). Informe o que foi feito, o que ficou de propósito e as dúvidas, tudo junto no fim.
 
@@ -57,7 +58,7 @@ Os formatos dos itens estão na tabela de "Listas cruzadas" da skill `manobra-sf
 |---|---|---|
 | Técnica | sempre: a técnica é a **primeira dos Pré-requisitos** (= tag de técnica do post) | `soco` 1092, `chute` 2044, `apresamento` 193, `esportes` 1387, `foco` 1889, `bloqueio` 961 |
 | Elemental / Sub-Elemental | se algum Pré-requisito for Elemental (mesmo como alternativa: "Foco 3 ou Elemental (Gelo) 2"); a manobra fica na coluna do elemento/sub-elemento | `elemental` 1024, `sub-elemental` 1836 |
-| Antecedente Único | se o pré-requisito for o antecedente (seções especiais da técnica ou posts próprios) | `satsui-no-hadou` 516, `psycho-power` 525, `paranormal` 284, `cibernetico` 181; seções "Manobras com Tentáculos" (Soco), "Exclusivas para Híbridos Animais" (Esportes/Apresamento) e "Exclusivas para Cibernéticos" (Foco) |
+| Antecedente Único | se o pré-requisito for o antecedente (seções especiais da técnica ou posts próprios) | `satsui-no-hadou` 516, `psycho-power` 525, `cibernetico` 181; seções "Manobras com Tentáculos" (Soco), "Exclusivas para Híbridos Animais" (Esportes/Apresamento) e "Exclusivas para Cibernéticos" (Foco) |
 | Estilos | cada estilo nomeado nos **Pontos de Poder** (ignore "Outros"/"Qualquer Estilo") | post do estilo (`kung-fu` 368, `wu-shu` 412, `karate-shotokan` 430...), coluna da técnica |
 | Movimentos Comuns | se os Pontos de Poder tiverem "Outros", "Outros Estilos", "Qualquer" ou "Qualquer Estilo" | `movimentos-comuns` 293 |
 | Temáticas | se o post diz que é Manobra Aérea, de Agachamento, Anti-Aérea ou de Projétil (ou se a lista a cita) | `manobra-aerea` 855, `manobra-de-agachamento` 1885, `manobra-anti-aerea` 5695, `manobra-de-projetil` 790 |

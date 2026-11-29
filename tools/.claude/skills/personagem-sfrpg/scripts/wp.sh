@@ -61,10 +61,13 @@ wp_upload_imgs() { # <AAAA/MM> <arquivos...>
 
 # Remove do WP Super Cache as páginas de um ou mais posts (gravar direto no banco não invalida o cache).
 # A página é regenerada na visita seguinte. Confira depois a URL sem parâmetros.
-wp_cache_purge() { # <slug> [<slug>...]
+wp_cache_purge() { # <slug> [<slug>...]  (página, fora de /post/: "/personagens")
     local cred="$(envget FTP_USER):$(envget FTP_PASSWORD)" host="$(envget FTP_HOST)" s dir f
     for s in "$@"; do
-        dir="public/wp-content/cache/supercache/www.sfrpg.com.br/post/$s"
+        case "$s" in
+            /*) dir="public/wp-content/cache/supercache/www.sfrpg.com.br$s" ;;
+            *)  dir="public/wp-content/cache/supercache/www.sfrpg.com.br/post/$s" ;;
+        esac
         curl -sS --user "$cred" "ftp://$host/$dir/" --list-only 2>/dev/null | grep -v '^\.\.\?$' | while read -r f; do
             curl -sS --user "$cred" "ftp://$host/" -Q "DELE $dir/$f" -o /dev/null || echo "ERRO $s/$f"
         done

@@ -1,11 +1,11 @@
 ---
 name: manobra-sfrpg
-description: Cadastra uma Manobra Especial nova no sfrpg.com.br — entrada em manobras.js (com cálculo de PC), post do blog como rascunho, imagem, e atualização das listas da técnica, de Movimentos Comuns e dos posts de estilo, além das fichas que usam a manobra. Use quando o usuário pedir para cadastrar, adicionar, criar ou adaptar uma manobra especial, colar o texto de uma manobra (Pré-requisitos, Pontos de Poder, Sistema, Custo...) ou ajustar listas de manobras dos posts de técnicas e estilos.
+description: Cadastra uma Manobra Especial nova no sfrpg.com.br — entrada em manobras.js (com cálculo de PC) e em manobras-meta.js (dados do post servidos pela API v2/_maneuvers.php), post do blog como rascunho, imagem, e atualização das listas da técnica, de Movimentos Comuns e dos posts de estilo, além das fichas que usam a manobra. Use quando o usuário pedir para cadastrar, adicionar, criar ou adaptar uma manobra especial, colar o texto de uma manobra (Pré-requisitos, Pontos de Poder, Sistema, Custo...) ou ajustar listas de manobras dos posts de técnicas e estilos.
 ---
 
 # Cadastro de Manobra Especial (SF RPG Brasil)
 
-Tudo em português, exceto o nome da manobra, que fica em inglês. Antes de começar, leia o CLAUDE.md do projeto: encoding com BOM, tabs em `manobras.js`, cache-buster e a proibição de ler `v2/wp-config.php`.
+Tudo em português, exceto o nome da manobra, que fica em inglês. O nome da manobra não tem hífen: use espaço ("Double Hit Kick", "Zan Ei"), mesmo que o post ou a fonte use hífen. Antes de começar, leia o CLAUDE.md do projeto: encoding com BOM, tabs em `manobras.js`, cache-buster e a proibição de ler `v2/wp-config.php`.
 
 Os scripts de banco e FTP são os da skill de personagens (`.claude/skills/personagem-sfrpg/scripts/wp.sh`), e o tratamento de imagens está na skill `imagem-sfrpg`. A seção "Banco (WordPress)" da skill de personagens vale aqui também: nunca imprima credenciais, grave o texto em hex, use `wp_post_get`/`wp_post_put` para editar posts existentes e mostre o `diff` antes de gravar.
 
@@ -23,8 +23,9 @@ Os scripts de banco e FTP são os da skill de personagens (`.claude/skills/perso
 5. **Imagem.** Ver "Imagem". Antes de subir qualquer arquivo, verifique se a imagem já existe no blog.
 6. **Post da manobra como rascunho.** Ver "Post da manobra".
 7. **Listas cruzadas** (posts publicados): post da técnica, Movimentos Comuns, posts de estilo e, se for Aérea, Manobras Aéreas. Ver "Listas cruzadas".
-8. **Fichas:** se o usuário pedir para colocar a manobra em um personagem, edite todas as versões (`age`) da ficha, valide em Node e envie por FTP (fluxo da skill personagem-sfrpg).
-9. **Informar** o link de edição `https://www.sfrpg.com.br/wp-admin/post.php?post=<ID>&action=edit` e juntar todas as dúvidas no fim.
+8. **`manobras-meta.js` e API:** crie a entrada da manobra com os dados do post, envie por FTP e confira na API. Ver "manobras-meta.js e API".
+9. **Fichas:** se o usuário pedir para colocar a manobra em um personagem, edite todas as versões (`age`) da ficha, valide em Node e envie por FTP (fluxo da skill personagem-sfrpg).
+10. **Informar** o link de edição `https://www.sfrpg.com.br/wp-admin/post.php?post=<ID>&action=edit` e juntar todas as dúvidas no fim.
 
 Quando o usuário mandar correções uma por mensagem, aplique cada uma e siga em frente. Se ele editar algo pelo wp-admin no meio do caminho, baixe o post de novo antes de mexer (o `wp_post_put` aborta se o post mudou).
 
@@ -45,6 +46,7 @@ Quando o usuário mandar correções uma por mensagem, aplique cada uma e siga e
   - Multi-hit: `ModDano` com um valor por acerto (`"1/1"`, `"0/0/0"`, `"2/0"`), e o `Sistema` começa com "Dois hits" ou "Três hits".
   - `Alcance`: omitido = adjacente (no Apresamento, omitido = mesmo hex); `0` = mesmo hex; número fixo; `"Foco"`; `"Raciocinio+Foco"`.
   - `Vantagens` e `Desvantagens`: listas com os nomes padronizados abaixo (omita a lista vazia). Se a manobra não tiver nenhum dos dois campos, eles são deduzidos do texto do `Sistema` por regex (`inferirVantagens`, mesmas regras da migração), assim como os hits citados só no texto (`inferirHits`). Prefira sempre preencher os campos.
+  - `PP`: os Pontos de Poder do post, logo antes do `Sistema` (omita sem Pontos de Poder, como nas básicas). Um objeto por estilo, com o custo do seu grupo (`"Kung Fu, Wu Shu 3; Outros 4"` → `PP: [{ "Kung Fu": 3 }, { "Wu Shu": 3 }, { "Outros": 4 }]`). "Outros", "Outros Estilos", "Qualquer Estilo" viram `"Outros"`; "grátis" vale `0`; observação do custo vai em `Obs` no mesmo objeto (`{ "Outros": 5, Obs: "custo cai em 1 se..." }`); sem `*`. A grafia do estilo tem que ser **igual ao título do post do estilo** e ao `Estilo` das fichas (`Aikidô`, `Tae Kwon Dô`, `Karatê Shotokan`, `Luta-Livre Nativo Americana`, `Jeet Kune Dô`, `Majestic Crow Kung Fu`, `Thai Kickboxe`, `Sanbo`, `Sumô`), senão o XP da ficha cai no custo de "Outros". Antecedentes usam o nome da ficha (`Híbrido Animal`, `Psycho Power` (Paranormal foi excluído e virou Psycho Power), `Elemental (Gelo)`, `Elemental (Fogo ou Magma)`, `Elemental (Qualquer)`). `"Estilos Armados"` vale para os estilos de `estilosArmados` em `scripts.js` (Kenjutsu, Bojutsu, Maculelê); um estilo armado novo entra nessa lista. O `PP` é usado por `calcXP` (`scripts.js`) para o XP das manobras na ficha (antecedente tem prioridade, depois o menor custo entre os estilos da ficha, depois "Outros"; sem "Outros", 1 a mais que o custo mais caro) e sai como `PontosPoder` na API.
   - `PC: N`: só para manobra com `ModVel`/`ModDano`/`ModMov` "Especial"; é o valor do bônus que ela dá (ex.: Rekka Ken +3 VEL → `PC: 3`). Manobra que não é usada em combate (Telepathy, Sense Element, Sense Orochi) tem `PC: 0` e vale 0, sem o mínimo de 1. Toda manobra "Especial" tem `PC` (use `PC: 1` quando não houver bônus numérico). Se a manobra tiver modificadores definidos no post (ex.: Lightness, "+1 (inicial)"), use os modificadores do turno inicial em vez de "Especial".
 - **Como o PC da manobra é calculado** (`calculaPCManobra`; PC mede a eficiência em combate, não é custo):
   - Base: `ModVel` + dano + movimento + bônus de hits (ou o campo `PC`). Dano: soma os modificadores de todos os hits, com +2 em cada (`BONUS_DANO`; `-2` vale 0, `-1` vale +1, `+0` vale +2, `"0/0"` vale +4, `"1/4"` vale 3 + 6); se o 2º (ou outro) hit tiver limitação (só se o alvo estiver a alcance, só se não andar, aéreos/agachados levam só 1 hit, só se o 1º causar dano...), a manobra leva `Ataque Condicional`; sem dano (omitido, `"Nenhum"`, `""`, `"-"`) vale -2; `"Especial"` vale +1. Bônus de hits (vale o maior): hits fixos no `ModDano` (`"1/1"` +1, `"0/0/0"` +2); vantagem `Impacto Técnico` (hits = técnica, ex.: Repeating Fireball, Gekiro) +4, e o dano conta 4 hits (ex.: Repeating Fireball, ModDano 0, soma 4 × (0 + 2) = 8); `Impacto Dinâmico` (hits = movimento, ex.: Hurricane Kick) movimento + 3 (ModMov -1 dá +2; além disso, o movimento conta normalmente), e o dano conta movimento + 3 hits (mínimo 1; ex.: Bicycle Kick, ModDano 0 e ModMov +1, soma 4 × (0 + 2) = 8); `Sustentado` (hits possíveis = Apresamento, ex.: Head Bite) +2. Essas três vantagens não somam o +1 comum. O movimento conta normalmente, inclusive no `Impacto Dinâmico`. Hits condicionais também contam (decisão do usuário), mas levam a desvantagem `Ataque Condicional`.
@@ -71,6 +73,38 @@ Quando o usuário mandar correções uma por mensagem, aplique cada uma e siga e
   wp_ftp_put gerador.html public/tools/gerador.html
   for f in manobras.js v2/_framework.html gerador.html; do curl -s "https://www.sfrpg.com.br/tools/$f?x=$RANDOM" | cmp - $f && echo "OK $f"; done
   ```
+
+## manobras-meta.js e API
+
+`manobras-meta.js` (mesma pasta do `manobras.js`, UTF-8 **com BOM**, tabs) guarda os dados de cada manobra que vêm do post, com **as mesmas chaves, na mesma ordem e nos mesmos blocos de técnica** do `manobras.js`. A API `v2/_maneuvers.php` lê os dois arquivos a cada requisição e junta tudo em JSON. **Sempre que uma manobra for adicionada, editada (no `manobras.js` ou no post: pré-requisitos, descrição, Sistema, imagem, nome/slug) ou excluída, atualize `manobras-meta.js` junto** (os Pontos de Poder ficam no campo `PP` do `manobras.js`, não no meta, porque as fichas carregam só o `manobras.js`), envie por FTP e confira a API. O `_maneuvers.php` só precisa mudar se a estrutura dos campos mudar.
+
+```js
+	"Dragon Punch": {
+		ID: "dragon-punch",
+		Oficial: true,
+		Tecnica: "Soco",
+		PR: [{ "Soco": 4 }, "Jump", "Power Uppercut"],
+		Descricao: "Parágrafo 1.\n\nParágrafo 2.",
+		Sistema: "o Dragon Punch é um salto...",
+		Img: "2009/01/dragon-punch.gif",
+	},
+```
+
+- `ID`: o slug (`post_name`) do post (sem `/post/`). Básicas: `manobras-basicas`; básicas de Híbrido Animal: `hibrido-animal#manobras-basicas`; poder sem post: `null`.
+- `Oficial`: `false` para manobra não oficial (crédito "não é oficial"/"extraída do suplemento..." no fim do post, ou `*` nas listas); `true` para as da White Wolf.
+- `Tecnica`: a categoria (a tag de técnica do post); sem tag de técnica (armas), o `Tecnica` do `manobras.js`.
+- `PR` (pré-requisitos), na ordem do post: manobra = string com o nome **igual à chave** de `manobras.js` (`"Jump"`); técnica/atributo/antecedente com nível = `{ "Soco": 4 }`, `{ "Elemental (Gelo)": 3 }`; restrição = campo `Obs` (`{ "Herança de Clã": 5, Obs: "somente Ninjitsu" }`, manobra com restrição `{ Manobra: "Hurricane Kick", Obs: "somente Shotokan" }`); alternativas = `{ Ou: [...] }`, e um array dentro do `Ou` agrupa itens que valem juntos (`"Foco 3 ou Foco 2, Elemental (Gelo) 2"` → `{ Ou: [{ "Foco": 3 }, [{ "Foco": 2 }, { "Elemental (Gelo)": 2 }]] }`).
+- `Descricao` e `Sistema`: texto puro do post (sem HTML nem links, entidades decodificadas), parágrafos separados por `\n\n`. `Descricao` vai do fim dos Pontos de Poder até "Sistema:"; `Sistema` vai até "Custo:"/"Velocidade:" (sem o rótulo "Sistema:"). Sem post: `Descricao: ""` e `Sistema` igual ao do `manobras.js`; `PR` vazio.
+- `Img`: caminho dentro de `wp-content/uploads/`, **sem** `https://www.sfrpg.com.br/wp-content/uploads/` (ex.: `2023/09/x.png`); a API completa a URL. Preferência: o GIF do post; senão a imagem destacada (arquivo original, sem `-1024x...`); senão a única imagem do post. Sem imagem: `null`.
+
+Validar, enviar e conferir:
+```sh
+head -c3 manobras-meta.js | xxd | head -1   # efbb bf
+node --check manobras-meta.js && node -e 'const vm=require("vm"),fs=require("fs");const c={};vm.createContext(c);vm.runInContext(fs.readFileSync("manobras.js","utf8")+";"+fs.readFileSync("manobras-meta.js","utf8").replace(/^﻿/,"")+";this.a=Object.keys(manobras);this.b=Object.keys(manobrasMeta)",c);console.log(JSON.stringify(c.a)===JSON.stringify(c.b)?"chaves OK":"chaves DIFERENTES: "+c.a.filter(k=>!c.b.includes(k))+" / "+c.b.filter(k=>!c.a.includes(k)))'
+wp_ftp_put manobras-meta.js public/tools/manobras-meta.js
+curl -s "https://www.sfrpg.com.br/tools/v2/_maneuvers.php?nome=<Nome>&exato=1"
+```
+Parâmetros da API: `nome` (parte do nome, sem acento/maiúsculas), `exato=1`, `tecnica` (categoria ou técnica do dano, ex.: `soco`, `bastao`) e `oficial=1|0`. A resposta traz os campos do `manobras-meta.js` (com `ID` como `Slug`, `PR` como `PreRequisitos`, `Img` como `Imagem` completa e `Link`), os modificadores do `manobras.js` (`ModVel`, `ModDano`, `ModMov`, `Chi`, `FdV`, `Alcance`, `Vantagens`, `Desvantagens`, `PC`), `PontosPoder` (o `PP` do `manobras.js`), `TecnicaDano` (o `Tecnica` do `manobras.js`) e `Resumo` (o `Sistema` do `manobras.js`).
 
 ## Post da manobra
 
