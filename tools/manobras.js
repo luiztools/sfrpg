@@ -391,6 +391,7 @@ const manobras = {
 	"Double Hit Blow": { Tecnica: "Bastão/Lança/Espada/Machado/Faca/Garra/Mangual", ModVel: -2, ModDano: "1/1", ModMov: -1, Desvantagens: ["Ataque Condicional"], PP: [{ "Bojutsu": 1 }, { "Kenjutsu": 1 }, { "Maculelê": 1 }, { "Outros": 2 }], Sistema: "Dois hits a menos que o alvo esteja em Aérea ou Agachamento" },
 	"Scuba Slash": { Tecnica: "Faca", ModVel: 2, ModDano: 1, ModMov: 0, Vantagens: ["Knockdown"], Desvantagens: ["Condição Rara"], Sistema: "Corte de faca; exige equipamento de mergulho. Dano contra Destreza do alvo em vez do Vigor. Se acertar, teste resistido de DES contra DES: se vencer, KD e o cilindro de propulsão ou outro equipamento de mergulho do alvo fica arruinado." },
 	"Blood Bite": { Tecnica: "Apresamento", ModVel: -2, ModDano: -1, ModMov: "Um", Vantagens: ["Ignora Bloqueio"], Sistema: "Mordida; ignora Bloqueio; recupera 1 de Saúde por ponto de dano causado. Exclusiva de Rijndael." },
+	"Constriction Snake": { Tecnica: "Foco", ModVel: -2, ModDano: 1, ModMov: -2, Chi: 1, Alcance: "Foco", Vantagens: ["Sustentado"], PP: [{ "Kabaddi": 3 }, { "Ler Drit": 3 }, { "Outros": 4 }], Sistema: "linha de visão; Apresamento Sustentado à distância (uma cobra constritora prende o alvo), mantido por um número de turnos igual ao Foco; a vítima precisa passar num teste de Vigor todo turno para não ficar Dizzy por asfixia; se a linha de visão for obstruída, a cobra se dissipa; +1 DAN no 1º turno e -1 nos demais; Chi só no primeiro turno. Exclusiva de Xavier Pendragon." },
 };
 
 const armas = {
@@ -520,6 +521,11 @@ const armas = {
 	"Tocha": { Tecnica: "Bastão", ModVel: 0, ModDano: 1, ModMov: 0, Sistema: "Dano por fogo." },
 	"Falcione": { Tecnica: "Espada", ModVel: -1, ModDano: 5, ModMov: 0, Sistema: "Espada de lâmina curva, extensa e afiada. Empunhadura: Uma Mão." },
 	"Pedregulho": { Tecnica: "Chicote", ModVel: -2, ModDano: 5, ModMov: -1, Alcance: 3, Sistema: "Pedra enorme presa a uma corda longa (Lash Terhune). Alcance: 3 hexes. Empunhadura: Duas Mãos." },
+	//armas de Guilty Gear
+	"Furaiken": { Tecnica: "Espada", ModVel: 2, ModDano: 5, ModMov: 0, Sistema: "Espada mágica, o selo da eletricidade (Ky Kiske). Katana com +1 Velocidade e +2 Dano. Indestrutível. Empunhadura: Variável." },
+	"Fuenken": { Tecnica: "Espada", ModVel: 2, ModDano: 5, ModMov: 0, Sistema: "Espada mágica, o selo do fogo (Sol Badguy). Katana com +1 Velocidade e +2 Dano. Virtualmente indestrutível. Empunhadura: Variável." },
+	"Zanryutou": { Tecnica: "Espada", ModVel: -1, ModDano: 6, ModMov: 0, Sistema: "Espada gigantesca, maior que uma zanbatou (Kliff Undersn). Exige Força 5 e Espada 5. Empunhadura: Duas Mãos." },
+	"Foice de Guerra": { Tecnica: "Foice", ModVel: 0, ModDano: 4, ModMov: 0, Sistema: "Enorme foice de guerra (Testament). Empunhadura: Duas Mãos." },
 };
 
 const ARMAS_ARRAY = Object.keys(armas).map((arma) => {

@@ -3384,4 +3384,13 @@ const manobrasMeta = {
 		Sistema: "Mordida; ignora Bloqueio; recupera 1 de Saúde por ponto de dano causado. Exclusiva de Rijndael.",
 		Img: null,
 	},
+	"Constriction Snake": {
+		ID: null,
+		Oficial: false,
+		Tecnica: "Foco",
+		PR: [{ "Foco": 2 }, { "Apresamento": 2 }],
+		Descricao: "Este poder reproduz uma cobra constritora. Ele tenta prender o alvo, e se conseguir, o contornará completamente. Um lutador que seja apresado pelo Constriction Snake sofrerá de asfixia.",
+		Sistema: "linha de visão; Apresamento Sustentado à distância (uma cobra constritora prende o alvo), mantido por um número de turnos igual ao Foco; a vítima precisa passar num teste de Vigor todo turno para não ficar Dizzy por asfixia; se a linha de visão for obstruída, a cobra se dissipa; +1 DAN no 1º turno e -1 nos demais; Chi só no primeiro turno. Exclusiva de Xavier Pendragon.",
+		Img: null,
+	},
 };
