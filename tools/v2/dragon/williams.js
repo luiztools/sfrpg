@@ -1,0 +1,56 @@
+function WilliamsDragon() {
+    const antecedentes = [];
+    antecedentes[0] = newCaracteristica("Fama", 1);
+
+    return {
+        Nome: "Williams",
+        Estilo: "Karatê Shotokan",
+        Jogador: "NPC",
+        Cronica: "Dragon",
+        Forca: 3,
+        Destreza: 4,
+        Vigor: 3,
+        Carisma: 2,
+        Manipulacao: 2,
+        Aparencia: 2,
+        Percepcao: 3,
+        Inteligencia: 2,
+        Raciocinio: 3,
+        Prontidao: 2,
+        Interrogacao: 0,
+        Intimidacao: 3,
+        Perspicacia: 1,
+        Manha: 2,
+        Labia: 0,
+        LutaCega: 1,
+        Conducao: 0,
+        Lideranca: 0,
+        Seguranca: 1,
+        Furtividade: 0,
+        Sobrevivencia: 0,
+        Arena: 2,
+        Computador: 0,
+        Investigacao: 0,
+        Medicina: 1,
+        Misterios: 0,
+        Estilos: 1,
+        Antecedentes: antecedentes,
+        Soco: 2,
+        Chute: 3,
+        Bloqueio: 0,
+        Apresamento: 0,
+        Esportes: 3,
+        Foco: 0,
+        ManobrasEspeciais: "Jump, Double Hit Kick, Double Dread Kick",
+        Combos: "",
+        Gloria: 1,
+        Honra: 0,
+        Chi: 3,
+        ForcaVontade: 5,
+        Saude: 11,
+        Divisao: "Livre",
+        Posto: 1
+    };
+}
+
+const npc = calcPC(WilliamsDragon());
