@@ -61,7 +61,7 @@ function JeffAoF() {
         ForcaVontade: 10,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 10
+        Posto: 8
     };
     return personagem;
 }

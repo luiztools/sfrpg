@@ -52,7 +52,7 @@ function JoeSF1() {
         ForcaVontade: 10,
         Saude: 18,
         Divisao: "Tradicional",
-        Posto: 7
+        Posto: 5
     };
     return calcPC(joe);
 }

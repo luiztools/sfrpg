@@ -145,7 +145,7 @@ function CharlieSF5() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 7
+        Posto: 10
     };
     return charlie;
 }

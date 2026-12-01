@@ -57,7 +57,7 @@ function Saiki() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 9
     };
     return personagem;
 }
@@ -121,7 +121,7 @@ function SaikiDesperto() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 10
     };
     return personagem;
 }

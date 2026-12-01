@@ -68,7 +68,7 @@
         ForcaVontade: 5,
         Saude: 10,
         Divisao: "Duelistas",
-        Posto: 1
+        Posto: 3
     };
     return personagem;
 }
@@ -145,7 +145,7 @@ function Lita() {
         ForcaVontade: 4,
         Saude: 10,
         Divisao: "Duelistas",
-        Posto: 1
+        Posto: 3
     };
     return personagem;
 }
@@ -214,7 +214,7 @@ function McCoy() {
         ForcaVontade: 6,
         Saude: 12,
         Divisao: "Duelistas",
-        Posto: 1
+        Posto: 3
     };
     return personagem;
 }

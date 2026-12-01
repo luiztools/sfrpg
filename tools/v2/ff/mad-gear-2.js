@@ -698,7 +698,7 @@ function Eliot() {
         ForcaVontade: 3,
         Saude: 8,
         Divisao: "Duelistas",
-        Posto: 1
+        Posto: 2
     };
     return personagem;
 }

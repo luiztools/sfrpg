@@ -55,7 +55,7 @@ function RemySF3() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 9
     };
     return remy;
 }

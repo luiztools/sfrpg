@@ -55,7 +55,7 @@ function LawTk1() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 8
     };
 }
 
@@ -117,7 +117,7 @@ function LawTk4() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 9
     };
 }
 

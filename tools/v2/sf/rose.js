@@ -60,7 +60,7 @@ function RoseSF5() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 5
+        Posto: 9
     };
     return rose;
 }
@@ -127,7 +127,7 @@ function RoseSF4() {
         ForcaVontade: 7,
         Saude: 18,
         Divisao: "Estilo Livre",
-        Posto: 4
+        Posto: 8
     };
     return rose;
 }
@@ -193,7 +193,7 @@ function RoseZ3() {
         ForcaVontade: 6,
         Saude: 15,
         Divisao: "Estilo Livre",
-        Posto: 3
+        Posto: 7
     };
     return rose;
 }

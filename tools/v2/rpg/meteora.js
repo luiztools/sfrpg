@@ -104,7 +104,7 @@ function ChenTsu() {
         ForcaVontade: 4,
         Saude: 10,
         Divisao: "Tradicional",
-        Posto: 1
+        Posto: 3
     };
     return chentsu;
 }

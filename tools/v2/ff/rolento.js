@@ -74,7 +74,7 @@ function RolentoZ3() {
         ForcaVontade: 9,
         Saude: 16,
         Divisao: "Duelistas",
-        Posto: 6
+        Posto: 8
     };
     return rolento;
 }
@@ -156,7 +156,7 @@ function RolentoSF4() {
         ForcaVontade: 10,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 10
     };
     return rolento;
 }

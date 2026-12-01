@@ -70,7 +70,7 @@ function HwoarangTk8() {
     personagem.Chi = 4;
     personagem.ForcaVontade = 9;
     personagem.Saude = 20;
-    personagem.Posto = 9;
+    personagem.Posto = 8;
     return personagem;
 }
 

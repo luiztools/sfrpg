@@ -66,7 +66,7 @@ function Blaze() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 10
     };
     return personagem;
 }

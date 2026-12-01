@@ -59,7 +59,7 @@ function DeeJayZ3() {
         ForcaVontade: 7,
         Saude: 18,
         Divisao: "Estilo Livre",
-        Posto: 9
+        Posto: 8
     };
     return deeJay;
 }
@@ -125,7 +125,7 @@ function DeeJaySF2() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 10
+        Posto: 9
     };
     return deeJay;
 }
@@ -192,7 +192,7 @@ function DeeJaySF6() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 10
+        Posto: 9
     };
     return deeJay;
 }

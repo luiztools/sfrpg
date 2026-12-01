@@ -55,7 +55,7 @@
         ForcaVontade: 6,
         Saude: 10,
         Divisao: "Duelistas",
-        Posto: 0
+        Posto: 1
     };
     return personagem;
 }

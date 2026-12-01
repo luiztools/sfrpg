@@ -59,7 +59,7 @@ function GeeseKoF() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 10
     };
     return personagem;
 }
@@ -125,7 +125,7 @@ function GeeseFF() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 9
     };
     return personagem;
 }
@@ -191,7 +191,7 @@ function GeeseAoF() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 9
     };
     return personagem;
 }

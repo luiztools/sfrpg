@@ -77,7 +77,7 @@ function FreemanGarou() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }

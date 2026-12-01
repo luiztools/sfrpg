@@ -56,7 +56,7 @@ function ZafinaTk4() {
         ForcaVontade: 7,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 8
     };
 }
 
@@ -70,7 +70,7 @@ function ZafinaTk8() {
     personagem.Chi = 8;
     personagem.ForcaVontade = 8;
     personagem.Saude = 20;
-    personagem.Posto = 8;
+    personagem.Posto = 9;
     return personagem;
 }
 

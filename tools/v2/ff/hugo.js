@@ -58,7 +58,7 @@ function HugoSF4() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 9
+        Posto: 8
     };
     return hugo;
 }
@@ -245,7 +245,7 @@ function AndoreJr() {
         ForcaVontade: 6,
         Saude: 15,
         Divisao: "Tradicional",
-        Posto: 5
+        Posto: 4
     };
     return hugo;
 }

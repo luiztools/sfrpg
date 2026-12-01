@@ -48,7 +48,7 @@ function MikeSF1() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Tradicional",
-        Posto: 7
+        Posto: 4
     };
     return calcPC(mike);
 }

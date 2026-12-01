@@ -56,7 +56,7 @@ function AceEX() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 4
+        Posto: 9
     };
 }
 

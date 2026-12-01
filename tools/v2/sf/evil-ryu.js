@@ -113,7 +113,7 @@ function RyuSFZ3() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Estilo Livre",
-        Posto: 9
+        Posto: 10
     };
     return ryu;
 }

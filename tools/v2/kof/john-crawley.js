@@ -59,7 +59,7 @@ function JohnCrawley() {
         ForcaVontade: 6,
         Saude: 17,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }

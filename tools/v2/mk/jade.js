@@ -68,7 +68,7 @@ function Jade() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 9
     };
     return personagem;
 }

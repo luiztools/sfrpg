@@ -258,7 +258,7 @@ function MBisonSFZ3() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 8
+        Posto: 10
     };
     return bison;
 }

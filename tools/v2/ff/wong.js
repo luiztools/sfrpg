@@ -60,7 +60,7 @@ function Wong() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 8
+        Posto: 7
     };
     return npc;
 }

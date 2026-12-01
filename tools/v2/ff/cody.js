@@ -66,7 +66,7 @@ function CodyZ3() {
         ForcaVontade: 8,
         Saude: 12,
         Divisao: "Duelistas",
-        Posto: 4
+        Posto: 6
     };
     return cody;
 }
@@ -141,7 +141,7 @@ function CodySF4() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 9
     };
     return cody;
 }
@@ -221,7 +221,7 @@ function CodySF5() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 9
     };
     return cody;
 }

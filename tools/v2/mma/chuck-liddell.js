@@ -47,7 +47,7 @@ function ChuckLiddell() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }

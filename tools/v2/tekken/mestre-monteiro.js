@@ -54,7 +54,7 @@ function MonteiroTekken4() {
         ForcaVontade: 6,
         Saude: 12,
         Divisao: "Tradicional",
-        Posto: 5
+        Posto: 4
     };
     return personagem;
 }

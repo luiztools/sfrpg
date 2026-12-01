@@ -49,7 +49,7 @@ function LukeSun() {
         ForcaVontade: 8,
         Saude: 14,
         Divisao: "Livre",
-        Posto: 2
+        Posto: 3
     };
 }
 

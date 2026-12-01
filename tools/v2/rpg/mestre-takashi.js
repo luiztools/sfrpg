@@ -56,7 +56,7 @@ function MestreTakashi() {
         ForcaVontade: 8,
         Saude: 16,
         Divisao: 'Nenhuma',
-        Posto: 1
+        Posto: 8
     };
     return personagem;
 }

@@ -56,7 +56,7 @@ function AsukaTk4() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 6
+        Posto: 7
     };
 }
 
@@ -69,7 +69,7 @@ function AsukaTk8() {
     personagem.Chi = 6;
     personagem.ForcaVontade = 9;
     personagem.Saude = 20;
-    personagem.Posto = 7;
+    personagem.Posto = 8;
     return personagem;
 }
 

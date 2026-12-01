@@ -55,7 +55,7 @@ function SenhorHan() {
         ForcaVontade: 8,
         Saude: 14,
         Divisao: "Duelistas",
-        Posto: 3
+        Posto: 4
     };
 }
 

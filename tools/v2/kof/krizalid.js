@@ -55,7 +55,7 @@ function Krizalid() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 9
     };
     return personagem;
 }

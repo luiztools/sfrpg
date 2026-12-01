@@ -55,7 +55,7 @@ function MichelleChangTk1() {
         ForcaVontade: 6,
         Saude: 16,
         Divisao: "Livre",
-        Posto: 4
+        Posto: 7
     };
 }
 

@@ -45,7 +45,7 @@ function MatsuoSakyo() {
         Chi: 5,
         ForcaVontade: 9,
         Saude: 20,
-        Posto: 1
+        Posto: 7
     };
     return personagem;
 }

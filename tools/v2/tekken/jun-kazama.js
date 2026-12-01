@@ -59,7 +59,7 @@ function JunBase(cronica, conceito) {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 6
+        Posto: 7
     };
 }
 
@@ -80,7 +80,7 @@ function JunTk8() {
     jun.Chi = 8;
     jun.ForcaVontade = 9;
     jun.Saude = 19;
-    jun.Posto = 7;
+    jun.Posto = 8;
     return jun;
 }
 

@@ -54,7 +54,7 @@ function AlexTk4() {
         ForcaVontade: 4,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 6
+        Posto: 5
     };
 }
 

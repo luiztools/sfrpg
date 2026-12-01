@@ -53,7 +53,7 @@ function IngridSF6() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 1
+        Posto: 10
     };
     return personagem;
 }

@@ -63,7 +63,7 @@ function Butcher() {
         ForcaVontade: 8,
         Saude: 15,
         Divisao: "Duelistas",
-        Posto: 5
+        Posto: 6
     };
 }
 

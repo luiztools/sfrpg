@@ -56,7 +56,7 @@ function RichardMeyer() {
         ForcaVontade: 6,
         Saude: 15,
         Divisao: "Tradicional",
-        Posto: 6
+        Posto: 3
     };
     return personagem;
 }
@@ -119,7 +119,7 @@ function RichardMeyerKoF() {
         ForcaVontade: 7,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 7
+        Posto: 4
     };
     return personagem;
 }

@@ -66,7 +66,7 @@ function Ripper() {
         ForcaVontade: 4,
         Saude: 8,
         Divisao: "Duelistas",
-        Posto: 0
+        Posto: 1
     };
     return personagem;
 }
@@ -139,7 +139,7 @@ function Hopper() {
         ForcaVontade: 4,
         Saude: 8,
         Divisao: "Livre",
-        Posto: 0
+        Posto: 1
     };
     return personagem;
 }

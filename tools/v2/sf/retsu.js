@@ -46,7 +46,7 @@ function RetsuSF1() {
         ForcaVontade: 7,
         Saude: 18,
         Divisao: "Tradicional",
-        Posto: 7
+        Posto: 6
     };
     return calcPC(retsu);
 }

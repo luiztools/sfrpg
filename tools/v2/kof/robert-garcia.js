@@ -56,7 +56,7 @@ function RobertKoF() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 9
     };
     return personagem;
 }
@@ -67,7 +67,7 @@ function RobertAoF() {
     personagem.Combos = "Roundhouse para Fireball; Short para Forward para Roundhouse (Dizzy); Double Hit Kick para Dragon Punch para Foot Sweep; Movimento para Lightning Leg para Dragon Punch (Dizzy); Short para Forward para Double Hit Kick (Dizzy); Slide Kick para Foot Sweep (Dizzy)";
     personagem.Chi = 8;
     personagem.ForcaVontade = 8;
-    personagem.Posto = 7;
+    personagem.Posto = 8;
     personagem.Gloria = 9;
     personagem.Honra = 5;
     personagem.Saude = 18;

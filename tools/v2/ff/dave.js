@@ -63,7 +63,7 @@ function Dave() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
     return npc;
 }

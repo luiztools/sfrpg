@@ -55,7 +55,7 @@ function AbelSF4() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 9
+        Posto: 8
     };
     return abel;
 }

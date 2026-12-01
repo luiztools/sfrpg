@@ -133,7 +133,7 @@ function Tigrar() {
         ForcaVontade: 7,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 1
+        Posto: 3
     };
     return personagem;
 }

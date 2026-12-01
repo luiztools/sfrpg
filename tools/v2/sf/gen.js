@@ -117,7 +117,7 @@ function GenSF4() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 9
+        Posto: 10
     };
     return gen;
 }
@@ -181,7 +181,7 @@ function GenZ3() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Tradicional",
-        Posto: 8
+        Posto: 9
     };
     return gen;
 }

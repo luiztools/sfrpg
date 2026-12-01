@@ -57,7 +57,7 @@ function ArjunSF6() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 5
+        Posto: 9
     };
     return personagem;
 }

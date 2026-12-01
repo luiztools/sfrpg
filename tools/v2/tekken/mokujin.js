@@ -119,7 +119,7 @@ function MokujinTk4() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
 }
 

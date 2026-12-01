@@ -67,7 +67,7 @@ function Lucia() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Estilo Livre",
-        Posto: 4
+        Posto: 7
     };
     return calcPC(lucia);
 }
@@ -89,6 +89,7 @@ function LuciaSF5() {
     lucia.Foco = 2;
     lucia.ManobrasEspeciais += ", Fireball, Wheel Kick, Spinning Back Fist, Air Throw, Slide Kick, Buffalo Punch";
     lucia.Combos += " Lightning Leg para Spinning Back Fist (Dizzy);";
+    lucia.Posto = 9;
     return lucia;
 }
 

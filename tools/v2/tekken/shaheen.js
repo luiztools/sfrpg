@@ -67,7 +67,7 @@ function ShaheenTk4() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 8
     };
 }
 

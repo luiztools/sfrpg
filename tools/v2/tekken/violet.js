@@ -86,7 +86,7 @@ function VioletTk8() {
     personagem.Chi = 7;
     personagem.ForcaVontade = 7;
     personagem.Saude = 20;
-    personagem.Posto = 9;
+    personagem.Posto = 8;
     return personagem;
 }
 

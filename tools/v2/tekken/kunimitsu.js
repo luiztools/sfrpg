@@ -67,7 +67,7 @@ function KunimitsuITk1() {
         ForcaVontade: 6,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 5
+        Posto: 8
     };
 }
 
@@ -142,7 +142,7 @@ function KunimitsuIITk4() {
         ForcaVontade: 7,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 6
+        Posto: 9
     };
 }
 
@@ -154,7 +154,7 @@ function KunimitsuIITk8() {
     personagem.Chi = 8;
     personagem.ForcaVontade = 8;
     personagem.Saude = 20;
-    personagem.Posto = 7;
+    personagem.Posto = 9;
     return personagem;
 }
 

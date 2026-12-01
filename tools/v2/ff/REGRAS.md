@@ -4,5 +4,6 @@ Complementa a skill `personagem-sfrpg`: o que estiver lá vale aqui, e estas reg
 
 - **Tag da franquia (obrigatória em todo personagem desta pasta):** `final fight` (`term_taxonomy_id` 181).
 - **Metro City:** quem cresceu ou mora lá, sem outro país conhecido, fica `<strong>País:</strong> EUA (<a href="https://www.sfrpg.com.br/post/metro-city">Metro City</a>)`.
-- **Slugs:** a May de Final Fight é `may-ff`, o Drake é `drake-ff`, o Mike Haggar é `haggar` (`may`, `drake` e `mike` são desambiguações).
+- **Slugs:** a May de Final Fight é `may-ff`, o Drake é `drake-ff`, o Mike Haggar é `haggar` e o Slash da Mad Gear é `slash-ff` (`may`, `drake`, `mike` e `slash` são desambiguações; o outro Slash é o de Eternal Champions, `slash-ec`).
 - Modelo de personagem armado: `v2/ff/carlos.js` (post `carlos`).
+- **Posto pelo PC (revisão de 2026-11-30, decisão do usuário):** média de PC por Posto (skill `posto-sfrpg`), também sobre o Posto das fontes; quem sobe fica no máximo em 8, quem desce desce. **Versões SF4 ou posteriores** (SF4, SF5/SF3, SF6) seguem as regras da pasta `sf`: Posto pelo PC, sem teto (decisão do usuário em 2026-11-30; ex.: Rolento SF4 10; Cody, Guy, Lucia SF5 e Carlos SF6 9). Versões do mesmo personagem seguem a ordem dos jogos (FF1 < Alpha < SF4 < SF5 < SF6).

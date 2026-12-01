@@ -61,7 +61,7 @@ function TungFuRue() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 8
     };
     return personagem;
 }
@@ -129,7 +129,7 @@ function TungFuRueJovem() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 9
     };
     return personagem;
 }
@@ -197,7 +197,7 @@ function TungFuRueKoF() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 9
     };
     return personagem;
 }

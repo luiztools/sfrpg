@@ -63,7 +63,7 @@ function CarlosFF2() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 5
+        Posto: 8
     };
     return carlos;
 }
@@ -133,7 +133,7 @@ function CarlosSF6() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 6
+        Posto: 9
     };
     return carlos;
 }

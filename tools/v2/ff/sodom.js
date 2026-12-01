@@ -69,7 +69,7 @@ function Sodom() {
         ForcaVontade: 7,
         Saude: 16,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 8
     };
     return sodom;
 }

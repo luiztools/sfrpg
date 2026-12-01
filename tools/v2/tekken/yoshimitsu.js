@@ -64,7 +64,7 @@ function YoshimitsuTk4() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 9
     };
 }
 
@@ -76,7 +76,7 @@ function YoshimitsuTk1() {
     personagem.Chi = 7;
     personagem.ForcaVontade = 7;
     personagem.Saude = 18;
-    personagem.Posto = 7;
+    personagem.Posto = 8;
     return personagem;
 }
 

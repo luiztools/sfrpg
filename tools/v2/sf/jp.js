@@ -66,7 +66,7 @@ function JPSF6() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 6
+        Posto: 9
     };
     return personagem;
 }

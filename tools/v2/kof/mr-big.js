@@ -67,7 +67,7 @@ function MrBig() {
         ForcaVontade: 7,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 9
     };
     return personagem;
 }
@@ -141,7 +141,7 @@ function BigAoF() {
         ForcaVontade: 6,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 8
     };
     return personagem;
 }

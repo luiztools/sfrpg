@@ -53,7 +53,7 @@ function OgreTk3() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 10
     };
 }
 
@@ -112,7 +112,7 @@ function TrueOgre() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 10
     };
 }
 

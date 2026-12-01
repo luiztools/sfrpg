@@ -51,7 +51,7 @@ function ZangiefSFZ3() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Tradicional",
-        Posto: 9
+        Posto: 8
     };
     return zangief;
 }
@@ -110,7 +110,7 @@ function ZangiefSF2() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 10
+        Posto: 9
     };
     return zangief;
 }
@@ -169,7 +169,7 @@ function ZangiefSF5() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 10
+        Posto: 9
     };
     return zangief;
 }

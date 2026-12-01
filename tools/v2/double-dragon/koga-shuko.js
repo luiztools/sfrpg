@@ -58,7 +58,7 @@ function KogaShuko() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 10
     };
 }
 

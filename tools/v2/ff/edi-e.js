@@ -65,7 +65,7 @@ function EdiE() {
         ForcaVontade: 6,
         Saude: 16,
         Divisao: "Duelistas",
-        Posto: 4
+        Posto: 5
     };
     return npc;
 }

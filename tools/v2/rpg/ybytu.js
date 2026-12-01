@@ -63,7 +63,7 @@ function Ybytu() {
         ForcaVontade: 5,
         Saude: 10,
         Divisao: "Livre",
-        Posto: 1
+        Posto: 2
     };
     return personagem;
 }

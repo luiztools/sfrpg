@@ -68,7 +68,7 @@ function HokutoEX() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 9
     };
 }
 
@@ -141,7 +141,7 @@ function ShiraseFEX() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 10
     };
 }
 

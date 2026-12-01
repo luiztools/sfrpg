@@ -64,7 +64,7 @@ function DoctrineDarkEX() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 9
     };
 }
 
@@ -137,7 +137,7 @@ function DoctrineDarkFEX() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 9
     };
 }
 

@@ -72,7 +72,7 @@ function Baraka() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 9
     };
     return personagem;
 }
@@ -151,7 +151,7 @@ function BarakaMKX() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 9
     };
     return personagem;
 }
@@ -222,7 +222,7 @@ function Tarkatan() {
         ForcaVontade: 7,
         Saude: 10,
         Divisao: "Duelistas",
-        Posto: 1
+        Posto: 3
     };
     return personagem;
 }
@@ -293,7 +293,7 @@ function General() {
         ForcaVontade: 8,
         Saude: 12,
         Divisao: "Duelistas",
-        Posto: 3
+        Posto: 5
     };
     return personagem;
 }

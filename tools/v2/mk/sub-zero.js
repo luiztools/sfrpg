@@ -133,7 +133,7 @@ function SubZeroKuaiLiang() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
     return personagem;
 }
@@ -277,7 +277,7 @@ function SubZeroMKX() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 10
+        Posto: 9
     };
     return personagem;
 }
@@ -349,7 +349,7 @@ function CyberSubZero() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 10
+        Posto: 9
     };
     return personagem;
 }

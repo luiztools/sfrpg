@@ -58,7 +58,7 @@ function Ermac() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 7
+        Posto: 9
     };
     return personagem;
 }
@@ -123,7 +123,7 @@ function ErmacMKA() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 8
+        Posto: 9
     };
     return personagem;
 }

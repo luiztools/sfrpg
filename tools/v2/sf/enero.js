@@ -59,7 +59,7 @@ function EneroSFZ3() {
         ForcaVontade: 6,
         Saude: 10,
         Divisao: "Tradicional",
-        Posto: 2
+        Posto: 1
     };
     return enero;
 }
@@ -125,7 +125,7 @@ function EneroSF5() {
         ForcaVontade: 7,
         Saude: 12,
         Divisao: "Tradicional",
-        Posto: 3
+        Posto: 1
     };
     return enero;
 }

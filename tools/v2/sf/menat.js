@@ -56,7 +56,7 @@ function Menat() {
         ForcaVontade: 7,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 6
+        Posto: 9
     };
     return personagem;
 }

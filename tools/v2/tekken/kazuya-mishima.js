@@ -59,7 +59,7 @@ function KazuyaTk4() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 9
     };
 }
 
@@ -125,7 +125,7 @@ function DevilKazuya() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 9
     };
 }
 
@@ -139,7 +139,7 @@ function KazuyaTk1() {
     personagem.Chi = 9;
     personagem.ForcaVontade = 9;
     personagem.Saude = 18;
-    personagem.Posto = 7;
+    personagem.Posto = 8;
     return personagem;
 }
 

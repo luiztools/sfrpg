@@ -58,7 +58,7 @@ function SethSF4() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 9
+        Posto: 10
     };
     return calcPC(seth);
 }
@@ -118,7 +118,7 @@ function SethSF5() {
         ForcaVontade: 10,
         Saude: 18,
         Divisao: "Estilo Livre",
-        Posto: 8
+        Posto: 10
     };
     return calcPC(seth);
 }

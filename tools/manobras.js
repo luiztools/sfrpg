@@ -349,7 +349,7 @@ const manobras = {
 	"Dragon Attack": { Tecnica: "Foco", ModVel: -3, Chi: 2, Sistema: "Ver Manobra" },
 	"Wolf Animality": { Tecnica: "Foco", ModVel: -3, Chi: 2, Sistema: "Ver Manobra" },
 	"Lightning": { Tecnica: "Foco", ModVel: -2, ModDano: 3, Chi: 1, Alcance: "Inteligencia+Foco", PP: [{ "Elemental (Eletricidade)": 3 }, { "Outros": 4 }], Sistema: "Projétil" },
-	"Absorb Soul": { Tecnica: "Foco", ModVel: "Especial", Chi: 2, PP: [{ "Kabaddi": 5 }, { "Kung Fu": 5 }, { "Soul Power": 5 }], Sistema: "Ver Manobra" },
+	"Absorb Soul": { Tecnica: "Foco", ModVel: "Especial", Chi: 2, PP: [{ "Kabaddi": 5 }, { "Kung Fu": 5 }, { "Soul Power": 5 }], Sistema: "Depois de matar o alvo com Leech, rola Inteligência + Foco (sucessos iguais ou superiores ao Foco da vítima) para absorver a alma; ganha XP igual ao Chi do alvo (custa 1 Honra permanente) ou, opcionalmente, recupera FdV ou Chi temporários igual à Saúde permanente do alvo" },
 	"Metamorphose": { Tecnica: "Foco", ModVel: 1, ModMov: -2, Chi: 2, PP: [{ "Kabaddi": 5 }, { "Kung Fu": 5 }, { "Soul Power": 5 }], Sistema: "Ver Manobra" },
 	"Determination": { Tecnica: "Foco", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", PC: 1, FdV: 1, PP: [{ "Boxe": 2 }, { "Thai Kickboxe": 2 }, { "Outros": 3 }], Sistema: "Permite usar sua manobra no mesmo turno em que ficou Dizzy, mas não no turno seguinte." },
 	"Improved Yoga Teleport": { Tecnica: "Foco", ModVel: 0, ModDano: "Especial", ModMov: "Especial", Chi: 1, PP: [{ "Kabaddi": 1 }, { "Soul Power": 1 }, { "Elemental (Luz ou Trevas)": 1 }, { "Ler Drit": 1 }], Sistema: "Permite teleportar outras pessoas e a distâncias maiores." },
@@ -374,7 +374,7 @@ const manobras = {
 
 	//Outros
 	"Spinning Weapon": { Tecnica: "Bastão/Lança/Espada/Machado/Chicote/Faca/Mangual/Garra", ModVel: 0, ModDano: "-1/-1/-1", ModMov: "Um", FdV: 1, PP: [{ "Forças Especiais": 4 }, { "Kung Fu": 4 }, { "Kenjutsu": 4 }, { "Bojutsu": 4 }, { "Maculelê": 4 }, { "Outros": 5 }], Sistema: "Três hits. Armado." },
-	"Weapon Sweep": { Tecnica: "Bastão/Lança/Chicote/Mangual", ModVel: -2, ModDano: 2, ModMov: -3, Vantagens: ["Knockdown", "Agachamento"], PP: [{ "Bojutsu": 2 }, { "Maculelê": 2 }], Sistema: "KD. Agachamento. Armado." },
+	"Weapon Sweep": { Tecnica: "Bastão/Lança/Chicote/Mangual/Espada", ModVel: -2, ModDano: 2, ModMov: -3, Vantagens: ["Knockdown", "Agachamento"], PP: [{ "Bojutsu": 2 }, { "Maculelê": 2 }], Sistema: "KD. Agachamento. Armado." },
 	"Weapon Choke": { Tecnica: "Chicote", ModVel: -1, ModDano: -1, ModMov: "Nenhum", FdV: 1, Vantagens: ["Sustentado", "Ignora Bloqueio"], PP: [{ "Outros": 3 }], Sistema: "Apresamento Sustentado com o chicote no pescoço; dano com Chicote e limite de turnos com Apresamento; mantido por três turnos, o oponente fica Atordoado; alcance da arma usada; FdV só no primeiro turno" },
 	"Strangle Throw": { Tecnica: "Chicote", ModVel: -1, ModDano: 1, ModMov: 0, Vantagens: ["Knockdown", "Knockback"], PP: [{ "Outros": 3 }], Sistema: "Pega o oponente pela garganta com o chicote; acerta oponente aéreo ou no chão (agachado ou em pé); qualquer dano causa KD; o alvo termina o turno em hex adjacente ao atacante, à escolha dele; alcance da arma usada" },
 	"Weapon Channeling": { Tecnica: "Foco", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", Chi: 1, PC: 2, PP: [{ "Estilos Armados": 3 }], Sistema: "Jogado com manobras básicas de armas; adiciona +2 no dano." },

@@ -59,7 +59,7 @@ function JackTenrec() {
         ForcaVontade: 6,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8,
+        Posto: 6,
         Vitorias: 29,
         Derrotas: 5,
         Empates: 6,

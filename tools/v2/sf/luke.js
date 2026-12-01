@@ -59,7 +59,7 @@ function LukeSF6() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 6
+        Posto: 9
     };
     return personagem;
 }
@@ -121,7 +121,7 @@ function LukeSF5() {
         ForcaVontade: 7,
         Saude: 18,
         Divisao: "Estilo Livre",
-        Posto: 5
+        Posto: 8
     };
     return personagem;
 }

@@ -61,7 +61,7 @@ function G() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 6
+        Posto: 9
     };
     return calcPC(personagem);
 }

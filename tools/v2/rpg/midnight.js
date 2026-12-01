@@ -47,7 +47,7 @@ function Midnight() {
         Chi: 6,
         ForcaVontade: 8,
         Saude: 13,
-        Posto: 0
+        Posto: 3
     };
     return personagem;
 }

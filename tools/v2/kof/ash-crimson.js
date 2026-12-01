@@ -57,7 +57,7 @@ function AshCrimson() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 9
     };
     return personagem;
 }
@@ -121,7 +121,7 @@ function DarkAsh() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 10
     };
     return personagem;
 }

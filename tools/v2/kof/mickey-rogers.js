@@ -54,7 +54,7 @@ function MickeyRogers() {
         ForcaVontade: 6,
         Saude: 15,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 6
     };
     return personagem;
 }

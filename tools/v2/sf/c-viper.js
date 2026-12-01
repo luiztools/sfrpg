@@ -62,7 +62,7 @@ function CViper() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
     return viper;
 }
@@ -131,7 +131,7 @@ function CViperSF6() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
     return viper;
 }

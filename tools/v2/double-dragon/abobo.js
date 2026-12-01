@@ -56,7 +56,7 @@ function Abobo() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 6
+        Posto: 7
     };
 }
 

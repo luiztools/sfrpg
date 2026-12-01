@@ -55,7 +55,7 @@ function DinoAlossauro() {
         ForcaVontade: 2,
         Saude: 12,
         Divisao: "Livre",
-        Posto: 1
+        Posto: 2
     };
 }
 
@@ -116,7 +116,7 @@ function DinoBrontossauro() {
         ForcaVontade: 2,
         Saude: 16,
         Divisao: "Livre",
-        Posto: 1
+        Posto: 2
     };
 }
 
@@ -238,7 +238,7 @@ function DinoPaquicefalossauro() {
         ForcaVontade: 2,
         Saude: 15,
         Divisao: "Livre",
-        Posto: 1
+        Posto: 2
     };
 }
 
@@ -360,7 +360,7 @@ function DinoPterossauro() {
         ForcaVontade: 2,
         Saude: 13,
         Divisao: "Livre",
-        Posto: 1
+        Posto: 2
     };
 }
 
@@ -482,7 +482,7 @@ function DinoTiranossauroRex() {
         ForcaVontade: 2,
         Saude: 14,
         Divisao: "Livre",
-        Posto: 1
+        Posto: 2
     };
 }
 
@@ -604,7 +604,7 @@ function DinoVelociraptor() {
         ForcaVontade: 2,
         Saude: 14,
         Divisao: "Livre",
-        Posto: 1
+        Posto: 2
     };
 }
 

@@ -67,7 +67,7 @@ function AlisaTk4() {
         ForcaVontade: 6,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 4
+        Posto: 8
     };
 }
 
@@ -79,7 +79,7 @@ function AlisaTk8() {
     personagem.Chi = 4;
     personagem.ForcaVontade = 7;
     personagem.Saude = 20;
-    personagem.Posto = 5;
+    personagem.Posto = 8;
     return personagem;
 }
 

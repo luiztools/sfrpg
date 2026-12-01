@@ -56,7 +56,7 @@ function HanzoFF() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
     return personagem;
 }

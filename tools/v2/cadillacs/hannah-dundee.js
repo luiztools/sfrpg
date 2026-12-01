@@ -59,7 +59,7 @@ function HannahDundee() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8,
+        Posto: 7,
         Vitorias: 25,
         Derrotas: 5,
         Empates: 10,

@@ -199,7 +199,7 @@ function ChunLiSF2() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 10
+        Posto: 9
     };
     return chunLi;
 }
@@ -265,7 +265,7 @@ function ChunLiZ3() {
         ForcaVontade: 7,
         Saude: 18,
         Divisao: "Tradicional",
-        Posto: 9
+        Posto: 8
     };
     return chunLi;
 }

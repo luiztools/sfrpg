@@ -63,7 +63,7 @@ function Falke() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 6
+        Posto: 8
     };
     return calcPC(personagem);
 }

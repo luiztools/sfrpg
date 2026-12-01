@@ -160,14 +160,14 @@
     },
     {
         "Name": "Bite",
-        "TechBr": "Híbrido Animal",
-        "Tech": "Animal Hybrid",
+        "TechBr": "Híbrido Animal/Mordida",
+        "Tech": "Animal Hybrid/Bite",
         "Spd": 1,
         "Dmg": 1,
         "Mov": -1,
         "Chi": null,
         "Will": null,
-        "SystemBr": "Básica de Híbrido Animal",
+        "SystemBr": "Básica de Híbrido Animal. Mascotes usam a técnica Mordida",
         "System": "",
         "Source": "Players"
     },
@@ -248,6 +248,71 @@
         "SystemBr": "Básica de Híbrido Animal",
         "System": "",
         "Source": "Shotokan"
+    },
+    {
+        "Name": "Tongue Slap",
+        "TechBr": "Híbrido Animal",
+        "Tech": "Animal Hybrid",
+        "Spd": 0,
+        "Dmg": 0,
+        "Mov": -2,
+        "Chi": null,
+        "Will": null,
+        "SystemBr": "Básica de Híbrido Animal (réptil). Alcance extra de 2 hex; também pode apresar (dano zero) ou desarmar (+1)",
+        "System": "",
+        "Source": "Sites de Fãs"
+    },
+    {
+        "Name": "Mordida Jab",
+        "TechBr": "Mordida",
+        "Tech": "Bite",
+        "Spd": 2,
+        "Dmg": -2,
+        "Mov": 0,
+        "Chi": null,
+        "Will": null,
+        "SystemBr": "Básica de Mascote",
+        "System": "",
+        "Source": "Sites de Fãs"
+    },
+    {
+        "Name": "Mordida Strong",
+        "TechBr": "Mordida",
+        "Tech": "Bite",
+        "Spd": 1,
+        "Dmg": 0,
+        "Mov": -1,
+        "Chi": null,
+        "Will": null,
+        "SystemBr": "Básica de Mascote",
+        "System": "",
+        "Source": "Sites de Fãs"
+    },
+    {
+        "Name": "Mordida Fierce",
+        "TechBr": "Mordida",
+        "Tech": "Bite",
+        "Spd": 0,
+        "Dmg": 2,
+        "Mov": -2,
+        "Chi": null,
+        "Will": null,
+        "SystemBr": "Básica de Mascote. -1 Honra se o mascote matar o alvo",
+        "System": "",
+        "Source": "Sites de Fãs"
+    },
+    {
+        "Name": "Bite Hold",
+        "TechBr": "Mordida",
+        "Tech": "Bite",
+        "Spd": 0,
+        "Dmg": 0,
+        "Mov": "Um",
+        "Chi": null,
+        "Will": null,
+        "SystemBr": "Básica de Mascote. Sustentado",
+        "System": "",
+        "Source": "Sites de Fãs"
     },
     {
         "Name": "Athletic",
@@ -1589,6 +1654,19 @@
         "Source": "Shotokan"
     },
     {
+        "Name": "Wind Kick",
+        "TechBr": "Chute",
+        "Tech": "Kick",
+        "Spd": 0,
+        "Dmg": 3,
+        "Mov": 2,
+        "Chi": null,
+        "Will": 1,
+        "SystemBr": "Roundhouse voador com giro de corpo; Aérea; esquiva de projétil como o Jump",
+        "System": "",
+        "Source": "Sites de Fãs"
+    },
+    {
         "Name": "Gekiro",
         "TechBr": "Chute",
         "Tech": "Kick",
@@ -1769,6 +1847,19 @@
         "SystemBr": "Cada projétil requer 2 sucessos num teste de Raciocínio; 1 Chi por projétil",
         "System": "",
         "Source": "Core"
+    },
+    {
+        "Name": "Energy Absorption",
+        "TechBr": "Bloqueio",
+        "Tech": "Block",
+        "Spd": 2,
+        "Dmg": null,
+        "Mov": null,
+        "Chi": 1,
+        "Will": null,
+        "SystemBr": "Como Energy Reflection, mas anula o projétil de energia e absorve o Chi nele utilizado; 1 Chi por turno de ativação",
+        "System": "",
+        "Source": "Sites de Fãs"
     },
     {
         "Name": "Kick Defense",
@@ -3747,6 +3838,19 @@
         "Source": "Players"
     },
     {
+        "Name": "Tiger Attack",
+        "TechBr": "Foco",
+        "Tech": "Focus",
+        "Spd": 0,
+        "Dmg": 3,
+        "Mov": 2,
+        "Chi": 1,
+        "Will": null,
+        "SystemBr": "O lutador se converte em um projétil de chi e se lança contra o oponente; Agachamento; esquiva de projétil como o Jump",
+        "System": "",
+        "Source": "Sites de Fãs"
+    },
+    {
         "Name": "Push",
         "TechBr": "Foco",
         "Tech": "Focus",
@@ -4603,5 +4707,18 @@
         "SystemBr": "Mordida; ignora Bloqueio; recupera 1 de Saúde por ponto de dano causado. Exclusiva de Rijndael.",
         "System": "",
         "Source": "Sites de Fãs"
+    },
+    {
+        "Name": "Constriction Snake",
+        "TechBr": "Foco",
+        "Tech": "Focus",
+        "Spd": -2,
+        "Dmg": 1,
+        "Mov": -2,
+        "Chi": 1,
+        "Will": null,
+        "SystemBr": "linha de visão; Apresamento Sustentado à distância (uma cobra constritora prende o alvo), mantido por um número de turnos igual ao Foco; a vítima precisa passar num teste de Vigor todo turno para não ficar Dizzy por asfixia; se a linha de visão for obstruída, a cobra se dissipa; +1 DAN no 1º turno e -1 nos demais; Chi só no primeiro turno. Exclusiva de Xavier Pendragon.",
+        "System": "",
+        "Source": "Shotokan"
     }
 ]

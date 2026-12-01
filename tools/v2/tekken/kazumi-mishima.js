@@ -49,7 +49,7 @@ function KazumiBase(nome, antecedentes, manobras) {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 8
     };
 }
 
@@ -75,7 +75,9 @@ function DevilKazumi() {
     antecedentes[4] = newCaracteristica("Sensei", 5);
     antecedentes[5] = newCaracteristica("Mascote", 4);
     antecedentes[6] = newCaracteristica("Darkstalker", 5);
-    return KazumiBase("Devil Kazumi", antecedentes, manobrasKazumi + ", Flight, Claw, Bite");
+    const personagem = KazumiBase("Devil Kazumi", antecedentes, manobrasKazumi + ", Flight, Claw, Bite");
+    personagem.Posto = 8;
+    return personagem;
 }
 
 let npc;

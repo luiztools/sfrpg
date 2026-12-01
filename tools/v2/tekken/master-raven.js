@@ -67,7 +67,7 @@ function MasterRavenTk4() {
         ForcaVontade: 8,
         Saude: 16,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 8
     };
 }
 

@@ -56,7 +56,7 @@ function ZeroClone() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 9
     };
     return personagem;
 }
@@ -120,7 +120,7 @@ function ZeroOriginal() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 9
     };
     return personagem;
 }

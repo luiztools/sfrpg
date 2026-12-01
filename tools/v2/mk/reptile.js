@@ -61,7 +61,7 @@ function Reptile() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 9
     };
     return personagem;
 }
@@ -130,7 +130,7 @@ function ReptileMK4() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 9
     };
     return personagem;
 }

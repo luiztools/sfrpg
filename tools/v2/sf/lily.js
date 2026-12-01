@@ -63,7 +63,7 @@ function LilySF6() {
         ForcaVontade: 7,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 5
+        Posto: 8
     };
     return personagem;
 }

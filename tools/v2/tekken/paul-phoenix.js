@@ -57,7 +57,7 @@ function PaulTk4() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 9
     };
 }
 
@@ -69,7 +69,7 @@ function PaulTk1() {
     personagem.Chi = 5;
     personagem.ForcaVontade = 8;
     personagem.Saude = 18;
-    personagem.Posto = 7;
+    personagem.Posto = 8;
     return personagem;
 }
 

@@ -46,7 +46,7 @@ function AkumaZ3() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 8
+        Posto: 10
     };
     return akuma;
 }
@@ -100,7 +100,7 @@ function AkumaSF2() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 9
+        Posto: 10
     };
     return akuma;
 }

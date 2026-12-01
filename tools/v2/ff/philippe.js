@@ -65,7 +65,7 @@ function Philippe() {
         ForcaVontade: 6,
         Saude: 13,
         Divisao: "Duelistas",
-        Posto: 6
+        Posto: 4
     };
     return npc;
 }

@@ -624,7 +624,7 @@ function Hunter() {
         ForcaVontade: 5,
         Saude: 10,
         Divisao: "Duelistas",
-        Posto: 1
+        Posto: 2
     };
     return personagem;
 }
@@ -763,7 +763,7 @@ function May() {
         ForcaVontade: 2,
         Saude: 6,
         Divisao: "Duelistas",
-        Posto: 1
+        Posto: 2
     };
     return personagem;
 }

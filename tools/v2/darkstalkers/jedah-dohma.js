@@ -70,7 +70,7 @@ function JedahDS() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 10
     };
 }
 

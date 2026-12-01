@@ -55,7 +55,7 @@ function LeoTk4() {
         ForcaVontade: 7,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 4
+        Posto: 7
     };
 }
 
@@ -68,7 +68,7 @@ function LeoTk8() {
     personagem.Chi = 5;
     personagem.ForcaVontade = 8;
     personagem.Saude = 20;
-    personagem.Posto = 5;
+    personagem.Posto = 8;
     return personagem;
 }
 

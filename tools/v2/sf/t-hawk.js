@@ -52,7 +52,7 @@ function THawkSFZ3() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Tradicional",
-        Posto: 8
+        Posto: 7
     };
     return hawk;
 }

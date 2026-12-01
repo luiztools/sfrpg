@@ -65,7 +65,7 @@ function Slice() {
         ForcaVontade: 3,
         Saude: 15,
         Divisao: "Duelistas",
-        Posto: 6
+        Posto: 5
     };
 }
 

@@ -69,7 +69,7 @@ function Kang() {
         ForcaVontade: 7,
         Saude: 14,
         Divisao: "Tradicional",
-        Posto: 1
+        Posto: 5
     };
     return personagem;
 }

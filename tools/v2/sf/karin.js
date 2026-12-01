@@ -56,7 +56,7 @@ function KarinZ3() {
         ForcaVontade: 7,
         Saude: 18,
         Divisao: "Tradicional",
-        Posto: 6
+        Posto: 8
     };
     return karin;
 }

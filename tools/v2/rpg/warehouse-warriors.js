@@ -76,7 +76,7 @@
         ForcaVontade: 6,
         Saude: 8,
         Divisao: "Duelistas",
-        Posto: 0
+        Posto: 3
     };
     return personagem;
 }
@@ -158,7 +158,7 @@ function Dione() {
         ForcaVontade: 6,
         Saude: 8,
         Divisao: "Livre",
-        Posto: 0
+        Posto: 1
     };
     return personagem;
 }
@@ -232,7 +232,7 @@ function Laverne() {
         ForcaVontade: 10,
         Saude: 15,
         Divisao: "Livre",
-        Posto: 6
+        Posto: 3
     };
     return personagem;
 }

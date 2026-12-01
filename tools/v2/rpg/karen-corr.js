@@ -52,7 +52,7 @@
         Chi: 1,
         ForcaVontade: 8,
         Saude: 10,
-        Posto: 0
+        Posto: 1
     };
     return karen;
 }

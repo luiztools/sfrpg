@@ -56,7 +56,7 @@ function JinChonshu() {
         ForcaVontade: 10,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 9
     };
     return personagem;
 }
@@ -119,7 +119,7 @@ function JinChonrei() {
         ForcaVontade: 10,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 9
     };
     return personagem;
 }

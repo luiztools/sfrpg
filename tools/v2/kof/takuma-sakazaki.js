@@ -71,7 +71,7 @@ function TakumaKoF() {
     personagem.Chi = Math.min(personagem.Chi + 1, 10);
     personagem.ForcaVontade = Math.min(personagem.ForcaVontade + 1, 10);
     personagem.Saude = 20;
-    personagem.Posto = Math.min(personagem.Posto + 1, 9);
+    personagem.Posto = Math.min(personagem.Posto + 1, 10);
     return personagem;
 }
 

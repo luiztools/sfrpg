@@ -57,7 +57,7 @@ function ChristieTk4() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 

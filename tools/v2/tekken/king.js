@@ -57,7 +57,7 @@ function KingITk1() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 8
     };
 }
 
@@ -120,7 +120,7 @@ function KingTk3() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 8
     };
 }
 
@@ -183,7 +183,7 @@ function KingTk4() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 9
     };
 }
 

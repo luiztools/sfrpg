@@ -61,7 +61,7 @@ function GarudaEX() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 10
     };
 }
 
@@ -128,7 +128,7 @@ function GarudaFEX() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 10
     };
 }
 

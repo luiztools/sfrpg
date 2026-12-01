@@ -189,7 +189,7 @@ function SagatSF5() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 10
+        Posto: 9
     };
     return sagat;
 }
@@ -255,7 +255,7 @@ function SagatSF6() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 10
+        Posto: 9
     };
     return sagat;
 }

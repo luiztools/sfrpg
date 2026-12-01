@@ -66,7 +66,7 @@ function Goro() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 10
+        Posto: 9
     };
     return personagem;
 }
@@ -139,7 +139,7 @@ function GoroMK4() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 10
+        Posto: 9
     };
     return personagem;
 }
@@ -212,7 +212,7 @@ function GoroMKX() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 10
+        Posto: 9
     };
     return personagem;
 }
@@ -281,7 +281,7 @@ function Shokan() {
         ForcaVontade: 7,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 1
+        Posto: 3
     };
     return personagem;
 }

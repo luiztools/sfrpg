@@ -145,7 +145,7 @@ function Haggar() {
         ForcaVontade: 9,
         Saude: 12,
         Divisao: "Tradicional",
-        Posto: 5
+        Posto: 3
     };
     return haggar;
 }

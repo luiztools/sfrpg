@@ -59,7 +59,7 @@ function JosieTk4() {
         ForcaVontade: 6,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 6
+        Posto: 8
     };
 }
 

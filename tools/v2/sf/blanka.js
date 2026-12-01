@@ -56,7 +56,7 @@ function BlankaZ3() {
         ForcaVontade: 7,
         Saude: 15,
         Divisao: "Estilo Livre",
-        Posto: 8
+        Posto: 7
     };
     return blanka;
 }
@@ -182,7 +182,7 @@ function BlankaSF5() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 10
+        Posto: 9
     };
     return blanka;
 }
@@ -245,7 +245,7 @@ function BlankaSF6() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 10
+        Posto: 9
     };
     return blanka;
 }

@@ -65,7 +65,7 @@
         ForcaVontade: 9,
         Saude: 19,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 4
     };
     return personagem;
 }
@@ -137,7 +137,7 @@ function XiangSFAlpha() {
         ForcaVontade: 7,
         Saude: 15,
         Divisao: "Livre",
-        Posto: 5
+        Posto: 3
     };
     return personagem;
 }

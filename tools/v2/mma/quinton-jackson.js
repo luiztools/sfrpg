@@ -55,7 +55,7 @@
         ForcaVontade: 10,
         Saude: 15,
         Divisao: "Tradicional",
-        Posto: 6
+        Posto: 5
     };
     return Quinton;
 }

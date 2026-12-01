@@ -64,7 +64,7 @@ function SmokeMK3() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 9
     };
     return personagem;
 }
@@ -135,7 +135,7 @@ function SmokeMK2() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 9
     };
     return personagem;
 }

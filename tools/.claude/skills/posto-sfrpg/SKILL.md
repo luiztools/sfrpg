@@ -1,0 +1,56 @@
+---
+name: posto-sfrpg
+description: Calcula e revisa o Posto das fichas de personagem do sfrpg.com.br pelo PC (Pontos de Combate) — tabela fixa de PC médio por Posto, regras de teto e exceções por franquia, coerência entre versões (age) do mesmo personagem, aplicação nas fichas .js de v2/ e atualização das faixas da página Personagens. Use quando o usuário pedir para definir, calcular, calibrar, revisar ou conferir o Posto de um personagem ou de uma franquia, quando uma ficha nova não tiver Posto na fonte, quando um Posto parecer incoerente com o PC, ou quando pedir as médias de PC por Posto. A skill personagem-sfrpg usa esta skill para o Posto de fichas novas.
+---
+
+# Cálculo de Posto (SF RPG Brasil)
+
+O Posto mede o status do lutador no circuito. Quando a fonte não define o Posto, ou quando o usuário pede uma revisão, ele sai do **PC da ficha** (`calcPC` em `scripts.js`, que mede a eficiência em combate): fica o Posto cuja média de PC na tabela abaixo está mais perto do PC do personagem. Depois aplique as regras de teto e as exceções da franquia.
+
+## Tabela de referência (fixa)
+
+Calibrada em 2026-11-30 com as médias de PC por Posto das fichas `.js` de `v2/rpg/` e `v2/sf/` (versão `age=sf2` de quem tem várias), **com os valores dos Postos 5 e 6 trocados** para a progressão ficar crescente (decisão do usuário). Os números ficam fixos: não recalcule a cada uso.
+
+| Posto | PC médio | Faixa de PC que dá esse Posto |
+|---|---|---|
+| 1 | 79,0 | até 89 |
+| 2 | 100,8 | 90 a 110 |
+| 3 | 120,8 | 111 a 128 |
+| 4 | 137,1 | 129 a 145 |
+| 5 | 153,7 | 146 a 156 |
+| 6 | 159,1 | 157 a 165 |
+| 7 | 171,9 | 166 a 181 |
+| 8 | 190,5 | 182 a 199 |
+| 9 | 207,6 | 200 a 223 |
+| 10 | 238,7 | 224 ou mais |
+
+Os mesmos números estão em `MEDIAS`, no script `calcular.js`. **Recalibrar** só quando o usuário pedir: recalcule as médias de `v2/rpg/` e `v2/sf/` (todas as fichas com `?age=sf2`), mostre-as ao usuário, corrija com ele as inversões (um Posto com média menor que a do Posto anterior) e atualize esta tabela e o `MEDIAS` juntos.
+
+## Regras
+
+1. **Posto da fonte vale mais que o PC.** Se o livro, o PDF ou o suplemento define o Posto, ele fica, salvo decisão do usuário registrada no `REGRAS.md` da franquia. Exemplos fixados pelo usuário: os 16 lutadores de SF2 na versão SF2 (Ryu 10, os outros 9; ver `v2/sf/REGRAS.md`); A Coisa Que Não Devia Existir, Posto 6 (`v2/rpg/REGRAS.md`).
+2. **Teto padrão de 8** para Posto calculado pelo PC: 9 é só para a elite mundial e 10 é raríssimo, e PC alto sozinho não basta. Cada franquia pode ter regra própria de quem chega a 9 ou 10 (chefes, Hero Team, número de jogos...): **leia sempre o `REGRAS.md` da pasta** antes de aplicar. **Regra geral (decisão do usuário em 2026-11-30): o protagonista de uma franquia que já participou de pelo menos 3 jogos (contados até o jogo da versão) libera o Posto 10, se tiver PC para isso**, mesmo onde o `REGRAS.md` reserva o 10 aos chefes (ex.: Liu Kang MK4/MKX, Sol Badguy, Billy e Jimmy Lee, Demitri e Morrigan, Kairi em Fighting EX, Jago). Em revisões, o usuário pode suspender o teto; isso vale só para aquela revisão.
+3. **Posto 0 não se usa:** quem estiver com Posto 0 recebe o Posto calculado (decisão do usuário em 2026-11-30).
+4. **Ordem dos jogos:** um mesmo personagem, em versões diferentes, nunca cai de Posto em um jogo mais novo nem sobe de Posto em um jogo mais antigo; o Posto pode ficar igual. A ordem é a da cronologia da franquia (ex.: SF1 < Alpha < SF2/SF4 < SF5/SF3 < SF6; Tekken `tk1` < `tk3` < `tk4` < `tk8`; AoF/FF < KoF < Garou). Só vale outra coisa se houver exceção no `REGRAS.md` da pasta do personagem (ex.: M. Bison, mais forte na Alpha que na SF2). Se o PC pedir o contrário, iguale o Posto da versão em conflito ao da versão vizinha ou consulte o usuário.
+5. **Coerência entre versões do mesmo personagem:** uma versão mais forte (PC maior) nunca tem Posto menor que uma versão mais fraca, "nem que seja por 1 ponto". Quando aparecer inversão, suba a versão mais forte até o Posto da mais fraca; se isso furar uma regra (teto, número de jogos, Posto do livro), baixe a mais fraca. Regras de versão das franquias continuam valendo: KoF (AoF/FF 1 a menos que a KoF), Tekken (no máximo +1 por era), SF (pós-SF2 nunca abaixo da SF2; Alpha dos 16 de SF2 no máximo 8, exceto M. Bison 10, Ryu 9 e Akuma 9). Se uma regra de versão obrigar um Posto que o PC não sustenta, o usuário pode autorizar ajustar a ficha (ex.: Blue Mary FF3 perdeu 2 de Saúde e um combo para caber no Posto 7).
+6. **Arquivos agrupados** (`delta-red.js`, `ninjas.js`, `chimu-nihon.js`, `mercadores-negros.js`, `dinossauros.js`...): cada `age` é outro personagem, não outra versão; as regras 4 e 5 não se aplicam entre eles.
+7. **"Primeira versão"** de um personagem é a mais iniciante (ex.: Edu, Raj e Kiet de 1987, `age=sf1`).
+
+## Fluxo
+
+1. Calcule (a partir de `tools/`):
+   ```sh
+   node .claude/skills/posto-sfrpg/scripts/calcular.js v2/<pasta> [v2/<pasta>/<ficha>.js ...] --diff
+   ```
+   Sem `--diff`, lista todas as versões; com `--tsv`, sai em colunas (pasta, arquivo, age, nome, crônica, PC, Posto atual, sugerido).
+2. Aplique as regras acima e as do `REGRAS.md` da franquia. Em revisão de vários personagens, **apresente a lista ao usuário antes de gravar** (separando quem sobe e quem desce) e aplique só o que ele aprovar.
+3. Grave com o `aplicar.js`: escreva os alvos em um arquivo no scratchpad (`<pasta> <arquivo.js> <age> <Posto>`, age `-` para a versão padrão), rode sem `--gravar` para simular, resolva os avisos `!!` (veja o cabeçalho do script) e rode com `--gravar`. Confira de novo com o `calcular.js` e com `git diff` (só linhas de Posto devem mudar).
+4. Envie as fichas por FTP e confira (`wp_ftp_put`, da skill `personagem-sfrpg`), como em qualquer ficha:
+   ```sh
+   source .claude/skills/personagem-sfrpg/scripts/wp.sh
+   wp_ftp_put v2/<pasta>/<ficha>.js public/tools/v2/<pasta>/<ficha>.js
+   curl -s "https://www.sfrpg.com.br/tools/v2/<pasta>/<ficha>.js?x=$RANDOM" | cmp - v2/<pasta>/<ficha>.js && echo OK
+   ```
+   O post do personagem não mostra o Posto (ele está só na ficha), então o post não muda.
+5. **Página Personagens** (`/personagens`, página ID 12): a tabela tem três faixas, Lutadores Poderosos (Posto 7 a 10), Medianos (4 a 6) e Iniciantes (1 a 3), em duas colunas preenchidas por coluna (a esquerda com a primeira metade, em ordem alfabética). Se um personagem **já listado** mudou de faixa, mova-o para a faixa nova, na ordem alfabética, e redistribua as colunas; a faixa de cada listado vem da ficha apontada pelo link de planilha do post dele (o primeiro `_character.php?name=...`). **Nunca acrescente** personagem que não esteja na tabela. **Banners de franquia no fim da tabela:** só para franquias que **não** têm personagens listados nela (decisão do usuário em 2026-11-30); ao listar personagens de uma franquia, não acrescente o banner dela. Edite com `wp_post_get` → Python (`newline=""`) → conferir que a lista de personagens continua a mesma → `wp_post_put 12`, e limpe o cache com `wp_cache_purge /personagens`. Abra a conexão (`wp_db_open`) depois de um `source` novo de `wp.sh`: o `wp_db_close` apaga o diretório temporário.
+6. Se a regra for nova ou o usuário decidir algo sobre uma franquia, registre no `REGRAS.md` dela (valores atuais e critério), e nesta skill se valer para todas.

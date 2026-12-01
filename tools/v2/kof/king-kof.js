@@ -55,7 +55,7 @@ function KingAoF() {
         ForcaVontade: 6,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 8
     };
     return personagem;
 }

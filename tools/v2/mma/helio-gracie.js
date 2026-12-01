@@ -60,7 +60,7 @@ function Helio() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 9
+        Posto: 8
     };
     return calcPC(personagem);
 }

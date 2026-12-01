@@ -74,7 +74,7 @@ function Igniz() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 10
     };
     return personagem;
 }

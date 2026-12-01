@@ -56,7 +56,7 @@ function Rashid() {
         ForcaVontade: 7,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 7
+        Posto: 9
     };
     return rashid;
 }
@@ -119,7 +119,7 @@ function RashidSF6() {
         ForcaVontade: 7,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 7
+        Posto: 9
     };
     return rashid;
 }

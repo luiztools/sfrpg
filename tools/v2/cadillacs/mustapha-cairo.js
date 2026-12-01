@@ -59,7 +59,7 @@ function MustaphaCairo() {
         ForcaVontade: 5,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8,
+        Posto: 6,
         Vitorias: 28,
         Derrotas: 4,
         Empates: 8,

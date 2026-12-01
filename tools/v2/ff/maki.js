@@ -67,7 +67,7 @@ function Maki() {
         ForcaVontade: 7,
         Saude: 17,
         Divisao: "Duelistas",
-        Posto: 6
+        Posto: 7
     };
     return maki;
 }

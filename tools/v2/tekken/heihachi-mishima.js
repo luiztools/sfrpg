@@ -61,7 +61,7 @@ function HeihachiTekken4() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 10
     };
     return personagem;
 }
@@ -75,7 +75,7 @@ function HeihachiTk1() {
     personagem.Honra = 3;
     personagem.Chi = 9;
     personagem.ForcaVontade = 9;
-    personagem.Posto = 7;
+    personagem.Posto = 10;
     return personagem;
 }
 
@@ -87,7 +87,7 @@ function HeihachiTk8() {
     personagem.Chi = 10;
     personagem.ForcaVontade = 10;
     personagem.Saude = 20;
-    personagem.Posto = 9;
+    personagem.Posto = 10;
     return personagem;
 }
 

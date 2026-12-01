@@ -66,7 +66,7 @@ function Facao() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 6
+        Posto: 7
     };
     return facao;
 }

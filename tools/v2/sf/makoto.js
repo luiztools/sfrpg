@@ -60,7 +60,7 @@ function MakotoSF4() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 7
+        Posto: 9
     };
     return calcPC(makoto);
 }

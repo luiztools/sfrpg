@@ -69,7 +69,7 @@ function SteveTk8() {
     personagem.Chi = 4;
     personagem.ForcaVontade = 8;
     personagem.Saude = 20;
-    personagem.Posto = 9;
+    personagem.Posto = 8;
     return personagem;
 }
 

@@ -60,7 +60,7 @@ function GanryuTk1() {
         ForcaVontade: 5,
         Saude: 18,
         Divisao: "Tradicional",
-        Posto: 6
+        Posto: 5
     };
 }
 

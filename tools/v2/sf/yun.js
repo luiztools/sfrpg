@@ -116,7 +116,7 @@ function YunZ3() {
         ForcaVontade: 7,
         Saude: 18,
         Divisao: "Tradicional",
-        Posto: 8
+        Posto: 7
     };
     return yun;
 }

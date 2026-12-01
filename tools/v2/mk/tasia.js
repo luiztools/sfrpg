@@ -66,7 +66,7 @@ function Tasia() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 5
+        Posto: 8
     };
     return personagem;
 }

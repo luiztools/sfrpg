@@ -60,7 +60,7 @@ function JuliaChangTk3() {
         ForcaVontade: 6,
         Saude: 16,
         Divisao: "Livre",
-        Posto: 4
+        Posto: 7
     };
 }
 
@@ -126,7 +126,7 @@ function JuliaChangTk4() {
         ForcaVontade: 7,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 5
+        Posto: 8
     };
 }
 

@@ -56,7 +56,7 @@ function AxelFF() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 6
     };
     return personagem;
 }

@@ -57,7 +57,7 @@ function RyoKoF() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 9
     };
     return personagem;
 }
@@ -121,7 +121,7 @@ function RyoAoF() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 8
     };
     return personagem;
 }

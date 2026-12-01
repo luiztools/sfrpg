@@ -130,7 +130,7 @@ function PhobosDS() {
         ForcaVontade: 5,
         Saude: 8,
         Divisao: "Livre",
-        Posto: 1
+        Posto: 2
     };
 }
 

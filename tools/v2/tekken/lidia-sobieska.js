@@ -61,7 +61,7 @@ function LidiaTk4() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 8
     };
 }
 

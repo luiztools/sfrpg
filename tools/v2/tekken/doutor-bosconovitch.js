@@ -63,7 +63,7 @@ function BosconovitchTk3() {
         ForcaVontade: 5,
         Saude: 12,
         Divisao: "Livre",
-        Posto: 3
+        Posto: 4
     };
 }
 
@@ -142,7 +142,7 @@ function BosconovitchTk4() {
         ForcaVontade: 6,
         Saude: 12,
         Divisao: "Livre",
-        Posto: 4
+        Posto: 6
     };
 }
 

@@ -57,7 +57,7 @@ function LarsTk4() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 8
     };
 }
 
@@ -70,7 +70,7 @@ function LarsTk8() {
     personagem.Chi = 7;
     personagem.ForcaVontade = 10;
     personagem.Saude = 20;
-    personagem.Posto = 8;
+    personagem.Posto = 9;
     return personagem;
 }
 

@@ -71,7 +71,7 @@ function KotalKahn() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 10
+        Posto: 9
     };
     return personagem;
 }

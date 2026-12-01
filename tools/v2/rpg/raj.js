@@ -133,7 +133,7 @@ function RajSFAlpha() {
         ForcaVontade: 3,
         Saude: 14,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 4
     };
     return personagem;
 }
@@ -208,7 +208,7 @@ function RajSF2() {
         ForcaVontade: 3,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 4
     };
     return personagem;
 }

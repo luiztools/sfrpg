@@ -63,7 +63,7 @@ function ViceTerhune() {
         ForcaVontade: 8,
         Saude: 12,
         Divisao: "Livre",
-        Posto: 4
+        Posto: 2
     };
 }
 

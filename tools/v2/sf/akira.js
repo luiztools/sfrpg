@@ -56,7 +56,7 @@ function Akira() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 5
+        Posto: 9
     };
     return calcPC(personagem);
 }

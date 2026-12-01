@@ -57,7 +57,7 @@ function Laura() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 7
+        Posto: 9
     };
     return calcPC(laura);
 }

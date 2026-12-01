@@ -57,7 +57,7 @@ function Marian() {
         ForcaVontade: 5,
         Saude: 15,
         Divisao: "Livre",
-        Posto: 4
+        Posto: 6
     };
 }
 

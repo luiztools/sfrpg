@@ -58,7 +58,7 @@ function AKISF6() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 6
+        Posto: 9
     };
     return personagem;
 }

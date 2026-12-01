@@ -1,5 +1,6 @@
 function DemonioSamurai() {
     const antecedentes = [];
+    antecedentes[0] = newCaracteristica("Espectro", 3);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Lança", 5);
     const armas = [];

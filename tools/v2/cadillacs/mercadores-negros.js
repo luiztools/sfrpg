@@ -888,7 +888,7 @@ function Bludge() {
         ForcaVontade: 2,
         Saude: 15,
         Divisao: "Livre",
-        Posto: 5
+        Posto: 4
     };
 }
 

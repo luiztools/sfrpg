@@ -55,7 +55,7 @@ function PandaTk4() {
         ForcaVontade: 4,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 5
     };
 }
 
@@ -67,7 +67,7 @@ function PandaTk8() {
     personagem.Chi = 4;
     personagem.ForcaVontade = 5;
     personagem.Saude = 20;
-    personagem.Posto = 9;
+    personagem.Posto = 6;
     return personagem;
 }
 

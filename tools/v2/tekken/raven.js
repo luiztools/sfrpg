@@ -55,7 +55,7 @@ function RavenTk4() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 8
     };
 }
 
@@ -71,7 +71,7 @@ function RavenTk8() {
     personagem.Chi = 8;
     personagem.ForcaVontade = 9;
     personagem.Saude = 20;
-    personagem.Posto = 8;
+    personagem.Posto = 9;
     return personagem;
 }
 

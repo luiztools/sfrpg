@@ -56,7 +56,7 @@ function SeanSF3() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 7
     };
     return sean;
 }

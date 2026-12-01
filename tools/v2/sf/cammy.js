@@ -181,7 +181,7 @@ function CammySF5() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 10
+        Posto: 9
     };
     return cammy;
 }

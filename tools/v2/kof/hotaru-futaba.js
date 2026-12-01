@@ -74,7 +74,7 @@ function HotaruGarou() {
         ForcaVontade: 6,
         Saude: 16,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }

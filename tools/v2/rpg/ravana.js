@@ -40,7 +40,7 @@ function Ravana() {
         Chi: 3,
         ForcaVontade: 7,
         Saude: 20,
-        Posto: 0
+        Posto: 9
     };
     return personagem;
 }

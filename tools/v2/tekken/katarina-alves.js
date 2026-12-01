@@ -55,7 +55,7 @@ function KatarinaTk4() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 6
+        Posto: 7
     };
 }
 

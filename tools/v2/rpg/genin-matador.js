@@ -64,7 +64,7 @@
         ForcaVontade: 3,
         Saude: 8,
         Divisao: "Duelistas",
-        Posto: 1
+        Posto: 3
     };
     return npc;
 }
@@ -206,7 +206,7 @@ function JoninMatador() {
         ForcaVontade: 5,
         Saude: 12,
         Divisao: "Duelistas",
-        Posto: 3
+        Posto: 5
     };
     return npc;
 }

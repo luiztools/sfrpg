@@ -62,7 +62,7 @@ function EagleZ3() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 7
     };
     return npc;
 }

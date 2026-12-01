@@ -63,7 +63,7 @@ function AnnaTk1() {
         ForcaVontade: 7,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 8
     };
 }
 
@@ -134,7 +134,7 @@ function AnnaTk4() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 9
     };
 }
 

@@ -51,7 +51,7 @@ function RMikaZ3() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Tradicional",
-        Posto: 6
+        Posto: 5
     };
     return mika;
 }
@@ -109,7 +109,7 @@ function RMikaSF5() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 9
+        Posto: 7
     };
     return mika;
 }

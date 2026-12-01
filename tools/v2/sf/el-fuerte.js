@@ -54,7 +54,7 @@ function ElFuerte() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Guerreiros Mundiais",
-        Posto: 9
+        Posto: 8
     };
     return calcPC(elFuerte);
 }

@@ -59,7 +59,7 @@ function Callman() {
         ForcaVontade: 7,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 8
+        Posto: 5
     };
     return npc;
 }

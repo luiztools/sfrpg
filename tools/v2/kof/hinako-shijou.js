@@ -56,7 +56,7 @@ function HinakoShijou() {
         ForcaVontade: 7,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }

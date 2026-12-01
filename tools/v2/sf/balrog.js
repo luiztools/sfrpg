@@ -56,7 +56,7 @@ function BalrogZ3() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Tradicional",
-        Posto: 9
+        Posto: 5
     };
     return balrog;
 }
@@ -123,7 +123,7 @@ function BalrogSF2() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 10
+        Posto: 9
     };
     return balrog;
 }
@@ -190,7 +190,7 @@ function BalrogSF5() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 10
+        Posto: 9
     };
     return balrog;
 }

@@ -57,7 +57,7 @@
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 1
+        Posto: 7
     };
     return erastus;
 }
