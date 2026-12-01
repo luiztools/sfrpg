@@ -3,7 +3,7 @@ function Botan() {
     antecedentes[0] = newCaracteristica("Aliados", 4);
     antecedentes[1] = newCaracteristica("Apoio", 3);
     antecedentes[2] = newCaracteristica("Contatos", 4);
-    antecedentes[3] = newCaracteristica("Psycho Power", 7);
+    antecedentes[3] = newCaracteristica("Paranormal", 7);
 
     const personagem = {
         Nome: "Botan",

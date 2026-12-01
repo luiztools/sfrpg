@@ -1,7 +1,7 @@
 function CammySFZ3() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Apoio", 5);
-    antecedentes[1] = newCaracteristica("Psycho Power", 2);
+    antecedentes[1] = newCaracteristica("Paranormal", 2);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Armas de Fogo", 3);

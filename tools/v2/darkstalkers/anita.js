@@ -1,7 +1,7 @@
 function AnitaDS() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Recursos", 1);
-    antecedentes[1] = newCaracteristica("Psycho Power", 5);
+    antecedentes[1] = newCaracteristica("Paranormal", 5);
     antecedentes[2] = newCaracteristica("Fama", 1);
     antecedentes[3] = newCaracteristica("Arena", 2);
     antecedentes[4] = newCaracteristica("Aliados", 3);

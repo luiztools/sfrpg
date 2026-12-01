@@ -6,7 +6,7 @@
     antecedentes[3] = newCaracteristica("Recursos", 5);
     antecedentes[4] = newCaracteristica("Sensei", 5);
     antecedentes[5] = newCaracteristica("Staff", 5);
-    antecedentes[6] = newCaracteristica("Psycho Power", 5);
+    antecedentes[6] = newCaracteristica("Paranormal", 5);
 
     const personagem = {
         Nome: "Lady Death",

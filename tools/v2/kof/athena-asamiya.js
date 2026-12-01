@@ -4,7 +4,7 @@ function AthenaAsamiya() {
     antecedentes[1] = newCaracteristica("Fama", 3);
     antecedentes[2] = newCaracteristica("Recursos", 3);
     antecedentes[3] = newCaracteristica("Sensei", 3);
-    antecedentes[4] = newCaracteristica("Psycho Power", 5);
+    antecedentes[4] = newCaracteristica("Paranormal", 5);
 
     const talentos = [];
     talentos[0] = newCaracteristica("Dança", 4);

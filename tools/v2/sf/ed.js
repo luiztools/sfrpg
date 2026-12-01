@@ -2,7 +2,7 @@ function EdSF5() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 4);
     antecedentes[1] = newCaracteristica("Apoio", 5);
-    antecedentes[2] = newCaracteristica("Psycho Power", 5);
+    antecedentes[2] = newCaracteristica("Paranormal", 5);
     antecedentes[3] = newCaracteristica("Sensei", 3);
 
     const ed = {
@@ -64,7 +64,7 @@ function EdSF6() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 4);
     antecedentes[1] = newCaracteristica("Apoio", 5);
-    antecedentes[2] = newCaracteristica("Psycho Power", 5);
+    antecedentes[2] = newCaracteristica("Paranormal", 5);
     antecedentes[3] = newCaracteristica("Sensei", 3);
 
     const ed = {

@@ -3573,7 +3573,7 @@
         "Mov": "Nenhum",
         "Chi": 1,
         "Will": null,
-        "SystemBr": "Como Bloqueio, mas ABS = VIG + Foco/Psycho Power + 2; vale contra Apresamentos; não é Interrupção; +2 Vel na próxima manobra; dois turnos seguidos: maior velocidade automática, pagando o Chi; proteger outra pessoa adjacente: 1 FdV",
+        "SystemBr": "Como Bloqueio, mas ABS = VIG + Foco/Paranormal + 2; vale contra Apresamentos; não é Interrupção; +2 Vel na próxima manobra; dois turnos seguidos: maior velocidade automática, pagando o Chi; proteger outra pessoa adjacente: 1 FdV",
         "System": "",
         "Source": "Sites de Fãs"
     },

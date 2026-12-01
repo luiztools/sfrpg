@@ -5,7 +5,7 @@
     antecedentes[2] = newCaracteristica("Aliados", 5);
     antecedentes[3] = newCaracteristica("Recursos", 4);
     antecedentes[4] = newCaracteristica("Staff", 5);
-    antecedentes[5] = newCaracteristica("Psycho Power", 3);
+    antecedentes[5] = newCaracteristica("Paranormal", 3);
 
     const akaZahn = {
         Nome: "Aka Zahn",

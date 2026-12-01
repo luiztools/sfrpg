@@ -5,7 +5,7 @@ function QuanChi() {
     antecedentes[2] = newCaracteristica("Fama", 4);
     antecedentes[3] = newCaracteristica("Contatos", 5);
     antecedentes[4] = newCaracteristica("Mascote", 5);
-    antecedentes[5] = newCaracteristica("Psycho Power", 5);
+    antecedentes[5] = newCaracteristica("Paranormal", 5);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Bastão", 5);
@@ -79,7 +79,7 @@ function QuanChiMKX() {
     antecedentes[2] = newCaracteristica("Fama", 4);
     antecedentes[3] = newCaracteristica("Contatos", 5);
     antecedentes[4] = newCaracteristica("Mascote", 5);
-    antecedentes[5] = newCaracteristica("Psycho Power", 5);
+    antecedentes[5] = newCaracteristica("Paranormal", 5);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Bastão", 5);

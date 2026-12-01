@@ -1,7 +1,7 @@
 function Juli() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Apoio", 5);
-    antecedentes[1] = newCaracteristica("Psycho Power", 2);
+    antecedentes[1] = newCaracteristica("Paranormal", 2);
 
     const juli = {
         Nome: "Juli",

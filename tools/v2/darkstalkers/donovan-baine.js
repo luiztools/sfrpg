@@ -4,7 +4,7 @@ function DonovanDS() {
     antecedentes[1] = newCaracteristica("Fama", 1);
     antecedentes[2] = newCaracteristica("Contatos", 4);
     antecedentes[3] = newCaracteristica("Aliados", 3);
-    antecedentes[4] = newCaracteristica("Psycho Power", 4);
+    antecedentes[4] = newCaracteristica("Paranormal", 4);
 
     const talentos = [];
     

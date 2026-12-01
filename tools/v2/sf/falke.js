@@ -2,7 +2,7 @@ function Falke() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 3);
     antecedentes[1] = newCaracteristica("Contatos", 3);
-    antecedentes[2] = newCaracteristica("Psycho Power", 3);
+    antecedentes[2] = newCaracteristica("Paranormal", 3);
     antecedentes[3] = newCaracteristica("Recursos", 3);
 
     const tecnicas = [];

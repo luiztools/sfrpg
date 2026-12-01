@@ -4,7 +4,7 @@ function DecapreSF5() {
     antecedentes[1] = newCaracteristica("Arena", 3);
     antecedentes[2] = newCaracteristica("Contatos", 4);
     antecedentes[3] = newCaracteristica("Apoio", 4);
-    antecedentes[4] = newCaracteristica("Psycho Power", 4);
+    antecedentes[4] = newCaracteristica("Paranormal", 4);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Faca", 6);
@@ -78,7 +78,7 @@ function DecapreSF4() {
     antecedentes[1] = newCaracteristica("Arena", 3);
     antecedentes[2] = newCaracteristica("Contatos", 4);
     antecedentes[3] = newCaracteristica("Apoio", 5);
-    antecedentes[4] = newCaracteristica("Psycho Power", 3);
+    antecedentes[4] = newCaracteristica("Paranormal", 3);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Faca", 5);
@@ -152,7 +152,7 @@ function DecapreSFZ3() {
     antecedentes[1] = newCaracteristica("Arena", 3);
     antecedentes[2] = newCaracteristica("Contatos", 5);
     antecedentes[3] = newCaracteristica("Apoio", 5);
-    antecedentes[4] = newCaracteristica("Psycho Power", 2);
+    antecedentes[4] = newCaracteristica("Paranormal", 2);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Faca", 5);

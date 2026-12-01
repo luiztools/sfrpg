@@ -5,7 +5,7 @@ function JPSF6() {
     antecedentes[2] = newCaracteristica("Contatos", 5);
     antecedentes[3] = newCaracteristica("Recursos", 4);
     antecedentes[4] = newCaracteristica("Staff", 5);
-    antecedentes[5] = newCaracteristica("Psycho Power", 3);
+    antecedentes[5] = newCaracteristica("Paranormal", 3);
     antecedentes[6] = newCaracteristica("Mascote", 1);
 
     const tecnicas = [];

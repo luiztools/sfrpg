@@ -4,7 +4,7 @@ function RoseSF5() {
     antecedentes[1] = newCaracteristica("Arena", 2);
     antecedentes[2] = newCaracteristica("Fama", 2);
     antecedentes[3] = newCaracteristica("Recursos", 2);
-    antecedentes[4] = newCaracteristica("Psycho Power", 7);
+    antecedentes[4] = newCaracteristica("Paranormal", 7);
 
     const talentos = [];
     talentos[0] = newCaracteristica("Instrução", 3);
@@ -71,7 +71,7 @@ function RoseSF4() {
     antecedentes[1] = newCaracteristica("Arena", 2);
     antecedentes[2] = newCaracteristica("Fama", 1);
     antecedentes[3] = newCaracteristica("Recursos", 2);
-    antecedentes[4] = newCaracteristica("Psycho Power", 6);
+    antecedentes[4] = newCaracteristica("Paranormal", 6);
 
     const talentos = [];
     talentos[0] = newCaracteristica("Instrução", 2);
@@ -137,7 +137,7 @@ function RoseZ3() {
     antecedentes[0] = newCaracteristica("Aliados", 4);
     antecedentes[1] = newCaracteristica("Arena", 2);
     antecedentes[2] = newCaracteristica("Recursos", 2);
-    antecedentes[3] = newCaracteristica("Psycho Power", 5);
+    antecedentes[3] = newCaracteristica("Paranormal", 5);
 
     const talentos = [];
     talentos[0] = newCaracteristica("Instrução", 1);

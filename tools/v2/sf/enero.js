@@ -2,7 +2,7 @@ function EneroSFZ3() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Apoio", 5);
     antecedentes[0] = newCaracteristica("Contatos", 5);
-    antecedentes[1] = newCaracteristica("Psycho Power", 1);
+    antecedentes[1] = newCaracteristica("Paranormal", 1);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Armas de Fogo", 3);
@@ -68,7 +68,7 @@ function EneroSF5() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Apoio", 5);
     antecedentes[0] = newCaracteristica("Contatos", 5);
-    antecedentes[1] = newCaracteristica("Psycho Power", 1);
+    antecedentes[1] = newCaracteristica("Paranormal", 1);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Armas de Fogo", 3);

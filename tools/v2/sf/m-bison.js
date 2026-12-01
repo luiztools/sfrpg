@@ -4,7 +4,7 @@ function MBisonSF2() {
     antecedentes[1] = newCaracteristica("Fama", 4);
     antecedentes[2] = newCaracteristica("Recursos", 5);
     antecedentes[3] = newCaracteristica("Staff", 5);
-    antecedentes[4] = newCaracteristica("Psycho Power", 4);
+    antecedentes[4] = newCaracteristica("Paranormal", 4);
 
     const talentos = [];
     talentos[0] = newCaracteristica("Instrução", 1);
@@ -71,7 +71,7 @@ function MBisonSF5() {
     antecedentes[1] = newCaracteristica("Fama", 3);
     antecedentes[2] = newCaracteristica("Recursos", 4);
     antecedentes[3] = newCaracteristica("Staff", 4);
-    antecedentes[4] = newCaracteristica("Psycho Power", 4);
+    antecedentes[4] = newCaracteristica("Paranormal", 4);
 
     const talentos = [];
     talentos[0] = newCaracteristica("Instrução", 2);
@@ -138,7 +138,7 @@ function MBisonSF6() {
     antecedentes[1] = newCaracteristica("Fama", 4);
     antecedentes[2] = newCaracteristica("Recursos", 5);
     antecedentes[3] = newCaracteristica("Staff", 5);
-    antecedentes[4] = newCaracteristica("Psycho Power", 4);
+    antecedentes[4] = newCaracteristica("Paranormal", 4);
     antecedentes[5] = newCaracteristica("Mascote", 3);
 
     const talentos = [];
@@ -206,7 +206,7 @@ function MBisonSFZ3() {
     antecedentes[1] = newCaracteristica("Fama", 3);
     antecedentes[2] = newCaracteristica("Recursos", 4);
     antecedentes[3] = newCaracteristica("Staff", 5);
-    antecedentes[4] = newCaracteristica("Psycho Power", 5);
+    antecedentes[4] = newCaracteristica("Paranormal", 5);
     
     const bison = {
         Nome: "M. Bison (Final)",

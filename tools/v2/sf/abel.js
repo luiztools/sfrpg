@@ -2,7 +2,7 @@ function AbelSF4() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 2);
     antecedentes[1] = newCaracteristica("Contatos", 2);
-    antecedentes[2] = newCaracteristica("Psycho Power", 3);
+    antecedentes[2] = newCaracteristica("Paranormal", 3);
     antecedentes[3] = newCaracteristica("Recursos", 2);
 
     const abel = {
