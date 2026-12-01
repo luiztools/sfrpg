@@ -70,7 +70,7 @@ function EduSFAlpha() {
     antecedentes[2] = newCaracteristica("Recursos", 2);
     antecedentes[3] = newCaracteristica("Fama", 2);
     antecedentes[4] = newCaracteristica("Arena", 3);
-    antecedentes[5] = newCaracteristica("Satsui no Hadou", 1);
+    antecedentes[5] = newCaracteristica("Fúria Assassina (SnH)", 1);
 
     const personagem = {
         Nome: "Edu(ardo) Oliveira",
@@ -140,7 +140,7 @@ function EduSF2() {
     antecedentes[2] = newCaracteristica("Recursos", 3);
     antecedentes[3] = newCaracteristica("Fama", 3);
     antecedentes[4] = newCaracteristica("Arena", 3);
-    antecedentes[5] = newCaracteristica("Satsui no Hadou", 1);
+    antecedentes[5] = newCaracteristica("Fúria Assassina (SnH)", 1);
     antecedentes[6] = newCaracteristica("Epresário", 3);
 
     const personagem = {

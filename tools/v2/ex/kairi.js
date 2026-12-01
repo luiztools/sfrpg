@@ -1,7 +1,7 @@
 function KairiEX() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 5);
-    antecedentes[1] = newCaracteristica("Satsui no Hadou", 5);
+    antecedentes[1] = newCaracteristica("Fúria Assassina (SnH)", 5);
 
     return {
         Nome: "Kairi",
@@ -60,7 +60,7 @@ function KairiEX() {
 function KairiFEX() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 5);
-    antecedentes[1] = newCaracteristica("Satsui no Hadou", 5);
+    antecedentes[1] = newCaracteristica("Fúria Assassina (SnH)", 5);
 
     return {
         Nome: "Kairi",

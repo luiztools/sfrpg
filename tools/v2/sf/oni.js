@@ -1,7 +1,7 @@
 function AkumaZ3() {
     var antecedentes = [];
     antecedentes[0] = newCaracteristica("Fama", 4);
-    antecedentes[1] = newCaracteristica("Satsui no Hadou", 5);
+    antecedentes[1] = newCaracteristica("Fúria Assassina (SnH)", 5);
     var akuma = {
         Nome: "Oni (Shin Akuma)",
         Estilo: "Karatê Shotokan",
@@ -54,7 +54,7 @@ function AkumaZ3() {
 function AkumaSF2() {
     var antecedentes = [];
     antecedentes[0] = newCaracteristica("Fama", 4);
-    antecedentes[1] = newCaracteristica("Satsui no Hadou", 6);
+    antecedentes[1] = newCaracteristica("Fúria Assassina (SnH)", 6);
     var akuma = {
         Nome: "Oni (Shin Akuma)",
         Estilo: "Karatê Shotokan",
@@ -108,7 +108,7 @@ function AkumaSF2() {
 function AkumaSF5() {
     var antecedentes = [];
     antecedentes[0] = newCaracteristica("Fama", 4);
-    antecedentes[1] = newCaracteristica("Satsui no Hadou", 7);
+    antecedentes[1] = newCaracteristica("Fúria Assassina (SnH)", 7);
     var akuma = {
         Nome: "Oni (Shin Akuma)",
         Estilo: "Karatê Shotokan",
@@ -162,7 +162,7 @@ function AkumaSF5() {
 function AkumaSF6() {
     var antecedentes = [];
     antecedentes[0] = newCaracteristica("Fama", 4);
-    antecedentes[1] = newCaracteristica("Satsui no Hadou", 7);
+    antecedentes[1] = newCaracteristica("Fúria Assassina (SnH)", 7);
     var akuma = {
         Nome: "Oni (Shin AKuma)",
         Estilo: "Karatê Shotokan",

@@ -2,7 +2,7 @@ function KazuyaTk4() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 2);
     antecedentes[1] = newCaracteristica("Contatos", 4);
-    antecedentes[2] = newCaracteristica("Devil Gene", 5);
+    antecedentes[2] = newCaracteristica("Fúria Assassina (Devil)", 5);
     antecedentes[3] = newCaracteristica("Recursos", 3);
     antecedentes[4] = newCaracteristica("Staff", 3);
     antecedentes[5] = newCaracteristica("Sensei", 5);
@@ -67,11 +67,10 @@ function DevilKazuya() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 2);
     antecedentes[1] = newCaracteristica("Contatos", 4);
-    antecedentes[2] = newCaracteristica("Devil Gene", 5);
-    antecedentes[3] = newCaracteristica("Recursos", 3);
-    antecedentes[4] = newCaracteristica("Staff", 3);
-    antecedentes[5] = newCaracteristica("Sensei", 5);
-    antecedentes[6] = newCaracteristica("Criatura Sobrenatural", 5);
+    antecedentes[2] = newCaracteristica("Recursos", 3);
+    antecedentes[3] = newCaracteristica("Staff", 3);
+    antecedentes[4] = newCaracteristica("Sensei", 5);
+    antecedentes[5] = newCaracteristica("Criatura Sobrenatural", 5);
 
     return {
         Nome: "Devil Kazuya",
@@ -117,7 +116,8 @@ function DevilKazuya() {
         Apresamento: 4,
         Esportes: 4,
         Foco: 5,
-        ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Double Hit Kick, Double Hit Punch, Power Uppercut, Dragon Punch, Head Butt, Spinning Back Fist, Throw, Head Butt Grab Attack, Take Down, Psychokinetic Channeling, Flight, Bite, Claw, Sonic Boom",
+        ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Double Hit Kick, Double Hit Punch, Power Uppercut, Dragon Punch, Head Butt, Spinning Back Fist, Throw, Head Butt Grab Attack, Take Down, Psychokinetic Channeling, Flight, Bite, Claw",
+        Armas: ["Laser"],
         Combos: "Double Hit Punch para Double Hit Punch para Head Butt Grab Attack, Double Hit Punch para Double Hit Punch para Spinning Back Fist, Double Hit Punch para Double Hit Kick para Dragon Punch, Double Hit Punch para Double Hit Kick para Roundhouse, Bloqueio para Throw para Foot Sweep",
         Gloria: 9,
         Honra: 6,

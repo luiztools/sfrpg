@@ -6,7 +6,7 @@ function Kang() {
     antecedentes[2] = newCaracteristica("Apoio", 1);
     antecedentes[3] = newCaracteristica("Arena", 1);
     antecedentes[4] = newCaracteristica("Fama", 1);
-    antecedentes[5] = newCaracteristica("Satsui no Hadou", 1);
+    antecedentes[5] = newCaracteristica("Fúria Assassina (SnH)", 1);
 
     const novosTalentos = [];
     novosTalentos[0] = newCaracteristica("Instrução", 2);

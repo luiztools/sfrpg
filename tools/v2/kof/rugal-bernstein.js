@@ -5,7 +5,7 @@ function Rugal() {
     antecedentes[2] = newCaracteristica("Recursos", 5);
     antecedentes[3] = newCaracteristica("Staff", 4);
     antecedentes[4] = newCaracteristica("Cibernético", 1);
-    antecedentes[5] = newCaracteristica("Sangue de Orochi", 3);
+    antecedentes[5] = newCaracteristica("Fúria Assassina (Orochi)", 3);
 
     const talentos = [];
     talentos[0] = newCaracteristica("Administrar", 4);

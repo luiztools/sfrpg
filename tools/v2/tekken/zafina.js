@@ -4,7 +4,7 @@ function ZafinaTk4() {
     antecedentes[1] = newCaracteristica("Contatos", 1);
     antecedentes[2] = newCaracteristica("Recursos", 1);
     antecedentes[3] = newCaracteristica("Paranormal", 2);
-    antecedentes[4] = newCaracteristica("Devil Gene", 3);
+    antecedentes[4] = newCaracteristica("Fúria Assassina (Devil)", 3);
 
     return {
         Nome: "Zafina",
@@ -63,7 +63,7 @@ function ZafinaTk4() {
 function ZafinaTk8() {
     const personagem = ZafinaTk4();
     personagem.Cronica = "Tekken 8";
-    personagem.Antecedentes = personagem.Antecedentes.filter(a => a.Nome !== "Devil Gene");
+    personagem.Antecedentes = personagem.Antecedentes.filter(a => a.Nome !== "Fúria Assassina (Devil)");
     personagem.Esportes = 7;
     personagem.Gloria = 4;
     personagem.Honra = 8;

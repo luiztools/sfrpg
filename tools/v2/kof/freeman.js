@@ -2,7 +2,7 @@ function FreemanGarou() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Recursos", 3);
     antecedentes[1] = newCaracteristica("Contatos", 2);
-    antecedentes[2] = newCaracteristica("Sangue de Orochi", 3);
+    antecedentes[2] = newCaracteristica("Fúria Assassina (Orochi)", 3);
     antecedentes[3] = newCaracteristica("Fama", 2);
     antecedentes[4] = newCaracteristica("Arena", 4);
 

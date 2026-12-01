@@ -10,7 +10,7 @@ Art of Fighting, Fatal Fury, The King of Fighters e Garou: Mark of the Wolves. C
 
 ## Ficha
 
-- Antecedente "Orochi" da fonte → `newCaracteristica("Sangue de Orochi", N)`.
+- Antecedente "Orochi" (Sangue de Orochi) da fonte → `newCaracteristica("Fúria Assassina (Orochi)", N)` (o Sangue de Orochi é a variante de KoF da Fúria Assassina; em dez/2026 os antecedentes Satsui no Hadou, Devil Gene e Sangue de Orochi viraram um só).
 - **Divisão:** exceções decididas pelo usuário: Ryuhaku e Kasumi Todoh ficam em "Livre" (e o post diz que não usam armas contra oponentes desarmados).
 - **The King of Fighters é a base e a verdade.** As versões de Art of Fighting (1 a 3) e Fatal Fury (1 a 3) partem da ficha de KoF (a da `age=kof`):
   - Saúde no máximo 18 (valores menores da fonte ficam como estão). A versão KoF de quem também tem versão AoF/FF recebe pelo menos +2 de Saúde em relação a ela, salvo instrução do PDF. Garou (botão KoF) não segue esse teto. Exceções de chefões, com Saúde 20 em todas as versões: Geese Howard, Takuma Sakazaki e Wolfgang Krauser;
@@ -30,10 +30,10 @@ Art of Fighting, Fatal Fury, The King of Fighters e Garou: Mark of the Wolves. C
 
 ## Post
 
-- **Sangue de Orochi:** seção obrigatória para quem tem o antecedente, no lugar da seção Satsui no Hadou (o banner e a lista "Sangue de Orochi" do post `satsui-no-hadou` são os mesmos do Satsui):
+- **Sangue de Orochi:** seção obrigatória para quem tem o antecedente. Nos textos de KoF, o antecedente se chama sempre "Sangue de Orochi" (nunca "Fúria Assassina (o Sangue de Orochi)"); o link "Veja mais" leva ao post `furia-assassina` (banner e tag são os da Fúria Assassina; o personagem entra na lista "Sangue de Orochi" do post `furia-assassina`):
   ```html
   <h3>Sangue de Orochi</h3>
-  Em situações de grande estresse, <Nome> rola seu antecedente Sangue de Orochi (que usa as mesmas regras do Satsui no Hadou) e se passar, entra em fúria, recebendo bônus em velocidade, dano e absorção, mas só pensa em matar seu oponente. Veja mais em <a href="https://www.sfrpg.com.br/post/satsui-no-hadou">Satsui no Hadou</a>.
+  Em situações de grande estresse, <Nome> rola seu antecedente Sangue de Orochi e se passar, entra em fúria, recebendo bônus em velocidade, dano e absorção, mas só pensa em matar seu oponente. Veja mais em <a href="https://www.sfrpg.com.br/post/furia-assassina">Fúria Assassina</a>.
   ```
 - **Tags da franquia (obrigatórias; todo personagem desta pasta leva ao menos uma):** `kof rpg` (`term_taxonomy_id` 182) se o personagem lutou em algum jogo The King of Fighters (como jogável, chefe **ou striker**); `Fatal Fury` (223) se lutou em algum Fatal Fury, Real Bout, Garou: Mark of the Wolves ou City of the Wolves; `Art of Fighting` (219) se lutou em algum Art of Fighting. Leva todas as que se aplicam. Personagens só de AoF **não** levam `kof rpg`, e os só de Garou/City (ex.: Hokutomaru) levam só `Fatal Fury`.
 - **Banners da franquia:** AoF `wp-image-10505` (`/post/art-of-fighting`), KoF `wp-image-10461` (`/post/the-king-of-fighters-rpg`); copie a marcação exata de um post existente. Quem leva a tag `kof rpg` leva o banner de KoF. **Nem todo personagem desta pasta esteve em jogos KoF**: quem só apareceu em Art of Fighting (Jack Turner, Lee Pai Long, Mickey Rogers, John Crawley, Ryuhaku Todoh, Temjin, Wang Koh San, Rody Birts, Karman Cole, Jin Fuha, Lenny Creston, Sinclair, Tom Wyler) leva só o banner de AoF. Personagens de AoF que também estão em KoF (Ryo, Robert, Yuri, Takuma, King, Kasumi, Eiji, Mr. Big, Geese) levam os dois.

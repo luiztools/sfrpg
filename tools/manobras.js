@@ -95,7 +95,7 @@ const manobras = {
 	"Split Punch": { Tecnica: "Soco", ModVel: -1, ModDano: 2, ModMov: "Nenhum", Vantagens: ["Ignora Vigor", "Agachamento"], PP: [{ "Jeet Kune Dô": 3 }, { "Outros": 4 }], Sistema: "Agachamento. Ignora Vigor se não bloquear. Dizzy se causar 1 dano. Perde Honra." },
 	"Tameshiwari": { Tecnica: "Soco", ModVel: 1, ModDano: "", ModMov: "Um", Chi: 1, FdV: 1, Vantagens: ["Knockdown", "Knockback"], PP: [{ "Karatê Shotokan": 4 }, { "Karatê Rindoukan": 4 }, { "Boxe": 4 }, { "Forças Especiais": 4 }, { "Kung Fu": 5 }, { "Tai Chi Chuan": 5 }, { "Ninjitsu": 5 }], Sistema: "Tem de carregar por um turno. No seguinte, FOR + SOCO x 2 de dano, causa KD mesmo bloqueando, empurra FOR hexes" },
 	"Reaping Palm": { Tecnica: "Soco", ModVel: -2, ModDano: 4, ModMov: -1, FdV: 1, Vantagens: ["Knockdown", "Esquiva de Projétil"], Desvantagens: ["Esquiva Condicional"], PP: [{ "Kung Fu": 3 }, { "Tai Chi Chuan": 3 }, { "Karatê Shotokan": 4 }, { "Wu Shu": 4 }, { "Outros": 5 }], Sistema: "Linha reta; KD; gastando 1 Chi, alcance +1 hex com dano +3; se for mais rápido e interromper, anula um projétil por turno gastando 1 Chi e com 2 sucessos em Raciocínio (sem causar dano)" },
-	"Metsu Shoryuken": { Tecnica: "Soco", ModVel: 1, ModDano: 7, ModMov: -1, FdV: 1, Chi: 1, Vantagens: ["Anti-Aérea", "Esquiva de Projétil", "Dano Agravado"], Desvantagens: ["Ataque Condicional", "Esquiva Condicional"], PP: [{ "Karatê Shotokan": 3 }], Sistema: "KD vs. Aérea; empourra 1 hex; esquiva de projétil; não pode atacar o oponente que lançou o projétil de que se esquiva; Dano Agravado, -1 Honra; tem de estar com Satsui ativado mas não acumula os efeitos dele" },
+	"Metsu Shoryuken": { Tecnica: "Soco", ModVel: 1, ModDano: 7, ModMov: -1, FdV: 1, Chi: 1, Vantagens: ["Anti-Aérea", "Esquiva de Projétil", "Dano Agravado"], Desvantagens: ["Ataque Condicional", "Esquiva Condicional"], PP: [{ "Karatê Shotokan": 3 }], Sistema: "KD vs. Aérea; empourra 1 hex; esquiva de projétil; não pode atacar o oponente que lançou o projétil de que se esquiva; Dano Agravado, -1 Honra; tem de estar com a Fúria Assassina ativada mas não acumula os efeitos dela" },
 	"Short Swing Blow": { Tecnica: "Soco", ModVel: -2, ModDano: 3, ModMov: "Dois/Um", PP: [{ "Boxe": 2 }, { "Kickboxe": 3 }, { "Outros": 4 }], Sistema: "anda dois hexes para esquivar, anda um para bater" },
 	"Alacer Wrist": { Tecnica: "Soco", ModVel: 1, ModDano: 0, ModMov: 2, FdV: 1, Vantagens: ["Aérea", "Esquiva de Projétil", "Move Depois"], PP: [{ "Wu Shu": 3 }, { "Baraqah": 3 }, { "Ninjitsu Espanhol": 3 }, { "Lucha Libre": 3 }, { "Outros": 4 }], Sistema: "Aérea; esquiva de projétil como Jump; Linha Reta; o atacante pode fazer o ataque a qualquer momento e continuar o movimento" },
 
@@ -365,7 +365,7 @@ const manobras = {
 	"Soul Illusion": { Tecnica: "Foco", ModVel: 2, ModDano: "Nenhum", ModMov: "Nenhum", Chi: 1, PP: [{ "Soul Power": 3 }, { "Paranormal": 3 }, { "Ler Drit": 4 }, { "Kabaddi": 4 }, { "Ninjitsu": 4 }], Sistema: "1 Chi por turno. Cria 4 ilusões que somem com um hit cada. Diferenciar o verdadeiro exige Percepção + Mistérios dif 2 + cópias existentes. Se o real sofrer hit, todas somem." },
 	"Condensed Energy": { Tecnica: "Foco", ModVel: "Especial", ModDano: "Especial", ModMov: "Nenhum", Chi: 1, PP: [{ "Outros": 4 }], Sistema: "Jogue em conjunto com projétil. -1 ou -2 Vel e Alcance para diminuir igualmente a dificuldade do teste de dano" },
 	"Denjin Hadouken": { Tecnica: "Foco", ModVel: -2, ModDano: 5, Chi: 2, Alcance: "Raciocinio+Foco", PP: [{ "Karatê Shotokan": 3 }], Sistema: "Linha de visão, projétil, dificuldade pro dano é 5 (normal) ou 4, se diminuir 1 VEL" },
-	"Metsu Hadouken": { Tecnica: "Foco", ModVel: 0, ModDano: 5, FdV: 1, Chi: 1, Alcance: "Raciocinio+Foco", Vantagens: ["Knockdown", "Dano Agravado"], Desvantagens: ["Ataque Condicional"], PP: [{ "Karatê Shotokan": 3 }], Sistema: "Projétil, KD, linha de visão, Dano Agravado, tem de estar com Satsui ativado e não acumula com os efeitos dele, -1 Honra" },
+	"Metsu Hadouken": { Tecnica: "Foco", ModVel: 0, ModDano: 5, FdV: 1, Chi: 1, Alcance: "Raciocinio+Foco", Vantagens: ["Knockdown", "Dano Agravado"], Desvantagens: ["Ataque Condicional"], PP: [{ "Karatê Shotokan": 3 }], Sistema: "Projétil, KD, linha de visão, Dano Agravado, tem de estar com a Fúria Assassina ativada e não acumula com os efeitos dela, -1 Honra" },
 	"Tanden Vortex": { Tecnica: "Foco", ModVel: 0, ModDano: "Especial", Chi: 1, Alcance: "Raciocinio", Sistema: "Linha de visão, Rola INT + CIBER absorvendo com INT, Dano em FdV do alvo e se passar INT do alvo, Dizzy e suga para hex adjacente." },
 	"Tanden Copy": { Tecnica: "Foco", ModVel: 0, ModDano: "Especial", Chi: 1, Alcance: "Percepção", Sistema: "Linha de visão, Rola PER + CIBER dificuldade 5 + 1 por ponto de poder para copiar a manobra assistida" },
 	"Wolfshift": { Tecnica: "Foco", ModVel: 1, ModDano: "Nenhum", ModMov: "Nenhum", PC: 0, Sistema: "Exclusiva de Jon Talbain. Alterna entre a forma humana e a de lobisomem com um teste de Raciocínio + Foco (dif. 7): com 3 sucessos a mudança é instantânea e completa, e cada sucesso a menos custa 1 turno; dura Foco + sucessos em horas e falha crítica impede a mudança. Na forma humana perde o Híbrido Animal: -2 em Atributos Físicos, +1 em Sociais e +1 em Mentais, -1 em Esportes e sem as manobras de Híbrido" },
@@ -892,7 +892,7 @@ function normalizarNomeManobra(nome) {
 }
 
 //antecedentes únicos: afetam manobras (prepareNpc) e as regras de criação do XP (calcXP, em scripts.js; só o primeiro da ficha)
-const antecedentesUnicos = ["Híbrido Animal", "Elemental", "Irmão das Sombras", "Espectro", "Herança de Clã", "Cibernético", "Tarkatan", "Shokan", "Centaurian", "Paranormal", "Satsui no Hadou", "Devil Gene", "Despertar", "Sangue de Orochi", "Sub-Elemental", "Criatura Sobrenatural"];
+const antecedentesUnicos = ["Híbrido Animal", "Elemental", "Irmão das Sombras", "Espectro", "Herança de Clã", "Cibernético", "Tarkatan", "Shokan", "Centaurian", "Paranormal", "Fúria Assassina", "Despertar", "Sub-Elemental", "Criatura Sobrenatural"];
 
 function prepareNpc(npc) {
 	//injetando atributos novos no objeto principal
@@ -931,7 +931,6 @@ function prepareNpc(npc) {
 	if (npc["Shokan"]) npc["Híbrido Animal"] = npc["Shokan"];
 	//Criatura Sobrenatural 3+ usa o antecedente no dano das manobras de Híbrido Animal, como os Híbridos (post criatura-sobrenatural)
 	if ((npc["Criatura Sobrenatural"] || 0) >= 3 && !npc["Híbrido Animal"]) npc["Híbrido Animal"] = npc["Criatura Sobrenatural"];
-	if (npc["Devil Gene"] > (npc["Satsui no Hadou"] || 0)) npc["Satsui no Hadou"] = npc["Devil Gene"];
 
 	if (npc["Sub-Elemental"]) npc["Elemental"] = npc["Sub-Elemental"];
 	return npc;
@@ -1380,7 +1379,7 @@ function inferirVantagens(sistema) {
 	if (/(dano|dano conta) (somente|só) para atordoar|dano só para atordoar/.test(s)) d.push("Dano Dizzy");
 	if (/não pode fazer parte de combo/.test(s)) d.push("Não entra em combo");
 	if (/só pode usar o 2º ataque|pode usar o 2º ataque se/.test(s)) d.push("Ataque Condicional");
-	if (/(precisa|tem de|deve) estar com satsui/.test(s)) d.push("Ataque Condicional");
+	if (/(precisa|tem de|deve) estar com (a )?fúria assassina/.test(s)) d.push("Ataque Condicional");
 	if (/só pode ser usada em um portador/.test(s)) d.push("Ataque Condicional");
 	if (/precisa olhar nos olhos/.test(s)) d.push("Ataque Condicional");
 	if (/não pode levar dano no turno/.test(s)) d.push("Concentração");

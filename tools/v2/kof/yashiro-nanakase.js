@@ -3,7 +3,7 @@ function YashiroNanakase() {
     antecedentes[0] = newCaracteristica("Aliados", 4);
     antecedentes[1] = newCaracteristica("Fama", 3);
     antecedentes[2] = newCaracteristica("Elemental (Terra)", 5);
-    antecedentes[3] = newCaracteristica("Sangue de Orochi", 5);
+    antecedentes[3] = newCaracteristica("Fúria Assassina (Orochi)", 5);
     antecedentes[4] = newCaracteristica("Recursos", 3);
 
     const conhecimentos = [];

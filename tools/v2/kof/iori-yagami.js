@@ -3,7 +3,7 @@ function IoriYagami() {
     antecedentes[0] = newCaracteristica("Elemental (Fogo)", 5);
     antecedentes[1] = newCaracteristica("Fama", 3);
     antecedentes[2] = newCaracteristica("Recursos", 2);
-    antecedentes[3] = newCaracteristica("Sangue de Orochi", 5);
+    antecedentes[3] = newCaracteristica("Fúria Assassina (Orochi)", 5);
 
     const talentos = [];
     talentos[0] = newCaracteristica("Canto", 3);

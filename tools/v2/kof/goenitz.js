@@ -2,7 +2,7 @@ function Goenitz() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 4);
     antecedentes[1] = newCaracteristica("Elemental (Ar)", 6);
-    antecedentes[2] = newCaracteristica("Sangue de Orochi", 5);
+    antecedentes[2] = newCaracteristica("Fúria Assassina (Orochi)", 5);
     antecedentes[3] = newCaracteristica("Recursos", 5);
     antecedentes[4] = newCaracteristica("Arena", 5);
 

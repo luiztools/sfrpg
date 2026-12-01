@@ -1,6 +1,6 @@
 function AzazelTk6() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Devil Gene", 5);
+    antecedentes[0] = newCaracteristica("Fúria Assassina (Devil)", 5);
     antecedentes[1] = newCaracteristica("Criatura Sobrenatural", 5);
     antecedentes[2] = newCaracteristica("Elemental (Terra)", 7);
 
@@ -46,8 +46,9 @@ function AzazelTk6() {
         Apresamento: 5,
         Esportes: 3,
         Foco: 7,
-        ManobrasEspeciais: "Flight, Kippup, Throw, Claw, Tail Slash, Horn, Dragons Tail, Upper Tail Strike, Double Hit Punch, Spinning Back Fist, Power Uppercut, Head Butt, Grappling Defense, Punch Defense, Kick Defense, Toughskin, Psychokinetic Channeling, Sonic Boom, Improved Fireball, Wall, Envelop, Stunning Shout",
-        Combos: "Double Hit Punch para Claw para Horn (Dizzy), Spinning Back Fist para Improved Fireball (Dizzy), Dragons Tail para Sonic Boom, Envelop para Wall, Punch Defense para Throw",
+        ManobrasEspeciais: "Flight, Kippup, Throw, Claw, Tail Slash, Horn, Dragons Tail, Upper Tail Strike, Double Hit Punch, Spinning Back Fist, Power Uppercut, Head Butt, Grappling Defense, Punch Defense, Kick Defense, Toughskin, Psychokinetic Channeling, Improved Fireball, Wall, Envelop, Stunning Shout",
+        Armas: ["Laser"],
+        Combos: "Double Hit Punch para Claw para Horn (Dizzy), Spinning Back Fist para Improved Fireball (Dizzy), Dragons Tail para Improved Fireball, Envelop para Wall, Punch Defense para Throw",
         Gloria: 7,
         Honra: 0,
         Chi: 10,

@@ -2,7 +2,7 @@ function LeonaHeidern() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 5);
     antecedentes[1] = newCaracteristica("Apoio", 3);
-    antecedentes[2] = newCaracteristica("Sangue de Orochi", 4);
+    antecedentes[2] = newCaracteristica("Fúria Assassina (Orochi)", 4);
     antecedentes[3] = newCaracteristica("Sensei", 4);
     antecedentes[4] = newCaracteristica("Recursos", 2);
 

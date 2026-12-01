@@ -2,7 +2,7 @@ function Shermie() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 4);
     antecedentes[1] = newCaracteristica("Fama", 3);
-    antecedentes[2] = newCaracteristica("Sangue de Orochi", 5);
+    antecedentes[2] = newCaracteristica("Fúria Assassina (Orochi)", 5);
     antecedentes[3] = newCaracteristica("Elemental (Eletricidade)", 4);
 
     const pericias = [];

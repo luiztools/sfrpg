@@ -2,7 +2,7 @@ function JinTk4() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 4);
     antecedentes[1] = newCaracteristica("Contatos", 4);
-    antecedentes[2] = newCaracteristica("Devil Gene", 5);
+    antecedentes[2] = newCaracteristica("Fúria Assassina (Devil)", 5);
     antecedentes[3] = newCaracteristica("Recursos", 3);
     antecedentes[4] = newCaracteristica("Sensei", 4);
 
@@ -66,10 +66,9 @@ function DevilJin() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 4);
     antecedentes[1] = newCaracteristica("Contatos", 4);
-    antecedentes[2] = newCaracteristica("Devil Gene", 5);
-    antecedentes[3] = newCaracteristica("Recursos", 3);
-    antecedentes[4] = newCaracteristica("Sensei", 4);
-    antecedentes[5] = newCaracteristica("Criatura Sobrenatural", 5);
+    antecedentes[2] = newCaracteristica("Recursos", 3);
+    antecedentes[3] = newCaracteristica("Sensei", 4);
+    antecedentes[4] = newCaracteristica("Criatura Sobrenatural", 5);
 
     return {
         Nome: "Devil Jin",
@@ -115,7 +114,8 @@ function DevilJin() {
         Apresamento: 4,
         Esportes: 4,
         Foco: 3,
-        ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Double Hit Kick, Slide Kick, Wounded Knee, Power Uppercut, Double Hit Punch, Throw, Pin, Improved Pin, Kick Defense, Punch Defense, Deflecting Punch, Psychokinetic Channeling, Flight, Claw, Bite, Sonic Boom",
+        ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Double Hit Kick, Slide Kick, Wounded Knee, Power Uppercut, Double Hit Punch, Throw, Pin, Improved Pin, Kick Defense, Punch Defense, Deflecting Punch, Psychokinetic Channeling, Flight, Claw, Bite",
+        Armas: ["Laser"],
         Combos: "Double Hit Kick para Wounded Knee para Double Hit Kick, Double Hit Kick para Wounded Knee para Roundhouse, Punch Defense para Throw para Slide Kick, Kick Defense para Throw para Slide Kick, Throw para Slide Kick para Pin",
         Gloria: 7,
         Honra: 9,

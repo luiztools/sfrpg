@@ -2,7 +2,7 @@ function YamazakiFF() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Fama", 1);
     antecedentes[1] = newCaracteristica("Recursos", 2);
-    antecedentes[2] = newCaracteristica("Sangue de Orochi", 1);
+    antecedentes[2] = newCaracteristica("Fúria Assassina (Orochi)", 1);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Faca", 5);
@@ -73,7 +73,7 @@ function YamazakiKoF() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Fama", 1);
     antecedentes[1] = newCaracteristica("Recursos", 2);
-    antecedentes[2] = newCaracteristica("Sangue de Orochi", 3);
+    antecedentes[2] = newCaracteristica("Fúria Assassina (Orochi)", 3);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Faca", 5);

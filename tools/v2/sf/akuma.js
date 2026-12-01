@@ -2,7 +2,7 @@ function AkumaZ3() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Arena", 3);
     antecedentes[1] = newCaracteristica("Fama", 1);
-    antecedentes[2] = newCaracteristica("Satsui no Hadou", 5);
+    antecedentes[2] = newCaracteristica("Fúria Assassina (SnH)", 5);
     const akuma = {
         Nome: "Akuma (Gouki)",
         Estilo: "Karatê Shotokan",
@@ -62,7 +62,7 @@ function AkumaSF2() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Arena", 3);
     antecedentes[1] = newCaracteristica("Fama", 2);
-    antecedentes[2] = newCaracteristica("Satsui no Hadou", 5);
+    antecedentes[2] = newCaracteristica("Fúria Assassina (SnH)", 5);
     const akuma = {
         Nome: "Akuma (Gouki)",
         Estilo: "Karatê Shotokan",
@@ -122,7 +122,7 @@ function AkumaSF5() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Arena", 4);
     antecedentes[1] = newCaracteristica("Fama", 3);
-    antecedentes[2] = newCaracteristica("Satsui no Hadou", 5);
+    antecedentes[2] = newCaracteristica("Fúria Assassina (SnH)", 5);
     const akuma = {
         Nome: "Akuma (Gouki)",
         Estilo: "Karatê Shotokan",
@@ -182,7 +182,7 @@ function AkumaSF6() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Arena", 5);
     antecedentes[1] = newCaracteristica("Fama", 4);
-    antecedentes[2] = newCaracteristica("Satsui no Hadou", 5);
+    antecedentes[2] = newCaracteristica("Fúria Assassina (SnH)", 5);
     const akuma = {
         Nome: "Akuma (Gouki)",
         Estilo: "Karatê Shotokan",

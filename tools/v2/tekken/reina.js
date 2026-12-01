@@ -2,7 +2,7 @@ function ReinaTk8() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 2);
     antecedentes[1] = newCaracteristica("Contatos", 3);
-    antecedentes[2] = newCaracteristica("Devil Gene", 4);
+    antecedentes[2] = newCaracteristica("Fúria Assassina (Devil)", 4);
     antecedentes[3] = newCaracteristica("Recursos", 3);
     antecedentes[4] = newCaracteristica("Sensei", 5);
 

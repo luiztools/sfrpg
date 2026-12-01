@@ -2,7 +2,7 @@ function Mature() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 2);
     antecedentes[1] = newCaracteristica("Apoio", 4);
-    antecedentes[2] = newCaracteristica("Sangue de Orochi", 3);
+    antecedentes[2] = newCaracteristica("Fúria Assassina (Orochi)", 3);
     antecedentes[3] = newCaracteristica("Recursos", 3);
     antecedentes[4] = newCaracteristica("Elemental (Luz)", 3);
 

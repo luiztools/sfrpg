@@ -3,7 +3,7 @@ function JinpachiTk5() {
     antecedentes[0] = newCaracteristica("Aliados", 2);
     antecedentes[1] = newCaracteristica("Apoio", 4);
     antecedentes[2] = newCaracteristica("Contatos", 2);
-    antecedentes[3] = newCaracteristica("Satsui no Hadou", 5);
+    antecedentes[3] = newCaracteristica("Fúria Assassina (Devil)", 5);
     antecedentes[4] = newCaracteristica("Empresário", 5);
     antecedentes[5] = newCaracteristica("Recursos", 5);
     antecedentes[6] = newCaracteristica("Fama", 3);
@@ -70,11 +70,11 @@ function DevilJinpachi() {
     antecedentes[0] = newCaracteristica("Aliados", 2);
     antecedentes[1] = newCaracteristica("Apoio", 4);
     antecedentes[2] = newCaracteristica("Contatos", 2);
-    antecedentes[3] = newCaracteristica("Satsui no Hadou", 5);
-    antecedentes[4] = newCaracteristica("Empresário", 5);
-    antecedentes[5] = newCaracteristica("Recursos", 5);
-    antecedentes[6] = newCaracteristica("Fama", 3);
-    antecedentes[7] = newCaracteristica("Staff", 5);
+    antecedentes[3] = newCaracteristica("Empresário", 5);
+    antecedentes[4] = newCaracteristica("Recursos", 5);
+    antecedentes[5] = newCaracteristica("Fama", 3);
+    antecedentes[6] = newCaracteristica("Staff", 5);
+    antecedentes[7] = newCaracteristica("Criatura Sobrenatural", 5);
 
     const personagem = {
         Nome: "Devil Jinpachi",

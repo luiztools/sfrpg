@@ -4,7 +4,7 @@
     antecedentes[1] = newCaracteristica("Sensei", 4);
     antecedentes[2] = newCaracteristica("Staff", 5);
     antecedentes[3] = newCaracteristica("Fama", 3);
-    antecedentes[4] = newCaracteristica("Satsui no Hadou", 1);
+    antecedentes[4] = newCaracteristica("Fúria Assassina (SnH)", 1);
     antecedentes[5] = newCaracteristica("Empresário", 4);
 
     const sotiropoulos = {

@@ -4,7 +4,7 @@ function DanSF5() {
     antecedentes[1] = newCaracteristica("Arena", 2);
     antecedentes[2] = newCaracteristica("Fama", 1);
     antecedentes[3] = newCaracteristica("Recursos", 2);
-    antecedentes[4] = newCaracteristica("Satsui no Hadou", 1);
+    antecedentes[4] = newCaracteristica("Fúria Assassina (SnH)", 1);
 
     const talentos = [];
     talentos[0] = newCaracteristica("Instrução", 1);
@@ -71,7 +71,7 @@ function DanSF4() {
     antecedentes[1] = newCaracteristica("Arena", 1);
     antecedentes[2] = newCaracteristica("Fama", 1);
     antecedentes[3] = newCaracteristica("Recursos", 2);
-    antecedentes[4] = newCaracteristica("Satsui no Hadou", 1);
+    antecedentes[4] = newCaracteristica("Fúria Assassina (SnH)", 1);
 
     const talentos = [];
     talentos[0] = newCaracteristica("Instrução", 1);
@@ -137,7 +137,7 @@ function DanZ3() {
     antecedentes[0] = newCaracteristica("Aliados", 3);
     antecedentes[1] = newCaracteristica("Arena", 1);
     antecedentes[2] = newCaracteristica("Recursos", 1);
-    antecedentes[3] = newCaracteristica("Satsui no Hadou", 1);
+    antecedentes[3] = newCaracteristica("Fúria Assassina (SnH)", 1);
 
     const dan = {
         Nome: "Dan Hibiki",

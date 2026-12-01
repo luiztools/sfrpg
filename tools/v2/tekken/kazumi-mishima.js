@@ -59,7 +59,7 @@ function KazumiTk4() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 1);
     antecedentes[1] = newCaracteristica("Contatos", 2);
-    antecedentes[2] = newCaracteristica("Devil Gene", 5);
+    antecedentes[2] = newCaracteristica("Fúria Assassina (Devil)", 5);
     antecedentes[3] = newCaracteristica("Recursos", 4);
     antecedentes[4] = newCaracteristica("Sensei", 5);
     antecedentes[5] = newCaracteristica("Mascote", 4);
@@ -70,12 +70,12 @@ function DevilKazumi() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 1);
     antecedentes[1] = newCaracteristica("Contatos", 2);
-    antecedentes[2] = newCaracteristica("Devil Gene", 5);
-    antecedentes[3] = newCaracteristica("Recursos", 4);
-    antecedentes[4] = newCaracteristica("Sensei", 5);
-    antecedentes[5] = newCaracteristica("Mascote", 4);
-    antecedentes[6] = newCaracteristica("Criatura Sobrenatural", 5);
+    antecedentes[2] = newCaracteristica("Recursos", 4);
+    antecedentes[3] = newCaracteristica("Sensei", 5);
+    antecedentes[4] = newCaracteristica("Mascote", 4);
+    antecedentes[5] = newCaracteristica("Criatura Sobrenatural", 5);
     const personagem = KazumiBase("Devil Kazumi", antecedentes, manobrasKazumi + ", Flight, Claw, Bite");
+    personagem.Armas = ["Laser"];
     personagem.Posto = 8;
     return personagem;
 }

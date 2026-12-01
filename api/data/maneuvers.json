@@ -1103,7 +1103,7 @@
         "Mov": -1,
         "Chi": 1,
         "Will": 1,
-        "SystemBr": "KD vs. Aérea; empourra 1 hex; esquiva de projétil; não pode atacar o oponente que lançou o projétil de que se esquiva; Dano Agravado, -1 Honra; tem de estar com Satsui ativado mas não acumula os efeitos dele",
+        "SystemBr": "KD vs. Aérea; empourra 1 hex; esquiva de projétil; não pode atacar o oponente que lançou o projétil de que se esquiva; Dano Agravado, -1 Honra; tem de estar com a Fúria Assassina ativada mas não acumula os efeitos dela",
         "System": "",
         "Source": "Sites de Fãs"
     },
@@ -4457,7 +4457,7 @@
         "Mov": null,
         "Chi": 1,
         "Will": 1,
-        "SystemBr": "Projétil, KD, linha de visão, Dano Agravado, tem de estar com Satsui ativado e não acumula com os efeitos dele, -1 Honra",
+        "SystemBr": "Projétil, KD, linha de visão, Dano Agravado, tem de estar com a Fúria Assassina ativada e não acumula com os efeitos dela, -1 Honra",
         "System": "",
         "Source": "Sites de Fãs"
     },

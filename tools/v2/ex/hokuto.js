@@ -4,7 +4,7 @@ function HokutoEX() {
     antecedentes[1] = newCaracteristica("Arena", 2);
     antecedentes[2] = newCaracteristica("Recursos", 1);
     antecedentes[3] = newCaracteristica("Sensei", 3);
-    antecedentes[4] = newCaracteristica("Satsui no Hadou", 1);
+    antecedentes[4] = newCaracteristica("Fúria Assassina (SnH)", 1);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Leque", 5);
@@ -77,7 +77,7 @@ function ShiraseFEX() {
     antecedentes[0] = newCaracteristica("Arena", 2);
     antecedentes[1] = newCaracteristica("Recursos", 1);
     antecedentes[2] = newCaracteristica("Sensei", 3);
-    antecedentes[3] = newCaracteristica("Satsui no Hadou", 5);
+    antecedentes[3] = newCaracteristica("Fúria Assassina (SnH)", 5);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Leque", 5);

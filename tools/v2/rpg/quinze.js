@@ -5,7 +5,7 @@ function QuinzeKiet() {
     antecedentes[2] = newCaracteristica("Contatos", 2);
     antecedentes[3] = newCaracteristica("Fama", 2);
     antecedentes[4] = newCaracteristica("Sensei", 5);
-    antecedentes[5] = newCaracteristica("Satsui no Hadou", 2);
+    antecedentes[5] = newCaracteristica("Fúria Assassina (SnH)", 2);
 
     const ryu = {
         Nome: "Quinze x Kiet",

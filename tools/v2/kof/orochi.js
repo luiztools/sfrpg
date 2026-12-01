@@ -2,7 +2,7 @@ function Orochi() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 5);
     antecedentes[1] = newCaracteristica("Fama", 3);
-    antecedentes[2] = newCaracteristica("Sangue de Orochi", 5);
+    antecedentes[2] = newCaracteristica("Fúria Assassina (Orochi)", 5);
     antecedentes[3] = newCaracteristica("Elemental (Todos)", 5);
 
     const talentos = [];

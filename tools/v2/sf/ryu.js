@@ -5,7 +5,7 @@ function RyuSFZ3() {
     antecedentes[2] = newCaracteristica("Contatos", 2);
     antecedentes[3] = newCaracteristica("Fama", 2);
     antecedentes[4] = newCaracteristica("Sensei", 5);
-    antecedentes[5] = newCaracteristica("Satsui no Hadou", 2);
+    antecedentes[5] = newCaracteristica("Fúria Assassina (SnH)", 2);
 
     const ryu = {
         Nome: "Ryu",
@@ -68,7 +68,7 @@ function RyuSF2() {
     antecedentes[2] = newCaracteristica("Contatos", 3);
     antecedentes[3] = newCaracteristica("Fama", 3);
     antecedentes[4] = newCaracteristica("Sensei", 5);
-    antecedentes[5] = newCaracteristica("Satsui no Hadou", 3);
+    antecedentes[5] = newCaracteristica("Fúria Assassina (SnH)", 3);
 
     const ryu = {
         Nome: "Ryu",
@@ -131,7 +131,7 @@ function RyuSF5() {
     antecedentes[2] = newCaracteristica("Contatos", 4);
     antecedentes[3] = newCaracteristica("Fama", 4);
     antecedentes[4] = newCaracteristica("Sensei", 5);
-    antecedentes[5] = newCaracteristica("Satsui no Hadou", 4);
+    antecedentes[5] = newCaracteristica("Fúria Assassina (SnH)", 4);
 
     const ryu = {
         Nome: "Ryu",

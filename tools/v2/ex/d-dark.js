@@ -72,7 +72,7 @@ function DoctrineDarkFEX() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Arena", 1);
     antecedentes[1] = newCaracteristica("Cibernético", 4);
-    antecedentes[2] = newCaracteristica("Satsui no Hadou", 5);
+    antecedentes[2] = newCaracteristica("Fúria Assassina (SnH)", 5);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Armas Pesadas", 3);

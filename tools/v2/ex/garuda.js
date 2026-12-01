@@ -1,7 +1,7 @@
 function GarudaEX() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Arena", 3);
-    antecedentes[1] = newCaracteristica("Satsui no Hadou", 5);
+    antecedentes[1] = newCaracteristica("Fúria Assassina (SnH)", 5);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 5);
@@ -68,7 +68,7 @@ function GarudaEX() {
 function GarudaFEX() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Arena", 3);
-    antecedentes[1] = newCaracteristica("Satsui no Hadou", 5);
+    antecedentes[1] = newCaracteristica("Fúria Assassina (SnH)", 5);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 6);
