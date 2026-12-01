@@ -1,6 +1,6 @@
 function LilithDS() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Darkstalker", 5);
+    antecedentes[0] = newCaracteristica("Criatura Sobrenatural", 5);
 
     const talentos = [];
 

@@ -6,7 +6,7 @@ function DemitriDS() {
     antecedentes[3] = newCaracteristica("Contatos", 5);
     antecedentes[4] = newCaracteristica("Recursos", 5);
     antecedentes[5] = newCaracteristica("Staff", 1);
-    antecedentes[6] = newCaracteristica("Darkstalker", 5);
+    antecedentes[6] = newCaracteristica("Criatura Sobrenatural", 5);
     
     const talentos = [];
     

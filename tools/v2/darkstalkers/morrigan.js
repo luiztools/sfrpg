@@ -3,7 +3,7 @@ function MorriganDS() {
     antecedentes[0] = newCaracteristica("Lacaios (Darkstalkers)", 3);
     antecedentes[1] = newCaracteristica("Arena", 3);
     antecedentes[2] = newCaracteristica("Contatos", 5);
-    antecedentes[3] = newCaracteristica("Darkstalker", 5);
+    antecedentes[3] = newCaracteristica("Criatura Sobrenatural", 5);
     antecedentes[4] = newCaracteristica("Recursos", 5);
     antecedentes[5] = newCaracteristica("Apoio", 5);
 

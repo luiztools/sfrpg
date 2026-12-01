@@ -3,7 +3,7 @@ function KanRaKI() {
     antecedentes[0] = newCaracteristica("Recursos", 4);
     antecedentes[1] = newCaracteristica("Contatos", 3);
     antecedentes[2] = newCaracteristica("Fama", 2);
-    antecedentes[3] = newCaracteristica("Darkstalker", 4);
+    antecedentes[3] = newCaracteristica("Criatura Sobrenatural", 4);
 
     const ficha = {
         Nome: "Kan-Ra",

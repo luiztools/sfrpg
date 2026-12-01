@@ -1,7 +1,7 @@
 function EyedolKI() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Apoio", 5);
-    antecedentes[1] = newCaracteristica("Darkstalker", 5);
+    antecedentes[1] = newCaracteristica("Criatura Sobrenatural", 5);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Bastão", 6);

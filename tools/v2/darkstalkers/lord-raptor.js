@@ -1,7 +1,7 @@
 function LordRaptorDS() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Recursos", 4);
-    antecedentes[1] = newCaracteristica("Darkstalker", 4);
+    antecedentes[1] = newCaracteristica("Criatura Sobrenatural", 4);
     antecedentes[2] = newCaracteristica("Fama", 3);
     antecedentes[3] = newCaracteristica("Arena", 3);
     antecedentes[4] = newCaracteristica("Mascote", 5);

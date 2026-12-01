@@ -1,7 +1,7 @@
 function HsienKoDS() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Recursos", 3);
-    antecedentes[1] = newCaracteristica("Darkstalker", 5);
+    antecedentes[1] = newCaracteristica("Criatura Sobrenatural", 5);
     antecedentes[2] = newCaracteristica("Arena", 3);
     antecedentes[3] = newCaracteristica("Aliados", 3);
 

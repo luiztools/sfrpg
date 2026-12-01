@@ -1,7 +1,7 @@
 function OmenKI() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 3);
-    antecedentes[1] = newCaracteristica("Darkstalker", 3);
+    antecedentes[1] = newCaracteristica("Criatura Sobrenatural", 3);
 
     const ficha = {
         Nome: "Omen",

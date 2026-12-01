@@ -575,19 +575,19 @@ function estilizaSistema(sistema) {
 	return sistema;
 }
 
-//Foco usado nos cálculos: os antecedentes Cibernético e Darkstalker substituem o Foco quando são maiores (dispensam Foco)
+//Foco usado nos cálculos: os antecedentes Cibernético e Criatura Sobrenatural substituem o Foco quando são maiores (dispensam Foco)
 function focoEfetivo(npc) {
-	return Math.max(parseInt(npc.Foco) || 0, npc["Cibernético"] || 0, npc["Darkstalker"] || 0);
+	return Math.max(parseInt(npc.Foco) || 0, npc["Cibernético"] || 0, npc["Criatura Sobrenatural"] || 0);
 }
 
 //manobra básica de Híbrido Animal (Claw, Bite, Horn, Tail Slash, Wing Slash, Tongue Slap/Hold/Disarm...)? Identificada pelo Sistema.
-//Darkstalkers de nível 3 ou mais têm acesso a elas (post darkstalker), com o dano pelo antecedente Darkstalker (ver prepareNpc)
+//Criaturas Sobrenaturais de nível 3 ou mais têm acesso a elas (post criatura-sobrenatural), com o dano pelo antecedente Criatura Sobrenatural (ver prepareNpc)
 function isBasicaHibrido(nomeManobra) {
 	const m = manobras[nomeManobra];
 	return !!m && String(m.Sistema || "").startsWith("Básica de Híbrido Animal");
 }
 
-//valor de uma característica usada no alcance; Foco é substituído pelo Cibernético ou pelo Darkstalker, quando são maiores (focoEfetivo)
+//valor de uma característica usada no alcance; Foco é substituído pelo Cibernético ou pela Criatura Sobrenatural, quando são maiores (focoEfetivo)
 function valorAlcance(npc, nome) {
 	nome = nome.trim();
 	if (nome === "Foco") return focoEfetivo(npc);
@@ -854,7 +854,7 @@ function calculaMovimentoArmaDistancia(npc, arma) {
 //ModMov "<Técnica>+N" ou "<Técnica>-N" (ex.: "Foco+2"): o movimento parte da técnica no lugar de Esportes
 const baseMovRegex = /^(\p{L}+)\s*([+-]\s*\d+)$/u;
 
-//valor de uma técnica usada no movimento; Cibernético, Elemental e Darkstalker substituem o Foco quando são maiores
+//valor de uma técnica usada no movimento; Cibernético, Elemental e Criatura Sobrenatural substituem o Foco quando são maiores
 function valorMovimento(npc, nome) {
 	const valor = valorAlcance(npc, nome);
 	if (nome.trim() === "Foco") return Math.max(valor, npc["Elemental"] || 0);
@@ -892,7 +892,7 @@ function normalizarNomeManobra(nome) {
 }
 
 //antecedentes únicos: afetam manobras (prepareNpc) e as regras de criação do XP (calcXP, em scripts.js; só o primeiro da ficha)
-const antecedentesUnicos = ["Híbrido Animal", "Elemental", "Irmão das Sombras", "Espectro", "Herança de Clã", "Cibernético", "Tarkatan", "Shokan", "Centaurian", "Paranormal", "Satsui no Hadou", "Devil Gene", "Despertar", "Sangue de Orochi", "Sub-Elemental", "Darkstalker"];
+const antecedentesUnicos = ["Híbrido Animal", "Elemental", "Irmão das Sombras", "Espectro", "Herança de Clã", "Cibernético", "Tarkatan", "Shokan", "Centaurian", "Paranormal", "Satsui no Hadou", "Devil Gene", "Despertar", "Sangue de Orochi", "Sub-Elemental", "Criatura Sobrenatural"];
 
 function prepareNpc(npc) {
 	//injetando atributos novos no objeto principal
@@ -929,8 +929,8 @@ function prepareNpc(npc) {
 	if (npc["Irmão das Sombras"]) npc["Herança de Clã"] = npc["Irmão das Sombras"];
 	if (npc["Centaurian"]) npc["Híbrido Animal"] = npc["Centaurian"];
 	if (npc["Shokan"]) npc["Híbrido Animal"] = npc["Shokan"];
-	//Darkstalker 3+ usa o antecedente no dano das manobras de Híbrido Animal, como os Híbridos (post darkstalker)
-	if ((npc["Darkstalker"] || 0) >= 3 && !npc["Híbrido Animal"]) npc["Híbrido Animal"] = npc["Darkstalker"];
+	//Criatura Sobrenatural 3+ usa o antecedente no dano das manobras de Híbrido Animal, como os Híbridos (post criatura-sobrenatural)
+	if ((npc["Criatura Sobrenatural"] || 0) >= 3 && !npc["Híbrido Animal"]) npc["Híbrido Animal"] = npc["Criatura Sobrenatural"];
 	if (npc["Devil Gene"] > (npc["Satsui no Hadou"] || 0)) npc["Satsui no Hadou"] = npc["Devil Gene"];
 
 	if (npc["Sub-Elemental"]) npc["Elemental"] = npc["Sub-Elemental"];

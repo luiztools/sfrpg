@@ -3,7 +3,7 @@ function GargosKI() {
     antecedentes[0] = newCaracteristica("Aliados", 5);
     antecedentes[1] = newCaracteristica("Recursos", 5);
     antecedentes[2] = newCaracteristica("Fama", 5);
-    antecedentes[3] = newCaracteristica("Darkstalker", 5);
+    antecedentes[3] = newCaracteristica("Criatura Sobrenatural", 5);
 
     const ficha = {
         Nome: "Gargos",

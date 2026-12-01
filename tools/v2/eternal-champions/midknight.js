@@ -1,6 +1,6 @@
 function Midknight() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Darkstalker", 3);
+    antecedentes[0] = newCaracteristica("Criatura Sobrenatural", 3);
     antecedentes[1] = newCaracteristica("Aliados", 2);
     antecedentes[2] = newCaracteristica("Recursos", 3);
     antecedentes[3] = newCaracteristica("Arena", 2);

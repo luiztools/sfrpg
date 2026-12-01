@@ -2,7 +2,7 @@ function MiraKI() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 2);
     antecedentes[1] = newCaracteristica("Contatos", 2);
-    antecedentes[2] = newCaracteristica("Darkstalker", 3);
+    antecedentes[2] = newCaracteristica("Criatura Sobrenatural", 3);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Garra", 4);

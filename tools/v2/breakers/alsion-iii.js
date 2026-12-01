@@ -4,7 +4,7 @@ function AlsionBreakers() {
     antecedentes[1] = newCaracteristica("Arena", 5);
     antecedentes[2] = newCaracteristica("Aliados", 5);
     antecedentes[3] = newCaracteristica("Staff", 5);
-    antecedentes[4] = newCaracteristica("Darkstalker", 4);
+    antecedentes[4] = newCaracteristica("Criatura Sobrenatural", 4);
 
     return {
         Nome: "Alsion III",

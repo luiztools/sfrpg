@@ -1,7 +1,7 @@
 function AnakarisDS() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Recursos", 5);
-    antecedentes[1] = newCaracteristica("Darkstalker", 5);
+    antecedentes[1] = newCaracteristica("Criatura Sobrenatural", 5);
     antecedentes[2] = newCaracteristica("Lacaios", 5);
     antecedentes[3] = newCaracteristica("Fama", 4);
     antecedentes[4] = newCaracteristica("Arena", 4);

@@ -1,7 +1,7 @@
 function OgreTk3() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Fama", 3);
-    antecedentes[1] = newCaracteristica("Darkstalker", 5);
+    antecedentes[1] = newCaracteristica("Criatura Sobrenatural", 5);
 
     return {
         Nome: "Ogre",
@@ -60,7 +60,7 @@ function OgreTk3() {
 function TrueOgre() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Fama", 3);
-    antecedentes[1] = newCaracteristica("Darkstalker", 5);
+    antecedentes[1] = newCaracteristica("Criatura Sobrenatural", 5);
 
     return {
         Nome: "True Ogre",

@@ -5,7 +5,7 @@ function Shinnok() {
     antecedentes[2] = newCaracteristica("Fama", 4);
     antecedentes[3] = newCaracteristica("Arena", 5);
     antecedentes[4] = newCaracteristica("Elemental (Trevas)", 5);
-    antecedentes[5] = newCaracteristica("Darkstalker", 7);
+    antecedentes[5] = newCaracteristica("Criatura Sobrenatural", 7);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Lança", 5);
@@ -78,7 +78,7 @@ function ShinnokMKX() {
     antecedentes[2] = newCaracteristica("Fama", 4);
     antecedentes[3] = newCaracteristica("Arena", 5);
     antecedentes[4] = newCaracteristica("Elemental (Trevas)", 5);
-    antecedentes[5] = newCaracteristica("Darkstalker", 7);
+    antecedentes[5] = newCaracteristica("Criatura Sobrenatural", 7);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Lança", 5);
@@ -151,7 +151,7 @@ function ShinnokCorrompido() {
     antecedentes[2] = newCaracteristica("Fama", 4);
     antecedentes[3] = newCaracteristica("Arena", 5);
     antecedentes[4] = newCaracteristica("Elemental (Trevas)", 7);
-    antecedentes[5] = newCaracteristica("Darkstalker", 8);
+    antecedentes[5] = newCaracteristica("Criatura Sobrenatural", 8);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Lança", 5);

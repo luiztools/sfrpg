@@ -1,7 +1,7 @@
 function SpinalKI() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Arena", 2);
-    antecedentes[1] = newCaracteristica("Darkstalker", 4);
+    antecedentes[1] = newCaracteristica("Criatura Sobrenatural", 4);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 6);

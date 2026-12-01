@@ -4,7 +4,7 @@ function Thanatos() {
     antecedentes[1] = newCaracteristica("Arena", 2);
     antecedentes[2] = newCaracteristica("Contatos", 3);
     antecedentes[3] = newCaracteristica("Fama", 4);
-    antecedentes[4] = newCaracteristica("Darkstalker", 3);
+    antecedentes[4] = newCaracteristica("Criatura Sobrenatural", 3);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Faca", 5);

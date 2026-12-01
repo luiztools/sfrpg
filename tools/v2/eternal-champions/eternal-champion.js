@@ -4,6 +4,7 @@ function EternalChampion() {
     antecedentes[1] = newCaracteristica("Arena", 5);
     antecedentes[2] = newCaracteristica("Fama", 1);
     antecedentes[3] = newCaracteristica("Recursos", 5);
+    antecedentes[4] = newCaracteristica("Criatura Sobrenatural", 5);
 
     return {
         Nome: "Eternal Champion",
@@ -70,6 +71,7 @@ function DarkChampion() {
     antecedentes[2] = newCaracteristica("Fama", 1);
     antecedentes[3] = newCaracteristica("Recursos", 5);
     antecedentes[4] = newCaracteristica("Elemental (Todos)", 5);
+    antecedentes[5] = newCaracteristica("Criatura Sobrenatural", 5);
 
     return {
         Nome: "Dark Champion",

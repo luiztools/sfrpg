@@ -1,7 +1,7 @@
 function Necalli() {
     var antecedentes = [];
     antecedentes[0] = newCaracteristica("Fama", 3);
-    antecedentes[1] = newCaracteristica("Darkstalker", 6);
+    antecedentes[1] = newCaracteristica("Criatura Sobrenatural", 6);
 
     var necalli = {
         Nome: "Necalli",

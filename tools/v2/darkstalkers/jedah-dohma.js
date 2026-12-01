@@ -1,7 +1,7 @@
 function JedahDS() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Recursos", 5);
-    antecedentes[1] = newCaracteristica("Darkstalker", 5);
+    antecedentes[1] = newCaracteristica("Criatura Sobrenatural", 5);
     antecedentes[2] = newCaracteristica("Elemental (Trevas)", 5);
     antecedentes[3] = newCaracteristica("Fama", 3);
     antecedentes[4] = newCaracteristica("Arena", 5);
