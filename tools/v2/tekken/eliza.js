@@ -57,7 +57,7 @@ function ElizaTk4() {
         Chi: 9,
         ForcaVontade: 7,
         Saude: 18,
-        Divisao: "Livre",
+        Divisao: "Duelistas",
         Posto: 8
     };
 }

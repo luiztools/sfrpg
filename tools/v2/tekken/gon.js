@@ -52,7 +52,7 @@ function GonTk3() {
         Chi: 2,
         ForcaVontade: 3,
         Saude: 14,
-        Divisao: "Livre",
+        Divisao: "Duelistas",
         Posto: 5
     };
 }

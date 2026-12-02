@@ -8,7 +8,7 @@ function DemonioSamurai() {
 
     return {
         Nome: "Demônio Samurai",
-        Estilo: "Jeet Kune Dô",
+        Estilo: "Jeet Kune Dô (Sojutsu)",
         Jogador: "NPC",
         Cronica: "Dragon",
         Forca: 6,

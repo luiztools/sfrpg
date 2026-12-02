@@ -84,7 +84,7 @@ function SananeFEX() {
 
     return {
         Nome: "Sanane Suzuki",
-        Estilo: "Karatê Shotokan (Bojutsu)",
+        Estilo: "Karatê Shotokan (Sojutsu)",
         Escola: "Clã Mizukami",
         Equipe: "",
         Time: "",

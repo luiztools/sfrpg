@@ -1,9 +1,18 @@
-#tbCalculada thead tr td{
+#tbCalculada thead tr td, #tbBuffs thead tr td{
 	padding: 10px;
 }
 
-#tbCalculada tr td {
+#tbCalculada tr td, #tbBuffs tr td {
 	padding-left: 10px;
+}
+
+#tbCalculada, #tbBuffs {
+	width: 100%;
+}
+
+/* tabela de buffs e passivas logo abaixo da tabela de manobras */
+#tbBuffs {
+	margin-top: 16px;
 }
 
 a
@@ -184,4 +193,40 @@ img
     display: flex;
     flex-wrap: wrap; /* permite quebrar linha */
     gap: 16px; /* opcional: espaço entre as fichas */
+}
+/* telas estreitas (celular): ficha, tabela de manobras e tabela de buffs/passivas uma abaixo da outra, sem passar da tela */
+@media (max-width: 840px) {
+    .planilha {
+        width: 100%;
+        flex: 1 1 100%;
+        overflow-x: auto;
+    }
+}
+
+/* coluna Especial da tabela de manobras: texto longo resumido, expande ao clicar */
+#tbCalculada td.especial-longa {
+    cursor: pointer;
+    position: relative;
+    padding-right: 22px;
+}
+
+#tbCalculada td.especial-longa .especial-completo,
+#tbCalculada td.especial-longa.expandida .especial-resumo {
+    display: none;
+}
+
+#tbCalculada td.especial-longa.expandida .especial-completo {
+    display: inline;
+}
+
+#tbCalculada td.especial-longa .seta-especial {
+    position: absolute;
+    right: 4px;
+    top: 50%;
+    margin-top: -7px;
+    transition: transform 0.2s;
+}
+
+#tbCalculada td.especial-longa.expandida .seta-especial {
+    transform: rotate(180deg);
 }

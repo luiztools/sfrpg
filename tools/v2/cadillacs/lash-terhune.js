@@ -5,7 +5,7 @@ function LashTerhune() {
     tecnicas[0] = newCaracteristica("Chicote", 3);
 
     const armas = [];
-    armas[0] = "Pedregulho";
+    armas[0] = "Maça-Estrela";
 
     return {
         Nome: "Lash Terhune",
@@ -54,7 +54,7 @@ function LashTerhune() {
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Air Throw, Siberian Suplex, Jump, Bear Hug, Suplex, Throw",
-        Combos: "Movimento para Pedregulho Fierce",
+        Combos: "Movimento para Maça-Estrela Fierce",
         Gloria: 1,
         Honra: 0,
         Chi: 1,

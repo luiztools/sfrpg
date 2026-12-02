@@ -16,7 +16,7 @@ function HokutoEX() {
 
     return {
         Nome: "Hokuto",
-        Estilo: "Karatê Shotokan (Bojutsu)",
+        Estilo: "Karatê Shotokan (Sojutsu)",
         Escola: "Clã Mizukami",
         Equipe: "Clã Mizukami",
         Time: "Clã Mizukami",
@@ -60,7 +60,7 @@ function HokutoEX() {
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Wounded Knee, Foot Sweep, Slide Kick, Punch Defense, Deflecting Punch, Throw, Flying Tackle, Backflip, Lunging Punch, Jump, Fireball, Condensed Energy",
+        ManobrasEspeciais: "Wounded Knee, Foot Sweep, Slide Kick, Punch Defense, Deflecting Punch, Cross Counter, Throw, Flying Tackle, Backflip, Lunging Punch, Jump, Fireball, Condensed Energy",
         Combos: "Wounded Knee para Slide Kick (Dizzy); Punch Defense para Lunging Punch (Dizzy)",
         Gloria: 5,
         Honra: 8,
@@ -81,15 +81,15 @@ function ShiraseFEX() {
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Leque", 5);
-    tecnicas[1] = newCaracteristica("Lança", 5);
+    tecnicas[1] = newCaracteristica("Arco", 5);
 
     const armas = [];
     armas[0] = "Leque";
-    armas[1] = "Naginata";
+    armas[1] = "Arco Curto";
 
     return {
         Nome: "Shirase",
-        Estilo: "Karatê Shotokan (Bojutsu)",
+        Estilo: "Karatê Shotokan (Sojutsu)",
         Escola: "Clã Mizukami",
         Equipe: "",
         Time: "",
@@ -133,7 +133,7 @@ function ShiraseFEX() {
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Wounded Knee, Foot Sweep, Slide Kick, Punch Defense, Deflecting Punch, Throw, Flying Tackle, Backflip, Lunging Punch, Jump, Fireball, Condensed Energy, Ansatsuken, Improved Fireball",
+        ManobrasEspeciais: "Wounded Knee, Foot Sweep, Slide Kick, Punch Defense, Deflecting Punch, Cross Counter, Throw, Flying Tackle, Backflip, Lunging Punch, Jump, Fireball, Condensed Energy, Ansatsuken, Improved Fireball",
         Combos: "Wounded Knee para Slide Kick (Dizzy); Punch Defense para Lunging Punch (Dizzy)",
         Gloria: 7,
         Honra: 1,

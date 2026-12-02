@@ -10,7 +10,7 @@ function Drake() {
     const pericias = [];
     pericias[0] = newCaracteristica("Reparos", 4);
 
-    const armas = ["Kusari"];
+    const armas = ["Maça-Estrela"];
 
     const npc = {
         Nome: "Drake",

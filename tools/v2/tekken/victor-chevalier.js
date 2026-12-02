@@ -7,7 +7,7 @@ function VictorTk8() {
     antecedentes[4] = newCaracteristica("Fama", 3);
     antecedentes.push(newCaracteristica("Item de Poder (Visor Tático)", 3));
     antecedentes.push(newCaracteristica("Item de Poder (Camuflagem Óptica)", 5));
-    antecedentes.push(newCaracteristica("Item de Poder (Takemikazuchi)", 4));
+    antecedentes.push(newCaracteristica("Item de Poder (Takemikazuchi)", 3));
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 5);

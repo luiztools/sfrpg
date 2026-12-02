@@ -15,7 +15,7 @@ function Shion() {
 
     const personagem = {
         Nome: "Shion",
-        Estilo: "Wu Shu",
+        Estilo: "Wu Shu (Sojutsu)",
         Escola: "Desconhecida",
         Jogador: "NPC",
         Assinatura: "Faz pose para o oponente",

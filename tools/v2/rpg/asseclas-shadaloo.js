@@ -220,7 +220,7 @@ function SelvagemMrigankales() {
 
     const personagem = {
         Nome: "Selvagem Mrigankalês",
-        Estilo: "Briga",
+        Estilo: "Sojutsu",
         Escola: "Tribo Mrigankalesa",
         Jogador: "",
         Assinatura: "Ergue os braços",

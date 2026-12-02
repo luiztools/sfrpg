@@ -53,7 +53,7 @@ function AlexTk4() {
         Chi: 2,
         ForcaVontade: 4,
         Saude: 18,
-        Divisao: "Livre",
+        Divisao: "Duelistas",
         Posto: 5
     };
 }

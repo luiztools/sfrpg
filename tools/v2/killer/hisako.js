@@ -10,7 +10,7 @@ function HisakoKI() {
 
     const ficha = {
         Nome: "Hisako",
-        Estilo: "Jeet Kune Dô",
+        Estilo: "Jeet Kune Dô (Sojutsu)",
         Escola: "Treinada pelo pai, na era Sengoku",
         Jogador: "NPC",
         Assinatura: "Rasteja de cabeça baixa e solta um grito agudo",

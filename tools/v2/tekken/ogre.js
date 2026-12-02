@@ -52,7 +52,7 @@ function OgreTk3() {
         Chi: 10,
         ForcaVontade: 10,
         Saude: 20,
-        Divisao: "Livre",
+        Divisao: "Duelistas",
         Posto: 10
     };
 }
@@ -111,7 +111,7 @@ function TrueOgre() {
         Chi: 10,
         ForcaVontade: 10,
         Saude: 20,
-        Divisao: "Livre",
+        Divisao: "Duelistas",
         Posto: 10
     };
 }

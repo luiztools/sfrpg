@@ -10,7 +10,6 @@ function RikuoDS() {
     const talentos = [];
     
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Lança", 4);
 
     return {
         Nome: "Rikuo",

@@ -122,7 +122,7 @@ function DevilJin() {
         Chi: 8,
         ForcaVontade: 10,
         Saude: 20,
-        Divisao: "Livre",
+        Divisao: "Duelistas",
         Posto: 9
     };
 }

@@ -15,7 +15,7 @@ function Shinnok() {
 
     const personagem = {
         Nome: "Shinnok",
-        Estilo: "Kabaddi",
+        Estilo: "Kabaddi (Sojutsu)",
         Escola: "Deuses Anciões",
         Jogador: "NPC",
         Assinatura: "Levanta o braço",
@@ -88,7 +88,7 @@ function ShinnokMKX() {
 
     const personagem = {
         Nome: "Shinnok",
-        Estilo: "Kabaddi",
+        Estilo: "Kabaddi (Sojutsu)",
         Escola: "Deuses Anciões",
         Jogador: "NPC",
         Assinatura: "Levanta o braço",
@@ -161,7 +161,7 @@ function ShinnokCorrompido() {
 
     const personagem = {
         Nome: "Shinnok Corrompido",
-        Estilo: "Kabaddi",
+        Estilo: "Kabaddi (Sojutsu)",
         Escola: "Deuses Anciões",
         Jogador: "NPC",
         Assinatura: "Levanta o braço",

@@ -317,7 +317,7 @@ const manobrasMeta = {
 		Oficial: true,
 		Tecnica: "Soco",
 		PR: [{ "Soco": 4 }, { "Esportes": 1 }],
-		Descricao: "Esta manobra foi explosiva foi praticamente inventada por Balrog (porém, alguns dizem que quem a inventou foi um dos treinadores dele). Quando o sino tocava anunciando o início da luta, Balrog corria através do ringue e fulminava seu oponente com um soco nocauteante antes que ele percebesse que a luta havia começado. Esta manobra foi considerada por muitos uma das típicas manobras violentas contra os oponentes indefesos de Balrog, mas ele venceu muitas lutas com ela.\n\nAgora Balrog usa seu Dashing Punch para esmagar os seus competidores Street Fighters. Muitos boxeadores Street Fighters adicionaram a manobra aos seus próprios repertórios.\n\nOutro nome possível é Gekiken.",
+		Descricao: "Esta manobra foi explosiva foi praticamente inventada por Balrog (porém, alguns dizem que quem a inventou foi um dos treinadores dele). Quando o sino tocava anunciando o início da luta, Balrog corria através do ringue e fulminava seu oponente com um soco nocauteante antes que ele percebesse que a luta havia começado. Esta manobra foi considerada por muitos uma das típicas manobras violentas contra os oponentes indefesos de Balrog, mas ele venceu muitas lutas com ela.\n\nAgora Balrog usa seu Dashing Punch para esmagar os seus competidores Street Fighters. Muitos boxeadores Street Fighters adicionaram a manobra aos seus próprios repertórios.",
 		Sistema: "use os modificadores abaixo.",
 		Img: "2009/01/dashing-punch.gif",
 	},
@@ -1284,7 +1284,7 @@ const manobrasMeta = {
 		PR: [{ "Chute": 3 }, { "Esportes": 3 }, { "Foco": 2 }],
 		Descricao: "Esse belíssimo chute inventado por Joe Higashi é devastador. O lutador se lança como no Burn Knuckle, mas com o pé! Esse também vem cheio de fogo!\n\nAlguns wrestlers o fazem com os dois pés à frente.",
 		Sistema: "O personagem deve se mover em uma linha hexagonal reta. A manobra causa knockdown se causar dano. Como o voo é próximo do solo, não conta como uma Manobra Aérea.",
-		Img: "2025/03/slash-kick.webp",
+		Img: "2026/03/slash-kick.gif",
 	},
 	"Shadow Kick": {
 		ID: "shadow-kick",
@@ -1800,7 +1800,7 @@ const manobrasMeta = {
 		Tecnica: "Apresamento",
 		PR: [{ "Apresamento": 4 }, { "Soco": 2 }],
 		Descricao: "O lutador pega seu oponente, levanta no ar com uma das mãos e golpeia repetidamente a boca do estômago com a palma da outra mão. O nome da manobra vem do fato de que muitas vítimas acabam perdendo seu almoço antes que consigam escapar do apresamento esmaga-órgãos.",
-		Sistema: "o Stomach Pump é um Apresamento Sustentado.\n\nLutadores de Bojutsu calculam o dano usando a técnica Bastão ao invés de Apresamento.",
+		Sistema: "o Stomach Pump é um Apresamento Sustentado.",
 		Img: "2025/04/stomach-pump.gif",
 	},
 	"Storm Hammer": {
@@ -2777,7 +2777,7 @@ const manobrasMeta = {
 		PR: [{ Ou: [{ "Foco": 2 }, { "Elemental (Trevas)": 2 }] }, { "Esportes": 1 }],
 		Descricao: "Esse poder permite ao Ninja se misturar às sombras. Essa é uma manobra baseada em Foco e precisa de escuridão real, não podendo ser utilizada em plena luz do dia.",
 		Sistema: "O oponente deve fazer um teste resistido para ver o ninja. O oponente rola Percepção + Prontidão contra o Foco + Furtividade do Ninja para descobri-lo. Se o Ninja não for descoberto, não poderá ser atacado. O oponente pode mandar um ataque às cegas em um hexágono aleatório; se ele escolher o hexágono errado, ele terá em sua próxima ação um modificador de –2 em Velocidade.\n\nO Ninja pode se mover até o total do movimento da manobra sem que seja visto, apenas reaparecendo no próximo turno. Se o Ninja continuar invisível, sua ação no próximo turno terá +1 em Velocidade.",
-		Img: "2025/10/noob-saibot-banner.jpg",
+		Img: "2025/03/shrouded-moon.gif",
 	},
 	"Speed Of The Mongoose": {
 		ID: "speed-of-the-mongoose",
@@ -3282,7 +3282,7 @@ const manobrasMeta = {
 		Tecnica: "Espada",
 		PR: [{ "Espada": 3 }],
 		Descricao: "Battōjutsu é um campo do Kenjutsu que lida especificamente com o saque rápido da espada, sendo o predecessor da arte do Iaido, sendo suas diferenças principais o fato do Iaidô ser voltado ao Kendô (treino ou esporte) e o Battojutsu ao Kenjutsu (combate).\n\nPraticantes do battojutsu estudam fatores como tempo, distância e precisão para acertar seus golpes com muito mais velocidade e força do que fariam normalmente, estimado em duas a três vezes mais rápido que um golpe normal com espada. A stance do battojutsu começa com a espada na bainha e o lutador posicionado para sacá-la, e termina com um golpe de espada \"comum\", mas fortemente impulsionado pelo movimento do saque, sendo a base para outros movimentos de saque ainda mais poderosos.",
-		Sistema: "escolha a carta do Battojutsu e outra carta de manobra com espada qualquer (ver limitações abaixo). Revele a carta de combate do Battojutsu no turno em que deseja usar seus efeitos, antes que todos escolham suas cartas e declarem suas velocidades. Isso mostrará sua stance atual e sua intenção de desferir uma espadada na sequência.\n\nNeste turno, você pode desferir qualquer Manobra Especial ou básica da técnica espada que não consuma Força de Vontade, adicionando os modificadores abaixo aos da manobra em questão além dos modificadores da espada em si.",
+		Sistema: "escolha a carta do Battojutsu e outra carta de manobra com espada qualquer (ver limitações abaixo). Revele a carta de combate do Battojutsu no turno em que deseja usar seus efeitos, antes que todos escolham suas cartas e declarem suas velocidades. Isso mostrará sua stance atual e sua intenção de desferir uma espadada na sequência.\n\nNeste turno, você pode desferir qualquer Manobra Especial ou básica da técnica espada, adicionando os modificadores abaixo aos da manobra em questão além dos modificadores da espada em si.\n\nEsta manobra somente pode ser usada com a espada embainhada (primeiro turno de combate) ou após um turno onde o lutador apenas se movimentou.",
 		Img: "2016/03/batojutsu.gif",
 	},
 	"Hirazuki": {
@@ -3306,8 +3306,8 @@ const manobrasMeta = {
 	"Dashing Blade": {
 		ID: "dashing-blade",
 		Oficial: false,
-		Tecnica: "Espada",
-		PR: [{ "Espada": 4 }, { "Esportes": 1 }, "Battojutsu"],
+		Tecnica: "Espada/Lança",
+		PR: [{ Ou: [{ "Espada": 4 }, { "Lança": 4 }] }, { "Esportes": 1 }],
 		Descricao: "Duelos de espadachins profissionais costumam muitas vezes ser decididos com um único ataque de espada quando o duelo começa, atravessando seu oponente ao meio!",
 		Sistema: "use os modificadores abaixo. O personagem obrigatoriamente deve entrar no hexe do adversário ou atravessá-lo para causar dano (sim, ele pode completar seu movimento após o dano).",
 		Img: "2026/11/tsuji-hayate.png",
@@ -3320,6 +3320,15 @@ const manobrasMeta = {
 		Descricao: "É um poderoso uppercut com um salto com a arma. Lembra muito o Dragon Punch.",
 		Sistema: "o Killing Blade é um salto com um uppercut com a arma que conta como uma Manobra Aérea. O lutador escolhe um oponente aéreo ou no chão que esteja dentro do alcance do seu Movimento para sofrer o golpe. Oponentes que estejam no meio de uma Manobra Aérea sofrem um Knockdown (são derrubados) se o Killing Blade causar dano a eles.\n\nOponentes no solo são simplesmente jogados para trás em um hexágono pela força do golpe. A força do golpe joga o lutador alto no ar. O Killing Blade pode ser usado como a Manobra Especial de Esportes Jump para evitar ataques de projéteis, mas só se for usado para interromper e saltar sobre um ataque de projéteis. O Killing Blade não pode ser usado contra o oponente que está disparando os projéteis.",
 		Img: "2026/11/killing-blade.gif",
+	},
+	"Tumbling Claw": {
+		ID: "tumbling-claw",
+		Oficial: false,
+		Tecnica: "Garra/Faca/Espada/Machado",
+		PR: [{ Ou: [{ "Garra": 3 }, { "Faca": 3 }, { "Espada": 3 }, { "Machado": 3 }] }, { "Esportes": 3 }, "Backflip"],
+		Descricao: "O lutador move-se para frente em uma série de cambalhotas enquanto desfere cortes em seu oponente. O Tumbling Claw pode ser utilizado para acertar diversas vezes o mesmo oponente se for utilizado de maneira correta.",
+		Sistema: "Use os modificadores a seguir.\n\nComo um Hurricane Kick, o Tumbling Claw tem movimento e testes de dano simultâneos cada vez que o atacante se move um hex. Toda vez que o lutador entra no mesmo hex que seu oponente, ele rola o dano e automaticamente empurra seu oponente para trás um hex. Ele pode continuar \"rolando\" pra cima do seu oponente, empurrando-o para trás e causando dano uma vez pra cada hex, até o movimento completo do lutador. O lutador empurrará seu oponente para trás e fará testes de dano até que ele tenha movido até a distância total.\n\nO Tumbling Claw é uma Manobra de Agachamento. O atacante deve se mover em uma linha reta.",
+		Img: "2025/04/Tumbling-Attack.gif",
 	},
 	"Buffalo Strike": {
 		ID: "buffalo-strike",

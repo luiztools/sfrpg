@@ -11,7 +11,7 @@
 
     const personagem = {
         Nome: "Teik",
-        Estilo: "Thai Kickboxe",
+        Estilo: "Thai Kickboxe (Sojutsu)",
         Escola: "Exército Tailandês",
         Jogador: "NPC",
         Assinatura: "Dá ordens!",

@@ -97,7 +97,7 @@ function TanyaMKX() {
 
     const personagem = {
         Nome: "Tanya",
-        Estilo: "Wu Shu",
+        Estilo: "Wu Shu (Sojutsu)",
         Escola: "Treinamento de Edenia",
         Jogador: "NPC",
         Assinatura: "Grito",

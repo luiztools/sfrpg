@@ -178,6 +178,7 @@ const chiFdVEstilos = {
     "Sanbo": { Chi: 1, FdV: 6 },
     "Savate": { Chi: 2, FdV: 5 },
     "Silat": { Chi: 4, FdV: 3 },
+    "Sojutsu": { Chi: 2, FdV: 5 },
     "Soul Power": { Chi: 5, FdV: 2 },
     "Sumô": { Chi: 2, FdV: 5 },
     "Tae Kwon Dô": { Chi: 2, FdV: 5 },
@@ -201,7 +202,7 @@ function usaPontosBonusChiFdV(estilo, chi, fdv) {
 }
 
 //estilos que a chave "Estilos Armados" dos Pontos de Poder representa (inclua aqui os novos estilos armados)
-const estilosArmados = ["Kenjutsu", "Bojutsu", "Maculelê"];
+const estilosArmados = ["Kenjutsu", "Bojutsu", "Sojutsu", "Maculelê"];
 
 //Pontos de Poder de uma Manobra Especial para o personagem, conforme o campo PP de manobras.js:
 //1. antecedente do personagem listado na manobra (Elemental, Híbrido Animal, Paranormal...) tem prioridade (menor custo entre eles);
@@ -952,7 +953,7 @@ function GeraLinkEstilo(estilo) {
         const especializacao = estilo.split('(')[1].replace(")", "").trim();
         //especializações de Kung Fu (ex.: "Kung Fu (Kenpo)") levam ao post das especializações;
         //estilos combinados com post próprio (ex.: "Kung Fu (Bojutsu)") mantêm o próprio link
-        const estilosComPost = ["bojutsu", "kenjutsu"];
+        const estilosComPost = ["bojutsu", "kenjutsu", "sojutsu"];
         let linkEspecializacao = GeraHtmlLink(especializacao);
         if (GeraLinkValido(principal).endsWith("/kung-fu") && estilosComPost.indexOf(GeraLinkValido(especializacao).split("/").pop()) == -1)
             linkEspecializacao = "<a href=\"http://www.sfrpg.com.br/post/especializacoes-do-kung-fu\" target=\"_blank\" title=\"" + especializacao + "\">" + especializacao + "</a>";

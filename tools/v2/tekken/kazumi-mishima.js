@@ -76,6 +76,7 @@ function DevilKazumi() {
     antecedentes[5] = newCaracteristica("Criatura Sobrenatural", 5);
     const personagem = KazumiBase("Devil Kazumi", antecedentes, manobrasKazumi + ", Flight, Claw, Bite");
     personagem.Armas = ["Laser"];
+    personagem.Divisao = "Duelistas";
     personagem.Posto = 8;
     return personagem;
 }

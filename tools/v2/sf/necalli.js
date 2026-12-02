@@ -48,7 +48,7 @@ function Necalli() {
         Chi: 3,
         ForcaVontade: 10,
         Saude: 20,
-        Divisao: "Estilo Livre",
+        Divisao: "Duelistas",
         Posto: 10
     };
     return calcPC(necalli);

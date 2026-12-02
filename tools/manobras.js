@@ -38,7 +38,7 @@ const manobras = {
 	//soco
 	"Buffalo Punch": { Tecnica: "Soco", ModVel: -2, ModDano: 5, ModMov: "Um", PP: [{ "Luta-Livre Nativo Americana": 1 }, { "Pankration": 1 }, { "Glimae": 1 }, { "Lucha Libre": 1 }, { "Kalaripayt": 1 }, { "Outros": 2 }], Sistema: "" },
 	"Bull Head": { Tecnica: "Soco", ModVel: -1, ModDano: 4, ModMov: 1, FdV: 1, Vantagens: ["Knockdown", "Esquiva de Projétil"], PP: [{ "Wrestling": 3 }, { "Yagli Gures": 3 }, { "Híbrido Animal": 3 }, { "Outros": 4 }], Sistema: "Esquiva de projétil antes de iniciar o movimento; linha reta, KD; pode ser carregada por até 3 turnos, ganhando +1 VEL e dano a cada turno carregado (mas resultando em Movimento Um) e reduzindo, enquanto carregada, os três modificadores das manobras utilizadas em 1" },
-	"Bull Horn": { Tecnica: "Soco", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", PC: 1, FdV: 1, PP: [{ "Wrestling": 4 }, { "Yagli Gures": 4 }, { "Híbrido Animal": 4 }, { "Outros": 5 }], Sistema: "Semelhante a Turn Punch. Ver descrição." },
+	"Bull Horn": { Tecnica: "Soco", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", Buff: false, PC: 1, FdV: 1, PP: [{ "Wrestling": 4 }, { "Yagli Gures": 4 }, { "Híbrido Animal": 4 }, { "Outros": 5 }], Sistema: "Semelhante a Turn Punch. Ver descrição." },
 	"Dashing Punch": { Tecnica: "Soco", ModVel: 0, ModDano: 4, ModMov: 2, FdV: 1, PP: [{ "Boxe": 4 }, { "Vale-Tudo": 4 }, { "Bojutsu": 4 }, { "Maculelê": 4 }, { "Karatê Rindoukan": 4 }, { "Kickboxe": 5 }], Sistema: "" },
 	"Dashing Uppercut": { Tecnica: "Soco", ModVel: 0, ModDano: 4, ModMov: 2, FdV: 1, Vantagens: ["Anti-Aérea"], PP: [{ "Boxe": 1 }, { "Vale-Tudo": 1 }, { "Bojutsu": 1 }, { "Maculelê": 1 }, { "Kickboxe": 2 }], Sistema: "KD vs. Aérea" },
 	"Dim Mak": { Tecnica: "Soco", ModVel: 0, ModDano: 0, ModMov: 0, Chi: 1, PP: [{ "Kung Fu": 4 }, { "Aikidô": 4 }, { "Lua": 4 }, { "Silat": 4 }, { "Tai Chi Chuan": 4 }, { "Soul Power": 4 }, { "Kalaripayt": 5 }, { "Majestic Crow Kung Fu": 5 }], Sistema: "Pode retardar o dano se desejado; -1 para qualquer atributo físico" },
@@ -53,15 +53,15 @@ const manobras = {
 	"Gore": { Tecnica: "Soco", ModVel: -1, ModDano: 3, ModMov: -4, Vantagens: ["Knockback"], Sistema: "Chifrada; se acertar, o oponente é arremessado 3 hex para trás. Exclusiva do touro Diablo." },
 	"Hundred Hand Slap": { Tecnica: "Soco", ModVel: -2, ModDano: "0/0/0", ModMov: "Um", FdV: 1, PP: [{ "Sumô": 4 }, { "Majestic Crow Kung Fu": 4 }, { "Kung Fu": 5 }, { "Sanbo": 5 }, { "Baraqah": 5 }, { "Jeet Kune Dô": 5 }, { "Silat": 5 }], Sistema: "Três hits" },
 	"Hundred Shots": { Tecnica: "Soco", ModVel: 1, ModDano: -2, ModMov: "Dois", FdV: 2, Vantagens: ["Impacto Técnico", "Anti-Aérea", "Aérea", "Esquiva de Projétil"], Desvantagens: ["Mesmo Hex", "Ataque Condicional"], PP: [{ "Silat": 3 }, { "Jeet Kune Dô": 3 }, { "Tae Kwon Dô": 3 }, { "Boxe": 3 }, { "Tai Chi Chuan": 3 }, { "Kickboxe": 3 }, { "Karatê Rindoukan": 4 }, { "Lua": 4 }, { "Outros": 5 }], Sistema: "Usa o movimento para entrar no hex do oponente; Hits = Esportes; cada novo tapa só se o anterior causar dano; KD vs. Aérea; Aérea; esquiva de projétil como Jump" },
-	"Hyper Fist": { Tecnica: "Soco", ModVel: 1, ModDano: "0/0/0", ModMov: "Um", FdV: 1, PP: [{ "Kickboxe": 4 }, { "Boxe": 4 }, { "Vale-Tudo": 4 }, { "Bojutsu": 4 }, { "Maculelê": 4 }, { "Forças Especiais": 5 }, { "Ler Drit": 5 }, { "Jeet Kune Dô": 5 }, { "Karatê Rindoukan": 5 }], Sistema: "Três hits" },
+	"Hyper Fist": { Tecnica: "Soco", ModVel: 1, ModDano: "0/0/0", ModMov: "Um", FdV: 1, PP: [{ "Kickboxe": 4 }, { "Boxe": 4 }, { "Vale-Tudo": 4 }, { "Forças Especiais": 5 }, { "Ler Drit": 5 }, { "Jeet Kune Dô": 5 }, { "Karatê Rindoukan": 5 }], Sistema: "Três hits" },
 	"Monkey Grab Punch": { Tecnica: "Soco", ModVel: -2, ModDano: 1, ModMov: 0, Vantagens: ["Ignora Bloqueio"], PP: [{ "Ninjitsu Espanhol": 1 }, { "Kung Fu": 1 }, { "Baraqah": 1 }, { "Jeet Kune Dô": 1 }, { "Silat": 1 }, { "Tai Chi Chuan": 1 }, { "Majestic Crow Kung Fu": 1 }, { "Outros": 2 }], Sistema: "Ignora Bloqueio" },
 	"Power Uppercut": { Tecnica: "Soco", ModVel: -1, ModDano: 3, ModMov: "Um", Vantagens: ["Anti-Aérea"], PP: [{ "Outros": 1 }], Sistema: "KD vs. Aérea" },
 	"Shoot Upper": { Tecnica: "Soco", ModVel: 0, ModDano: "2/3", ModMov: -1, FdV: 1, Vantagens: ["Knockback"], Desvantagens: ["Ataque Condicional"], PP: [{ "Kickboxe": 2 }, { "Outros": 3 }], Sistema: "Dois hits; Como Double Dread Kick, com dois testes de dano: o 1º, com +2 DAN, empurra o alvo 1 hex para trás, o atacante usa o resto do movimento para o 2º teste com +3; pode lançar o alvo ao ar com o 1º golpe para acertá-lo com o 2º" },
 	"Rekka Ken": { Tecnica: "Soco", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", FdV: 1, PC: 3, PP: [{ "Kung Fu": 4 }, { "Bojutsu": 4 }, { "Maculelê": 4 }, { "Karatê Rindoukan": 4 }, { "Kickboxe": 5 }, { "Wu Shu": 5 }, { "Boxe": 5 }, { "Vale-Tudo": 5 }, { "Kenjutsu": 5 }, { "Majestic Crow Kung Fu": 5 }], Sistema: "Deve ser jogado com um Soco Básico, adiciona +3 na VEL; pode ser jogado por até 3 turnos consecutivos, somando para atordoar; mas neste caso deve se exibir após senão -3 Glória" },
 	"Shockwave": { Tecnica: "Soco", ModVel: 0, ModDano: 0, Chi: 1, Vantagens: ["Knockdown", "Área"], Desvantagens: ["Não afeta Aérea"], PP: [{ "Luta-Livre Nativo Americana": 3 }, { "Jiu Jitsu": 3 }, { "Outros": 4 }], Sistema: "Afeta (Força) hex em liha reta; todos os alvos na linha sofrem o dano e sofrem KD automático; não afeta lutadores que estão executando uma Aérea" },
 	"Spinning Back Fist": { Tecnica: "Soco", ModVel: -1, ModDano: 2, ModMov: 1, PP: [{ "Thai Kickboxe": 1 }, { "Forças Especiais": 1 }, { "Kickboxe": 1 }, { "Baraqah": 1 }, { "Pankration": 1 }, { "Bojutsu": 1 }, { "Maculelê": 1 }, { "Krav Maga": 1 }, { "Kenjutsu": 1 }, { "Tae Kwon Dô": 1 }, { "Vale-Tudo": 1 }, { "Outros": 2 }], Sistema: "" },
-	"Spinning Clothesline": { Tecnica: "Soco", ModVel: 0, ModDano: 0, ModMov: -2, FdV: 1, Vantagens: ["Área", "Impacto Dinâmico", "Knockback"], Desvantagens: ["Não afeta Agachamento"], PP: [{ "Sanbo": 3 }, { "Capoeira": 4 }, { "Luta-Livre Nativo Americana": 4 }, { "Bojutsu": 4 }, { "Maculelê": 4 }, { "Forças Especiais": 5 }, { "Elemental (Ar)": 5 }], Sistema: "Acerta todos os hex adjacentes, empurrando 1 hex; o lutador pode se mover e rolar o dano novamente, não afeta oponentes em Manobras de Agachamento" },
-	"Spinning Knuckle": { Tecnica: "Soco", ModVel: -1, ModDano: "1/1", ModMov: 3, FdV: 1, Vantagens: ["Esquiva de Projétil"], PP: [{ "Forças Especiais": 2 }, { "Ler Drit": 3 }, { "Kickboxe": 3 }, { "Wu Shu": 3 }, { "Baraqah": 3 }, { "Outros": 4 }], Sistema: "Dois hits; esquiva de projétil" },
+	"Spinning Clothesline": { Tecnica: "Soco", ModVel: 0, ModDano: 0, ModMov: -2, FdV: 1, Vantagens: ["Área", "Impacto Dinâmico", "Knockback"], Desvantagens: ["Não afeta Agachamento"], PP: [{ "Sanbo": 3 }, { "Capoeira": 4 }, { "Luta-Livre Nativo Americana": 4 }, { "Maculelê": 4 }, { "Forças Especiais": 5 }, { "Elemental (Ar)": 5 }], Sistema: "Acerta todos os hex adjacentes, empurrando 1 hex; o lutador pode se mover e rolar o dano novamente, não afeta oponentes em Manobras de Agachamento" },
+	"Spinning Knuckle": { Tecnica: "Soco", ModVel: -1, ModDano: "1/1", ModMov: 3, FdV: 1, Vantagens: ["Esquiva de Projétil"], PP: [{ "Forças Especiais": 2 }, { "Ler Drit": 3 }, { "Kickboxe": 3 }, { "Wu Shu": 3 }, { "Baraqah": 3 }, { "Kenjutsu": 3 }, { "Outros": 4 }], Sistema: "Dois hits; esquiva de projétil" },
 	"Triple Strike": { Tecnica: "Soco", ModVel: -2, ModDano: "Especial", PP: [{ "Majestic Crow Kung Fu": 1 }, { "Karatê Rindoukan": 1 }, { "Outros": 2 }], Sistema: "Role 3 hits, use somente os dois maiores." },
 	"Turbo Spinning Clothesline": { Tecnica: "Soco", ModVel: 1, ModDano: 0, ModMov: -1, FdV: 1, Vantagens: ["Área", "Impacto Dinâmico", "Knockback"], Desvantagens: ["Não afeta Agachamento"], PP: [{ "Sanbo": 2 }, { "Capoeira": 4 }, { "Forças Especiais": 4 }, { "Maculelê": 4 }, { "Elemental (Ar)": 4 }], Sistema: "Acerta todos os hex adjacentes, empurrando 1 hex; o lutador pode se mover e rolar o dano novamente, não afeta oponentes em Manobras de Agachamento" },
 	"Turn Punch": { Tecnica: "Soco", ModVel: -1, ModDano: 4, ModMov: "Dois", FdV: 1, PP: [{ "Boxe": 4 }, { "Thai Kickboxe": 4 }, { "Vale-Tudo": 4 }, { "Kickboxe": 5 }], Sistema: "Gaste 1 FV no 1º turno; a carta pode ficar na mesa e ser jogada outras em conjunto (-1 nos três mods. enquanto ela estiver na mesa); turno 2: +1 dano; turno 3: +1 vel, +2 dano; turno 4 ou posterior: +2 vel, +3 dano" },
@@ -89,7 +89,7 @@ const manobras = {
 	"Cross/hook": { Tecnica: "Soco", ModVel: 0, ModDano: 2, ModMov: -1, Sistema: "Básica" },
 	"Straight": { Tecnica: "Soco", ModVel: 1, ModDano: 0, ModMov: 0, Sistema: "Básica" },
 	"Uppercut": { Tecnica: "Soco", ModVel: -2, ModDano: 4, ModMov: -1, Sistema: "Básica" },
-	"Flicker Jab": { Tecnica: "Soco", ModVel: 3, ModDano: -1, ModMov: "Um", Alcance: 2, PP: [{ "Boxe": 2 }, { "Outros": 3 }], Sistema: "Alcance 2 hex" },
+	"Flicker Jab": { Tecnica: "Soco", ModVel: 3, ModDano: -1, ModMov: "Um", Alcance: 2, PP: [{ "Boxe": 2 }, { "Sojutsu": 2 }, { "Outros": 3 }], Sistema: "Alcance 2 hex" },
 	"Rabbit Punch": { Tecnica: "Soco", ModVel: 1, ModDano: 1, ModMov: -1, Desvantagens: ["Mesmo Hex"], PP: [{ "Boxe": 2 }, { "Kickboxe": 2 }, { "Outros": 3 }], Sistema: "Tem de entrar no hex; ignora metade do ABS total, -1 Honra" },
 	"White Fang": { Tecnica: "Soco", ModVel: 0, ModDano: "2/2", ModMov: "Um", FdV: 1, Desvantagens: ["Ataque Condicional"], PP: [{ "Boxe": 3 }, { "Outros": 4 }], Sistema: "Dois hits. Agachados ou aéreos só levam um hit. Bloqueio só absorve um hit, exceto Punch Defense (sem o bônus)." },
 	"Split Punch": { Tecnica: "Soco", ModVel: -1, ModDano: 2, ModMov: "Nenhum", Vantagens: ["Ignora Vigor", "Agachamento"], PP: [{ "Jeet Kune Dô": 3 }, { "Outros": 4 }], Sistema: "Agachamento. Ignora Vigor se não bloquear. Dizzy se causar 1 dano. Perde Honra." },
@@ -155,7 +155,7 @@ const manobras = {
 	"Sonic Scythe": { Tecnica: "Chute", ModVel: -1, ModDano: 4, ModMov: "Nenhum", Alcance: 2, Chi: 1, PP: [{ "Forças Especiais": 2 }, { "Ninjitsu": 2 }, { "Kung Fu": 3 }, { "Outros": 4 }], Sistema: "Alcance 2 hexes" },
 
 	//bloqueio
-	"Deflecting Punch": { Tecnica: "Soco", ModVel: 2, ModDano: 0, PP: [{ "Boxe": 1 }, { "Kung Fu": 1 }, { "Kickboxe": 1 }, { "Aikidô": 1 }, { "Baraqah": 1 }, { "Jeet Kune Dô": 1 }, { "Jiu Jitsu": 1 }, { "Silat": 1 }, { "Tai Chi Chuan": 1 }, { "Tae Kwon Dô": 1 }, { "Bojutsu": 1 }, { "Maculelê": 1 }, { "Krav Maga": 1 }, { "Vale-Tudo": 1 }, { "Outros": 2 }], Sistema: "Bônus de BLOCK apenas para socos; Após a ABS faça um contra-soco (vs. qualquer ataque)" },
+	"Deflecting Punch": { Tecnica: "Soco", ModVel: 2, ModDano: 0, PP: [{ "Boxe": 1 }, { "Kung Fu": 1 }, { "Kickboxe": 1 }, { "Aikidô": 1 }, { "Baraqah": 1 }, { "Jeet Kune Dô": 1 }, { "Jiu Jitsu": 1 }, { "Silat": 1 }, { "Tai Chi Chuan": 1 }, { "Tae Kwon Dô": 1 }, { "Krav Maga": 1 }, { "Vale-Tudo": 1 }, { "Outros": 2 }], Sistema: "Bônus de BLOCK apenas para socos; Após a ABS faça um contra-soco (vs. qualquer ataque)" },
 	"Energy Reflection": { Tecnica: "Bloqueio", ModVel: 1, Chi: 1, PP: [{ "Tai Chi Chuan": 2 }, { "Soul Power": 2 }, { "Kenjutsu": 2 }, { "Kabaddi": 3 }, { "Karatê Shotokan": 3 }, { "Aikidô": 3 }, { "Baraqah": 3 }, { "Jiu Jitsu": 3 }, { "Lua": 3 }, { "Silat": 3 }, { "Kalaripayt": 3 }, { "Outros": 4 }], Sistema: "Cada projétil requer 2 sucessos num teste de Raciocínio; 1 Chi por projétil" },
 	"Energy Absorption": { Tecnica: "Bloqueio", ModVel: 2, ModDano: "Nenhum", ModMov: "Nenhum", Chi: 1, Vantagens: ["Anula Ataque"], Sistema: "Como Energy Reflection, mas anula o projétil de energia e absorve o Chi nele utilizado; 1 Chi por turno de ativação" },
 	"Kick Defense": { Tecnica: "Bloqueio", ModVel: 4, PP: [{ "Tae Kwon Dô": 0 }, { "Outros": 1 }], Sistema: "ABS+4 vs. Chute; -2 vs. outros" },
@@ -198,7 +198,7 @@ const manobras = {
 	"Jaw Spin": { Tecnica: "Híbrido Animal", ModVel: -1, ModDano: 5, Chi: 1, Desvantagens: ["Ataque Condicional"], PP: [{ "Híbrido Animal": 3 }], Sistema: "Precisa sofrer um ataque mais lento antes de executar esta manobra" },
 	"Knee Basher": { Tecnica: "Chute", ModVel: -1, ModDano: 4, ModMov: "Um", Vantagens: ["Knockdown", "Sustentado", "Knockback"], PP: [{ "Thai Kickboxe": 2 }, { "Capoeira": 2 }, { "Forças Especiais": 2 }, { "Sumô": 2 }, { "Kickboxe": 2 }, { "Pankration": 2 }, { "Wrestling": 2 }, { "Lucha Libre": 2 }, { "Tae Kwon Dô": 2 }, { "Vale-Tudo": 2 }, { "Outros": 3 }], Sistema: "Sustentado; uma vez que o alvo é arremessado, ele é considerado KD" },
 	"Power Bomb": { Tecnica: "Apresamento", ModVel: 0, ModDano: 6, ModMov: "Um", FdV: 1, Vantagens: ["Knockdown"], PP: [{ "Wrestling": 4 }, { "Sanbo": 4 }, { "Forças Especiais": 5 }], Sistema: "KD, vítima quica a até 2 hex de distância; o atacante escolhe a direção" },
-	"Neck Choke": { Tecnica: "Apresamento", ModVel: -1, ModDano: 3, ModMov: "Um", Vantagens: ["Sustentado"], PP: [{ "Luta-Livre Nativo Americana": 1 }, { "Forças Especiais": 1 }, { "Jiu Jitsu": 1 }, { "Wrestling": 1 }, { "Vale-Tudo": 1 }, { "Karatê Rindoukan": 1 }, { "Sanbo": 2 }, { "Lua": 2 }, { "Pankration": 2 }, { "Lucha Libre": 2 }, { "Outros": 3 }], Sistema: "Sustentado" },
+	"Neck Choke": { Tecnica: "Apresamento", ModVel: -1, ModDano: 3, ModMov: "Um", Vantagens: ["Sustentado"], PP: [{ "Luta-Livre Nativo Americana": 1 }, { "Forças Especiais": 1 }, { "Jiu Jitsu": 1 }, { "Wrestling": 1 }, { "Vale-Tudo": 1 }, { "Karatê Rindoukan": 1 }, { "Bojutsu": 1 }, { "Sojutsu": 1 }, { "Sanbo": 2 }, { "Lua": 2 }, { "Pankration": 2 }, { "Lucha Libre": 2 }, { "Outros": 3 }], Sistema: "Sustentado" },
 	"Pile Driver": { Tecnica: "Apresamento", ModVel: -2, ModDano: 4, ModMov: "Um", Vantagens: ["Knockdown"], PP: [{ "Sanbo": 2 }, { "Jiu Jitsu": 2 }, { "Forças Especiais": 3 }, { "Wrestling": 3 }, { "Yagli Gures": 3 }, { "Lucha Libre": 3 }, { "Outros": 4 }], Sistema: "KD" },
 	"Pin": { Tecnica: "Apresamento", ModVel: -1, ModDano: 2, ModMov: 1, FdV: 1, Vantagens: ["Knockdown", "Sustentado"], Desvantagens: ["Condição Rara"], PP: [{ "Aikidô": 2 }, { "Jiu Jitsu": 2 }, { "Lua": 2 }, { "Wrestling": 2 }, { "Pankration": 2 }, { "Tai Chi Chuan": 2 }, { "Lucha Libre": 2 }, { "Krav Maga": 2 }, { "Yagli Gures": 2 }, { "Baraqah": 3 }, { "Jeet Kune Dô": 3 }, { "Kung Fu": 3 }, { "Karatê Shotokan": 3 }, { "Silat": 3 }, { "Wu Shu": 3 }, { "Kalaripayt": 3 }, { "Karatê Rindoukan": 3 }, { "Forças Especiais": 4 }, { "Outros": 5 }], Sistema: "Sustentado; o alvo precisa estar KD ou Dizzy; turnos subsequentes DAN +0 e MOV Zero; o atacante ganha +3 FOR para sustentar mas precisa causar 2 dano ao invés de 1" },
 	"Push Body": { Tecnica: "Apresamento", ModVel: 1, ModMov: "Um", Vantagens: ["Knockdown", "Knockback"], PP: [{ "Aikidô": 1 }, { "Kabaddi": 1 }, { "Sumô": 1 }, { "Outros": 2 }], Sistema: "arremessa FOR + APR hexes e causa KD" },
@@ -209,7 +209,7 @@ const manobras = {
 	"Sleeper": { Tecnica: "Apresamento", ModVel: -1, ModDano: 2, ModMov: "Um", FdV: 1, Vantagens: ["Sustentado"], PP: [{ "Sanbo": 3 }, { "Luta-Livre Nativo Americana": 3 }, { "Baraqah": 3 }, { "Lua": 3 }, { "Krav Maga": 3 }, { "Karatê Rindoukan": 3 }, { "Aikidô": 4 }, { "Jiu Jitsu": 4 }, { "Ninjitsu": 4 }, { "Sumô": 4 }, { "Forças Especiais": 4 }, { "Outros": 5 }], Sistema: "Sustentado; se o apresamento for mantido por 3 turnos o alvo é Dizzy" },
 	"Soul Throw": { Tecnica: "Foco", ModVel: 0, ModDano: 4, ModMov: "Dois", Chi: 1, FdV: 1, Vantagens: ["Knockdown", "Knockback", "Move Depois"], PP: [{ "Kabaddi": 2 }, { "Ler Drit": 2 }, { "Tai Chi Chuan": 2 }, { "Soul Power": 2 }, { "Baraqah": 3 }, { "Silat": 3 }, { "Outros": 4 }], Sistema: "Como Hair Throw: atravessa o hex do oponente e o arremessa; dano contra a Inteligência do alvo, em Força de Vontade em vez de Saúde; KD se houver ao menos 1 sucesso; Dizzy se o alvo perder mais FdV que sua Inteligência" },
 	"Spinning Pile Driver": { Tecnica: "Apresamento", ModVel: -2, ModDano: 7, ModMov: "Dois", FdV: 2, Vantagens: ["Knockdown", "Esquiva de Projétil"], PP: [{ "Lucha Libre": 3 }, { "Wrestling": 3 }, { "Yagli Gures": 3 }, { "Jiu Jitsu": 3 }, { "Sanbo": 4 }, { "Luta-Livre Nativo Americana": 5 }], Sistema: "KD; o alvo cai a 3 hex após o impacto; Aérea enquanto estiver sendo executado (após o movimento); esquiva de projétil enquanto estiver sendo executado" },
-	"Stomach Pump": { Tecnica: "Apresamento", ModVel: 0, ModDano: 4, ModMov: "Um", Vantagens: ["Sustentado"], PP: [{ "Sanbo": 3 }, { "Luta-Livre Nativo Americana": 3 }, { "Jiu Jitsu": 3 }, { "Pankration": 3 }, { "Wrestling": 3 }, { "Vale-Tudo": 3 }, { "Bojutsu": 3 }, { "Maculelê": 3 }, { "Glimae": 3 }, { "Lucha Libre": 3 }], Sistema: "Sustentado" },
+	"Stomach Pump": { Tecnica: "Apresamento", ModVel: 0, ModDano: 4, ModMov: "Um", Vantagens: ["Sustentado"], PP: [{ "Sanbo": 3 }, { "Luta-Livre Nativo Americana": 3 }, { "Jiu Jitsu": 3 }, { "Pankration": 3 }, { "Wrestling": 3 }, { "Vale-Tudo": 3 }, { "Maculelê": 3 }, { "Glimae": 3 }, { "Lucha Libre": 3 }], Sistema: "Sustentado" },
 	"Storm Hammer": { Tecnica: "Apresamento", ModVel: -2, ModDano: 7, ModMov: "Um", Vantagens: ["Knockdown", "Esquiva de Projétil"], PP: [{ "Luta-Livre Nativo Americana": 5 }, { "Wrestling": 5 }], Sistema: "KD; atacante e alvo terminam a 3 hex do hex do ataque; Aérea enquanto estiver sendo executado (após o movimento inicial); esquiva de projétil enquanto estiver sendo executado" },
 	"Suplex": { Tecnica: "Apresamento", ModVel: 0, ModDano: 2, ModMov: "Um", Vantagens: ["Knockdown"], PP: [{ "Luta-Livre Nativo Americana": 1 }, { "Sanbo": 1 }, { "Forças Especiais": 1 }, { "Ninjitsu Espanhol": 1 }, { "Jiu Jitsu": 1 }, { "Pankration": 1 }, { "Wrestling": 1 }, { "Vale-Tudo": 1 }, { "Kalaripayt": 1 }, { "Glimae": 1 }, { "Lucha Libre": 1 }, { "Yagli Gures": 1 }, { "Outros": 2 }], Sistema: "KD; o alvo cai no hex adjacente" },
 	"Tearing Bite": { Tecnica: "Híbrido Animal", ModVel: 1, ModDano: 4, ModMov: "Um", Chi: 1, Vantagens: ["Knockback"], PP: [{ "Híbrido Animal": 2 }], Sistema: "O dano é causado quando o alvo é arremessado a (FOR -1) hex na direção em que veio o ataque" },
@@ -230,20 +230,20 @@ const manobras = {
 	"Flying Heel Stomp": { Tecnica: "Esportes", ModVel: 0, ModDano: 1, ModMov: 2, FdV: 1, Vantagens: ["Aérea", "Esquiva de Projétil", "Move Depois"], PP: [{ "Ninjitsu Espanhol": 3 }, { "Ler Drit": 3 }, { "Wu Shu": 3 }, { "Pankration": 3 }, { "Tae Kwon Dô": 3 }, { "Majestic Crow Kung Fu": 3 }, { "Outros": 4 }], Sistema: "Aérea; esquiva de projétil; Linha Reta; o atacante pode fazer o ataque a qualquer momento e continuar o movimento" },
 	"Multiple Stomp": { Tecnica: "Esportes", ModVel: -1, ModDano: "0/0/0", ModMov: -1, FdV: 1, Vantagens: ["Aérea", "Esquiva de Projétil", "Acerta Agachamento"], PP: [{ "Kung Fu": 3 }, { "Wu Shu": 3 }, { "Forças Especiais": 3 }, { "Outros": 4 }], Sistema: "Três hits; Aérea; Linha Reta; dano rolado três vezes; esquiva de projétil como Jump; oponente em manobra de agachamento ainda é atingido pelo último chute" },
 	"Jump": { Tecnica: "Esportes", ModVel: 3, ModMov: 0, Vantagens: ["Aérea", "Esquiva de Projétil"], PP: [{ "Outros": 1 }], Sistema: "Aérea; Esquiva de projétil (Des + Esp vs. Foco); combina com chutes e socos básicos (use a VEL, DAN e MOV da manobra)" },
-	"Double Jump": { Tecnica: "Esportes", ModVel: 3, ModMov: "+Foco", Chi: 1, Vantagens: ["Aérea", "Esquiva de Projétil"], PP: [{ "Wu Shu": 1 }, { "Kung Fu": 1 }, { "Ninjitsu": 1 }, { "Baraqah": 1 }, { "Outros": 2 }], Sistema: "Similar ao Jump: aérea, combina com básicas e esquiva de projétil (dificuldade 7 para o projétil acertar no teste de Foco); nunca é interrupção (abort); esquiva de Flying Fireball com dificuldade normal (6); Movimento = Esportes + Foco; salta 1 metro por ponto de Esportes + Foco" },
+	"Double Jump": { Tecnica: "Esportes", ModVel: 3, ModMov: "+Foco", Chi: 1, Vantagens: ["Aérea", "Esquiva de Projétil"], PP: [{ "Wu Shu": 1 }, { "Kung Fu": 1 }, { "Ninjitsu": 1 }, { "Baraqah": 1 }, { "Sojutsu": 1 }, { "Outros": 2 }], Sistema: "Similar ao Jump: aérea, combina com básicas e esquiva de projétil (dificuldade 7 para o projétil acertar no teste de Foco); nunca é interrupção (abort); esquiva de Flying Fireball com dificuldade normal (6); Movimento = Esportes + Foco; salta 1 metro por ponto de Esportes + Foco" },
 	"Ducking Blow": { Tecnica: "Esportes", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", PC: -1, Vantagens: ["Esquiva de Projétil"], PP: [{ "Boxe": 1 }, { "Outros": 2 }], Sistema: "Jogada com soco básico ou Power Uppercut, mantendo os modificadores dela, com -1 MOV e movimento em linha reta; esquiva de projétil como Jump, mas não é Aérea nem Agachamento" },
 	"Jumping Shoulder Butt": { Tecnica: "Esportes", ModVel: 0, ModDano: 3, ModMov: -1, Vantagens: ["Aérea", "Esquiva de Projétil"], PP: [{ "Boxe": 1 }, { "Sumô": 1 }, { "Thai Kickboxe": 1 }, { "Outros": 2 }], Sistema: "Aérea; esquiva de projétil" },
 	"Kippup": { Tecnica: "Esportes", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", PC: 1, Vantagens: ["Knockdown"], PP: [{ "Outros": 1 }], Sistema: "Passiva; o lutador sofre apenas -1 VEL após sofrer KD" },
 	"Rolling Attack": { Tecnica: "Esportes", ModVel: 0, ModDano: 3, ModMov: 4, FdV: 1, Vantagens: ["Aérea", "Move Depois"], Desvantagens: ["Mesmo Hex"], PP: [{ "Capoeira": 3 }, { "Wu Shu": 3 }, { "Majestic Crow Kung Fu": 4 }, { "Outros": 5 }], Sistema: "Aérea; Linha Reta; o atacante termina o movimento 2 hex na frente do alvo; precisa entrar no hex do alvo" },
 	"Thunderstrike": { Tecnica: "Esportes", ModVel: 0, ModDano: 5, ModMov: -1, Vantagens: ["Move Depois"], Desvantagens: ["Mesmo Hex"], PP: [{ "Luta-Livre Nativo Americana": 1 }, { "Pankration": 1 }], Sistema: "Precisa entrar no hex do alvo; Complete o movimento após o dano" },
 	"Vertical Rolling Attack": { Tecnica: "Esportes", ModVel: 0, ModDano: 3, ModMov: 0, FdV: 1, Vantagens: ["Anti-Aérea", "Aérea", "Esquiva de Projétil"], PP: [{ "Capoeira": 2 }, { "Wu Shu": 2 }, { "Outros": 4 }], Sistema: "Aérea; esquiva de projétil; KD vs. Aérea" },
-	"Wall Spring": { Tecnica: "Esportes", ModVel: 2, ModMov: 0, Vantagens: ["Aérea", "Esquiva de Projétil"], PP: [{ "Wu Shu": 1 }, { "Ninjitsu Espanhol": 1 }, { "Jeet Kune Dô": 1 }, { "Tae Kwon Dô": 1 }, { "Lucha Libre": 1 }, { "Majestic Crow Kung Fu": 1 }, { "Karatê Rindoukan": 1 }, { "Outros": 2 }], Sistema: "Aérea; esquiva de projétil; o lutador pode pular em um obstáculo com +0 MOV, quando quica na direção oposta com +2; pode ser combinado com chutes e socos básicos (use o modificador de MOV do Wall Spring)" },
+	"Wall Spring": { Tecnica: "Esportes", ModVel: 2, ModMov: 0, Vantagens: ["Aérea", "Esquiva de Projétil"], PP: [{ "Wu Shu": 1 }, { "Ninjitsu Espanhol": 1 }, { "Jeet Kune Dô": 1 }, { "Tae Kwon Dô": 1 }, { "Lucha Libre": 1 }, { "Majestic Crow Kung Fu": 1 }, { "Karatê Rindoukan": 1 }, { "Bojutsu": 1 }, { "Outros": 2 }], Sistema: "Aérea; esquiva de projétil; o lutador pode pular em um obstáculo com +0 MOV, quando quica na direção oposta com +2; pode ser combinado com chutes e socos básicos (use o modificador de MOV do Wall Spring)" },
 	"Backflip": { Tecnica: "Esportes", ModVel: 3, ModMov: 2, FdV: 1, PP: [{ "Capoeira": 2 }, { "Ninjitsu Espanhol": 2 }, { "Wu Shu": 2 }, { "Jeet Kune Dô": 2 }, { "Soul Power": 3 }, { "Outros": 4 }], Sistema: "Linha Reta; o lutador não pode ser atingido enquanto usa esta manobra, somente antes ou depois" },
 	"Flying Punch": { Tecnica: "Esportes", ModVel: -2, ModDano: 2, ModMov: 5, FdV: 1, Vantagens: ["Aérea", "Ignora Vigor"], Desvantagens: ["Mesmo Hex"], PP: [{ "Ler Drit": 3 }], Sistema: "Aérea; o atacante precisa mover 2 hex para trás do alvo e voltar para atingi-lo, reduz a metade (arredondado para baixo) o Vigor efetivo do alvo; -1 Honra por uso; não há perda de Honra ou Vigor se o ataque for frontal" },
 	"Light Feet": { Tecnica: "Esportes", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", PC: 1, PP: [{ "Lucha Libre": 3 }, { "Ninjitsu Espanhol": 3 }, { "Jeet Kune Dô": 3 }, { "Lua": 3 }, { "Glimae": 3 }, { "Tae Kwon Dô": 4 }, { "Kenjutsu": 4 }, { "Jiu Jitsu": 4 }, { "Vale-Tudo": 4 }, { "Outros": 5 }], Sistema: "+1 MOV passivo para todas manobras; pode gastar 1 FdV opcional para virar +3 MOV neste turno" },
 	"Tumbling Attack": { Tecnica: "Esportes", ModVel: -1, ModDano: -1, ModMov: 0, FdV: 1, Vantagens: ["Agachamento", "Impacto Dinâmico", "Knockback", "Move Depois"], Desvantagens: ["Mesmo Hex"], PP: [{ "Capoeira": 3 }, { "Ninjitsu Espanhol": 3 }, { "Outros": 5 }], Sistema: "Agachamento; Linha Reta; precisa entrar no hex do alvo; após o dano o alvo recua 1 hex; role o dano para cada hex que entrar e continue se movendo" },
 	"Dragons Tail": { Tecnica: "Híbrido Animal", ModVel: -1, ModDano: 5, ModMov: -2, Vantagens: ["Anti-Aérea", "Knockback"], PP: [{ "Híbrido Animal": 3 }], Sistema: "KD vs. Aérea; oponentes em pé recuam 1 hex" },
-	"Esquives": { Tecnica: "Esportes", ModVel: 2, ModMov: "Dois", PP: [{ "Savate": 2 }, { "Kenjutsu": 2 }, { "Boxe": 2 }, { "Aikidô": 2 }, { "Lucha Libre": 2 }, { "Outros": 3 }], Sistema: "Manobra de Interrupção, evita o ataque se for mais rápido" },
+	"Esquives": { Tecnica: "Esportes", ModVel: 2, ModMov: "Dois", PP: [{ "Savate": 2 }, { "Kenjutsu": 2 }, { "Boxe": 2 }, { "Aikidô": 2 }, { "Lucha Libre": 2 }, { "Sojutsu": 2 }, { "Outros": 3 }], Sistema: "Manobra de Interrupção, evita o ataque se for mais rápido" },
 	"Pounce": { Tecnica: "Híbrido Animal", ModVel: -1, ModDano: 2, ModMov: 4, FdV: 1, Vantagens: ["Knockdown", "Aérea", "Esquiva de Projétil"], PP: [{ "Híbrido Animal": 2 }], Sistema: "Aérea; esquiva de projétil; KD; ambos os lutadores terminam no mesmo hex" },
 	"Tail Sweep": { Tecnica: "Esportes", ModVel: -1, ModDano: 1, Vantagens: ["Knockdown", "Agachamento", "Área"], PP: [{ "Híbrido Animal": 2 }], Sistema: "KD; Agachamento; atinge todos os hex adjacentes" },
 	"Typhoon Tail": { Tecnica: "Esportes", ModVel: -2, ModDano: 5, ModMov: 1, Chi: 1, FdV: 1, Vantagens: ["Aérea", "Esquiva de Projétil", "Área", "Knockback"], PP: [{ "Híbrido Animal": 3 }], Sistema: "Aérea; não pode ser atingido por projétil enquanto executa esta manobra; o oponente no hex alvo sofre +5 DAN e é jogado 1 hex para trás; todos os lutadores nos hex adjacentes sofrem +2 DAN e são jogados 1 hex para trás" },
@@ -260,7 +260,7 @@ const manobras = {
 	//Foco
 	"Acid Breath": { Tecnica: "Foco", ModVel: -2, ModDano: 3, ModMov: -1, Chi: 1, Alcance: "Vigor", PP: [{ "Elemental (Planta)": 3 }, { "Outros": 4 }], Sistema: "linha de visão; causa +3 DAN imediatamente; no fim do próximo, caso o ácido não seja removido, role agora com +0, e no fim de 2 turnos de espera com -3" },
 	"Acid Puke": { Tecnica: "Foco", ModVel: -2, ModDano: 4, ModMov: "Nenhum", Chi: 2, Alcance: "Um", PP: [{ "Elemental (Planta)": 3 }, { "Outros": 4 }], Sistema: "causa +4 DAN imediatamente; no fim do próximo, caso o ácido não seja removido, role agora com +2, e no fim de 2 turnos de espera com +0" },
-	"Chi Kun Healing": { Tecnica: "Foco", ModVel: -1, ModMov: -1, Chi: 1, PP: [{ "Tai Chi Chuan": 2 }, { "Kabaddi": 3 }, { "Kung Fu": 3 }, { "Aikidô": 3 }, { "Lua": 3 }, { "Silat": 3 }, { "Kalaripayt": 3 }, { "Soul Power": 3 }, { "Luta-Livre Nativo Americana": 4 }, { "Karatê Shotokan": 4 }, { "Wu Shu": 4 }, { "Thai Kickboxe": 4 }, { "Jeet Kune Dô": 4 }, { "Jiu Jitsu": 4 }, { "Tae Kwon Dô": 4 }, { "Glimae": 4 }, { "Karatê Rindoukan": 4 }, { "Majestic Crow Kung Fu": 4 }], Sistema: "Restaura 1 Saúde/ponto de Chi, até um máximo de (Foco do lutador) por turno; pode ser usado em outros no mesmo hex" },
+	"Chi Kun Healing": { Tecnica: "Foco", ModVel: -1, ModMov: -1, Chi: 1, PP: [{ "Tai Chi Chuan": 2 }, { "Kabaddi": 3 }, { "Kung Fu": 3 }, { "Aikidô": 3 }, { "Lua": 3 }, { "Silat": 3 }, { "Kalaripayt": 3 }, { "Kenjutsu": 3 }, { "Soul Power": 3 }, { "Luta-Livre Nativo Americana": 4 }, { "Karatê Shotokan": 4 }, { "Wu Shu": 4 }, { "Thai Kickboxe": 4 }, { "Jeet Kune Dô": 4 }, { "Jiu Jitsu": 4 }, { "Tae Kwon Dô": 4 }, { "Glimae": 4 }, { "Karatê Rindoukan": 4 }, { "Majestic Crow Kung Fu": 4 }], Sistema: "Restaura 1 Saúde/ponto de Chi, até um máximo de (Foco do lutador) por turno; pode ser usado em outros no mesmo hex" },
 	"Cobra Charm": { Tecnica: "Foco", ModVel: -1, ModMov: -1, Chi: 1, Alcance: "Três", Desvantagens: ["Ataque Condicional"], PP: [{ "Kabaddi": 2 }, { "Glimae": 2 }, { "Paranormal": 2 }, { "Ler Drit": 3 }, { "Soul Power": 3 }, { "Híbrido Animal": 3 }, { "Outros": 4 }], Sistema: "precisa olhar nos olhos do alvo; atacante precisa vencer uma disputa de Raciocínio + Mistérios para encantar o alvo; o alvo pode quebrar o controle vencendo um teste de Inteligência como em um Sustentado; o encantador só pode usar manobras de movimento sem se afastar mais de 3 hex e pode dar comandos simples para o alvo" },
 	"Dream Cancel": { Tecnica: "Foco", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", PC: 2, FdV: 1, PP: [{ "Outros": 1 }], Sistema: "Pode ser comprada várias vezes; cada compra encadeia dois combos (C1 para C2) e todas usam uma única carta; após executar o C1 inteiro, baixa a carta junto da primeira do C2 e paga 1 FdV: a primeira manobra do C2 ganha +2 Vel como parte do combo; se ambos forem Dizzy, o dano dos dois combos soma para atordoar; no máximo dois combos; se o C2 for executado até o fim, o usuário fica Dizzy no turno seguinte e ganha 1 Glória temporária" },
 	"Extendible Limbs": { Tecnica: "Foco", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", PC: 1, PP: [{ "Kabaddi": 4 }, { "Kalaripayt": 4 }, { "Silat": 5 }], Sistema: "Combinado com socos e chutes básicos para adicionar 1 hex de Alcance/Foco; Oponentes podem atingir qualquer parte do membro estendido" },
@@ -283,7 +283,7 @@ const manobras = {
 	"Lightning Bolt": { Tecnica: "Foco", ModVel: -2, ModDano: 3, ModMov: "Nenhum", Chi: 1, Alcance: "Percepcao+Foco", Vantagens: ["Ignora Bloqueio"], PP: [{ "Outros": 2 }], Sistema: "Raio que cai do céu no hex do oponente: precisa enxergá-lo, mas não precisa de Linha de Visão; alcance Foco + Percepção; não pode ser bloqueado, só esquivado; se o oponente for mais rápido e interromper, o raio cai no local anunciado sem causar dano" },
 	"Sonic Boom": { Tecnica: "Foco", ModVel: -3, ModDano: 4, Chi: 1, Alcance: "Raciocinio+Foco", PP: [{ "Silat": 3 }, { "Elemental (Ar ou Eletricidade)": 3 }, { "Outros": 4 }], Sistema: "linha de visão" },
 	"Sonic Barrage": { Tecnica: "Foco", ModVel: -3, ModDano: 2, ModMov: "Nenhum", Chi: 2, Alcance: "Raciocinio+Foco", Vantagens: ["Impacto Técnico"], PP: [{ "Outros": 4 }], Sistema: "Projétil; linha de visão; dispara (Foco - 1) Sonic Booms, que podem mirar oponentes diferentes; quem esquivar testa para cada um" },
-	"Stunning Shout": { Tecnica: "Foco", ModVel: 2, ModMov: -2, Chi: 1, Vantagens: ["Anula Ataque"], PP: [{ "Karatê Shotokan": 2 }, { "Sumô": 2 }, { "Silat": 2 }, { "Tae Kwon Dô": 2 }, { "Soul Power": 2 }, { "Ler Drit": 3 }, { "Aikidô": 3 }, { "Tai Chi Chuan": 3 }, { "Majestic Crow Kung Fu": 3 }, { "Outros": 4 }], Sistema: "Afeta um alvo ou, a critério do Narrador, um grupo de pequeno; o atacante deve vencer uma disputa de FV Permanente; se o alvo não agiu neste turno, perderá sua ação; se já agiu, terá um redutor na VEL igual a diferença de que perdeu a disputa" },
+	"Stunning Shout": { Tecnica: "Foco", ModVel: 2, ModMov: -2, Chi: 1, Vantagens: ["Anula Ataque"], PP: [{ "Karatê Shotokan": 2 }, { "Sumô": 2 }, { "Silat": 2 }, { "Tae Kwon Dô": 2 }, { "Soul Power": 2 }, { "Kenjutsu": 2 }, { "Ler Drit": 3 }, { "Aikidô": 3 }, { "Tai Chi Chuan": 3 }, { "Majestic Crow Kung Fu": 3 }, { "Outros": 4 }], Sistema: "Afeta um alvo ou, a critério do Narrador, um grupo de pequeno; o atacante deve vencer uma disputa de FV Permanente; se o alvo não agiu neste turno, perderá sua ação; se já agiu, terá um redutor na VEL igual a diferença de que perdeu a disputa" },
 	"Telepathy": { Tecnica: "Foco", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", PC: 0, Chi: 1, Alcance: "Raciocinio+Foco", PP: [{ "Paranormal": 1 }, { "Kabaddi": 2 }, { "Ler Drit": 2 }, { "Aikidô": 2 }, { "Baraqah": 2 }, { "Tai Chi Chuan": 2 }, { "Glimae": 2 }, { "Soul Power": 2 }, { "Elemental (Luz, Planta ou Trevas)": 2 }, { "Outros": 3 }], Sistema: "personagem pode ligar (Foco) pessoas em comunicação telepática, para poderem conversar mentalmente" },
 	"Thunderclap": { Tecnica: "Foco", ModVel: 0, ModDano: -3, ModMov: "Nenhum", Chi: 1, Alcance: "Três", PP: [{ "Luta-Livre Nativo Americana": 4 }], Sistema: "Área: atinge todos a até 3 hex do lutador" },
 	"Toughskin": { Tecnica: "Foco", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", Chi: 1, PC: 2, PP: [{ "Sumô": 2 }, { "Pankration": 2 }, { "Elemental (Terra, Gelo ou Planta)": 2 }, { "Glimae": 2 }, { "Híbrido Animal": 2 }, { "Thai Kickboxe": 3 }, { "Jiu Jitsu": 3 }, { "Lua": 3 }, { "Vale-Tudo": 3 }, { "Krav Maga": 3 }, { "Outros": 4 }], Sistema: "Passiva; +2 ABS neste turno" },
@@ -300,7 +300,7 @@ const manobras = {
 	"Psycho Shield": { Tecnica: "Foco", ModVel: 2, ModDano: "Nenhum", ModMov: "Nenhum", Chi: 1, PP: [{ "Ler Drit": 1 }, { "Baraqah": 1 }, { "Soul Power": 1 }, { "Elemental (Luz ou Trevas)": 1 }, { "Paranormal": 1 }, { "Outros": 2 }], Sistema: "Como Bloqueio, mas ABS = VIG + Foco/Paranormal + 2; vale contra Apresamentos; não é Interrupção; +2 Vel na próxima manobra; dois turnos seguidos: maior velocidade automática, pagando o Chi; proteger outra pessoa adjacente: 1 FdV" },
 	"Psychokinetic Channeling": { Tecnica: "Foco", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", Chi: 1, PC: 2, PP: [{ "Ler Drit": 3 }, { "Soul Power": 3 }, { "Elemental (Luz, Trevas ou Eletricidade)": 3 }, { "Paranormal": 3 }, { "Aikidô": 4 }, { "Baraqah": 4 }, { "Silat": 4 }, { "Vale-Tudo": 4 }, { "Outros": 5 }], Sistema: "Passiva com socos e chutes básicos; +2 DANO no turno" },
 	"Air Blast": { Tecnica: "Foco", ModVel: -1, ModDano: 3, Chi: 1, Alcance: "Inteligencia+Elemental", PP: [{ "Elemental (Ar ou Vapor)": 3 }, { "Kenjutsu": 3 }], Sistema: "linha de visão; alvo precisa passar em um teste de Percepção + Luta às Cegas para perceber e interromper este ataque" },
-	"Balance": { Tecnica: "Foco", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", PC: 1, PP: [{ "Ninjitsu": 2 }, { "Wu Shu": 2 }, { "Tai Chi Chuan": 2 }, { "Kabaddi": 3 }, { "Kung Fu": 3 }, { "Baraqah": 3 }, { "Lua": 3 }, { "Silat": 3 }, { "Karatê Shotokan": 4 }, { "Capoeira": 4 }, { "Karatê Rindoukan": 4 }], Sistema: "O lutador ganha +1 MOV para Manobra Aérea; automático" },
+	"Balance": { Tecnica: "Foco", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", PC: 1, PP: [{ "Ninjitsu": 2 }, { "Wu Shu": 2 }, { "Tai Chi Chuan": 2 }, { "Sojutsu": 2 }, { "Kabaddi": 3 }, { "Kung Fu": 3 }, { "Baraqah": 3 }, { "Lua": 3 }, { "Silat": 3 }, { "Karatê Shotokan": 4 }, { "Capoeira": 4 }, { "Karatê Rindoukan": 4 }], Sistema: "O lutador ganha +1 MOV para Manobra Aérea; automático" },
 	"Deaths Visage": { Tecnica: "Foco", ModVel: 1, Chi: 1, PP: [{ "Ninjitsu": 3 }, { "Elemental (Trevas)": 3 }], Sistema: "Todos no alcance de visão precisam vencer uma disputa de FdV vs. Manipulação + Foco do atacante ou irão para o mais longe possível do atacante; vítimas podem tentar novamente no final de cada turno; dura 3 turnos a menos que seja quebrado" },
 	"Drain": { Tecnica: "Foco", ModVel: -1, ModDano: "Especial", ModMov: -1, Chi: 1, PP: [{ "Elemental (Água)": 3 }], Sistema: "Testemunhas precisam passar num teste de Percepção + Mistérios para perceber (e tentar esquivar) do projétil; a vítima perde 1 de Saúde e terá -1 VEL e MOV no próximo turno" },
 	"Drench": { Tecnica: "Soco", ModVel: -1, ModDano: 2, ModMov: -2, Chi: 1, Alcance: "Inteligencia+Foco", PP: [{ "Elemental (Água)": 2 }], Sistema: "" },
@@ -311,7 +311,7 @@ const manobras = {
 	"Fire Strike": { Tecnica: "Foco", ModVel: -1, ModDano: 3, Chi: 1, Alcance: "Foco", Vantagens: ["Área"], PP: [{ "Elemental (Fogo ou Magma)": 3 }], Sistema: "linha de visão; afeta todos (Foco) hex ao longo da linha; dura até o fim do turno" },
 	"Flaming Fist": { Tecnica: "Foco", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", Chi: 1, PC: 3, PP: [{ "Elemental (Fogo ou Magma)": 2 }], Sistema: "Jogado com qualquer Soco Básico; adiciona +3 DAN" },
 	"Freeze Strike": { Tecnica: "Foco", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", Chi: 2, PC: 2, PP: [{ "Elemental (Gelo)": 4 }, { "Glimae": 4 }, { "Outros": 5 }], Sistema: "Jogado com qualquer Soco, Chute ou Apresamento Básico; adiciona +2 DAN; se sofrer dano, a vítima é congelada até ser atingida ou conseguir acumular 4 sucessos em um teste prolongado de FOR (teste no final de cada turno)" },
-	"Flight": { Tecnica: "Foco", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", Chi: 1, PC: 1, Desvantagens: ["Concentração"], PP: [{ "Elemental (Ar)": 2 }, { "Outros": 3 }], Sistema: "Requer 1 turno de concentração, no qual o lutador só poderá bloquear; nos turnos seguintes o lutador estará flutuando, todas as manobras terão +1 VEL and MOV = Vigor, só pode ser atingido por Manobras Aérea e ataques de projétil; fora de combate, custa 1 chi/hora de vôo de (Foco + Destreza) x 10 milhas p/ hora" },
+	"Flight": { Tecnica: "Foco", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", Buff: false, Chi: 1, PC: 1, Desvantagens: ["Concentração"], PP: [{ "Elemental (Ar)": 2 }, { "Outros": 3 }], Sistema: "Requer 1 turno de concentração, no qual o lutador só poderá bloquear; nos turnos seguintes o lutador estará flutuando, todas as manobras terão +1 VEL and MOV = Vigor, só pode ser atingido por Manobras Aérea e ataques de projétil; fora de combate, custa 1 chi/hora de vôo de (Foco + Destreza) x 10 milhas p/ hora" },
 	"Heal": { Tecnica: "Foco", ModVel: -1, ModMov: -1, Chi: 1, PP: [{ "Elemental (Qualquer)": 4 }], Sistema: "O usuário pode curar-se ou a alguém no mesmo hex a 1 Chi por Saúde; também pode purificar um elemento por 1 Chi/5 cm³" },
 	"Heat Wave": { Tecnica: "Foco", ModVel: 0, ModDano: 2, ModMov: 0, Chi: 1, Alcance: "Raciocínio+Foco", Vantagens: ["Ignora Bloqueio"], Desvantagens: ["Dano Dizzy"], PP: [{ "Elemental (Fogo ou Vapor)": 3 }], Sistema: "Ignora bloqueio; pode ser esquivado como um projétil; dano conta somente para atordoar" },
 	"Leech": { Tecnica: "Foco", ModVel: 0, ModDano: "Especial", Chi: 1, Desvantagens: ["Condição Rara"], PP: [{ "Kabaddi": 3 }, { "Ninjitsu": 3 }, { "Lua": 3 }, { "Soul Power": 3 }, { "Kung Fu": 4 }], Sistema: "Atacante deve prender o alvo em um Sustentado antes; atacante pode passar 1 Saúde do alvo para si por ponto de Chi gasto, máximo de (Foco) pontos por turno; atacante não pode ter mais Saúde que o máximo" },
@@ -335,8 +335,8 @@ const manobras = {
 	"Accuracy": { Tecnica: "Foco", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", PC: 1, PP: [{ "Sub-Elemental (Magma)": 3 }, { "Outros": 4 }], Sistema: "dificuldade para esquivar de seus projéteis +1" },
 	"Mu No Hadou": { Tecnica: "Foco", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", Chi: 1, PC: 2, PP: [{ "Kabaddi": 4 }, { "Karatê Shotokan": 4 }, { "Luta-Livre Nativo Americana": 4 }, { "Paranormal": 4 }, { "Outros": 5, Obs: "custo cai em 1 se o lutador possuir Honra 10 ou Zen no Mind" }], Sistema: "+1Vel/Dano com Foco ou +1Abs/imune dizzy/imune telepatia neste turno" },
 	"Banishing Flat": { Tecnica: "Soco", ModVel: -2, ModDano: 4, ModMov: -2, Chi: 1, PP: [{ "Vale-Tudo": 1 }, { "Sanbo": 1 }, { "Wrestling": 3 }, { "Sumô": 3 }, { "Outros": 4 }], Sistema: "Raciocínio, 2 sucessos, dissipa projétil" },
-	"Ansatsuken": { Tecnica: "Foco", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", FdV: 1, PC: 3, Vantagens: ["Dano Agravado"], PP: [{ "Kung Fu": 4 }, { "Tai Chi Chuan": 4 }, { "Karatê Shotokan": 5 }, { "Lua": 5 }, { "Ninjitsu": 5 }, { "Krav Maga": 5 }], Sistema: "+3 Dano Agravado na Manobra Assassina, -1 Honra" },
-	"Ashura Senku": { Tecnica: "Foco", ModVel: 3, ModMov: "Foco+2", Chi: 1, PP: [{ "Kabaddi": 3 }, { "Karatê Shotokan": 3 }, { "Tai Chi Chuan": 3 }, { "Aikidô": 4 }, { "Kung Fu": 4 }, { "Silat": 4 }, { "Soul Power": 4 }], Sistema: "Lutador não pode ser atingido enquanto a executa" },
+	"Ansatsuken": { Tecnica: "Foco", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", FdV: 1, PC: 3, Vantagens: ["Dano Agravado"], PP: [{ "Kung Fu": 4 }, { "Tai Chi Chuan": 4 }, { "Karatê Shotokan": 5 }, { "Lua": 5 }, { "Ninjitsu": 5 }, { "Krav Maga": 5 }, { "Kenjutsu": 5 }, { "Sojutsu": 5 }], Sistema: "+3 Dano Agravado na Manobra Assassina, -1 Honra" },
+	"Ashura Senku": { Tecnica: "Foco", ModVel: 3, ModMov: "Foco+2", Chi: 1, PP: [{ "Kabaddi": 3 }, { "Karatê Shotokan": 3 }, { "Kenjutsu": 3 }, { "Tai Chi Chuan": 3 }, { "Aikidô": 4 }, { "Kung Fu": 4 }, { "Silat": 4 }, { "Soul Power": 4 }], Sistema: "Lutador não pode ser atingido enquanto a executa" },
 	"Chill Touch": { Tecnica: "Foco", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", Chi: 2, PC: 2, PP: [{ "Outros": 5 }], Sistema: "Usado com qualquer Soco, Chute ou Apresamento básicos; adiciona os efeitos do Ice Blast e +2 de dano" },
 	"Criminal Upper": { Tecnica: "Foco", ModVel: -1, ModDano: 4, ModMov: "Um", Chi: 1, Vantagens: ["Knockdown", "Ignora Bloqueio"], PP: [{ "Karatê Shotokan": 3 }, { "Elemental (Ar)": 3 }, { "Aikidô": 4 }, { "Silat": 4 }, { "Baraqah": 4 }, { "Outros": 5 }], Sistema: "KD; o oponente não pode Bloquear (só com San He)" },
 	"Flaming Heel": { Tecnica: "Foco", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", Chi: 1, PC: 3, PP: [{ "Elemental (Fogo ou Magma)": 2 }], Sistema: "Adiciona +3 dano a Chutes básicos" },
@@ -373,22 +373,23 @@ const manobras = {
 	"Humanshift": { Tecnica: "Foco", ModVel: 1, ModDano: "Nenhum", ModMov: "Nenhum", PC: 0, Sistema: "Exclusiva de Lord Raptor. Alterna entre a forma de zumbi e a humana (o Zabel Zarock dos tempos de vida) com um teste de Raciocínio + Foco (dif. 7): com 3 sucessos a mudança é instantânea e completa, e cada sucesso a menos custa 1 turno; dura Foco + sucessos em horas e falha crítica impede a mudança. Com menos de 3 sucessos, os traços de morto-vivo ficam mais fáceis de notar (+2 em Percepção com 1 sucesso, +1 com 2)" },
 
 	//Outros
-	"Spinning Weapon": { Tecnica: "Bastão/Lança/Espada/Machado/Chicote/Faca/Mangual/Garra", ModVel: 0, ModDano: "-1/-1/-1", ModMov: "Um", FdV: 1, PP: [{ "Forças Especiais": 4 }, { "Kung Fu": 4 }, { "Kenjutsu": 4 }, { "Bojutsu": 4 }, { "Maculelê": 4 }, { "Outros": 5 }], Sistema: "Três hits. Armado." },
-	"Weapon Sweep": { Tecnica: "Bastão/Lança/Chicote/Mangual/Espada", ModVel: -2, ModDano: 2, ModMov: -3, Vantagens: ["Knockdown", "Agachamento"], PP: [{ "Bojutsu": 2 }, { "Maculelê": 2 }], Sistema: "KD. Agachamento. Armado." },
+	"Spinning Weapon": { Tecnica: "Bastão/Lança/Espada/Machado/Chicote/Faca/Mangual/Garra", ModVel: 0, ModDano: "-1/-1/-1", ModMov: "Um", FdV: 1, PP: [{ "Forças Especiais": 4 }, { "Kung Fu": 4 }, { "Kenjutsu": 4 }, { "Bojutsu": 4 }, { "Sojutsu": 4 }, { "Maculelê": 4 }, { "Outros": 5 }], Sistema: "Três hits. Armado." },
+	"Weapon Sweep": { Tecnica: "Bastão/Lança/Chicote/Mangual/Espada", ModVel: -2, ModDano: 2, ModMov: -3, Vantagens: ["Knockdown", "Agachamento"], PP: [{ "Bojutsu": 2 }, { "Sojutsu": 2 }, { "Maculelê": 2 }], Sistema: "KD. Agachamento. Armado." },
 	"Weapon Choke": { Tecnica: "Chicote", ModVel: -1, ModDano: -1, ModMov: "Nenhum", FdV: 1, Vantagens: ["Sustentado", "Ignora Bloqueio"], PP: [{ "Outros": 3 }], Sistema: "Apresamento Sustentado com o chicote no pescoço; dano com Chicote e limite de turnos com Apresamento; mantido por três turnos, o oponente fica Atordoado; alcance da arma usada; FdV só no primeiro turno" },
 	"Strangle Throw": { Tecnica: "Chicote", ModVel: -1, ModDano: 1, ModMov: 0, Vantagens: ["Knockdown", "Knockback"], PP: [{ "Outros": 3 }], Sistema: "Pega o oponente pela garganta com o chicote; acerta oponente aéreo ou no chão (agachado ou em pé); qualquer dano causa KD; o alvo termina o turno em hex adjacente ao atacante, à escolha dele; alcance da arma usada" },
 	"Weapon Channeling": { Tecnica: "Foco", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", Chi: 1, PC: 2, PP: [{ "Estilos Armados": 3 }], Sistema: "Jogado com manobras básicas de armas; adiciona +2 no dano." },
 	"Weapon Uppercut": { Tecnica: "Bastão/Espada/Faca/Garra/Mangual/Lança", ModVel: -1, ModDano: 3, ModMov: "Um", Vantagens: ["Anti-Aérea"], PP: [{ "Outros": 1 }], Sistema: "KD vs. Aérea" },
-	"Battojutsu": { Tecnica: "Espada", ModVel: 2, ModDano: 1, ModMov: 0, FdV: 1, PP: [{ "Kenjutsu": 3 }], Sistema: "Revele a carta antes das velocidades; soma +2 Vel e +1 Dano a uma manobra básica ou especial de Espada que não gaste FdV" },
-	"Hirazuki": { Tecnica: "Espada", ModVel: 1, ModDano: 1, ModMov: 1, FdV: 1, PP: [{ "Kenjutsu": 3 }], Sistema: "Revele a carta antes das velocidades, indicando o alvo; soma +1 Vel, +1 Dano e +1 Mov a uma manobra especial de Espada que não gaste FdV" },
+	"Battojutsu": { Tecnica: "Espada", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", PC: 3, FdV: 1, PP: [{ "Kenjutsu": 3 }], Sistema: "Revele a carta antes das velocidades; soma +2 Vel e +1 Dano a uma manobra básica ou especial de Espada; só com a espada embainhada (1º turno) ou após um turno apenas de movimento" },
+	"Hirazuki": { Tecnica: "Espada", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", PC: 3, FdV: 1, PP: [{ "Kenjutsu": 3 }], Sistema: "Revele a carta antes das velocidades, indicando o alvo; soma +1 Vel, +1 Dano e +1 Mov a uma manobra especial de Espada que não gaste FdV" },
 	"Gatotsu": { Tecnica: "Espada", ModVel: 2, ModDano: 3, ModMov: 2, FdV: 1, Vantagens: [], PP: [{ "Kenjutsu": 5 }], Sistema: "Revele a carta do Hirazuki antes das velocidades, indicando o alvo; anuncie a forma ao atacar. Ishiki (padrão, valores da tabela): investida em linha reta, pode atravessar o hex do alvo. Nishiki: +2/+3/+0, Aérea, esquiva de projétil como Jump, não afeta alvo no ar. Sanshiki: +1/+3/-2, Aérea, esquiva de projétil, interrompe e só acerta Aérea, KD. Zeroshiki: +3/+5/Dois" },
-	"Dashing Blade": { Tecnica: "Espada", ModVel: 0, ModDano: 3, ModMov: 2, FdV: 1, Vantagens: ["Move Depois"], PP: [{ "Kenjutsu": 4 }, { "Outros": 5 }], Sistema: "Deve entrar no hex do alvo ou atravessá-lo para causar dano; pode completar o movimento após o dano" },
+	"Dashing Blade": { Tecnica: "Espada/Lança", ModVel: 0, ModDano: 3, ModMov: 2, FdV: 1, Vantagens: ["Move Depois"], PP: [{ "Kenjutsu": 4 }, { "Sojutsu": 4 }, { "Outros": 5 }], Sistema: "Deve entrar no hex do alvo ou atravessá-lo para causar dano; pode completar o movimento após o dano" },
 	"Killing Blade": { Tecnica: "Espada/Machado/Faca/Garra", ModVel: -1, ModDano: 4, ModMov: -2, FdV: 1, Vantagens: ["Anti-Aérea", "Esquiva de Projétil", "Knockback"], Desvantagens: ["Esquiva Condicional"], PP: [{ "Kenjutsu": 3 }, { "Outros": 4 }], Sistema: "Como Dragon Punch, com arma: KD vs. Aérea; empurra 1 hex; esquiva de projétil; não pode atacar o oponente que lançou o projétil de que se esquiva" },
-	"Buffalo Strike": { Tecnica: "Bastão/Lança/Espada/Machado/Mangual", ModVel: -2, ModDano: 5, ModMov: "Um", PP: [{ "Bojutsu": 1 }, { "Maculelê": 1 }, { "Outros": 2 }], Sistema: "" },
+	"Tumbling Claw": { Tecnica: "Garra/Faca/Espada/Machado", ModVel: -1, ModDano: -1, ModMov: 0, FdV: 1, Vantagens: ["Agachamento", "Impacto Dinâmico", "Knockback", "Move Depois"], Desvantagens: ["Mesmo Hex"], PP: [{ "Ninjitsu Espanhol": 3 }, { "Kenjutsu": 3 }, { "Maculelê": 3 }], Sistema: "Como Tumbling Attack, com arma: Agachamento; Linha Reta; precisa entrar no hex do alvo; após o dano o alvo recua 1 hex; role o dano para cada hex que entrar e continue se movendo" },
+	"Buffalo Strike": { Tecnica: "Bastão/Lança/Espada/Machado/Mangual", ModVel: -2, ModDano: 5, ModMov: "Um", PP: [{ "Bojutsu": 1 }, { "Kenjutsu": 1 }, { "Sojutsu": 1 }, { "Maculelê": 1 }, { "Outros": 2 }], Sistema: "" },
 	"Weapon Defense": { Tecnica: "Bloqueio", ModVel: 4, PP: [{ "Estilos Armados": 1 }], Sistema: "ABS+4 vs. Arma escolhida; -2 vs. outros" },
 	"Deflecting Weapon": { Tecnica: "Bastão/Lança/Espada/Machado/Faca/Mangual", ModVel: 2, ModDano: 0, PP: [{ "Estilos Armados": 1 }, { "Outros": 2 }], Sistema: "Bônus de BLOCK apenas para arma escolhida; Após a ABS faça um contra-ataque (vs. qualquer ataque)" },
 	"Triple Blow": { Tecnica: "Bastão/Lança/Espada/Machado/Faca/Garra/Mangual", ModVel: -2, ModDano: "Especial", PP: [{ "Estilos Armados": 1 }, { "Outros": 2 }], Sistema: "Role 3 hits, use somente os dois maiores." },
-	"Double Hit Blow": { Tecnica: "Bastão/Lança/Espada/Machado/Faca/Garra/Mangual", ModVel: -2, ModDano: "1/1", ModMov: -1, Desvantagens: ["Ataque Condicional"], PP: [{ "Bojutsu": 1 }, { "Kenjutsu": 1 }, { "Maculelê": 1 }, { "Outros": 2 }], Sistema: "Dois hits a menos que o alvo esteja em Aérea ou Agachamento" },
+	"Double Hit Blow": { Tecnica: "Bastão/Lança/Espada/Machado/Faca/Garra/Mangual", ModVel: -2, ModDano: "1/1", ModMov: -1, Desvantagens: ["Ataque Condicional"], PP: [{ "Bojutsu": 1 }, { "Kenjutsu": 1 }, { "Maculelê": 1 }, { "Sojutsu": 1 }, { "Outros": 2 }], Sistema: "Dois hits a menos que o alvo esteja em Aérea ou Agachamento" },
 	"Scuba Slash": { Tecnica: "Faca", ModVel: 2, ModDano: 1, ModMov: 0, Vantagens: ["Knockdown"], Desvantagens: ["Condição Rara"], Sistema: "Corte de faca; exige equipamento de mergulho. Dano contra Destreza do alvo em vez do Vigor. Se acertar, teste resistido de DES contra DES: se vencer, KD e o cilindro de propulsão ou outro equipamento de mergulho do alvo fica arruinado." },
 	"Blood Bite": { Tecnica: "Apresamento", ModVel: -2, ModDano: -1, ModMov: "Um", Vantagens: ["Ignora Bloqueio"], Sistema: "Mordida; ignora Bloqueio; recupera 1 de Saúde por ponto de dano causado. Exclusiva de Rijndael." },
 	"Constriction Snake": { Tecnica: "Foco", ModVel: -2, ModDano: 1, ModMov: -2, Chi: 1, Alcance: "Foco", Vantagens: ["Sustentado"], PP: [{ "Paranormal": 3 }, { "Kabaddi": 3 }, { "Ler Drit": 3 }, { "Baraqah": 3 }, { "Soul Power": 3 }, { "Outros": 4 }], Sistema: "linha de visão; Apresamento Sustentado à distância (energia Chi aperta o alvo como uma cobra constritora), mantido por um número de turnos igual ao Foco; a vítima precisa passar num teste de Vigor todo turno para não ficar Dizzy por asfixia; se a linha de visão for obstruída, a energia se dissipa; +1 DAN no 1º turno e -1 nos demais; Chi só no primeiro turno." },
@@ -467,7 +468,7 @@ const armas = {
 	"Machadinha Arremessada": { Tecnica: "Arremesso", ModVel: 1, ModDano: 2, ModMov: 0, Alcance: "Força+Arremesso" },
 	"Machado Curto": { Tecnica: "Machado", ModVel: 1, ModDano: 2, ModMov: 0, Sistema: "" },
 	"Machado Grande": { Tecnica: "Machado", ModVel: -1, ModDano: 4, ModMov: 0, Sistema: "Empunhadura: Duas Mãos" },
-	"Maça-Estrela": { Tecnica: "Chicote", ModVel: -1, ModDano: 2, ModMov: "Nenhum", Alcance: 2, Sistema: "A corrente estrangula como um Garrote no mesmo hex, usando também a outra mão. Única manobra especial permitida: Foot Sweep." },
+	"Maça-Estrela": { Tecnica: "Chicote", ModVel: -1, ModDano: 2, ModMov: "Nenhum", Alcance: 2, Sistema: "Alcance: 2 hex. A corrente estrangula como um Garrote no mesmo hex, usando também a outra mão." },
 	"Martelo de Guerra": { Tecnica: "Martelo", ModVel: -1, ModDano: 4, ModMov: 0, Sistema: "Empunhadura: Duas Mãos" },
 	"Martelo Arremessado": { Tecnica: "Arremesso", ModVel: -1, ModDano: 4, ModMov: "Nenhum", Alcance: "Força" },
 	"Naginata": { Tecnica: "Lança", ModVel: 0, ModDano: 4, ModMov: 0, Sistema: "Empunhadura: Duas Mãos" },
@@ -521,12 +522,11 @@ const armas = {
 	"Pedra": { Tecnica: "Arremesso", ModVel: -2, ModDano: 0, ModMov: "Nenhum", Alcance: "Força", Sistema: "Projétil. Alcance e dano iguais à Força; só pode ser usada uma vez." },
 	"Tocha": { Tecnica: "Bastão", ModVel: 0, ModDano: 1, ModMov: 0, Sistema: "Dano por fogo." },
 	"Falcione": { Tecnica: "Espada", ModVel: -1, ModDano: 5, ModMov: 0, Sistema: "Espada de lâmina curva, extensa e afiada. Empunhadura: Uma Mão." },
-	"Pedregulho": { Tecnica: "Chicote", ModVel: -2, ModDano: 5, ModMov: -1, Alcance: 3, Sistema: "Pedra enorme presa a uma corda longa (Lash Terhune). Alcance: 3 hexes. Empunhadura: Duas Mãos." },
 	//armas de Guilty Gear
 	"Furaiken": { Tecnica: "Espada", ModVel: 2, ModDano: 5, ModMov: 0, Sistema: "Espada mágica, o selo da eletricidade (Ky Kiske). Katana com +1 Velocidade e +2 Dano. Indestrutível. Empunhadura: Variável." },
 	"Fuenken": { Tecnica: "Espada", ModVel: 2, ModDano: 5, ModMov: 0, Sistema: "Espada mágica, o selo do fogo (Sol Badguy). Katana com +1 Velocidade e +2 Dano. Virtualmente indestrutível. Empunhadura: Variável." },
 	"Zanryutou": { Tecnica: "Espada", ModVel: -1, ModDano: 6, ModMov: 0, Sistema: "Espada gigantesca, maior que uma zanbatou (Kliff Undersn). Exige Força 5 e Espada 5. Empunhadura: Duas Mãos." },
-	"Foice de Guerra": { Tecnica: "Foice", ModVel: 0, ModDano: 4, ModMov: 0, Sistema: "Enorme foice de guerra (Testament). Empunhadura: Duas Mãos." },
+	"Foice de Guerra": { Tecnica: "Lança", ModVel: 0, ModDano: 4, ModMov: 0, Sistema: "Empunhadura: Duas Mãos." },
 };
 
 const ARMAS_ARRAY = Object.keys(armas).map((arma) => {
@@ -583,7 +583,8 @@ function focoEfetivo(npc) {
 
 //Itens de Poder (post item-de-poder): cada item é um antecedente "Item de Poder (<nome do item>)" e as manobras que ele dá
 //ficam no campo ItensDePoder da ficha, { "<nome do item>": "Manobra, Manobra" }. Manobra só do item (fora de ManobrasEspeciais)
-//usa o nível do item no lugar do Foco (ou da técnica da manobra, nos ataques de Chi de outra técnica) e não conta no PC nem no XP;
+//usa no lugar do Foco (ou da técnica da manobra, nos ataques de Chi de outra técnica) o maior entre o custo pago por ela no item
+//e a técnica do lutador (npcComItem), e não conta no PC nem no XP;
 //manobra que o lutador também aprendeu (está em ManobrasEspeciais) usa os valores dele, com +1 de dano enquanto porta o item.
 function itensDePoder(npc) {
 	const itens = [];
@@ -621,14 +622,42 @@ function nivelTotalItensDePoder(npc) {
 	return itensDePoder(npc).reduce((total, i) => total + i.Nivel, 0);
 }
 
-//cópia do lutador para calcular uma manobra só do item: o nível do item substitui o Foco (sem Cibernético, Elemental e
-//Criatura Sobrenatural no lugar dele) ou a técnica da manobra, se não for de Foco nem de arma
+//menor custo em Pontos de Poder de uma manobra (campo PP), o que o Item Mágico paga por ela; undefined se não tiver PP
+function menorCustoPP(nome) {
+	const m = manobras[nome];
+	const custos = ((m && m.PP) || []).flatMap(pp => Object.values(pp)).filter(c => typeof c === "number");
+	return custos.length ? Math.min(...custos) : undefined;
+}
+
+//Pontos de Poder que o item pagou pela manobra: o menor custo dela; sem PP (ex.: Dark Spark), o que sobra do nível do item
+//depois das outras manobras dele
+function custoManobraNoItem(item, nome) {
+	const custo = menorCustoPP(nome);
+	if (custo !== undefined) return custo;
+	const outras = item.Manobras.filter(m => m !== nome).reduce((t, m) => t + (menorCustoPP(m) || 0), 0);
+	return Math.max(0, item.Nivel - outras);
+}
+
+//cópia do lutador para calcular uma manobra só do item (post item-de-poder): no lugar do Foco (ou da técnica da manobra, se
+//não for de Foco nem de arma) entra o MAIOR entre o custo pago pela manobra no item (custoManobraNoItem) e a técnica do próprio
+//lutador (no Foco, o focoEfetivo, com Cibernético e Criatura Sobrenatural). Não é o nível total do item: item com várias
+//manobras teria cada uma calculada com a soma dos custos de todas.
 function npcComItem(npc, manobra, item) {
-	const copia = Object.assign({}, npc, { Foco: item.Nivel, "Cibernético": 0, "Criatura Sobrenatural": 0, Elemental: 0, NivelItemDePoder: item.Nivel });
+	const custo = custoManobraNoItem(item, normalizarNomeManobra(manobra.Nome || ""));
+	const foco = Math.max(custo, focoEfetivo(npc));
+	const copia = Object.assign({}, npc, { Foco: foco, "Cibernético": 0, "Criatura Sobrenatural": 0, Elemental: 0 });
 	const tecnica = manobra.Tecnica;
-	//Dark Spark tem fórmula própria (o 2º dano usa o nível do item) e mantém Força + Apresamento no 1º
-	if (tecnica && tecnica !== "Foco" && tecnica.indexOf("/") === -1 && typeof npc[tecnica] === "number" && manobra.Nome !== "Dark Spark") copia[tecnica] = item.Nivel;
+	//Dark Spark tem fórmula própria: o 2º dano usa o custo no item (ou o Cibernético do lutador, se maior) e mantém Força + Apresamento no 1º
+	if (manobra.Nome === "Dark Spark") copia.NivelItemDePoder = Math.max(custo, npc["Cibernético"] || 0);
+	else if (tecnica && tecnica !== "Foco" && tecnica.indexOf("/") === -1 && typeof npc[tecnica] === "number") copia[tecnica] = Math.max(custo, npc[tecnica]);
 	return copia;
+}
+
+//Arma Mágica com modificadores reforçados (entrada própria em armas, com o nome do item, como Fuenken e Furaiken) não pode ter
+//manobras, e Item Mágico com manobras não reforça a arma (post item-de-poder). Devolve a mensagem de erro ou "".
+function erroItemArmaComManobras(npc) {
+	const ruins = itensDePoder(npc).filter(i => i.Manobras.length && armas[i.Nome] && (npc.Armas || []).includes(i.Nome));
+	return ruins.map(i => `Item de Poder ${i.Nome}: arma reforçada não pode ter manobras`).join("; ");
 }
 
 //soma +1 a cada valor numérico do dano (ex.: "8/9" vira "9/10"); "-" e "Esp." ficam como estão
@@ -1010,6 +1039,29 @@ function getManobrasBasicas(npc) {
 
 //Telekinesis com arma branca (post telekinesis): Velocidade, Movimento e Custo de Telekinesis, Alcance igual a Foco,
 //Dano da arma com modificador +0, com Inteligência no lugar de Força e Raciocínio no lugar de Destreza
+//Coluna Especial da tabela de manobras (só a geral): texto com mais de 32 caracteres aparece resumido, com uma seta;
+//clicar em qualquer ponto da célula mostra o texto completo (com os links) e recolhe a que estava aberta
+const LIMITE_ESPECIAL = 32;
+const SETA_ESPECIAL = `<svg class="seta-especial" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M12 7v9M8 12.5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+
+function celulaEspecial(sistemaHtml) {
+	const texto = (sistemaHtml || "").replace(/<[^>]*>/g, "").replace(/\s+/g, " ").trim();
+	if (texto.length <= LIMITE_ESPECIAL) return `<td>${sistemaHtml || ""}</td>`;
+	const resumo = texto.substring(0, LIMITE_ESPECIAL).trim() + "…";
+	return `<td class="especial-longa" title="Clique para ver o texto completo"><span class="especial-resumo">${resumo}</span><span class="especial-completo">${sistemaHtml}</span>${SETA_ESPECIAL}</td>`;
+}
+
+if (typeof document !== "undefined" && document.addEventListener) {
+	document.addEventListener("click", (e) => {
+		const celula = e.target.closest ? e.target.closest("#tbCalculada td.especial-longa") : null;
+		if (!celula) return;
+		const aberta = celula.classList.contains("expandida");
+		if (aberta && e.target.closest("a")) return; //link do texto completo: só segue o link
+		document.querySelectorAll("#tbCalculada td.especial-longa.expandida").forEach(td => td.classList.remove("expandida"));
+		if (!aberta) celula.classList.add("expandida");
+	});
+}
+
 function linhasTelekinesisArmas(npc) {
 	const telekinesis = manobras["Telekinesis"];
 	if (!telekinesis || !npc.ManobrasEspeciais || !npc.Armas) return "";
@@ -1037,9 +1089,25 @@ function linhasTelekinesisArmas(npc) {
 			<td>${calculaMovimento(npc, telekinesis)}</td>
 			<td>${npc.Foco}</td>
 			<td>${telekinesis.Chi} Chi</td>
-			<td>${estilizaSistema("Projétil. A arma volta às mãos do dono ao final do turno, a menos que tenha uma falha crítica no teste de dano." + (arma.Sistema ? " " + arma.Sistema : ""))}</td></tr>`;
+			${celulaEspecial(estilizaSistema("Projétil. A arma volta às mãos do dono ao final do turno, a menos que tenha uma falha crítica no teste de dano." + (arma.Sistema ? " " + arma.Sistema : "")))}</tr>`;
 	});
 	return html;
+}
+
+//Buffs e passivas (manobras que não consomem o turno: jogadas em conjunto com outra carta, como Toughskin e Psychokinetic Channeling,
+//ou passivas, como Kippup e Breakfall) vão para a tabela própria (Buffs/Passivas, Custo, Efeito). Por padrão, são as manobras sem nenhum
+//modificador numérico de Vel, Dano e Mov; o campo Buff (true/false) decide as exceções (Flight e Bull Horn consomem o turno: Buff: false)
+function isBuffPassiva(manobra) {
+	if (typeof manobra.Buff === "boolean") return manobra.Buff;
+	const numerico = (v) => typeof v === "number" || /^\s*[+-]?\d/.test(v || "");
+	return !numerico(manobra.ModVel) && !numerico(manobra.ModDano) && !numerico(manobra.ModMov);
+}
+
+function custoManobra(manobra) {
+	let custo = "";
+	if (manobra.Chi > 0) custo += " " + manobra.Chi + " Chi<br />";
+	if (manobra.FdV > 0) custo += " " + manobra.FdV + " FdV ";
+	return custo;
 }
 
 function carregarTabela(npc) {
@@ -1064,7 +1132,7 @@ function carregarTabela(npc) {
 			<td>${calculaMovimento(npc, manobra)}</td>
 			<td></td>
 			<td></td>
-			<td>${estilizaSistema(manobra.Sistema)}</td></tr>`;
+			${celulaEspecial(estilizaSistema(manobra.Sistema))}</tr>`;
 	})
 
 	if (npc.Armas != null && npc.Armas != undefined) {
@@ -1083,7 +1151,7 @@ function carregarTabela(npc) {
 					<td>-</td>
 					<td>${arma.Alcance || "-"}</td>
 					<td></td>
-					<td>${estilizaSistema(arma.Sistema)}</td></tr>`;
+					${celulaEspecial(estilizaSistema(arma.Sistema))}</tr>`;
 			}
 			else if (arma.Tecnica === "Arco" || arma.Tecnica === "Arquearia") {
 				html += `<tr><td><a href='/post/armas-brancas-de-combate-a-distancia'>${v.trim()}</a></td>
@@ -1092,7 +1160,7 @@ function carregarTabela(npc) {
 					<td>${calculaMovimentoArmaDistancia(npc, arma)}</td>
 					<td>${calculaAlcanceArremesso(npc, arma)}</td>
 					<td></td>
-					<td>${estilizaSistema(arma.Sistema)}</td></tr>`;
+					${celulaEspecial(estilizaSistema(arma.Sistema))}</tr>`;
 			}
 			else if (arma.Tecnica === "Besta") {
 				html += `<tr><td><a href='/post/armas-brancas-de-combate-a-distancia'>${v.trim()}</a></td>
@@ -1101,7 +1169,7 @@ function carregarTabela(npc) {
 					<td>-</td>
 					<td>${arma.Alcance}</td>
 					<td></td>
-					<td>${estilizaSistema(arma.Sistema)}</td></tr>`;
+					${celulaEspecial(estilizaSistema(arma.Sistema))}</tr>`;
 			}
 			else if (arma.Tecnica === "Arremesso") {
 				html += `<tr><td><a href='/post/armas-brancas-de-combate-a-distancia'>${v.trim()}</a></td>
@@ -1110,7 +1178,7 @@ function carregarTabela(npc) {
 					<td>${calculaMovimentoArmaDistancia(npc, arma)}</td>
 					<td>${calculaAlcanceArremesso(npc, arma)}</td>
 					<td></td>
-					<td>${estilizaSistema(arma.Sistema)}</td></tr>`;
+					${celulaEspecial(estilizaSistema(arma.Sistema))}</tr>`;
 			}
 			else if (arma.Tecnica === "Apresamento") {
 				html += `<tr><td><a href='/post/armas-brancas'>${v.trim()}</a></td>
@@ -1119,7 +1187,7 @@ function carregarTabela(npc) {
 					<td>${calculaMovimentoArma(npc, arma, { ModMov: 0 })}</td>
 					<td>${calculaAlcanceArma(arma)}</td>
 					<td></td>
-					<td>${estilizaSistema(arma.Sistema)}</td></tr>`;
+					${celulaEspecial(estilizaSistema(arma.Sistema))}</tr>`;
 			}
 			else {
 				const manobrasComArmas = ["Jab", "Strong", "Fierce", "Berserk", "Aparar", "Desarmar"];
@@ -1133,7 +1201,7 @@ function carregarTabela(npc) {
 						<td>${calculaMovimentoArma(npc, arma, manobra)}</td>
 						<td>${calculaAlcanceArma(arma)}</td>
 						<td>${manobra.FdV ? manobra.FdV + " FdV" : ""}</td>
-						<td>${estilizaSistema(manobra.Sistema + (arma.Sistema ? ". " + arma.Sistema : ""))}</td></tr>`;
+						${celulaEspecial(estilizaSistema(manobra.Sistema + (arma.Sistema ? ". " + arma.Sistema : "")))}</tr>`;
 				})
 			}
 		})
@@ -1141,55 +1209,65 @@ function carregarTabela(npc) {
 		html += linhasTelekinesisArmas(npc);
 	}
 
+	let htmlBuffs = "";
 	const soDoItem = manobrasSoDoItem(npc);
 	if (npc.ManobrasEspeciais || soDoItem.length) {
 		npc.ManobrasEspeciais = npc.ManobrasEspeciais || "";
 		if (npc.ManobrasEspeciais.indexOf("Boxing Punches") !== -1)
-			npc.ManobrasEspeciais += "Straight, Cross/hook, Uppercut";
+			npc.ManobrasEspeciais += ", Straight, Cross/hook, Uppercut";
+
+		//especiais em ordem alfabética (depois das básicas e das armas, que mantêm a ordem fixa)
+		const especiais = npc.ManobrasEspeciais.split(/[,;]/).filter(v => v.trim()).concat(soDoItem)
+			.map(v => ({ texto: v.trim(), nome: normalizarNomeManobra(v) }))
+			.sort((a, b) => a.nome.localeCompare(b.nome, "pt-BR", { sensitivity: "base" }));
 
 		let manobrasNormalizadas = "";
-		npc.ManobrasEspeciais.split(/[,;]/).filter(v => v.trim()).concat(soDoItem).sort().forEach((v) => {
-			const nome = normalizarNomeManobra(v);
+		especiais.forEach(({ texto, nome }) => {
 			const aprendida = !soDoItem.includes(nome);
 			if (aprendida) manobrasNormalizadas += nome + ";";
 			const manobra = manobras[nome];
 			const item = itemDaManobra(npc, nome);
+			const celulaNome = `<td>${GeraHtmlLink(texto)}${item ? " <small>(" + GeraHtmlLink("Item de Poder") + (item.Nome ? ": " + item.Nome : "") + ")</small>" : ""}</td>`;
 
-			html += `<tr><td>${GeraHtmlLink(v.trim())}${item ? " <small>(" + GeraHtmlLink("Item de Poder") + (item.Nome ? ": " + item.Nome : "") + ")</small>" : ""}</td>`;
 			if (manobra == null || manobra == undefined) {
-				html += `<td></td><td></td><td></td><td></td><td></td><td>${erroTabela("Manobra " + nome + " não encontrada!")}</td></tr>\r\n`;
+				html += `<tr>${celulaNome}<td></td><td></td><td></td><td></td><td></td><td>${erroTabela("Manobra " + nome + " não encontrada!")}</td></tr>\r\n`;
+				return;
 			}
-			else {
-				manobra.Nome = nome;
-				//manobra só do item: nível do item no lugar do Foco; aprendida e também do item: +1 de dano com o item
-				const calc = item && !aprendida ? npcComItem(npc, manobra, item) : npc;
-				let dano = calculaDano(calc, manobra);
-				if (item && aprendida) dano = somaDano(dano, 1);
-				html += `<td>${calculaVelocidade(calc, manobra)}</td>
-					<td>${dano}</td>
-					<td>${calculaMovimento(calc, manobra)}</td>
-					<td>${calculaAlcance(calc, manobra)}</td>`;
+			manobra.Nome = nome;
 
-				if (manobra.Chi || manobra.FdV) {
-					html += `<td>`;
-					if (manobra.Chi > 0) html += " " + manobra.Chi + " Chi<br />";
-					if (manobra.FdV > 0) html += " " + manobra.FdV + " FdV ";
-					html += `</td>`;
-				} else {
-					html += `<td></td>`;
-				}
-				html += `<td>${estilizaSistema(manobra.Sistema)}</td></tr>\r\n`;
+			if (isBuffPassiva(manobra)) {
+				htmlBuffs += `<tr>${celulaNome}<td>${custoManobra(manobra)}</td><td>${estilizaSistema(manobra.Sistema)}</td></tr>\r\n`;
+				return;
 			}
+
+			//manobra só do item: nível do item no lugar do Foco; aprendida e também do item: +1 de dano com o item
+			const calc = item && !aprendida ? npcComItem(npc, manobra, item) : npc;
+			let dano = calculaDano(calc, manobra);
+			if (item && aprendida) dano = somaDano(dano, 1);
+			html += `<tr>${celulaNome}
+				<td>${calculaVelocidade(calc, manobra)}</td>
+				<td>${dano}</td>
+				<td>${calculaMovimento(calc, manobra)}</td>
+				<td>${calculaAlcance(calc, manobra)}</td>
+				<td>${custoManobra(manobra)}</td>
+				${celulaEspecial(estilizaSistema(manobra.Sistema))}</tr>\r\n`;
 		})
 		npc.ManobrasEspeciais = manobrasNormalizadas;
 	}
 
+	const erroItem = erroItemArmaComManobras(npc);
+	if (erroItem) html += `<tr><td colspan='7'>${erroTabela(erroItem)}</td></tr>\r\n`;
+
 	if (npc.Combos) {
-		html += `<tr><td><b>Combos:</b></td></tr>
+		html += `<tr style="font-weight:bold;background-color:Black;color:white;"><td colspan='7'>Combos:</td></tr>
 			<tr><td colspan='7'>${npc.Combos.replaceAll(/[;,]/g, ";<br />")}</td></tr>`;
 	}
 
-	return '<table id="tbCalculada" border=1><thead><tr style="font-weight:bold;background-color:Black;color:white;"><td width="30%">Manobra</td><td>Vel.</td><td>Dano</td><td>Mov.</td><td>Alc.</td><td>Custo</td><td>Especial</td></tr></thead><tbody>' + html + '</tbody></table>';
+	const cabecalho = 'style="font-weight:bold;background-color:Black;color:white;"';
+	let tabelas = `<table id="tbCalculada" border=1><thead><tr ${cabecalho}><td width="30%">Manobra</td><td>Vel.</td><td>Dano</td><td>Mov.</td><td>Alc.</td><td>Custo</td><td>Especial</td></tr></thead><tbody>${html}</tbody></table>`;
+	if (htmlBuffs)
+		tabelas += `<table id="tbBuffs" border=1><thead><tr ${cabecalho}><td width="30%">Buffs/Passivas</td><td>Custo</td><td>Efeito</td></tr></thead><tbody>${htmlBuffs}</tbody></table>`;
+	return tabelas;
 }
 
 function montaCarta(npc, nomeManobra) {

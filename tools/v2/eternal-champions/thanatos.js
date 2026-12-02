@@ -7,14 +7,14 @@ function Thanatos() {
     antecedentes[4] = newCaracteristica("Criatura Sobrenatural", 3);
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Faca", 5);
+    tecnicas[0] = newCaracteristica("Lança", 5);
 
     const armas = [];
-    armas[0] = "Foice";
+    armas[0] = "Foice de Guerra";
 
     return {
         Nome: "Thanatos",
-        Estilo: "Kabaddi",
+        Estilo: "Kabaddi (Sojutsu)",
         Escola: "Nenhuma",
         Jogador: "NPC",
         Assinatura: "Aponta para o adversário",
@@ -56,8 +56,8 @@ function Thanatos() {
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Claw, Foot Sweep, Power Uppercut, Flying Head Butt, Yoga Teleport, Throw, Rolling Attack, Head Butt",
-        Combos: "Flying Head Butt para Power Uppercut (Dizzy), Bloqueio para Foot Sweep",
+        ManobrasEspeciais: "Jump, Claw, Weapon Sweep, Weapon Uppercut, Flying Head Butt, Yoga Teleport, Throw, Rolling Attack, Head Butt",
+        Combos: "Flying Head Butt para Weapon Uppercut (Dizzy), Bloqueio para Weapon Sweep",
         Gloria: 6,
         Honra: 4,
         Chi: 6,
