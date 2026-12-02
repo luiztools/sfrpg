@@ -484,6 +484,7 @@ const armas = {
 	"Pistola": { Tecnica: "Armas de Fogo", ModVel: 2, ModDano: 3, ModMov: "-", Sistema: "" },
 	"Pistola de Choque": { Tecnica: "Armas de Fogo", ModVel: 1, ModDano: "Especial", ModMov: "-", Alcance: 5, Sistema: "5 cargas. Dano 10 fixo. Sustentado Força 5. Ignora Bloqueio." },
 	"Diapasão de Choque": { Tecnica: "Bastão", ModVel: 1, ModDano: "Especial", ModMov: 0, Sistema: "Exclusiva de Elick: diapasões ligados a um gerador caseiro. Corpo a corpo. 5 cargas. Dano 10 fixo. Sustentado Força 5. Ignora Bloqueio." },
+	"Lança-Chamas": { Tecnica: "Armas de Fogo", ModVel: -1, ModDano: 3, ModMov: "-", Alcance: 3, Sistema: "Jato de fogo em linha reta, como o Fire Strike: ocupa os 3 hexágonos durante o turno e o dano atinge qualquer um que esteja neles. Munição: 10. Recarregar o reservatório leva 1 minuto por munição." },
 	"Pistola Pesada": { Tecnica: "Armas de Fogo", ModVel: 2, ModDano: 4, ModMov: "-", Sistema: "" },
 	"Rapier": { Tecnica: "Espada", ModVel: 2, ModDano: 1, ModMov: 1, Sistema: "Empunhadura: Uma Mão." },
 	"Sabre": { Tecnica: "Espada", ModVel: 1, ModDano: 3, ModMov: 0, Sistema: "" },
@@ -578,6 +579,62 @@ function estilizaSistema(sistema) {
 //Foco usado nos cálculos: os antecedentes Cibernético e Criatura Sobrenatural substituem o Foco quando são maiores (dispensam Foco)
 function focoEfetivo(npc) {
 	return Math.max(parseInt(npc.Foco) || 0, npc["Cibernético"] || 0, npc["Criatura Sobrenatural"] || 0);
+}
+
+//Itens de Poder (post item-de-poder): cada item é um antecedente "Item de Poder (<nome do item>)" e as manobras que ele dá
+//ficam no campo ItensDePoder da ficha, { "<nome do item>": "Manobra, Manobra" }. Manobra só do item (fora de ManobrasEspeciais)
+//usa o nível do item no lugar do Foco (ou da técnica da manobra, nos ataques de Chi de outra técnica) e não conta no PC nem no XP;
+//manobra que o lutador também aprendeu (está em ManobrasEspeciais) usa os valores dele, com +1 de dano enquanto porta o item.
+function itensDePoder(npc) {
+	const itens = [];
+	(npc.Antecedentes || []).forEach(an => {
+		const m = /^Item de Poder(?:\s*\((.*)\))?$/.exec((an.Nome || "").trim());
+		if (!m) return;
+		const nome = (m[1] || "").trim();
+		const lista = (npc.ItensDePoder && npc.ItensDePoder[nome]) || "";
+		itens.push({ Nome: nome, Nivel: Number(an.Valor) || 0, Manobras: (lista + "").split(/[,;]/).map(normalizarNomeManobra).filter(Boolean) });
+	});
+	return itens;
+}
+
+//item de poder que dá a manobra (ou undefined)
+function itemDaManobra(npc, nome) {
+	nome = normalizarNomeManobra(nome);
+	return itensDePoder(npc).find(i => i.Manobras.includes(nome));
+}
+
+//manobras aprendidas (ManobrasEspeciais)
+function manobrasAprendidas(npc) {
+	return (npc.ManobrasEspeciais || "").split(/[,;]/).map(m => m.trim()).filter(Boolean);
+}
+
+//manobras que só o Item de Poder dá (não estão em ManobrasEspeciais)
+function manobrasSoDoItem(npc) {
+	const aprendidas = manobrasAprendidas(npc).map(normalizarNomeManobra);
+	const lista = [];
+	itensDePoder(npc).forEach(i => i.Manobras.forEach(m => { if (!aprendidas.includes(m) && !lista.includes(m)) lista.push(m); }));
+	return lista;
+}
+
+//soma dos níveis de Item de Poder (cada ponto vale 1 PC, independente do efeito)
+function nivelTotalItensDePoder(npc) {
+	return itensDePoder(npc).reduce((total, i) => total + i.Nivel, 0);
+}
+
+//cópia do lutador para calcular uma manobra só do item: o nível do item substitui o Foco (sem Cibernético, Elemental e
+//Criatura Sobrenatural no lugar dele) ou a técnica da manobra, se não for de Foco nem de arma
+function npcComItem(npc, manobra, item) {
+	const copia = Object.assign({}, npc, { Foco: item.Nivel, "Cibernético": 0, "Criatura Sobrenatural": 0, Elemental: 0, NivelItemDePoder: item.Nivel });
+	const tecnica = manobra.Tecnica;
+	//Dark Spark tem fórmula própria (o 2º dano usa o nível do item) e mantém Força + Apresamento no 1º
+	if (tecnica && tecnica !== "Foco" && tecnica.indexOf("/") === -1 && typeof npc[tecnica] === "number" && manobra.Nome !== "Dark Spark") copia[tecnica] = item.Nivel;
+	return copia;
+}
+
+//soma +1 a cada valor numérico do dano (ex.: "8/9" vira "9/10"); "-" e "Esp." ficam como estão
+function somaDano(dano, bonus) {
+	if (typeof dano === "number") return dano + bonus;
+	return (dano + "").replace(/^(ABS)?(\d+)/, (m, abs, n) => (abs || "") + (parseInt(n) + bonus)).replace(/\/(\d+)/g, (m, n) => "/" + (parseInt(n) + bonus));
 }
 
 //manobra básica de Híbrido Animal (Claw, Bite, Horn, Tail Slash, Wing Slash, Tongue Slap/Hold/Disarm...)? Identificada pelo Sistema.
@@ -753,7 +810,7 @@ function calculaDano(npc, manobra) {
 		return (npc.Forca + npc.Esportes - 1) + "/" + (npc.Inteligencia + npc.Foco - 1);
 
 	if (manobra.Nome === "Dark Spark")
-		return (npc.Forca + npc.Apresamento + modGarrote(npc, "ModDano")) + "/" + (npc.Inteligencia + (npc["Cibernético"] || 0) + 3);
+		return (npc.Forca + npc.Apresamento + modGarrote(npc, "ModDano")) + "/" + (npc.Inteligencia + (npc.NivelItemDePoder || npc["Cibernético"] || 0) + 3);
 
 	if (manobra.Nome === "Elemental Rage")
 		return npc.Inteligencia + npc.Apresamento + 3;
@@ -956,7 +1013,7 @@ function getManobrasBasicas(npc) {
 function linhasTelekinesisArmas(npc) {
 	const telekinesis = manobras["Telekinesis"];
 	if (!telekinesis || !npc.ManobrasEspeciais || !npc.Armas) return "";
-	const temTelekinesis = npc.ManobrasEspeciais.split(/[,;]/).some(m => normalizarNomeManobra(m) === "Telekinesis");
+	const temTelekinesis = npc.ManobrasEspeciais.split(/[,;]/).concat(manobrasSoDoItem(npc)).some(m => normalizarNomeManobra(m) === "Telekinesis");
 	if (!temTelekinesis) return "";
 
 	telekinesis.Nome = "Telekinesis";
@@ -1024,7 +1081,7 @@ function carregarTabela(npc) {
 					<td>${calculaVelocidadeArmaFogo(npc, arma)}</td>
 					<td>${calculaDanoArmaFogo(npc, arma)}</td>
 					<td>-</td>
-					<td>-</td>
+					<td>${arma.Alcance || "-"}</td>
 					<td></td>
 					<td>${estilizaSistema(arma.Sistema)}</td></tr>`;
 			}
@@ -1084,26 +1141,34 @@ function carregarTabela(npc) {
 		html += linhasTelekinesisArmas(npc);
 	}
 
-	if (npc.ManobrasEspeciais) {
+	const soDoItem = manobrasSoDoItem(npc);
+	if (npc.ManobrasEspeciais || soDoItem.length) {
+		npc.ManobrasEspeciais = npc.ManobrasEspeciais || "";
 		if (npc.ManobrasEspeciais.indexOf("Boxing Punches") !== -1)
 			npc.ManobrasEspeciais += "Straight, Cross/hook, Uppercut";
 
 		let manobrasNormalizadas = "";
-		npc.ManobrasEspeciais.split(/[,;]/).sort().forEach((v) => {
+		npc.ManobrasEspeciais.split(/[,;]/).filter(v => v.trim()).concat(soDoItem).sort().forEach((v) => {
 			const nome = normalizarNomeManobra(v);
-			manobrasNormalizadas += nome + ";";
+			const aprendida = !soDoItem.includes(nome);
+			if (aprendida) manobrasNormalizadas += nome + ";";
 			const manobra = manobras[nome];
+			const item = itemDaManobra(npc, nome);
 
-			html += `<tr><td>${GeraHtmlLink(v.trim())}</td>`;
+			html += `<tr><td>${GeraHtmlLink(v.trim())}${item ? " <small>(" + GeraHtmlLink("Item de Poder") + (item.Nome ? ": " + item.Nome : "") + ")</small>" : ""}</td>`;
 			if (manobra == null || manobra == undefined) {
 				html += `<td></td><td></td><td></td><td></td><td></td><td>${erroTabela("Manobra " + nome + " não encontrada!")}</td></tr>\r\n`;
 			}
 			else {
 				manobra.Nome = nome;
-				html += `<td>${calculaVelocidade(npc, manobra)}</td>
-					<td>${calculaDano(npc, manobra)}</td>
-					<td>${calculaMovimento(npc, manobra)}</td>
-					<td>${calculaAlcance(npc, manobra)}</td>`;
+				//manobra só do item: nível do item no lugar do Foco; aprendida e também do item: +1 de dano com o item
+				const calc = item && !aprendida ? npcComItem(npc, manobra, item) : npc;
+				let dano = calculaDano(calc, manobra);
+				if (item && aprendida) dano = somaDano(dano, 1);
+				html += `<td>${calculaVelocidade(calc, manobra)}</td>
+					<td>${dano}</td>
+					<td>${calculaMovimento(calc, manobra)}</td>
+					<td>${calculaAlcance(calc, manobra)}</td>`;
 
 				if (manobra.Chi || manobra.FdV) {
 					html += `<td>`;

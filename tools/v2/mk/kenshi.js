@@ -3,6 +3,7 @@ function Kenshi() {
     antecedentes[0] = newCaracteristica("Apoio", 4);
     antecedentes[1] = newCaracteristica("Aliados", 5);
     antecedentes[2] = newCaracteristica("Paranormal", 4);
+    antecedentes.push(newCaracteristica("Item de Poder (Sento)", 4));
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 6);
@@ -55,7 +56,8 @@ function Kenshi() {
         Foco: 6,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Spinning Back Fist, Power Uppercut, Foot Sweep, Brain Cracker, Triple Strike, Double Hit Kick, Missile Reflection, Energy Reflection, Chi Kun Healing, Chi Push, Telekinesis, Weapon Channeling, Soul Illusion",
+        ManobrasEspeciais: "Jump, Spinning Back Fist, Power Uppercut, Foot Sweep, Brain Cracker, Triple Strike, Double Hit Kick, Missile Reflection, Energy Reflection, Chi Kun Healing, Chi Push, Telekinesis, Weapon Channeling",
+        ItensDePoder: { "Sento": "Soul Illusion" },
         Combos: "Jab para Strong para Power Uppercut (dizzy); Jab para Strong para Katana Fierce (dizzy); Jab para Forward para Triple Strike (dizzy); Chi Push para Chi Push para Chi Push",
         Gloria: 6,
         Honra: 8,

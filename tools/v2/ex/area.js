@@ -3,7 +3,8 @@ function AreaEX() {
     antecedentes[0] = newCaracteristica("Aliados", 1);
     antecedentes[1] = newCaracteristica("Arena", 3);
     antecedentes[2] = newCaracteristica("Apoio", 2);
-    antecedentes[3] = newCaracteristica("Cibernético", 3);
+    antecedentes.push(newCaracteristica("Item de Poder (Braço Biônico)", 3));
+    antecedentes.push(newCaracteristica("Item de Poder (Patins Especiais)", 3));
 
     const conhecimentos = [];
     conhecimentos[0] = newCaracteristica("Ciência", 5);
@@ -51,7 +52,8 @@ function AreaEX() {
         Esportes: 4,
         Foco: 1,
         NovosConhecimentos: conhecimentos,
-        ManobrasEspeciais: "Jump, Slide Kick, Power Uppercut, Double Dread Kick, Hyper Fist, Wounded Knee, Throw, Double Hit Kick, Sonic Boom, Missile Reflection, Energy Reflection, Light Feet",
+        ManobrasEspeciais: "Jump, Slide Kick, Power Uppercut, Double Dread Kick, Hyper Fist, Wounded Knee, Throw, Double Hit Kick, Missile Reflection, Energy Reflection",
+        ItensDePoder: { "Braço Biônico": "Sonic Boom", "Patins Especiais": "Light Feet" },
         Combos: "Throw para Wounded Knee (Dizzy); Power Uppercut para Hyper Fist (Dizzy); Jumping Roundhouse para Slide Kick",
         Gloria: 5,
         Honra: 3,

@@ -4,6 +4,7 @@ function ShaoKahnMK2() {
     antecedentes[1] = newCaracteristica("Aliados", 4);
     antecedentes[2] = newCaracteristica("Fama", 3);
     antecedentes[3] = newCaracteristica("Recursos", 5);
+    antecedentes.push(newCaracteristica("Item de Poder (Martelo da Ira)", 1));
 
     const armas = ["Martelo de Guerra"];
 
@@ -85,6 +86,7 @@ function ShaoKahn() {
     antecedentes[1] = newCaracteristica("Aliados", 4);
     antecedentes[2] = newCaracteristica("Fama", 4);
     antecedentes[3] = newCaracteristica("Recursos", 5);
+    antecedentes.push(newCaracteristica("Item de Poder (Martelo da Ira)", 1));
 
     const armas = ["Martelo de Guerra", "Martelo Arremessado", "Lança", "Lança Arremessada"];
 

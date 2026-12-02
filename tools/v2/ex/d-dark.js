@@ -1,7 +1,7 @@
 function DoctrineDarkEX() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Arena", 1);
-    antecedentes[1] = newCaracteristica("Cibernético", 3);
+    antecedentes.push(newCaracteristica("Item de Poder (Garrote Elétrico)", 3));
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Armas Pesadas", 3);
@@ -56,7 +56,8 @@ function DoctrineDarkEX() {
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Power Uppercut, Foot Sweep, Throw, Back Roll Throw, Killing Blade, Dark Spark, Jump",
+        ManobrasEspeciais: "Power Uppercut, Foot Sweep, Throw, Back Roll Throw, Killing Blade, Jump",
+        ItensDePoder: { "Garrote Elétrico": "Dark Spark" },
         Combos: "Fierce para Garrote (Dizzy); Foot Sweep para Back Roll Throw; Killing Blade para Dark Spark (Dizzy)",
         Gloria: 7,
         Honra: 3,
@@ -71,8 +72,8 @@ function DoctrineDarkEX() {
 function DoctrineDarkFEX() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Arena", 1);
-    antecedentes[1] = newCaracteristica("Cibernético", 4);
-    antecedentes[2] = newCaracteristica("Fúria Assassina (SnH)", 5);
+    antecedentes[1] = newCaracteristica("Fúria Assassina (SnH)", 5);
+    antecedentes.push(newCaracteristica("Item de Poder (Garrote Elétrico)", 4));
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Armas Pesadas", 3);
@@ -129,7 +130,8 @@ function DoctrineDarkFEX() {
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Power Uppercut, Foot Sweep, Throw, Back Roll Throw, Killing Blade, Dark Spark, Jump, Ansatsuken",
+        ManobrasEspeciais: "Power Uppercut, Foot Sweep, Throw, Back Roll Throw, Killing Blade, Jump, Ansatsuken",
+        ItensDePoder: { "Garrote Elétrico": "Dark Spark" },
         Combos: "Fierce para Garrote (Dizzy); Foot Sweep para Back Roll Throw; Killing Blade para Dark Spark (Dizzy)",
         Gloria: 9,
         Honra: 1,

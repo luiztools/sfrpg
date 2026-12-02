@@ -2,7 +2,8 @@
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 5);
     antecedentes[1] = newCaracteristica("Contatos", 3);
-    antecedentes[2] = newCaracteristica("Cibernético", 5);
+    antecedentes.push(newCaracteristica("Item de Poder (Luva de Fogo)", 6));
+    antecedentes.push(newCaracteristica("Item de Poder (Luva de Choque)", 3));
 
     return {
         Nome: "Captain Commando",
@@ -48,7 +49,8 @@
         Apresamento: 3,
         Esportes: 4,
         Foco: 0,
-        ManobrasEspeciais: "Jump, Throw, Shock Treatment, Fireball, Yoga Flame",
+        ManobrasEspeciais: "Jump, Throw",
+        ItensDePoder: { "Luva de Fogo": "Fireball, Yoga Flame", "Luva de Choque": "Shock Treatment" },
         Combos: "Jab para Strong para Forward (Dizzy)",
         Gloria: 6,
         Honra: 7,
@@ -56,7 +58,7 @@
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 5
     };
 }
 

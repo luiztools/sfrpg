@@ -2,10 +2,14 @@ function NoFace() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 2);
     antecedentes[1] = newCaracteristica("Contatos", 3);
-    antecedentes[2] = newCaracteristica("Cibernético", 3);
-    antecedentes[3] = newCaracteristica("Fama", 2);
-    antecedentes[4] = newCaracteristica("Elemental (Fogo)", 5);
-    
+    antecedentes[2] = newCaracteristica("Fama", 2);
+    const tecnicas = [];
+    tecnicas[0] = newCaracteristica("Armas de Fogo", 4);
+    tecnicas[1] = newCaracteristica("Arremesso", 3);
+    const armas = [];
+    armas[0] = "Lança-Chamas";
+    armas[1] = "Molotov";
+
     const personagem = {
         Nome: "No Face",
         Estilo: "Forças Especiais",
@@ -44,8 +48,10 @@ function NoFace() {
         Apresamento: 3,
         Esportes: 2,
         Foco: 5,
-        ManobrasEspeciais: "Head Butt, Foot Sweep, Brain Cracker, Jump, Fire Strike, Yoga Flame, Fireball, Improved Fireball",
-        Combos: "Jab para Jab para Foot Sweep (Dizzy); Foot Sweep para Forward para Yoga Flame (Dizzy); Yoga Flame para Brain Cracker (Dizzy);",
+        NovasTecnicas: tecnicas,
+        Armas: armas,
+        ManobrasEspeciais: "Head Butt, Foot Sweep, Brain Cracker, Jump",
+        Combos: "Jab para Jab para Foot Sweep (Dizzy); Foot Sweep para Forward para Lança-Chamas (Dizzy); Lança-Chamas para Brain Cracker (Dizzy);",
         Gloria: 5,
         Honra: 1,
         Chi: 10,

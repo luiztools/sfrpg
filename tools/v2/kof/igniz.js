@@ -3,7 +3,6 @@ function Igniz() {
     antecedentes[0] = newCaracteristica("Aliados", 3);
     antecedentes[1] = newCaracteristica("Recursos", 5);
     antecedentes[2] = newCaracteristica("Apoio", 5);
-    antecedentes[3] = newCaracteristica("Cibernético", 5);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Chicote", 5);
@@ -61,7 +60,7 @@ function Igniz() {
         Bloqueio: 7,
         Apresamento: 4,
         Esportes: 5,
-        Foco: 0,
+        Foco: 5,
         NovasTecnicas: tecnicas,
         NovosTalentos: talentos,
         NovosConhecimentos: conhecimentos,

@@ -5,6 +5,7 @@ function RoseSF5() {
     antecedentes[2] = newCaracteristica("Fama", 2);
     antecedentes[3] = newCaracteristica("Recursos", 2);
     antecedentes[4] = newCaracteristica("Paranormal", 7);
+    antecedentes.push(newCaracteristica("Item de Poder (Echarpe)", 4));
 
     const talentos = [];
     talentos[0] = newCaracteristica("Instrução", 3);
@@ -52,14 +53,15 @@ function RoseSF5() {
         Apresamento: 4,
         Esportes: 4,
         Foco: 6,
-        ManobrasEspeciais: "Telekinesis, Jump, Soul Throw, Throw, Air Throw, Ducking Fierce, Slide Kick, Fireball, Missile Reflection, Energy Reflection, Power Uppercut, Telepathy, Mind Reading, Psychic Vise, Psychokinetic Channeling, Extendible Limbs, Soul Spiral, Soul Illusion, Ashura Senku",
+        ManobrasEspeciais: "Telekinesis, Jump, Soul Throw, Throw, Air Throw, Ducking Fierce, Slide Kick, Fireball, Missile Reflection, Energy Reflection, Power Uppercut, Telepathy, Mind Reading, Psychic Vise, Psychokinetic Channeling, Soul Spiral, Soul Illusion, Ashura Senku",
+        ItensDePoder: { "Echarpe": "Extendible Limbs" },
         Combos: "Energy Reflection para Fireball (dizzy), Slide Kick para Ducking Fierce (dizzy), Short para Soul Throw",
         Gloria: 4,
         Honra: 10,
         Chi: 10,
         ForcaVontade: 8,
         Saude: 20,
-        Divisao: "Estilo Livre",
+        Divisao: "Duelistas",
         Posto: 9
     };
     return rose;
@@ -72,6 +74,7 @@ function RoseSF4() {
     antecedentes[2] = newCaracteristica("Fama", 1);
     antecedentes[3] = newCaracteristica("Recursos", 2);
     antecedentes[4] = newCaracteristica("Paranormal", 6);
+    antecedentes.push(newCaracteristica("Item de Poder (Echarpe)", 4));
 
     const talentos = [];
     talentos[0] = newCaracteristica("Instrução", 2);
@@ -119,14 +122,15 @@ function RoseSF4() {
         Apresamento: 4,
         Esportes: 4,
         Foco: 6,
-        ManobrasEspeciais: "Telekinesis, Jump, Soul Throw, Throw, Air Throw, Ducking Fierce, Slide Kick, Fireball, Missile Reflection, Energy Reflection, Power Uppercut, Telepathy, Mind Reading, Psychic Vise, Psychokinetic Channeling, Extendible Limbs, Soul Spiral, Soul Illusion, Ashura Senku",
+        ManobrasEspeciais: "Telekinesis, Jump, Soul Throw, Throw, Air Throw, Ducking Fierce, Slide Kick, Fireball, Missile Reflection, Energy Reflection, Power Uppercut, Telepathy, Mind Reading, Psychic Vise, Psychokinetic Channeling, Soul Spiral, Soul Illusion, Ashura Senku",
+        ItensDePoder: { "Echarpe": "Extendible Limbs" },
         Combos: "Energy Reflection para Fireball (dizzy), Slide Kick para Ducking Fierce (dizzy), Short para Soul Throw",
         Gloria: 3,
         Honra: 9,
         Chi: 10,
         ForcaVontade: 7,
         Saude: 18,
-        Divisao: "Estilo Livre",
+        Divisao: "Duelistas",
         Posto: 8
     };
     return rose;
@@ -138,6 +142,7 @@ function RoseZ3() {
     antecedentes[1] = newCaracteristica("Arena", 2);
     antecedentes[2] = newCaracteristica("Recursos", 2);
     antecedentes[3] = newCaracteristica("Paranormal", 5);
+    antecedentes.push(newCaracteristica("Item de Poder (Echarpe)", 4));
 
     const talentos = [];
     talentos[0] = newCaracteristica("Instrução", 1);
@@ -185,14 +190,15 @@ function RoseZ3() {
         Apresamento: 3,
         Esportes: 4,
         Foco: 6,
-        ManobrasEspeciais: "Telekinesis, Jump, Soul Throw, Throw, Air Throw, Ducking Fierce, Slide Kick, Fireball, Missile Reflection, Energy Reflection, Power Uppercut, Telepathy, Mind Reading, Psychic Vise, Psychokinetic Channeling, Extendible Limbs, Soul Spiral, Soul Illusion, Ashura Senku",
+        ManobrasEspeciais: "Telekinesis, Jump, Soul Throw, Throw, Air Throw, Ducking Fierce, Slide Kick, Fireball, Missile Reflection, Energy Reflection, Power Uppercut, Telepathy, Mind Reading, Psychic Vise, Psychokinetic Channeling, Soul Spiral, Soul Illusion, Ashura Senku",
+        ItensDePoder: { "Echarpe": "Extendible Limbs" },
         Combos: "Energy Reflection para Fireball (dizzy), Slide Kick para Ducking Fierce (dizzy), Short para Soul Throw",
         Gloria: 2,
         Honra: 8,
         Chi: 9,
         ForcaVontade: 6,
         Saude: 15,
-        Divisao: "Estilo Livre",
+        Divisao: "Duelistas",
         Posto: 7
     };
     return rose;

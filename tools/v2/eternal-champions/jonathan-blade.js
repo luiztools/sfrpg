@@ -1,10 +1,11 @@
 function JonathanBlade() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Cibernético", 4);
-    antecedentes[1] = newCaracteristica("Aliados", 2);
-    antecedentes[2] = newCaracteristica("Recursos", 2);
-    antecedentes[3] = newCaracteristica("Fama", 1);
-    antecedentes[4] = newCaracteristica("Contatos", 2);
+    antecedentes[0] = newCaracteristica("Aliados", 2);
+    antecedentes[1] = newCaracteristica("Recursos", 2);
+    antecedentes[2] = newCaracteristica("Fama", 1);
+    antecedentes[3] = newCaracteristica("Contatos", 2);
+    antecedentes.push(newCaracteristica("Item de Poder (Bracelete Congelante)", 3));
+    antecedentes.push(newCaracteristica("Item de Poder (Bracelete de Choque)", 3));
 
     return {
         Nome: "Jonathan Blade",
@@ -48,7 +49,8 @@ function JonathanBlade() {
         Apresamento: 3,
         Esportes: 3,
         Foco: 0,
-        ManobrasEspeciais: "Jump, Throw, Ice Blast, Back Roll Throw, Maka Wara, Flying Body Spear, Shock Treatment, Disarming",
+        ManobrasEspeciais: "Jump, Throw, Back Roll Throw, Maka Wara, Flying Body Spear, Disarming",
+        ItensDePoder: { "Bracelete Congelante": "Ice Blast", "Bracelete de Choque": "Shock Treatment" },
         Combos: "Strong para Strong para Fierce (Dizzy), Bloqueio para Throw",
         Gloria: 4,
         Honra: 5,
@@ -56,7 +58,7 @@ function JonathanBlade() {
         ForcaVontade: 3,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 5,
+        Posto: 4,
         Vitorias: 25,
         Derrotas: 2,
         Empates: 3,

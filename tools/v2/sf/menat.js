@@ -4,6 +4,7 @@ function Menat() {
     antecedentes[1] = newCaracteristica("Arena", 3);
     antecedentes[2] = newCaracteristica("Sensei", 3);
     antecedentes[3] = newCaracteristica("Paranormal", 4);
+    antecedentes.push(newCaracteristica("Item de Poder (Bola de Cristal)", 4));
 
     const personagem = {
         Nome: "Menat",
@@ -48,14 +49,15 @@ function Menat() {
         Apresamento: 4,
         Esportes: 5,
         Foco: 6,
-        ManobrasEspeciais: "Jump, Throw, Power Uppercut, Handstand Kick, Flying Body Spear, Air Throw, Missile Reflection, Energy Reflection, Double Hit Kick, Slide Kick, Fireball, Repeating Fireball, Psychokinetic Channeling, Extendible Limbs, Flying Heel Stomp, Accuracy, Flying Fireball, Telekinesis",
+        ManobrasEspeciais: "Jump, Throw, Power Uppercut, Handstand Kick, Flying Body Spear, Air Throw, Missile Reflection, Energy Reflection, Double Hit Kick, Slide Kick, Fireball, Repeating Fireball, Psychokinetic Channeling, Flying Heel Stomp, Accuracy, Flying Fireball, Telekinesis",
+        ItensDePoder: { "Bola de Cristal": "Extendible Limbs" },
         Combos: "Jab para Psychokinetic + Fierce (dizzy), Strong para Fierce (dizzy), Double Hit Kick para Slide Kick",
         Gloria: 5,
         Honra: 7,
         Chi: 10,
         ForcaVontade: 7,
         Saude: 20,
-        Divisao: "Estilo Livre",
+        Divisao: "Duelistas",
         Posto: 9
     };
     return personagem;

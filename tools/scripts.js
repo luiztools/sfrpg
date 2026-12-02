@@ -537,6 +537,7 @@ function calcPC(char) {
      *            só as 10 maiores contam (um combate tem 10 turnos); as demais são ignoradas
      * Combos = soma os 'para', '2x', '3x' (vale 2) e os dizzy (maiúsculo ou minúsculo)
      * FdV e Chi = soma (peso 1)
+     * Item de Poder = 1 por ponto de cada item (as manobras que só o item dá não contam)
      * Saúde = soma (peso 1)
      * */
 
@@ -559,7 +560,7 @@ function calcPC(char) {
 
     const techPC = techniques.reduce((a, b) => a + (Number(b) || 0), 0) * 2;//técnicas têm peso 2
 
-    const manobrasEspeciais = char.ManobrasEspeciais.split(/[,;]/g).filter(m => m && m.trim()) || [];
+    const manobrasEspeciais = (char.ManobrasEspeciais || "").split(/[,;]/g).filter(m => m && m.trim()) || [];
 
     const manobrasComArmas = typeof getManobrasComArmas === "function" ? getManobrasComArmas(char) : [];
     const pcManobras = manobrasEspeciais.map(m => getPCManobra(normalizarNomeManobra(m), char))
@@ -574,7 +575,11 @@ function calcPC(char) {
     //de técnicas (acima) e os demais antecedentes não contam
     const backgroundPC = (char.Antecedentes || []).some(an => /Fúria Assassina/i.test(an.Nome)) ? 1 : 0;
 
-    char.PC = attrPC + techPC + manPC + comboPC + fdvChiPC + saudePC + backgroundPC;
+    //Item de Poder: 1 PC por ponto de cada item, independente do efeito; as manobras que só o item dá (campo ItensDePoder,
+    //fora de ManobrasEspeciais) não entram no PC das manobras
+    const itemPC = (char.Antecedentes || []).filter(an => /^Item de Poder/i.test(an.Nome)).reduce((t, an) => t + (Number(an.Valor) || 0), 0);
+
+    char.PC = attrPC + techPC + manPC + comboPC + fdvChiPC + saudePC + backgroundPC + itemPC;
     return char;
 }
 
@@ -922,13 +927,20 @@ function AutoGeradorA(nome, jogador, cronica, estilo, escola, equipe, time, conc
     return personagem;
 }
 
+//manobras exibidas na ficha: as aprendidas e, depois, as que só o Item de Poder dá (ver itensDePoder em manobras.js)
+function manobrasDaFicha(p) {
+    const doItem = typeof manobrasSoDoItem === "function" ? manobrasSoDoItem(p) : [];
+    if (!doItem.length) return p.ManobrasEspeciais;
+    return (p.ManobrasEspeciais || "").replace(/[;,\s]+$/, "") + ";" + doItem.join(";");
+}
+
 function AutoGeradorP(p) {
     return AutoGerador(p.Nome, p.Jogador, p.Cronica, p.Estilo, p.Escola, p.Equipe, p.Time, p.Conceito, p.Assinatura,
         p.Forca, p.Destreza, p.Vigor, p.Carisma, p.Manipulacao, p.Aparencia, p.Percepcao, p.Inteligencia, p.Raciocinio, p.Prontidao, p.Interrogacao,
         p.Intimidacao, p.Perspicacia, p.Manha, p.Labia, p.LutaCega, p.Conducao, p.Lideranca, p.Seguranca, p.Furtividade, p.Sobrevivencia,
         p.Arena, p.Computador, p.Investigacao, p.Medicina, p.Misterios, p.Estilos, p.Antecedentes, p.Gloria, p.Honra,
         p.Divisao, p.Posto || "", p.Soco, p.Chute, p.Bloqueio, p.Apresamento, p.Esportes, p.Foco, p.Chi, p.ForcaVontade, p.Saude,
-        p.ManobrasEspeciais, p.Combos || "", p.NovasTecnicas, p.NovosTalentos, p.NovasPericias, p.NovosConhecimentos, p.PC, p.XPTotal);
+        manobrasDaFicha(p), p.Combos || "", p.NovasTecnicas, p.NovosTalentos, p.NovasPericias, p.NovosConhecimentos, p.PC, p.XPTotal);
 }
 
 function GeraLinkEstilo(estilo) {

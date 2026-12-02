@@ -1,8 +1,7 @@
 function ZeroClone() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 2);
-    antecedentes[1] = newCaracteristica("Cibernético", 5);
-    antecedentes[2] = newCaracteristica("Apoio", 5);
+    antecedentes[1] = newCaracteristica("Apoio", 5);
 
     const personagem = {
         Nome: "Zero Clone (Ling)",
@@ -47,7 +46,7 @@ function ZeroClone() {
         Bloqueio: 5,
         Apresamento: 4,
         Esportes: 5,
-        Foco: 0,
+        Foco: 5,
         ManobrasEspeciais: "Jump, Throw, Power Uppercut, Elemental Rage, Shock Treatment, Rekka Ken, Flash Kick, Face Slam, Maka Wara, Energy Reflection, Missile Reflection, Haymaker, Repeating Fireball, Fireball, Levitation",
         Combos: "",
         Gloria: 7,
@@ -64,9 +63,8 @@ function ZeroClone() {
 function ZeroOriginal() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 2);
-    antecedentes[1] = newCaracteristica("Cibernético", 5);
-    antecedentes[2] = newCaracteristica("Apoio", 5);
-    antecedentes[3] = newCaracteristica("Mascote", 3);
+    antecedentes[1] = newCaracteristica("Apoio", 5);
+    antecedentes[2] = newCaracteristica("Mascote", 3);
 
     const personagem = {
         Nome: "Zero (Original)",
@@ -111,7 +109,7 @@ function ZeroOriginal() {
         Bloqueio: 5,
         Apresamento: 4,
         Esportes: 5,
-        Foco: 0,
+        Foco: 5,
         ManobrasEspeciais: "Jump, Throw, Power Uppercut, Elemental Rage, Shock Treatment, Rekka Ken, Flash Kick, Face Slam, Maka Wara, Energy Reflection, Missile Reflection, Haymaker, Repeating Fireball, Fireball, Levitation",
         Combos: "",
         Gloria: 7,

@@ -147,6 +147,7 @@ function RaidenMKX() {
     antecedentes[0] = newCaracteristica("Aliados", 5);
     antecedentes[1] = newCaracteristica("Fama", 1);
     antecedentes[2] = newCaracteristica("Elemental (Eletricidade)", 5);
+    antecedentes.push(newCaracteristica("Item de Poder (Amuleto de Raiden)", 3));
 
     const talentos = [];
     talentos[0] = newCaracteristica("Instrução", 5);
@@ -204,6 +205,7 @@ const tecnicas = [];
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Power Uppercut, Throw, Shock Treatment, Yoga Teleport, Flying Head Butt, Lightning, Psychokinetic Channeling, Improved Yoga Teleport, Double Hit Kick, Dragon Punch, Back Breaker, Knee Basher, Flying Body Spear",
+        ItensDePoder: { "Amuleto de Raiden": "Zen No Mind" },
         Combos: "Strong para Power Uppercut para Roundhouse (dizzy); Throw para Flyng Head Butt; Jab para Jab para Power Uppercut (dizzy); Forward para Forward para Roundhouse (dizzy); Forward para Forward para Jab (Dizzy)",
         Gloria: 10,
         Honra: 10,
