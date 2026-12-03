@@ -48,7 +48,7 @@
         ForcaVontade: 6,
         Saude: 13,
         Divisao: "Tradicional",
-        Posto: 2
+        Posto: 1
     };
     return samson;
 }

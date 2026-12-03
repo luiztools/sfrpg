@@ -46,7 +46,7 @@ function Matrix() {
         ForcaVontade: 5,
         Saude: 17,
         Divisao: "Tradicional",
-        Posto: 5
+        Posto: 4
     };
     return personagem;
 }

@@ -128,7 +128,7 @@ function EduSFAlpha() {
         ForcaVontade: 6,
         Saude: 15,
         Divisao: "Tradicional",
-        Posto: 6
+        Posto: 4
     };
     return personagem;
 }
@@ -199,7 +199,7 @@ function EduSF2() {
         ForcaVontade: 7,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }

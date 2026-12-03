@@ -193,7 +193,7 @@ function GuileSF5() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 10
+        Posto: 9
     };
     return guile;
 }
@@ -270,10 +270,10 @@ function GuileSF6() {
 let npc;
 if (getParameterByName('age') === 'sfa')
     npc = GuileSFZ3();
-else if (getParameterByName('age') === 'sf2' || getParameterByName('age') === 'sf4')
-    npc = GuileSF2();
+else if (getParameterByName('age') === 'sf5' || getParameterByName('age') === 'sf3')
+    npc = GuileSF5();
 else if (getParameterByName('age') === 'sf6')
     npc = GuileSF6();
 else
-    npc = GuileSF5();
+    npc = GuileSF2();
 npc = calcPC(npc);

@@ -3244,9 +3244,9 @@ const manobrasMeta = {
 		ID: "weapon-choke",
 		Oficial: false,
 		Tecnica: "Chicote",
-		PR: [{ "Chicote": 3 }, { "Apresamento": 1 }],
-		Descricao: "O lutador passa o chicote em volta do pescoço do oponente, o enforcando.",
-		Sistema: "isto é considerado um Apresamento Sustentado e, enquanto a técnica Chicote é usada para o cálculo de Dano, é a técnica Apresamento que é usada para o limite de turnos. Se for mantido por três turnos, o oponente fica automaticamente Atordoado.\n\nO alcance é o mesmo da arma que estiver utilizando.",
+		PR: [{ Ou: [{ "Chicote": 3 }, { "Bastão": 3 }, { "Lança": 3 }] }, { "Apresamento": 1 }],
+		Descricao: "O lutador passa o chicote, o bastão ou a lança em volta do pescoço do oponente, o enforcando.",
+		Sistema: "isto é considerado um Apresamento Sustentado e, enquanto a técnica da arma (Chicote, Bastão ou Lança) é usada para o cálculo de Dano, é a técnica Apresamento que é usada para o limite de turnos. Se for mantido por três turnos, o oponente fica automaticamente Atordoado.\n\nNo caso de chicotes, o alcance deve ser suficiente para \"entrar\" no hexe do adversário com a arma. No caso de Bastão e Lança, tem de entrar no hexe do adversário fisicamente para conseguir usar.",
 		Img: "2026/11/weapon-choke.png",
 	},
 	"Strangle Throw": {

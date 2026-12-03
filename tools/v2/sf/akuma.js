@@ -241,11 +241,10 @@ function AkumaSF6() {
 let npc;
 if (getParameterByName('age') === 'sfa')
     npc = AkumaZ3();
-else if (getParameterByName('age') === 'sf2' || getParameterByName('age') === 'sf4')
-    npc = AkumaSF2();
 else if (getParameterByName('age') === 'sf5' || getParameterByName('age') === 'sf3')
     npc = AkumaSF5();
-else
+else if (getParameterByName('age') === 'sf6')
     npc = AkumaSF6();
-
+else
+    npc = AkumaSF2();
 npc = calcPC(npc);

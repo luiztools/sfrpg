@@ -17,7 +17,7 @@ Complementa a skill `personagem-sfrpg`: o que estiver lá vale aqui, e estas reg
 ## Ficha
 
 - Uma única versão (`Cronica: "Dragon"`, `Jogador: "NPC"`), sem `age`; o arquivo termina com `const npc = calcPC(<Funcao>());`.
-- **Posto pela média de PC por Posto** (skill `posto-sfrpg`), pois o ebook não define e Bruce começa como iniciante: Bruce Lee e Williams 1, Johnny Sun e Luke Sun 3, Senhor Han e Demônio Samurai 4. Divisão `Livre`, ou `Duelistas` para quem porta arma (Senhor Han, Demônio Samurai).
+- **Posto pela média de PC por Posto** (skill `posto-sfrpg`), pois o ebook não define e Bruce começa como iniciante: Bruce Lee e Williams 1, Johnny Sun e Luke Sun 3, Senhor Han e Demônio Samurai 5 (revisão de 2026-12-03). Divisão `Livre`, ou `Duelistas` para quem porta arma (Senhor Han, Demônio Samurai).
 - Adaptações: Demônio Samurai (estilo "Desconhecido") → `Jeet Kune Dô`, técnica Lança 5 com a arma `Naginata`; a armadura (+2 Absorção) fica só no texto do post. Tem o antecedente `Espectro` 3 (volta sempre, ilusão do corpo, naginata ligada a ele), com a seção "Demônio Samurai como Espectro", o banner e a tag `espectro` e o item na lista "Personagens Espectros" do post `netherrealm` (franquia "Dragon", linkando `dragon-rpg`). Senhor Han não tem técnica de garra no ebook: recebe `Garra` no nível do Soco (3) e a arma `Garra`. Luke Sun tem combo com Spinning Back Fist sem tê-la na lista: a manobra foi acrescentada. Williams tem "Segurança" sem pontos no ebook: ficou 1. As linhas repetidas de Jab/Strong na tabela do Williams são erro de diagramação e foram ignoradas.
 
 ## Post do personagem

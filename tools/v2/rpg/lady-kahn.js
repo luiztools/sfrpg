@@ -50,7 +50,7 @@ function LadyKahn() {
         ForcaVontade: 6,
         Saude: 14,
         Divisao: "Tradicional",
-        Posto: 6
+        Posto: 5
     };
     return personagem;
 }

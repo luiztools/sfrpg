@@ -69,7 +69,7 @@ function LiliTk8() {
     personagem.Chi = 5;
     personagem.ForcaVontade = 9;
     personagem.Saude = 20;
-    personagem.Posto = 7;
+    personagem.Posto = 8;
     return personagem;
 }
 

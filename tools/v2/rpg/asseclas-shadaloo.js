@@ -66,7 +66,7 @@
         ForcaVontade: 4,
         Saude: 10,
         Divisao: "Duelistas",
-        Posto: 1
+        Posto: 2
     };
     return personagem;
 }
@@ -201,7 +201,7 @@ function MongeMaligno() {
         ForcaVontade: 3,
         Saude: 10,
         Divisao: "Duelistas",
-        Posto: 1
+        Posto: 3
     };
     return personagem;
 }

@@ -134,7 +134,7 @@ function KietSFAlpha() {
         ForcaVontade: 8,
         Saude: 14,
         Divisao: "Tradicional",
-        Posto: 6
+        Posto: 4
     };
     return personagem;
 }
@@ -207,7 +207,7 @@ function KietSF2() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Tradicional",
-        Posto: 8
+        Posto: 6
     };
     return personagem;
 }

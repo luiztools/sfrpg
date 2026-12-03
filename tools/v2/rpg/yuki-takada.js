@@ -54,7 +54,7 @@
         ForcaVontade: 4,
         Saude: 12,
         Divisao: "Tradicional",
-        Posto: 8
+        Posto: 7
     };
     return Yuki;
 }

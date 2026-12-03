@@ -117,7 +117,7 @@ function RebaMiller() {
         ForcaVontade: 6,
         Saude: 10,
         Divisao: "Estilo Livre",
-        Posto: 3
+        Posto: 2
     };
     return personagem;
 }
@@ -241,7 +241,7 @@ function KO() {
         ForcaVontade: 5,
         Saude: 10,
         Divisao: "Estilo Livre",
-        Posto: 1
+        Posto: 2
     };
     return personagem;
 }

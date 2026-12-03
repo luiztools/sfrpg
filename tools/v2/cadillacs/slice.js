@@ -137,7 +137,7 @@ function Slissauro() {
         ForcaVontade: 7,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 9
     };
 }
 

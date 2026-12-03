@@ -7,9 +7,9 @@
 // (pasta, arquivo, age, nome, crônica, PC, Posto atual, Posto sugerido), no formato lido por aplicar.js depois de editado.
 const vm = require("vm"), fs = require("fs"), path = require("path");
 
-// Tabela calibrada em 2026-11-30 (médias de PC por Posto das fichas de v2/rpg e v2/sf, com os Postos 5 e 6 trocados
+// Tabela calibrada em 2026-12-03 (médias de PC por Posto das fichas de v2/rpg e v2/sf, com os Postos 5 e 6 trocados
 // para a progressão ficar crescente). Só recalibre quando o usuário pedir (ver SKILL.md).
-const MEDIAS = { 1: 79.0, 2: 100.8, 3: 120.8, 4: 137.1, 5: 153.7, 6: 159.1, 7: 171.9, 8: 190.5, 9: 207.6, 10: 238.7 };
+const MEDIAS = { 1: 116.5, 2: 156.5, 3: 184.8, 4: 206.1, 5: 231.3, 6: 238.0, 7: 257.3, 8: 279.2, 9: 301.3, 10: 341.2 };
 
 const base = fs.readFileSync("manobras.js", "utf8") + ";" + fs.readFileSync("scripts.js", "utf8");
 function carregar(arquivo, age) {

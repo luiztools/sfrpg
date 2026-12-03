@@ -61,7 +61,7 @@ function EijiKisaragi() {
         ForcaVontade: 5,
         Saude: 16,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }

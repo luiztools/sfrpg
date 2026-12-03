@@ -56,7 +56,7 @@ function CombotTk4() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 6
+        Posto: 4
     };
 }
 

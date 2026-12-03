@@ -66,7 +66,7 @@ function CodyZ3() {
         ForcaVontade: 8,
         Saude: 12,
         Divisao: "Duelistas",
-        Posto: 6
+        Posto: 5
     };
     return cody;
 }

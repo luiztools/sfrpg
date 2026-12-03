@@ -53,7 +53,7 @@
         ForcaVontade: 10,
         Saude: 12,
         Divisao: "Tradicional",
-        Posto: 1
+        Posto: 2
     };
     return jessica;
 }
@@ -104,7 +104,7 @@ function ChenTsu() {
         ForcaVontade: 4,
         Saude: 10,
         Divisao: "Tradicional",
-        Posto: 3
+        Posto: 2
     };
     return chentsu;
 }
@@ -160,7 +160,7 @@ function Koey() {
         ForcaVontade: 6,
         Saude: 10,
         Divisao: "Estilo Livre",
-        Posto: 1
+        Posto: 2
     };
     return koey;
 }

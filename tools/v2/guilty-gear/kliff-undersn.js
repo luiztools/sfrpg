@@ -62,7 +62,7 @@ function KliffUndersnGG() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
 }
 

@@ -64,7 +64,7 @@ function Frost() {
         ForcaVontade: 6,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
     return personagem;
 }

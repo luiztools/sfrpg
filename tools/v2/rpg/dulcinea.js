@@ -59,7 +59,7 @@
         ForcaVontade: 8,
         Saude: 10,
         Divisao: "Duelistas",
-        Posto: 4
+        Posto: 6
     };
     return Dulcinea;
 }

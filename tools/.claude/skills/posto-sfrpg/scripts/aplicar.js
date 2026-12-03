@@ -14,6 +14,7 @@
 const vm = require("vm"), fs = require("fs");
 const base = fs.readFileSync("manobras.js", "utf8") + ";" + fs.readFileSync("scripts.js", "utf8");
 const gravar = process.argv.includes("--gravar");
+const ORIGINAIS_SF2 = ["ryu", "ken", "chun-li", "guile", "blanka", "zangief", "e-honda", "dhalsim", "balrog", "vega", "sagat", "m-bison", "cammy", "fei-long", "dee-jay", "t-hawk"].map(f => `v2/sf/${f}.js`);
 function rodar(src, age) {
     const q = age && age !== "-" ? "?age=" + age : "";
     const loc = { href: "http://x/_character.php" + q, search: q };
@@ -53,6 +54,12 @@ for (const [arq, tg] of Object.entries(alvos)) {
     for (const a of ages) { try { depois[a] = rodar(novo, a).Posto; } catch (e) {} }
     for (const [a, v] of Object.entries(tg)) if (depois[a] !== v) avisos.push(`${a}: queria ${v}, ficou ${depois[a]}`);
     for (const a of ages) if (!(a in tg) && depois[a] !== antes[a]) avisos.push(`${a}: colateral ${antes[a]}->${depois[a]}`);
+    //Posto oficial (livro) da versão SF2 dos 16 de SF2 nunca muda (v2/sf/REGRAS.md): bloqueia a gravação se ele mudar
+    let bloqueado = false;
+    if (ORIGINAIS_SF2.includes(arq)) {
+        const sf2Antes = rodar(src, "sf2").Posto, sf2Depois = rodar(novo, "sf2").Posto;
+        if (sf2Antes !== sf2Depois) { bloqueado = true; avisos.push(`sf2: Posto oficial do livro (${sf2Antes}) não pode mudar, nada gravado`); }
+    }
     console.log(`${arq}: ` + Object.entries(tg).map(([a, v]) => `${a} ${antes[a]}->${depois[a]}`).join(", ") + (avisos.length ? "  !! " + avisos.join("; ") : ""));
-    if (gravar && novo !== src) fs.writeFileSync(arq, (bom ? "﻿" : "") + novo);
+    if (gravar && !bloqueado && novo !== src) fs.writeFileSync(arq, (bom ? "﻿" : "") + novo);
 }

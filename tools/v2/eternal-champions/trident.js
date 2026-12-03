@@ -63,7 +63,7 @@ function Trident() {
         ForcaVontade: 5,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 7,
+        Posto: 6,
         Vitorias: 22,
         Derrotas: 4,
         Empates: 5,

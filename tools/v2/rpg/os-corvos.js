@@ -153,7 +153,7 @@ function DenzilKincaid() {
         ForcaVontade: 6,
         Saude: 10,
         Divisao: "Estilo Livre",
-        Posto: 1
+        Posto: 2
     };
     return denzil;
 }
@@ -204,7 +204,7 @@ function AmandaRaintree() {
         ForcaVontade: 5,
         Saude: 10,
         Divisao: "Estilo Livre",
-        Posto: 1
+        Posto: 2
     };
     return amanda;
 }

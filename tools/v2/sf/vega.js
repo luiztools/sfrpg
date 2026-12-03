@@ -228,8 +228,8 @@ function VegaSFZ3() {
 let npc;
 if (getParameterByName('age') === 'sfa')
     npc = VegaSFZ3();
-else if (getParameterByName('age') === 'sf2' || getParameterByName('age') === 'sf4')
-    npc = VegaSF2();
-else
+else if (getParameterByName('age') === 'sf5' || getParameterByName('age') === 'sf3')
     npc = VegaSF5();
+else
+    npc = VegaSF2();
 npc = calcPC(npc);

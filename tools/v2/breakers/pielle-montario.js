@@ -64,7 +64,7 @@ function PielleBreakers() {
         ForcaVontade: 6,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 9
     };
 }
 

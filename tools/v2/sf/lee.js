@@ -47,7 +47,7 @@ function LeeSF1() {
         ForcaVontade: 7,
         Saude: 18,
         Divisao: "Tradicional",
-        Posto: 5
+        Posto: 6
     };
     return calcPC(lee);
 }

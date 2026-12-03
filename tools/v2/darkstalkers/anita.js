@@ -63,7 +63,7 @@ function AnitaDS() {
         ForcaVontade: 6,
         Saude: 10,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 

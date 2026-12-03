@@ -45,7 +45,7 @@ function DanniClaw() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 5
+        Posto: 6
     };
     return personagem;
 }

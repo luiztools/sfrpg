@@ -55,7 +55,7 @@
         ForcaVontade: 6,
         Saude: 10,
         Divisao: "Nenhuma",
-        Posto: 1
+        Posto: 2
     };
     return personagem;
 }

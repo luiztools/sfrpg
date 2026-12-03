@@ -61,7 +61,7 @@ function Sinclair() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 8
     };
     return personagem;
 }

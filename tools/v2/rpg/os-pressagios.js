@@ -128,7 +128,7 @@ function Blade() {
         ForcaVontade: 8,
         Saude: 10,
         Divisao: "Duelistas",
-        Posto: 1
+        Posto: 3
     };
     return blade;
 }
@@ -302,7 +302,7 @@ function Siren() {
         ForcaVontade: 6,
         Saude: 10,
         Divisao: "Tradicional",
-        Posto: 1
+        Posto: 2
     };
     return siren;
 }

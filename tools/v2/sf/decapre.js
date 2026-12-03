@@ -141,7 +141,7 @@ function DecapreSF4() {
         ForcaVontade: 7,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 9
     };
     return decapre;
 }
@@ -215,7 +215,7 @@ function DecapreSFZ3() {
         ForcaVontade: 6,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 8
     };
     return decapre;
 }

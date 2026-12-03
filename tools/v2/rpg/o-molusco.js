@@ -56,7 +56,7 @@ function OMolusco() {
         ForcaVontade: 7,
         Saude: 17,
         Divisao: "Estilo Livre",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }

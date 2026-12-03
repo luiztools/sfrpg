@@ -121,7 +121,7 @@ function DarkAsh() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 10
+        Posto: 9
     };
     return personagem;
 }

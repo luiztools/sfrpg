@@ -9,26 +9,26 @@ O Posto mede o status do lutador no circuito. Quando a fonte não define o Posto
 
 ## Tabela de referência (fixa)
 
-Calibrada em 2026-11-30 com as médias de PC por Posto das fichas `.js` de `v2/rpg/` e `v2/sf/` (versão `age=sf2` de quem tem várias), **com os valores dos Postos 5 e 6 trocados** para a progressão ficar crescente (decisão do usuário). Os números ficam fixos: não recalcule a cada uso.
+Calibrada em 2026-12-03, depois da revisão das regras de PC (manobras: dano +3 por hit, movimento + 3, efeitos especiais; ficha: atributos físicos peso 3, técnicas peso 3 só nas três maiores de ataque + Bloqueio + Esportes, Saúde/Chi/FdV peso 2), com as médias de PC por Posto das fichas `.js` de `v2/rpg/` (`?age=sf2`) e `v2/sf/` (versão `age=sf2`, que é a SF2 ou a SF4; quem não tem nenhuma das duas entra com a versão mais fraca), **com os valores dos Postos 5 e 6 trocados** para a progressão ficar crescente (decisão do usuário). Os números ficam fixos: não recalcule a cada uso.
 
 | Posto | PC médio | Faixa de PC que dá esse Posto |
 |---|---|---|
-| 1 | 79,0 | até 89 |
-| 2 | 100,8 | 90 a 110 |
-| 3 | 120,8 | 111 a 128 |
-| 4 | 137,1 | 129 a 145 |
-| 5 | 153,7 | 146 a 156 |
-| 6 | 159,1 | 157 a 165 |
-| 7 | 171,9 | 166 a 181 |
-| 8 | 190,5 | 182 a 199 |
-| 9 | 207,6 | 200 a 223 |
-| 10 | 238,7 | 224 ou mais |
+| 1 | 116,5 | até 136 |
+| 2 | 156,5 | 137 a 170 |
+| 3 | 184,8 | 171 a 195 |
+| 4 | 206,1 | 196 a 218 |
+| 5 | 231,3 | 219 a 234 |
+| 6 | 238,0 | 235 a 247 |
+| 7 | 257,3 | 248 a 268 |
+| 8 | 279,2 | 269 a 290 |
+| 9 | 301,3 | 291 a 321 |
+| 10 | 341,2 | 322 ou mais |
 
-Os mesmos números estão em `MEDIAS`, no script `calcular.js`. **Recalibrar** só quando o usuário pedir: recalcule as médias de `v2/rpg/` e `v2/sf/` (todas as fichas com `?age=sf2`), mostre-as ao usuário, corrija com ele as inversões (um Posto com média menor que a do Posto anterior) e atualize esta tabela e o `MEDIAS` juntos.
+Os mesmos números estão em `MEDIAS`, no script `calcular.js`. **Recalibrar** só quando o usuário pedir (ou quando as regras de PC mudarem): recalcule as médias de `v2/rpg/` (`?age=sf2`) e `v2/sf/` (versão `age=sf2` = SF2/SF4; sem ela, a versão mais fraca), mostre-as ao usuário, corrija com ele as inversões (um Posto com média menor que a do Posto anterior) e atualize esta tabela e o `MEDIAS` juntos.
 
 ## Regras
 
-1. **Posto da fonte vale mais que o PC.** Se o livro, o PDF ou o suplemento define o Posto, ele fica, salvo decisão do usuário registrada no `REGRAS.md` da franquia. Exemplos fixados pelo usuário: os 16 lutadores de SF2 na versão SF2 (Ryu 10, os outros 9; ver `v2/sf/REGRAS.md`); A Coisa Que Não Devia Existir, Posto 6 (`v2/rpg/REGRAS.md`).
+1. **Posto da fonte vale mais que o PC.** Se o livro, o PDF ou o suplemento define o Posto, ele fica, salvo decisão do usuário registrada no `REGRAS.md` da franquia. Exemplos fixados pelo usuário: os 16 lutadores de SF2 na versão SF2 (Ryu 10, os outros 9, valores do livro oficial; **jamais mudam**, nem em recalibração da tabela ou mudança nas regras de PC: o `aplicar.js` recusa gravar se o Posto da versão SF2 deles mudar; ver `v2/sf/REGRAS.md`); A Coisa Que Não Devia Existir, Posto 6 (`v2/rpg/REGRAS.md`).
 2. **Teto padrão de 8** para Posto calculado pelo PC: 9 é só para a elite mundial e 10 é raríssimo, e PC alto sozinho não basta. Cada franquia pode ter regra própria de quem chega a 9 ou 10 (chefes, Hero Team, número de jogos...): **leia sempre o `REGRAS.md` da pasta** antes de aplicar. **Regra geral (decisão do usuário em 2026-11-30): o protagonista de uma franquia que já participou de pelo menos 3 jogos (contados até o jogo da versão) libera o Posto 10, se tiver PC para isso**, mesmo onde o `REGRAS.md` reserva o 10 aos chefes (ex.: Liu Kang MK4/MKX, Sol Badguy, Billy e Jimmy Lee, Demitri e Morrigan, Kairi em Fighting EX, Jago). Em revisões, o usuário pode suspender o teto; isso vale só para aquela revisão.
 3. **Posto 0 não se usa:** quem estiver com Posto 0 recebe o Posto calculado (decisão do usuário em 2026-11-30).
 4. **Ordem dos jogos:** um mesmo personagem, em versões diferentes, nunca cai de Posto em um jogo mais novo nem sobe de Posto em um jogo mais antigo; o Posto pode ficar igual. A ordem é a da cronologia da franquia (ex.: SF1 < Alpha < SF2/SF4 < SF5/SF3 < SF6; Tekken `tk1` < `tk3` < `tk4` < `tk8`; AoF/FF < KoF < Garou). Só vale outra coisa se houver exceção no `REGRAS.md` da pasta do personagem (ex.: M. Bison, mais forte na Alpha que na SF2). Se o PC pedir o contrário, iguale o Posto da versão em conflito ao da versão vizinha ou consulte o usuário.

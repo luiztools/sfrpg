@@ -47,7 +47,7 @@ function Rix() {
         ForcaVontade: 5,
         Saude: 13,
         Divisao: "Estilo Livre",
-        Posto: 4
+        Posto: 6
     };
     return personagem;
 }

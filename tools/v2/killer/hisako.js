@@ -60,7 +60,7 @@ function HisakoKI() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 9
     };
     return ficha;
 }
@@ -127,7 +127,7 @@ function ShinHisakoKI() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 9
     };
     return ficha;
 }

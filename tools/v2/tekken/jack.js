@@ -200,7 +200,7 @@ function Jack4() {
     personagem.Chi = 1;
     personagem.ForcaVontade = 3;
     personagem.Saude = 10;
-    personagem.Posto = 3;
+    personagem.Posto = 4;
     return personagem;
 }
 

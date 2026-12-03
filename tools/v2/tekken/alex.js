@@ -54,7 +54,7 @@ function AlexTk4() {
         ForcaVontade: 4,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 5
+        Posto: 6
     };
 }
 

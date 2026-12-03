@@ -55,7 +55,7 @@
         ForcaVontade: 9,
         Saude: 12,
         Divisao: "Nenhuma",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }
@@ -173,7 +173,7 @@ function IzzyCooper() {
         ForcaVontade: 7,
         Saude: 10,
         Divisao: "Estilo Livre",
-        Posto: 3
+        Posto: 4
     };
     return izzy;
 }

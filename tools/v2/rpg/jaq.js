@@ -45,7 +45,7 @@
         ForcaVontade: 6,
         Saude: 17,
         Divisao: "Estilo Livre",
-        Posto: 7
+        Posto: 6
     };
     return jaq;
 }

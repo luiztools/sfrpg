@@ -53,7 +53,7 @@ function ElenaSF4() {
         ForcaVontade: 7,
         Saude: 18,
         Divisao: "Tradicional",
-        Posto: 7
+        Posto: 8
     };
     return elena;
 }

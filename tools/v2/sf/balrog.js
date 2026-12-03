@@ -56,7 +56,7 @@ function BalrogZ3() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Tradicional",
-        Posto: 5
+        Posto: 7
     };
     return balrog;
 }

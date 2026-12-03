@@ -65,7 +65,7 @@ function NoembeluSFZ3() {
         ForcaVontade: 6,
         Saude: 13,
         Divisao: "Duelistas",
-        Posto: 3
+        Posto: 6
     };
     return personagem;
 }
@@ -135,7 +135,7 @@ function NoembeluSF5() {
         ForcaVontade: 7,
         Saude: 15,
         Divisao: "Duelistas",
-        Posto: 5
+        Posto: 7
     };
     return personagem;
 }

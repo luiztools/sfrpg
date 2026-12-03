@@ -53,7 +53,7 @@ function MilliaRageGG() {
         ForcaVontade: 7,
         Saude: 14,
         Divisao: "Livre",
-        Posto: 6
+        Posto: 5
     };
 }
 

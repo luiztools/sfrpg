@@ -56,7 +56,7 @@
         ForcaVontade: 6,
         Saude: 10,
         Divisao: "Duelistas",
-        Posto: 3
+        Posto: 4
     };
     return personagem;
 }
@@ -118,7 +118,7 @@ function Bluegrass() {
         ForcaVontade: 6,
         Saude: 12,
         Divisao: "Estilo Livre",
-        Posto: 2
+        Posto: 3
     };
     return personagem;
 }

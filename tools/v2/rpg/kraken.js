@@ -59,7 +59,7 @@
         ForcaVontade: 3,
         Saude: 20,
         Divisao: "",
-        Posto: 1
+        Posto: 2
     };
     return personagem;
 }

@@ -79,7 +79,7 @@ function RogerJrTk8() {
     personagem.Chi = 3;
     personagem.ForcaVontade = 5;
     personagem.Saude = 20;
-    personagem.Posto = 6;
+    personagem.Posto = 7;
     return personagem;
 }
 

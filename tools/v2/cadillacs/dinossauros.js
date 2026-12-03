@@ -543,7 +543,7 @@ function DinoTriceratope() {
         ForcaVontade: 2,
         Saude: 13,
         Divisao: "Livre",
-        Posto: 1
+        Posto: 2
     };
 }
 

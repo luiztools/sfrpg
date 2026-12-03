@@ -56,7 +56,7 @@ function KumaTk4() {
         ForcaVontade: 4,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 6
+        Posto: 7
     };
 }
 
@@ -68,7 +68,7 @@ function KumaTk1() {
     personagem.Chi = 2;
     personagem.ForcaVontade = 3;
     personagem.Saude = 18;
-    personagem.Posto = 5;
+    personagem.Posto = 6;
     return personagem;
 }
 
@@ -80,7 +80,7 @@ function KumaTk8() {
     personagem.Chi = 4;
     personagem.ForcaVontade = 5;
     personagem.Saude = 20;
-    personagem.Posto = 6;
+    personagem.Posto = 7;
     return personagem;
 }
 

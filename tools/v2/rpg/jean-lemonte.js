@@ -58,7 +58,7 @@
         ForcaVontade: 6,
         Saude: 11,
         Divisao: "Livre",
-        Posto: 4
+        Posto: 3
     };
     return personagem;
 }

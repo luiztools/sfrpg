@@ -47,7 +47,7 @@
         ForcaVontade: 7,
         Saude: 11,
         Divisao: "Tradicional",
-        Posto: 3
+        Posto: 4
     };
     return personagem;
 }

@@ -266,10 +266,10 @@ function MBisonSFZ3() {
 let npc;
 if (getParameterByName('age') === 'sfa')
     npc = MBisonSFZ3();
-else if (getParameterByName('age') === 'sf2' || getParameterByName('age') === 'sf4')
-    npc = MBisonSF2();
 else if (getParameterByName('age') === 'sf5' || getParameterByName('age') === 'sf3')
     npc = MBisonSF5();
-else
+else if (getParameterByName('age') === 'sf6')
     npc = MBisonSF6();
+else
+    npc = MBisonSF2();
 npc = calcPC(npc);

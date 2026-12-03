@@ -55,7 +55,7 @@ function DemonioSamurai() {
         ForcaVontade: 10,
         Saude: 15,
         Divisao: "Duelistas",
-        Posto: 4
+        Posto: 5
     };
 }
 

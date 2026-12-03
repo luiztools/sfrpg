@@ -50,7 +50,7 @@ function JackieQuace() {
         ForcaVontade: 7,
         Saude: 11,
         Divisao: "Estilo Livre",
-        Posto: 5
+        Posto: 4
     };
     return personagem;
 }

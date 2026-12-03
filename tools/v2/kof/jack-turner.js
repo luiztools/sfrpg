@@ -56,7 +56,7 @@ function JackTurner() {
         ForcaVontade: 7,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 5
+        Posto: 6
     };
     return personagem;
 }

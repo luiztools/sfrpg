@@ -64,7 +64,7 @@ function JubeiFF() {
         ForcaVontade: 5,
         Saude: 15,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }

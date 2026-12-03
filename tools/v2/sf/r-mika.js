@@ -51,7 +51,7 @@ function RMikaZ3() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Tradicional",
-        Posto: 5
+        Posto: 7
     };
     return mika;
 }

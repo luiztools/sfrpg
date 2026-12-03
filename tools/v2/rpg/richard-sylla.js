@@ -56,7 +56,7 @@ function RichardSylla() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 7
+        Posto: 8
     };
     return personagem;
 }

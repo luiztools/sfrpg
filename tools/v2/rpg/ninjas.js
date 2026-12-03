@@ -66,7 +66,7 @@
         ForcaVontade: 5,
         Saude: 12,
         Divisao: "Duelistas",
-        Posto: 2
+        Posto: 4
     };
     return personagem;
 }
@@ -139,7 +139,7 @@ function Genin() {
         ForcaVontade: 2,
         Saude: 8,
         Divisao: "Duelistas",
-        Posto: 1
+        Posto: 2
     };
     return personagem;
 }
@@ -212,7 +212,7 @@ function Chunin() {
         ForcaVontade: 4,
         Saude: 11,
         Divisao: "Duelistas",
-        Posto: 1
+        Posto: 3
     };
     return personagem;
 }

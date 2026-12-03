@@ -55,7 +55,7 @@ function ZatoOneGG() {
         ForcaVontade: 8,
         Saude: 17,
         Divisao: "Duelistas",
-        Posto: 6
+        Posto: 5
     };
 }
 

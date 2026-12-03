@@ -56,7 +56,7 @@ function EdSF5() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 8
+        Posto: 9
     };
     return calcPC(ed);
 }

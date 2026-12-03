@@ -56,7 +56,7 @@ function Sai() {
         ForcaVontade: 6,
         Saude: 11,
         Divisao: "Nenhuma",
-        Posto: 4
+        Posto: 3
     };
     return personagem;
 }

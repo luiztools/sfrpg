@@ -67,7 +67,7 @@ function AlisaTk4() {
         ForcaVontade: 6,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
 }
 

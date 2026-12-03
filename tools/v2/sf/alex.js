@@ -119,7 +119,7 @@ function AlexSF6() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 10
+        Posto: 9
     };
     return alex;
 }

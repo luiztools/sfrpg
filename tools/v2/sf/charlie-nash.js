@@ -69,7 +69,7 @@ function CharlieZ3() {
         ForcaVontade: 10,
         Saude: 18,
         Divisao: "Estilo Livre",
-        Posto: 8
+        Posto: 9
     };
     return charlie;
 }
@@ -145,7 +145,7 @@ function CharlieSF5() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 10
+        Posto: 9
     };
     return charlie;
 }

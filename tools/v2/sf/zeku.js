@@ -59,7 +59,7 @@ function ZekuOld() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 9
+        Posto: 10
     };
     return guy;
 }
@@ -125,7 +125,7 @@ function ZekuYoung() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 9
+        Posto: 10
     };
     return guy;
 }

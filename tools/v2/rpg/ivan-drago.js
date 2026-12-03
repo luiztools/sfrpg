@@ -46,7 +46,7 @@
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 1
+        Posto: 2
     };
     return drago;
 }

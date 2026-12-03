@@ -80,7 +80,7 @@ function Stryker() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 7
     };
     return personagem;
 }

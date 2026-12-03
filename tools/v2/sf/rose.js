@@ -131,7 +131,7 @@ function RoseSF4() {
         ForcaVontade: 7,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 9
     };
     return rose;
 }
@@ -199,7 +199,7 @@ function RoseZ3() {
         ForcaVontade: 6,
         Saude: 15,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 8
     };
     return rose;
 }

@@ -62,7 +62,7 @@
         ForcaVontade: 5,
         Saude: 10,
         Divisao: "Tradicional",
-        Posto: 1
+        Posto: 2
     };
     return personagem;
 }
@@ -120,7 +120,7 @@ function KwaSo() {
         ForcaVontade: 7,
         Saude: 14,
         Divisao: "Estilo Livre",
-        Posto: 4
+        Posto: 3
     };
     return kwaSo;
 }
@@ -179,7 +179,7 @@ function Kallista() {
         ForcaVontade: 6,
         Saude: 12,
         Divisao: "Estilo Livre",
-        Posto: 3
+        Posto: 4
     };
     return kallista;
 }
@@ -236,7 +236,7 @@ function Drake() {
         ForcaVontade: 7,
         Saude: 13,
         Divisao: "Estilo Livre",
-        Posto: 3
+        Posto: 4
     };
     return drake;
 }

@@ -55,7 +55,7 @@ function RavenGindhar() {
         ForcaVontade: 4,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 4,
+        Posto: 5,
         Vitorias: 28,
         Derrotas: 3,
         Empates: 4,

@@ -57,7 +57,7 @@
         ForcaVontade: 3,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 1,
+        Posto: 2,
         Vitorias: 23,
         Derrotas: 4,
         Empates: 0,

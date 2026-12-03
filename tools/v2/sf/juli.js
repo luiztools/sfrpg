@@ -54,7 +54,7 @@ function Juli() {
         Chi: 4,
         ForcaVontade: 7,
         Saude: 18,
-        Posto: 5
+        Posto: 6
     };
     return calcPC(juli);
 }

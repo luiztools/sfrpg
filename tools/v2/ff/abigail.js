@@ -51,7 +51,7 @@ function AbigailSF5() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 8
+        Posto: 9
     };
     return abigail;
 }

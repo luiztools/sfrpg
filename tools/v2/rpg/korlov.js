@@ -60,7 +60,7 @@
         ForcaVontade: 6,
         Saude: 10,
         Divisao: "Tradicional",
-        Posto: 1
+        Posto: 2
     };
     return personagem;
 }
@@ -130,7 +130,7 @@ function KorlovSFAlpha() {
         ForcaVontade: 6,
         Saude: 13,
         Divisao: "Tradicional",
-        Posto: 4
+        Posto: 3
     };
     return personagem;
 }

@@ -61,7 +61,7 @@
         ForcaVontade: 6,
         Saude: 10,
         Divisao: "Livre",
-        Posto: 6
+        Posto: 5
     };
     return personagem;
 }
@@ -195,7 +195,7 @@ function Carl() {
         ForcaVontade: 5,
         Saude: 13,
         Divisao: "Livre",
-        Posto: 5
+        Posto: 4
     };
     return personagem;
 }

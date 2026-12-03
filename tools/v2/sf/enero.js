@@ -125,7 +125,7 @@ function EneroSF5() {
         ForcaVontade: 7,
         Saude: 12,
         Divisao: "Tradicional",
-        Posto: 1
+        Posto: 2
     };
     return enero;
 }

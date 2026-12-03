@@ -55,7 +55,7 @@ function SakuraSFZ3() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Estilo Livre",
-        Posto: 4
+        Posto: 7
     };
     return sakura;
 }
@@ -118,7 +118,7 @@ function SakuraSF4() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 5
+        Posto: 8
     };
     return sakura;
 }

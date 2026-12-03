@@ -56,7 +56,7 @@ function AdonZ3() {
         ForcaVontade: 6,
         Saude: 17,
         Divisao: "Tradicional",
-        Posto: 6
+        Posto: 7
     };
     return adon;
 }

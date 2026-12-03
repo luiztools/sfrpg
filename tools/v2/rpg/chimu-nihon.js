@@ -49,7 +49,7 @@
         ForcaVontade: 4,
         Saude: 10,
         Divisao: "Tradicional",
-        Posto: 5
+        Posto: 3
     };
     return hikodoshi;
 }
@@ -104,7 +104,7 @@ function Orihime() {
         ForcaVontade: 4,
         Saude: 10,
         Divisao: "Tradicional",
-        Posto: 3
+        Posto: 2
     };
     return orihime;
 }
@@ -154,7 +154,7 @@ function ShoujoTora() {
         ForcaVontade: 5,
         Saude: 10,
         Divisao: "Estilo Livre",
-        Posto: 1
+        Posto: 2
     };
     return shoujo;
 }

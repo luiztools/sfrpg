@@ -156,7 +156,7 @@ function RolentoSF4() {
         ForcaVontade: 10,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 10
+        Posto: 8
     };
     return rolento;
 }

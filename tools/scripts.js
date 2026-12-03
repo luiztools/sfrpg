@@ -529,21 +529,52 @@ function calcXPConhecimentos(char) {
     return calcXPHabilidadesFicha(char, ["Arena", "Computador", "Investigacao", "Medicina", "Misterios", "Estilos"], char.NovosConhecimentos, priorizaMentais(char) ? 9 : 4);
 }
 
+//Combos: cada um vale 1 por 'para' e por '2x', 2 por '3x' e 1 pelo dizzy. Como nas manobras (só as 10 maiores), só contam
+//combos que somem até 10 manobras executadas (Jab para Jab para Jab = 3; Elbow Smash 2x para Tiger Knee = 3), escolhidos
+//pelo maior PC (o dizzy valoriza o combo); passar 1 do limite é aceito (até 11 manobras executadas)
+const MAX_MANOBRAS_COMBOS = 10;
+function calcComboPC(combos) {
+    const lista = (combos || "").split(/[,;]/g).map(c => c.trim()).filter(c => c).map(c => {
+        const repeticoes = count(c, "2x") + count(c, "3x") * 2;
+        const execucoes = 1 + count(c, " para ") + repeticoes;
+        return { execucoes, pc: execucoes - 1 + count(c.toLowerCase(), "(dizzy)") };
+    }).sort((a, b) => b.pc - a.pc || a.execucoes - b.execucoes);
+    let execucoes = 0, total = 0;
+    for (const combo of lista) {
+        if (execucoes + combo.execucoes > MAX_MANOBRAS_COMBOS + 1) continue;
+        execucoes += combo.execucoes;
+        total += combo.pc;
+    }
+    return total;
+}
+
+//Estilos mentais (Kabaddi, Soul Power e variantes, ex.: "Kabaddi (Sojutsu)"): Inteligência e Raciocínio pesam como os físicos no PC
+function estiloMental(char) {
+    return /^(Kabaddi|Soul Power)\b/i.test((char && char.Estilo) || "");
+}
+
 function calcPC(char) {
     /**
-     * Físicos, Percepção, Int e Rac = soma x2 (peso 2)
-     * Técnicas = soma x2 (peso 2; Elemental ou Cibernético substituem o Foco se forem maiores;
+     * Atributos = Força, Destreza e Vigor peso 3, Inteligência e Raciocínio peso 2, Percepção peso 1;
+     *             estilos mentais (Kabaddi, Soul Power): Destreza, Vigor, Inteligência e Raciocínio peso 3, Força 2, Percepção 1
+     * Técnicas = peso 3: as três maiores de ataque (Soco, Chute, Apresamento, Foco e Novas Técnicas) + Bloqueio + Esportes
+     *            (Elemental ou Cibernético substituem o Foco se forem maiores;
      *            Híbrido Animal ou Criatura Sobrenatural substituem o menor entre Apresamento e Esportes se forem maiores)
      * Manobras = PC de cada manobra especial e de cada manobra básica com arma (getPCManobra);
      *            só as 10 maiores contam (um combate tem 10 turnos); as demais são ignoradas
-     * Combos = soma os 'para', '2x', '3x' (vale 2) e os dizzy (maiúsculo ou minúsculo)
-     * FdV e Chi = soma (peso 1)
+     * Combos = soma os 'para', '2x', '3x' (vale 2) e os dizzy (maiúsculo ou minúsculo) dos combos de maior PC
+     *          até 10 manobras executadas (11 aceito); os demais são ignorados (calcComboPC)
+     * FdV e Chi = soma x2 (peso 2)
      * Item de Poder = 1 por ponto de cada item (as manobras que só o item dá não contam)
-     * Saúde = soma (peso 1)
+     * Saúde = soma x2 (peso 2)
      * */
 
-    const attributes = [char.Forca, char.Destreza, char.Vigor, char.Percepcao, char.Inteligencia, char.Raciocinio];
-    const attrPC = attributes.reduce((a, b) => a + (b || 0), 0) * 2;//atributos têm peso 2
+    //atributos: físicos pesam mais em combate; nos estilos mentais (Kabaddi, Soul Power), Inteligência e Raciocínio pesam como os físicos
+    //e a Força pesa menos; Percepção pesa 1 em todos
+    const mental = estiloMental(char);
+    const pesos = mental ? { Forca: 2, Destreza: 3, Vigor: 3, Percepcao: 1, Inteligencia: 3, Raciocinio: 3 }
+        : { Forca: 3, Destreza: 3, Vigor: 3, Percepcao: 1, Inteligencia: 2, Raciocinio: 2 };
+    const attrPC = Object.keys(pesos).reduce((t, k) => t + (Number(char[k]) || 0) * pesos[k], 0);
 
     //Elemental e Cibernético substituem o Foco quando são maiores (não somam)
     const nivelAntecedente = regex => Math.max(0, ...(char.Antecedentes || []).filter(an => regex.test(an.Nome)).map(an => Number(an.Valor) || 0));
@@ -555,11 +586,12 @@ function calcPC(char) {
         if (apresamento <= esportes) apresamento = hibrido;
         else esportes = hibrido;
     }
-    const techniques = [char.Soco, char.Chute, char.Bloqueio, apresamento, esportes, foco].map(t => t || 0);//técnica omitida na ficha vale 0
-    if (char.NovasTecnicas && char.NovasTecnicas.length)
-        char.NovasTecnicas.map(nt => techniques.push(nt.Valor));
-
-    const techPC = techniques.reduce((a, b) => a + (Number(b) || 0), 0) * 2;//técnicas têm peso 2
+    //técnicas (peso 3): as três maiores de ataque (Soco, Chute, Apresamento, Foco e cada Nova Técnica, como Espada ou Garra),
+    //mais Bloqueio e Esportes; técnica omitida na ficha vale 0
+    const novas = (char.NovasTecnicas || []).map(nt => Number(nt.Valor) || 0);
+    const ataque = [char.Soco || 0, char.Chute || 0, apresamento, foco, ...novas].sort((a, b) => b - a).slice(0, 3);
+    const techniques = ataque.concat([char.Bloqueio || 0, esportes]);
+    const techPC = techniques.reduce((a, b) => a + (Number(b) || 0), 0) * 3;
 
     const manobrasEspeciais = (char.ManobrasEspeciais || "").split(/[,;]/g).filter(m => m && m.trim()) || [];
 
@@ -568,9 +600,9 @@ function calcPC(char) {
         .concat(manobrasComArmas.map(m => calculaPCManobra(m, char)))
         .sort((a, b) => b - a);
     const manPC = pcManobras.reduce((total, pc, i) => total + (i < 10 ? pc : 0), 0);
-    const comboPC = count(char.Combos, " para ") + count((char.Combos || "").toLowerCase(), "(dizzy)") + count(char.Combos, "2x") + (count(char.Combos, "3x") * 2);
-    const fdvChiPC = (char.ForcaVontade || 0) + (char.Chi || 0);
-    const saudePC = char.Saude || 0;
+    const comboPC = calcComboPC(char.Combos);
+    const fdvChiPC = ((char.ForcaVontade || 0) + (char.Chi || 0)) * 2;//peso 2
+    const saudePC = (char.Saude || 0) * 2;//peso 2
 
     //só Fúria Assassina soma (1 PC); Elemental, Cibernético, Criatura Sobrenatural e Híbrido Animal entram no lugar
     //de técnicas (acima) e os demais antecedentes não contam

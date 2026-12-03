@@ -70,7 +70,7 @@ function Skarlet() {
         ForcaVontade: 7,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
     return personagem;
 }

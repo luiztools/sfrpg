@@ -64,7 +64,7 @@
         ForcaVontade: 3,
         Saude: 8,
         Divisao: "Duelistas",
-        Posto: 3
+        Posto: 2
     };
     return npc;
 }
@@ -135,7 +135,7 @@ function ChuninMatador() {
         ForcaVontade: 4,
         Saude: 10,
         Divisao: "Duelistas",
-        Posto: 2
+        Posto: 3
     };
     return npc;
 }

@@ -64,7 +64,7 @@ function MayaKI() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 9
     };
     return ficha;
 }

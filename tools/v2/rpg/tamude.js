@@ -52,7 +52,7 @@
         ForcaVontade: 6,
         Saude: 12,
         Divisao: "Tradicional",
-        Posto: 4
+        Posto: 3
     };
     return tamude;
 }

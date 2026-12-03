@@ -52,7 +52,7 @@ function Rufus() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Guerreiros Mundiais",
-        Posto: 5
+        Posto: 7
     };
     return calcPC(rufus);
 }

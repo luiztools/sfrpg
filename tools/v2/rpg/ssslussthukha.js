@@ -55,7 +55,7 @@
         ForcaVontade: 8,
         Saude: 14,
         Divisao: "Estilo Livre",
-        Posto: 7
+        Posto: 5
     };
     return personagem;
 }

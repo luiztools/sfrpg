@@ -50,7 +50,7 @@
         ForcaVontade: 3,
         Saude: 10,
         Divisao: "Tradicional",
-        Posto: 4
+        Posto: 2
     };
     return phoenix;
 }
