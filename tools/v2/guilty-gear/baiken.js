@@ -16,7 +16,7 @@ function BaikenGG() {
 
     return {
         Nome: "Seishino Baiken",
-        Estilo: "Kung Fu (Kenjutsu)",
+        Estilo: "Kenjutsu",
         Escola: "Autodidata",
         Jogador: "NPC",
         Assinatura: "Técnicas milenares (battoujutsu)",

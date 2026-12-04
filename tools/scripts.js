@@ -213,21 +213,24 @@ const estilosArmados = ["Kenjutsu", "Bojutsu", "Sojutsu", "Maculelê"];
 //Manobras sem Pontos de Poder (básicas) valem 0; null = manobra fora de manobras.js
 function getPontosPoder(nomeManobra, char) {
     if (typeof manobras === "undefined" || !manobras[nomeManobra]) return null;
-    const custos = (manobras[nomeManobra].PP || []).flatMap(pp => Object.entries(pp)).filter(([, custo]) => typeof custo === "number");//ignora Obs
-    if (!custos.length) return 0;
+    const todos = (manobras[nomeManobra].PP || []).flatMap(pp => Object.entries(pp)).filter(([, custo]) => typeof custo === "number");//ignora Obs e Exceto
+    if (!todos.length) return 0;
 
     const antecedentes = char.Antecedentes || [];
-    const porAntecedente = custos.filter(([chave]) => chavePPAntecedente(chave, antecedentes)).map(([, custo]) => custo);
+    const porAntecedente = todos.filter(([chave]) => chavePPAntecedente(chave, antecedentes)).map(([, custo]) => custo);
     if (porAntecedente.length) return Math.min(...porAntecedente);
 
     const estilos = String(char.Estilo || "").split(/[()]/).map(e => e.trim()).filter(Boolean);
+    //Exceto: especializações que perderam a manobra da lista do estilo (ex.: { "Kung Fu": 5, Exceto: ["Tigre"] }); para elas o custo do estilo não vale
+    const custos = (manobras[nomeManobra].PP || []).filter(pp => !(Array.isArray(pp.Exceto) && pp.Exceto.some(e => estilos.includes(e))))
+        .flatMap(pp => Object.entries(pp)).filter(([, custo]) => typeof custo === "number");
     const armado = estilos.some(e => estilosArmados.includes(e));
     const porEstilo = custos.filter(([chave]) => estilos.includes(chave) || (chave === "Estilos Armados" && armado)).map(([, custo]) => custo);
     if (porEstilo.length) return Math.min(...porEstilo);
 
     const outros = custos.find(([chave]) => chave === "Outros");
     if (outros) return outros[1];
-    return Math.max(...custos.map(([, custo]) => custo)) + 1;
+    return Math.max(...todos.map(([, custo]) => custo)) + 1;
 }
 
 //XP gasto em Manobras Especiais (Pontos de Poder x 4XP, ver getPontosPoder) e Combos; chamado na renderização da ficha

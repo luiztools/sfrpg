@@ -10,7 +10,7 @@ function LeroyTk4() {
 
     return {
         Nome: "Leroy Smith",
-        Estilo: "Kung Fu (Wing Chun)",
+        Estilo: "Kung Fu",
         Escola: "Mestre de Wing Chun em Hong Kong",
         Jogador: "NPC",
         Assinatura: "Estende a mão aberta e chama o adversário com um leve gesto dos dedos, sem tirar os óculos escuros",

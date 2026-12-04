@@ -13,7 +13,7 @@ function SolBadguyGG() {
 
     return {
         Nome: "Sol Badguy",
-        Estilo: "Kung Fu (Kenjutsu)",
+        Estilo: "Kenjutsu",
         Escola: "Autodidata",
         Jogador: "NPC",
         Assinatura: "Chamas furiosas",
