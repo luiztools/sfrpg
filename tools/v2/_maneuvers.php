@@ -1,6 +1,6 @@
 <?php
-// API de manobras do SF RPG Brasil: junta manobras.js (modificadores e regras de cálculo
-// e Pontos de Poder (PP)) com manobras-meta.js (dados dos posts) e entrega em JSON.
+// API de manobras do SF RPG Brasil: junta manobras.js (modificadores e regras de cálculo,
+// Pontos de Poder (PP) e pré-requisitos (PR)) com manobras-meta.js (dados dos posts) e entrega em JSON.
 //
 // Parâmetros (todos opcionais, combináveis):
 //   nome    = parte do nome, sem diferenciar maiúsculas nem acentos (ex.: ?nome=dragon)
@@ -156,7 +156,7 @@ foreach ($manobras as $nome => $calc) {
         'Oficial' => $oficial,
         'Tecnica' => $tecnica,
         'TecnicaDano' => $calc['Tecnica'],
-        'PreRequisitos' => isset($m['PR']) ? $m['PR'] : [],
+        'PreRequisitos' => isset($calc['PR']) ? $calc['PR'] : [],
         'PontosPoder' => isset($calc['PP']) ? $calc['PP'] : [],
         'Descricao' => isset($m['Descricao']) ? $m['Descricao'] : '',
         'Sistema' => isset($m['Sistema']) ? $m['Sistema'] : '',

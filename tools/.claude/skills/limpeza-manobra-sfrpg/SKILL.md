@@ -46,7 +46,7 @@ Trabalhe numa pasta própria no scratchpad (ex.: `<scratchpad>/limpeza-<slug>/`)
    wp_ftp_put v2/_framework.html public/tools/v2/_framework.html
    wp_ftp_put gerador.html public/tools/gerador.html
    ```
-   Apague também a entrada da manobra em `manobras-meta.js` (mesma chave; ver "manobras-meta.js e API" na skill `manobra-sfrpg`), tire o nome dela dos `PR` (pré-requisitos) de outras entradas se a manobra deixou de existir (troque pela sucessora quando for fusão), envie com `wp_ftp_put manobras-meta.js public/tools/manobras-meta.js` e confira que a API não a devolve mais: `curl -s "https://www.sfrpg.com.br/tools/v2/_maneuvers.php?nome=<Nome>&exato=1"` deve trazer `"total": 0`.
+   Tire o nome dela dos `PR` (pré-requisitos) de outras entradas do `manobras.js` se a manobra deixou de existir (troque pela sucessora quando for fusão). Apague também a entrada da manobra em `manobras-meta.js` (mesma chave; ver "manobras-meta.js e API" na skill `manobra-sfrpg`), envie com `wp_ftp_put manobras-meta.js public/tools/manobras-meta.js` e confira que a API não a devolve mais: `curl -s "https://www.sfrpg.com.br/tools/v2/_maneuvers.php?nome=<Nome>&exato=1"` deve trazer `"total": 0`.
 7. **Varredura do site** (ver "Links espalhados"). Apresente os posts encontrados para decisão.
 8. **Conferência final:** repita a busca de links no banco e confira as páginas alteradas no ar (ver "Conferência"). Informe o que foi feito, o que ficou de propósito e as dúvidas, tudo junto no fim.
 

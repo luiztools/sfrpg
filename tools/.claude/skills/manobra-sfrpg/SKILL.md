@@ -77,14 +77,13 @@ Quando o usuário mandar correções uma por mensagem, aplique cada uma e siga e
 
 ## manobras-meta.js e API
 
-`manobras-meta.js` (mesma pasta do `manobras.js`, UTF-8 **com BOM**, tabs) guarda os dados de cada manobra que vêm do post, com **as mesmas chaves, na mesma ordem e nos mesmos blocos de técnica** do `manobras.js`. A API `v2/_maneuvers.php` lê os dois arquivos a cada requisição e junta tudo em JSON. **Sempre que uma manobra for adicionada, editada (no `manobras.js` ou no post: pré-requisitos, descrição, Sistema, imagem, nome/slug) ou excluída, atualize `manobras-meta.js` junto** (os Pontos de Poder ficam no campo `PP` do `manobras.js`, não no meta, porque as fichas carregam só o `manobras.js`), envie por FTP e confira a API. O `_maneuvers.php` só precisa mudar se a estrutura dos campos mudar.
+`manobras-meta.js` (mesma pasta do `manobras.js`, UTF-8 **com BOM**, tabs) guarda os dados de cada manobra que vêm do post, com **as mesmas chaves, na mesma ordem e nos mesmos blocos de técnica** do `manobras.js`. A API `v2/_maneuvers.php` lê os dois arquivos a cada requisição e junta tudo em JSON. **Sempre que uma manobra for adicionada, editada (no `manobras.js` ou no post: pré-requisitos, descrição, Sistema, imagem, nome/slug) ou excluída, atualize `manobras-meta.js` junto** (os Pontos de Poder e os pré-requisitos ficam nos campos `PP` e `PR` do `manobras.js`, não no meta, porque as fichas carregam só o `manobras.js`: o `PR` é usado pelo parâmetro `buff` da ficha), envie por FTP e confira a API. O `_maneuvers.php` só precisa mudar se a estrutura dos campos mudar.
 
 ```js
 	"Dragon Punch": {
 		ID: "dragon-punch",
 		Oficial: true,
 		Tecnica: "Soco",
-		PR: [{ "Soco": 4 }, "Jump", "Power Uppercut"],
 		Descricao: "Parágrafo 1.\n\nParágrafo 2.",
 		Sistema: "o Dragon Punch é um salto...",
 		Img: "2009/01/dragon-punch.gif",
@@ -94,8 +93,8 @@ Quando o usuário mandar correções uma por mensagem, aplique cada uma e siga e
 - `ID`: o slug (`post_name`) do post (sem `/post/`). Básicas: `manobras-basicas`; básicas de Híbrido Animal: `hibrido-animal#manobras-basicas`; poder sem post: `null`.
 - `Oficial`: `false` para manobra não oficial (crédito "não é oficial"/"extraída do suplemento..." no fim do post, ou `*` nas listas); `true` para as da White Wolf.
 - `Tecnica`: a categoria (a tag de técnica do post); sem tag de técnica (armas), o `Tecnica` do `manobras.js`.
-- `PR` (pré-requisitos), na ordem do post: manobra = string com o nome **igual à chave** de `manobras.js` (`"Jump"`); técnica/atributo/antecedente com nível = `{ "Soco": 4 }`, `{ "Elemental (Gelo)": 3 }`; restrição = campo `Obs` (`{ "Herança de Clã": 5, Obs: "somente Ninjitsu" }`, manobra com restrição `{ Manobra: "Hurricane Kick", Obs: "somente Shotokan" }`); alternativas = `{ Ou: [...] }`, e um array dentro do `Ou` agrupa itens que valem juntos (`"Foco 3 ou Foco 2, Elemental (Gelo) 2"` → `{ Ou: [{ "Foco": 3 }, [{ "Foco": 2 }, { "Elemental (Gelo)": 2 }]] }`).
-- `Descricao` e `Sistema`: texto puro do post (sem HTML nem links, entidades decodificadas), parágrafos separados por `\n\n`. `Descricao` vai do fim dos Pontos de Poder até "Sistema:"; `Sistema` vai até "Custo:"/"Velocidade:" (sem o rótulo "Sistema:"). Sem post: `Descricao: ""` e `Sistema` igual ao do `manobras.js`; `PR` vazio.
+- `PR` (pré-requisitos; fica no `manobras.js`, antes do `PP`, ou do `Sistema` se não houver `PP`, e é omitido quando não há pré-requisitos), na ordem do post: manobra = string com o nome **igual à chave** de `manobras.js` (`"Jump"`); técnica/atributo/antecedente com nível = `{ "Soco": 4 }`, `{ "Elemental (Gelo)": 3 }`; restrição = campo `Obs` (`{ "Herança de Clã": 5, Obs: "somente Ninjitsu" }`, manobra com restrição `{ Manobra: "Hurricane Kick", Obs: "somente Shotokan" }`); alternativas = `{ Ou: [...] }`, e um array dentro do `Ou` agrupa itens que valem juntos (`"Foco 3 ou Foco 2, Elemental (Gelo) 2"` → `{ Ou: [{ "Foco": 3 }, [{ "Foco": 2 }, { "Elemental (Gelo)": 2 }]] }`).
+- `Descricao` e `Sistema`: texto puro do post (sem HTML nem links, entidades decodificadas), parágrafos separados por `\n\n`. `Descricao` vai do fim dos Pontos de Poder até "Sistema:"; `Sistema` vai até "Custo:"/"Velocidade:" (sem o rótulo "Sistema:"). Sem post: `Descricao: ""` e `Sistema` igual ao do `manobras.js` (e sem `PR` no `manobras.js`).
 - **Seções extras do post não entram no `manobras-meta.js`:** `Descricao` e `Sistema` ficam só com o corpo da manobra (texto antes de "Sistema:" e o sistema até "Custo:"/"Velocidade:"). Fica de fora tudo o que vem em seção própria (`<h2>`/`<h3>`) ou depois dos números: Houserule(s), Conflito(s), Atenção, "Interrupção ou não?", "X com outras manobras", "X com Armas Brancas", "X em combos", "Interpretando X", Dicas, e as notas em itálico de OBS, Atenção e Fonte. Exceção: quando o `<h2>` é o próprio bloco da manobra (ex.: "Manobra Especial Ansatsuken", com Pré-requisitos, Sistema e Custo), o texto desse bloco vale normalmente.
 - **Sinônimos não entram no `manobras-meta.js`:** nomes alternativos da manobra ("chamada de X no Kung Fu", "Em Breakers, Sho Kamui chama esta manobra de Y") ficam só no post. Ao acrescentar um sinônimo num post de manobra, altere apenas o post; não mexa na `Descricao` nem envie o `manobras-meta.js` por isso.
 - `Img`: caminho dentro de `wp-content/uploads/`, **sem** `https://www.sfrpg.com.br/wp-content/uploads/` (ex.: `2023/09/x.png`); a API completa a URL. Preferência: o GIF do post; senão a imagem destacada (arquivo original, sem `-1024x...`); senão a única imagem do post. Sem imagem: `null`.
@@ -107,7 +106,7 @@ node --check manobras-meta.js && node -e 'const vm=require("vm"),fs=require("fs"
 wp_ftp_put manobras-meta.js public/tools/manobras-meta.js
 curl -s "https://www.sfrpg.com.br/tools/v2/_maneuvers.php?nome=<Nome>&exato=1"
 ```
-Parâmetros da API: `nome` (parte do nome, sem acento/maiúsculas), `exato=1`, `tecnica` (categoria ou técnica do dano, ex.: `soco`, `bastao`) e `oficial=1|0`. A resposta traz os campos do `manobras-meta.js` (com `ID` como `Slug`, `PR` como `PreRequisitos`, `Img` como `Imagem` completa e `Link`), os modificadores do `manobras.js` (`ModVel`, `ModDano`, `ModMov`, `Chi`, `FdV`, `Alcance`, `Vantagens`, `Desvantagens`, `PC`), `PontosPoder` (o `PP` do `manobras.js`), `TecnicaDano` (o `Tecnica` do `manobras.js`) e `Resumo` (o `Sistema` do `manobras.js`).
+Parâmetros da API: `nome` (parte do nome, sem acento/maiúsculas), `exato=1`, `tecnica` (categoria ou técnica do dano, ex.: `soco`, `bastao`) e `oficial=1|0`. A resposta traz os campos do `manobras-meta.js` (com `ID` como `Slug`, `Img` como `Imagem` completa e `Link`), os modificadores do `manobras.js` (`ModVel`, `ModDano`, `ModMov`, `Chi`, `FdV`, `Alcance`, `Vantagens`, `Desvantagens`, `PC`), `PontosPoder` (o `PP` do `manobras.js`), `PreRequisitos` (o `PR` do `manobras.js`), `TecnicaDano` (o `Tecnica` do `manobras.js`) e `Resumo` (o `Sistema` do `manobras.js`).
 
 ## Post da manobra
 
