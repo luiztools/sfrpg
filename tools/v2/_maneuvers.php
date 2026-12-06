@@ -118,9 +118,20 @@ function urlCompleta($caminho)
     return UPLOADS_URL . ltrim($caminho, '/');
 }
 
+// versão minificada mais recente (<nome>-AAAAMMDDhhmm.min.js, gerada por minificar.js); sem ela, o fonte
+function arquivoJs($pasta, $nome)
+{
+    $min = glob($pasta . '/' . $nome . '-[0-9]*.min.js');
+    if ($min) {
+        sort($min);
+        return end($min);
+    }
+    return $pasta . '/' . $nome . '.js';
+}
+
 $pasta = __DIR__ . '/..';
-$manobras = lerObjetoJs($pasta . '/manobras.js', 'manobras');
-$meta = lerObjetoJs($pasta . '/manobras-meta.js', 'manobrasMeta');
+$manobras = lerObjetoJs(arquivoJs($pasta, 'manobras'), 'manobras');
+$meta = lerObjetoJs(arquivoJs($pasta, 'manobras-meta'), 'manobrasMeta');
 if (!is_array($manobras) || !is_array($meta)) {
     http_response_code(500);
     echo json_encode(['erro' => 'Não foi possível ler manobras.js ou manobras-meta.js'], JSON_UNESCAPED_UNICODE);

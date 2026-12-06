@@ -50,6 +50,24 @@ wp_ftp_put() { # <local> <remoto>
     curl -sS --user "$(envget FTP_USER):$(envget FTP_PASSWORD)" -T "$1" "ftp://$(envget FTP_HOST)/$2"
 }
 
+# Envia os <nome>-AAAAMMDDhhmm.min.js locais (gerados por "node minificar.js") que faltam em public/tools/,
+# confere cada um por HTTP e só então apaga do servidor os .min.js antigos (os que não existem mais na pasta local).
+wp_ftp_minificados() {
+    local cred="$(envget FTP_USER):$(envget FTP_PASSWORD)" host="$(envget FTP_HOST)" remotos f
+    remotos=$(curl -sS --user "$cred" "ftp://$host/public/tools/" --list-only | LC_ALL=C tr -d '\r')
+    for f in *-[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9].min.js; do
+        [ -f "$f" ] || continue
+        if ! grep -qx "$f" <<< "$remotos"; then
+            wp_ftp_put "$f" "public/tools/$f" || { echo "ERRO FTP $f"; return 1; }
+        fi
+        curl -s "https://www.sfrpg.com.br/tools/$f?x=$RANDOM" | cmp -s - "$f" && echo "OK $f" || { echo "DIFERE $f (nada apagado)"; return 1; }
+    done
+    grep -E '^(manobras|manobras-meta|scripts)-[0-9]{12}\.min\.js$' <<< "$remotos" | while read -r f; do
+        [ -f "$f" ] && continue
+        curl -sS --user "$cred" "ftp://$host/" -Q "DELE public/tools/$f" -o /dev/null && echo "apagado do servidor $f" || echo "ERRO ao apagar $f"
+    done
+}
+
 # Envia vários arquivos para a pasta de uploads do mês e confere HTTP 200.
 wp_upload_imgs() { # <AAAA/MM> <arquivos...>
     local ym="$1"; shift

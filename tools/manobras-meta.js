@@ -1273,7 +1273,7 @@ const manobrasMeta = {
 		Tecnica: "Apresamento",
 		Descricao: "Um personagem que conheça essa manobra pode, imediatamente após um bloqueio bem sucedido, torcer o braço ou perna de um oponente e prendê-lo no chão, com a finalidade de imobilizar o oponente sem causar grandes danos (teoricamente).",
 		Sistema: "este golpe é um Apresamento Sustentado e causa, além do dano normal, um knockdown no primeiro turno (e que é mantido até a vítima se soltar).\n\nPara que esta manobra seja bem sucedida, o lutador deve executá-la no turno seguinte após ter executado uma Manobra de Bloqueio. Além disso, ele deve ser mais rápido que seu oponente neste turno, para que possa torcer seu braço ou pulso logo depois de ter bloqueado seu ataque e antes do oponente executar outra manobra.\n\nEsta manobra somente pode ser utilizada caso o lutador tenha bloqueado uma Manobra de Soco (somente se o lutador possuir Soco 1 no mínimo) ou uma Manobra de Chute (somente se o lutador possuir Chute 1 no mínimo).",
-		Img: "2026/09/arm-wrist-lock.gif",
+		Img: "2026/12/naldo-x-temjin-672x372.png",
 	},
 	"Back Breaker": {
 		ID: "back-breaker",
@@ -2109,7 +2109,7 @@ const manobrasMeta = {
 		Tecnica: "Foco",
 		Descricao: "Muitos lutadores de Capoeira gostam de lutar no ritmo da música. Seu estilo de luta, similar a uma dança, atinge o seu auge quando a música acompanha a sua luta. A música permite que o lutador coloque sua alma e energia no combate. Outros também gostam de lutar ouvindo rock pesado ou, no caso de Dee Jay, reggae.",
 		Sistema: "se houver música ambiente que se encaixe na preferência particular de treinamento do lutador, ele ganha um bônus de +1 para Velocidade, Dano ou Movimento a cada turno. No começo do turno, o jogador deve declarar a qual modificador ele está aplicando o bônus de +1 naquele turno. Ele pode mudar a cada turno.",
-		Img: "2026/09/musical-acomppaniment-pullum.gif",
+		Img: "2025/04/Musical-Accompaniment.gif",
 	},
 	"Regeneration": {
 		ID: "regeneration",

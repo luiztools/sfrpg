@@ -6,8 +6,18 @@
 	padding-left: 10px;
 }
 
+/* display: table desfaz o display: block da regra geral de table (mais abaixo), que deixava as linhas só com a largura
+   do conteúdo: assim as duas tabelas ocupam sempre a largura toda, com ou sem as colunas Alc. e Custo */
 #tbCalculada, #tbBuffs {
+	display: table;
 	width: 100%;
+}
+
+/* colunas numéricas (Vel., Dano, Mov., Alc., Custo) só com a largura do conteúdo: a sobra, inclusive a das colunas
+   Alc. e Custo quando não aparecem, vai toda para a coluna Especial */
+#tbCalculada tr td:not(:first-child):not(:last-child) {
+	width: 1%;
+	white-space: nowrap;
 }
 
 /* tabela de buffs e passivas logo abaixo da tabela de manobras */

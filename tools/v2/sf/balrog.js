@@ -182,7 +182,7 @@ function BalrogSF5() {
         Apresamento: 5,
         Esportes: 4,
         Foco: 1,
-        ManobrasEspeciais: "Fist Sweep, Dashing Punch, Dashing Uppercut, Head Butt, Turn Punch, Power Uppercut, Punch Defense, Head Butt Hold, Jump, Jumping Shoulder Butt, Lunging Punch, Rekka Ken",
+        ManobrasEspeciais: "Fist Sweep, Dashing Punch, Dashing Uppercut, Head Butt, Turn Punch, Power Uppercut, Punch Defense, Head Butt Hold, Jump, Jumping Shoulder Butt, Lunging Punch, Rekka Ken, Boxing Punches",
         Combos: "Jab para Strong para Fierce (Dizzy); Jump + Fierce para Jab para Dashing Uppercut (Dizzy); Bloqueio para Dashing Punch; Jab para Turn Punch para Head Butt Hold (Dizzy)",
         Gloria: 10,
         Honra: 1,

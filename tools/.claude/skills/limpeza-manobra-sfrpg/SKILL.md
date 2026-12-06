@@ -5,7 +5,7 @@ description: Remove uma Manobra Especial do sfrpg.com.br — manda o post da man
 
 # Limpeza de Manobra Especial (SF RPG Brasil)
 
-Faz o caminho inverso da skill `manobra-sfrpg`. Antes de começar, leia o CLAUDE.md do projeto (encoding com BOM, tabs em `manobras.js`, cache-buster, proibição de ler `v2/wp-config.php`) e as seções **"Listas cruzadas"** da skill `manobra-sfrpg` e **"Banco (WordPress)"** da skill `personagem-sfrpg`. Elas definem o formato das listas e a forma de editar posts. Tudo o que vale lá vale aqui:
+Faz o caminho inverso da skill `manobra-sfrpg`. Antes de começar, leia o CLAUDE.md do projeto (encoding com BOM, tabs em `manobras.js`, minificação, proibição de ler `v2/wp-config.php`) e as seções **"Listas cruzadas"** da skill `manobra-sfrpg` e **"Banco (WordPress)"** da skill `personagem-sfrpg`. Elas definem o formato das listas e a forma de editar posts. Tudo o que vale lá vale aqui:
 
 - banco via `.claude/skills/personagem-sfrpg/scripts/wp.sh` (`wp_db_open` … `wp_db_close`, sempre);
 - nunca imprima credenciais;
@@ -40,13 +40,14 @@ Trabalhe numa pasta própria no scratchpad (ex.: `<scratchpad>/limpeza-<slug>/`)
    ```
    Recalcule o `count` das tags e da categoria do post, contando só os publicados. Depois rode `wp_cache_purge <slug>`.
 5. **Listas** (ver "Listas onde a manobra aparece"). Remova a manobra de cada uma, mostre todos os diffs juntos e grave.
-6. **`manobras.js`.** Apague a linha da manobra e qualquer tratamento especial por nome (`if (manobra.Nome === "<Nome>")`). Preserve BOM e tabs; para confirmar o BOM, `head -c3 manobras.js | xxd` deve mostrar `efbb bf`. Atualize o cache-buster `?date=AAAAMMDDhhmm` de `manobras.js` em `v2/_framework.html` e `gerador.html`. Envie por FTP quando o usuário autorizar:
+6. **`manobras.js`.** Apague a linha da manobra e qualquer tratamento especial por nome (`if (manobra.Nome === "<Nome>")`). Preserve BOM e tabs; para confirmar o BOM, `head -c3 manobras.js | xxd` deve mostrar `efbb bf`. Depois de editar também o `manobras-meta.js` (abaixo), rode `node minificar.js` (ver "Minificação" no CLAUDE.md) e envie por FTP quando o usuário autorizar os fontes, os `.min.js` novos (`wp_ftp_minificados` envia e apaga do servidor os antigos) e as páginas:
    ```sh
    wp_ftp_put manobras.js public/tools/manobras.js
+   wp_ftp_minificados
    wp_ftp_put v2/_framework.html public/tools/v2/_framework.html
    wp_ftp_put gerador.html public/tools/gerador.html
    ```
-   Tire o nome dela dos `PR` (pré-requisitos) de outras entradas do `manobras.js` se a manobra deixou de existir (troque pela sucessora quando for fusão). Apague também a entrada da manobra em `manobras-meta.js` (mesma chave; ver "manobras-meta.js e API" na skill `manobra-sfrpg`), envie com `wp_ftp_put manobras-meta.js public/tools/manobras-meta.js` e confira que a API não a devolve mais: `curl -s "https://www.sfrpg.com.br/tools/v2/_maneuvers.php?nome=<Nome>&exato=1"` deve trazer `"total": 0`.
+   Tire o nome dela dos `PR` (pré-requisitos) de outras entradas do `manobras.js` se a manobra deixou de existir (troque pela sucessora quando for fusão). Apague também a entrada da manobra em `manobras-meta.js` (mesma chave; ver "manobras-meta.js e API" na skill `manobra-sfrpg`), envie com `wp_ftp_put manobras-meta.js public/tools/manobras-meta.js` (junto do `.min.js` gerado acima) e confira que a API não a devolve mais: `curl -s "https://www.sfrpg.com.br/tools/v2/_maneuvers.php?nome=<Nome>&exato=1"` deve trazer `"total": 0`.
 7. **Varredura do site** (ver "Links espalhados"). Apresente os posts encontrados para decisão.
 8. **Conferência final:** repita a busca de links no banco e confira as páginas alteradas no ar (ver "Conferência"). Informe o que foi feito, o que ficou de propósito e as dúvidas, tudo junto no fim.
 

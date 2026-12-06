@@ -233,6 +233,17 @@ function getPontosPoder(nomeManobra, char) {
     return Math.max(...todos.map(([, custo]) => custo)) + 1;
 }
 
+//Pontos de Poder que todo lutador recebe na criação para comprar Manobras Especiais
+const ppCriacaoManobras = 7;
+
+//maior soma de <valores> (cada um usado no máximo uma vez) que não passa de <limite> (subset sum)
+function maiorSomaAte(valores, limite) {
+    let possiveis = new Set([0]);
+    for (const v of valores)
+        possiveis = new Set([...possiveis, ...[...possiveis].map(s => s + v).filter(s => s <= limite)]);
+    return Math.max(...possiveis);
+}
+
 //XP gasto em Manobras Especiais (Pontos de Poder x 4XP, ver getPontosPoder) e Combos; chamado na renderização da ficha
 //(v2/_framework.html), depois do calcPC feito pela ficha. Manobras fora de manobras.js não somam e ficam em XPManobrasSemDados
 function calcXP(char) {
@@ -255,26 +266,29 @@ function calcXP(char) {
     const nivelCriatura = criatura ? Number(criatura.Valor) || 0 : 0;
     const temHibrido = (char.Antecedentes || []).some(an => /^(Híbrido Animal|Tarkatan|Centaurian|Shokan)/.test(an.Nome));
     let basicasCriaturaGratis = temHibrido ? 0 : nivelCriatura >= 5 ? 2 : nivelCriatura >= 3 ? 1 : 0;
-    const xpManobras = especiais.reduce((total, m) => {
+    //Pontos de Poder de cada manobra comprada (as grátis ficam de fora)
+    const ppManobras = [];
+    for (const m of especiais) {
         const nome = normalizarNomeManobra(m);
-        if (centaurian && nome === "Double Hit Kick") return total;//Centaurian ganha a manobra na criação
+        if (centaurian && nome === "Double Hit Kick") continue;//Centaurian ganha a manobra na criação
         if (nivelCriatura >= 3 && !temHibrido && typeof isBasicaHibrido === "function" && isBasicaHibrido(nome)) {
-            if (basicasCriaturaGratis > 0) {
-                basicasCriaturaGratis--;
-                return total;
-            }
-            return total + calcXPManobra(1);
+            if (basicasCriaturaGratis > 0) basicasCriaturaGratis--;
+            else ppManobras.push(1);
+            continue;
         }
         let pp = getPontosPoder(nome, char);
         if (nome === "Double Hit Punch" && pp !== null && nivelUnicoInicial(char, "Shokan") >= 4) pp = Math.min(pp, 1);//Shokan 4+ compra por 1
         if (pp === null) {
             char.XPManobrasSemDados.push(m);
-            return total;
+            continue;
         }
-        return total + calcXPManobra(pp);
-    }, 0);
-    //cada bônus de poder paga 1 Ponto de Poder das manobras
-    char.XPManobras = Math.max(0, xpManobras - calcXPManobra(char.BonusPoder));
+        if (pp > 0) ppManobras.push(pp);
+    }
+    //na criação todo lutador tem 7 Pontos de Poder (+ o bônus de poder) para comprar manobras inteiras: usa o conjunto de
+    //manobras que aproveita o máximo desses pontos (sobra não vira nada); as demais foram compradas com XP (PP x 4XP)
+    char.PPCriacao = ppCriacaoManobras + char.BonusPoder;
+    const ppTotal = ppManobras.reduce((t, pp) => t + pp, 0);
+    char.XPManobras = calcXPManobra(ppTotal - maiorSomaAte(ppManobras, char.PPCriacao));
     char.XPCombos = calcXPCombos(char.Combos);
 
     //bônus de atributo vale para físicos, mentais ou sociais: usa a divisão que dá o menor XP total;

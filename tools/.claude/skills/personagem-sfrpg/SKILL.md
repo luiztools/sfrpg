@@ -5,7 +5,7 @@ description: Cria ou atualiza a ficha (.js em v2/) e o post do blog sfrpg.com.br
 
 # Ficha e post de personagem (SF RPG Brasil)
 
-Tudo em português (exceto nomes de manobras). Leia o CLAUDE.md do projeto antes: formato das fichas, encoding com BOM, cache-buster e a proibição de ler `v2/wp-config.php`.
+Tudo em português (exceto nomes de manobras). Leia o CLAUDE.md do projeto antes: formato das fichas, encoding com BOM, minificação e a proibição de ler `v2/wp-config.php`.
 
 Scripts de apoio nesta pasta (`scripts/`):
 - `wp.sh`: banco (credenciais temporárias, GET/PUT de post com checagem de concorrência) e FTP.
@@ -74,6 +74,7 @@ O usuário prefere receber **todas as dúvidas juntas no fim** da geração, em 
 - Grafias da fonte que precisam de ajuste para bater com as chaves: `Headbutt` → `Head Butt`, `Double-Hit X` → `Double Hit X`, `Shikan-Ken` → `Shikan Ken`, `Drunk Monkey Roll` → `Drunken Monkey Roll`, `Thing Press` → `Thigh Press`. Valide com um script que carrega `manobras.js` e compara ignorando caixa e pontuação.
 - **Combo com manobra que não está na lista** do personagem (ex.: combo com Dive Kick sem ter Dive Kick): acrescente a manobra a `ManobrasEspeciais` e avise o usuário. Combos com arma usam "Espada Fierce", "Espada Jab".
 - **Erros de copiar e colar na fonte**: confira se Conceito, Assinatura, Interpretação ou habilidades não foram copiados de outro personagem (no PDF de KoF, a Interpretação de B. Jenet era a do Hokutomaru e o Conceito/Assinatura de Hotaru eram os de Jenet). Reescreva com base no cânone e avise.
+- **Antecedentes ausentes na fonte:** quando a fonte não traz Antecedentes, todo personagem tem no mínimo os 5 pontos da criação, distribuídos conforme o background dele (Fama, Contatos, Recursos, Aliados, Apoio...; decisão do usuário em dez/2026). Antecedentes que exigem seção ou listas (Arena, Sensei, Mascote...) só se a história justificar, com as seções e banners correspondentes.
 - **Habilidades secundárias** da fonte vão nos arrays opcionais: Talentos (Instrução, Administrar, Procurar) em `NovosTalentos`, Perícias (Apostar, Demolições, Disfarce, Reparos, Publicidade, Mecânica, Música) em `NovasPericias` e Conhecimentos (Ciências, Finanças, Direito, Linguística, Música) em `NovosConhecimentos`, cada um com `newCaracteristica` e acentuação normal. Habilidade primária ausente na fonte: preencha pela história (Condução 0 para uma criança da floresta é válido).
 - Antecedentes da fonte com outro nome: "Escola" → `"Arena"`; "Empresário" (com acento); Elemental sempre com o tipo: `"Elemental (Fogo)"`, `"Elemental (Ar)"`. Equivalências próprias de uma franquia (ex.: "Orochi", "Pacto") estão no `REGRAS.md` dela.
 - **Item de Poder** (post `item-de-poder`): artefatos, armas mágicas e equipamentos sem implante (trajes de combate, luvas, braceletes, visores, amuletos, espadas encantadas, bola de cristal, echarpe...). Antes de dez/2026 esses equipamentos eram simulados com o antecedente Cibernético; hoje o Cibernético fica só para implantes, próteses e corpos mecânicos. Na ficha, **cada item é um antecedente** `newCaracteristica("Item de Poder (<nome do item>)", N)` e as manobras que ele dá vão no campo `ItensDePoder: { "<nome do item>": "Manobra, Manobra" }` (o nome é o mesmo dos parênteses). Tipos e nível:
@@ -252,7 +253,7 @@ Sem banners, imagem nem tags de personagem. **Liste só posts que existem** (con
 
 ## Alterações em manobras.js / scripts.js
 
-Confira antes se o arquivo em produção é igual ao `HEAD` (`git show HEAD:./scripts.js | cmp - <(curl -s https://www.sfrpg.com.br/tools/scripts.js)`), preserve o BOM, rode `node --check`, atualize o `?date=AAAAMMDDhhmm` em `v2/_framework.html` e `gerador.html` e envie os três arquivos.
+Confira antes se o arquivo em produção é igual ao `HEAD` (`git show HEAD:./scripts.js | cmp - <(curl -s https://www.sfrpg.com.br/tools/scripts.js)`), preserve o BOM, rode `node --check`, rode `node minificar.js` (gera `scripts-AAAAMMDDhhmm.min.js`/`manobras-AAAAMMDDhhmm.min.js` e atualiza `v2/_framework.html`, `gerador.html` e `personagem.html`; ver "Minificação" no CLAUDE.md) e envie o fonte e as páginas com `wp_ftp_put` e o `.min.js` com `wp_ftp_minificados` (envia o novo, confere e apaga do servidor o antigo).
 
 ## Commit
 
