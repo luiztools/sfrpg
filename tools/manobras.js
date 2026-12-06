@@ -988,6 +988,7 @@ function normalizarNomeManobra(nome) {
 //Manobra que tinha os pré-requisitos (campo PR) e deixou de ter sai da ficha e da tabela, assim como as que dependem dela
 //e os combos que usam qualquer uma delas. Manobras do Item de Poder não saem (o item as dá).
 //Posto, Glória e Honra também recebem o modificador: Posto, Glória e Honra entre 1 e 10, com Glória + Honra no mínimo 3.
+//Buff positivo ganha combos "Bloqueio para <manobra que causa dano>", um por ponto (adicionaCombosBuff).
 const BUFF_ATRIBUTOS = ["Forca", "Destreza", "Vigor", "Carisma", "Manipulacao", "Aparencia", "Percepcao", "Inteligencia", "Raciocinio"];
 const BUFF_TECNICAS = ["Soco", "Chute", "Apresamento", "Bloqueio", "Esportes", "Foco"];
 
@@ -1059,6 +1060,28 @@ function restauraTotalBuff(itens, originais, minimo) {
 	}
 }
 
+//buff positivo: um combo "Bloqueio para <manobra>" por ponto de buff, com as primeiras manobras especiais da ficha (na ordem de
+//ManobrasEspeciais) que causam dano (ModDano numérico ou multi-hit, como "1/1") e podem entrar em combo; pula combos que a ficha
+//já tem e para quando acabam as manobras
+function adicionaCombosBuff(npc, buff) {
+	const existentes = (npc.Combos || "").split(/[,;]/).map(c => c.trim().toLowerCase()).filter(Boolean);
+	const novos = [];
+	for (const nome of manobrasAprendidas(npc)) {
+		if (novos.length >= buff) break;
+		const chave = chaveManobra(nome);
+		const manobra = chave && manobras[chave];
+		if (!manobra || manobra.Sistema === "Básica") continue;
+		const dano = manobra.ModDano;
+		if (!(typeof dano === "number" || /^-?\d+(\/-?\d+)+$/.test(String(dano)))) continue;
+		if ((manobra.Desvantagens || []).includes("Não entra em combo")) continue;
+		const combo = `Bloqueio para ${chave}`;
+		if (!existentes.includes(combo.toLowerCase())) novos.push(combo);
+	}
+	if (!novos.length) return;
+	const separador = (npc.Combos || "").includes(";") ? "; " : ", ";
+	npc.Combos = [npc.Combos || ""].concat(novos).map(c => c.trim()).filter(Boolean).join(separador);
+}
+
 function aplicarBuff(npc, parametro) {
 	const buff = parseInt(parametro, 10);
 	if (!buff) return npc;
@@ -1115,6 +1138,7 @@ function aplicarBuff(npc, parametro) {
 		npc.Combos = (npc.Combos || "").split(/[,;]/).map(c => c.trim()).filter(c => c && !usaPerdida(c)).join(", ");
 	}
 	npc.ManobrasPerdidasBuff = perdidas;
+	if (buff > 0) adicionaCombosBuff(npc, buff);
 	npc.Nome = `${npc.Nome} (buff ${buff > 0 ? "+" : ""}${buff})`;
 	return calcPC(npc);
 }
