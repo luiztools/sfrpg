@@ -987,6 +987,7 @@ function normalizarNomeManobra(nome) {
 //(inclusive Novas Técnicas); Atributos Físicos 10, ou 8 nos estilos mentais (Kabaddi, Soul Power), que têm Mentais no mínimo 10.
 //Manobra que tinha os pré-requisitos (campo PR) e deixou de ter sai da ficha e da tabela, assim como as que dependem dela
 //e os combos que usam qualquer uma delas. Manobras do Item de Poder não saem (o item as dá).
+//Posto, Glória e Honra também recebem o modificador: Posto, Glória e Honra entre 1 e 10, com Glória + Honra no mínimo 3.
 const BUFF_ATRIBUTOS = ["Forca", "Destreza", "Vigor", "Carisma", "Manipulacao", "Aparencia", "Percepcao", "Inteligencia", "Raciocinio"];
 const BUFF_TECNICAS = ["Soco", "Chute", "Apresamento", "Bloqueio", "Esportes", "Foco"];
 
@@ -1062,8 +1063,12 @@ function aplicarBuff(npc, parametro) {
 	npc.Chi = ajusta(npc.Chi, iniciais.Chi, 10);
 	npc.ForcaVontade = ajusta(npc.ForcaVontade, iniciais.FdV, 10);
 	npc.Saude = ajusta(npc.Saude, 10, 20, buff * 2);
-	//totais mínimos por grupo (técnicas 8; físicos 10, ou 8 nos estilos mentais, que têm mentais 10)
+	if (typeof npc.Posto === "number") npc.Posto = ajusta(npc.Posto, 1, 10);
+	npc.Gloria = ajusta(npc.Gloria, 1, 10);
+	npc.Honra = ajusta(npc.Honra, 1, 10);
+	//totais mínimos por grupo (técnicas 8; físicos 10, ou 8 nos estilos mentais, que têm mentais 10; Glória + Honra 3)
 	const campos = (obj, chaves) => chaves.map(k => ({ obj, k }));
+	restauraTotalBuff(campos(npc, ["Gloria", "Honra"]), [Number(original.Gloria) || 0, Number(original.Honra) || 0], 3);
 	const tecnicas = campos(npc, BUFF_TECNICAS).concat((npc.NovasTecnicas || []).map(nt => ({ obj: nt, k: "Valor" })));
 	const tecnicasOriginais = BUFF_TECNICAS.map(k => Number(original[k]) || 0).concat((original.NovasTecnicas || []).map(nt => Number(nt.Valor) || 0));
 	restauraTotalBuff(tecnicas, tecnicasOriginais, 8);
