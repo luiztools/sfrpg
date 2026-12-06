@@ -222,8 +222,8 @@ const manobras = {
 	"Rising Storm Crow": { Tecnica: "Apresamento", ModVel: -3, ModDano: "Especial", ModMov: 2, FdV: 1, Vantagens: ["Knockdown", "Knockback"], PR: [{ "Apresamento": 3 }, { "Esportes": 3 }, "Throw"], PP: [{ "Majestic Crow Kung Fu": 4 }, { "Kung Fu": 5 }], Sistema: "Precisa se mover por pelo menos 2 hex para entrar no hex do alvo; 2 hits, o 1º de FOR -3 e o 2º de 2x FOR; o dano combina para atordoar; o alvo sofre KD e é arremessado na direção do movimento a (FOR do atacante) hex, mesmo se não sofrer dano" },
 
 	//Esportes
-	"Air Smash": { Tecnica: "Esportes", ModVel: -1, ModDano: 4, ModMov: -1, Vantagens: ["Aérea", "Esquiva de Projétil"], PR: [{ "Esportes": 1 }, "Jump"], PP: [{ "Sumô": 1 }, { "Lucha Libre": 1 }, { "Luta-Livre Nativo Americana": 1 }, { "Sanbo": 1 }, { "Pankration": 1 }, { "Wrestling": 1 }, { "Krav Maga": 1 }, { "Yagli Gures": 1 }, { "Majestic Crow Kung Fu": 1 }, { "Karatê Rindoukan": 1 }, { "Outros": 2 }], Sistema: "Aérea; esquiva de projétil; Linha Reta; o atacante termina o movimento no hex do alvo" },
-	"Beast Roll": { Tecnica: "Esportes", ModVel: 0, ModDano: 3, ModMov: -2, FdV: 1, Vantagens: ["Aérea", "Esquiva de Projétil", "Move Depois"], Desvantagens: ["Mesmo Hex"], PR: [{ "Esportes": 5 }, "Rolling Attack", "Vertical Rolling Attack"], PP: [{ "Capoeira": 2 }], Sistema: "Aérea; esquiva de projétil;Linha Reta; 1º ataque move-se para trás, então reverte a direção para o 2º ataque; o atacante termina 2 hex na frente do 2º alvo; precisa entrar no hex de ambos os alvos; mov +2 para segundo ataque" },
+	"Air Smash": { Tecnica: "Esportes", ModVel: -1, ModDano: 4, ModMov: -1, Alcance: 0, Vantagens: ["Aérea", "Esquiva de Projétil"], PR: [{ "Esportes": 1 }, "Jump"], PP: [{ "Sumô": 1 }, { "Lucha Libre": 1 }, { "Luta-Livre Nativo Americana": 1 }, { "Sanbo": 1 }, { "Pankration": 1 }, { "Wrestling": 1 }, { "Krav Maga": 1 }, { "Yagli Gures": 1 }, { "Majestic Crow Kung Fu": 1 }, { "Karatê Rindoukan": 1 }, { "Outros": 2 }], Sistema: "Aérea; esquiva de projétil; Linha Reta; o atacante termina o movimento no hex do alvo" },
+	"Beast Roll": { Tecnica: "Esportes", ModVel: 0, ModDano: 3, ModMov: -2, FdV: 1, Alcance: 0, Vantagens: ["Aérea", "Esquiva de Projétil", "Move Depois"], Desvantagens: ["Mesmo Hex"], PR: [{ "Esportes": 5 }, "Rolling Attack", "Vertical Rolling Attack"], PP: [{ "Capoeira": 2 }], Sistema: "Aérea; esquiva de projétil;Linha Reta; 1º ataque move-se para trás, então reverte a direção para o 2º ataque; o atacante termina 2 hex na frente do 2º alvo; precisa entrar no hex de ambos os alvos; mov +2 para segundo ataque" },
 	"Cannon Drill": { Tecnica: "Esportes", ModVel: 2, ModDano: 2, ModMov: 2, FdV: 1, PR: [{ "Esportes": 5 }], PP: [{ "Forças Especiais": 4 }, { "Kabaddi": 5 }, { "Wu Shu": 5 }, { "Kalaripayt": 5 }, { "Majestic Crow Kung Fu": 5 }], Sistema: "linha reta" },
 	"Charge": { Tecnica: "Esportes", ModVel: -2, ModDano: 3, ModMov: 1, Sistema: "Linha reta; o touro corre de cabeça baixa e termina o movimento no hex do alvo. Exclusiva do touro Diablo." },
 	"Diving Hawk": { Tecnica: "Esportes", ModVel: 0, ModDano: 5, ModMov: 2, FdV: 1, Vantagens: ["Aérea", "Esquiva de Projétil"], PR: [{ "Esportes": 3 }, { "Foco": 1 }, "Jump"], PP: [{ "Luta-Livre Nativo Americana": 4 }, { "Ninjitsu Espanhol": 4 }], Sistema: "Aérea; esquiva de projétil" },
@@ -237,14 +237,14 @@ const manobras = {
 	"Ducking Blow": { Tecnica: "Esportes", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", PC: -1, Vantagens: ["Esquiva de Projétil"], PR: [{ "Esportes": 3 }], PP: [{ "Boxe": 1 }, { "Outros": 2 }], Sistema: "Jogada com soco básico ou Power Uppercut, mantendo os modificadores dela, com -1 MOV e movimento em linha reta; esquiva de projétil como Jump, mas não é Aérea nem Agachamento" },
 	"Jumping Shoulder Butt": { Tecnica: "Esportes", ModVel: 0, ModDano: 3, ModMov: -1, Vantagens: ["Aérea", "Esquiva de Projétil"], PR: [{ "Esportes": 2 }, "Jump"], PP: [{ "Boxe": 1 }, { "Sumô": 1 }, { "Thai Kickboxe": 1 }, { "Garça Branca": 1 }, { "Outros": 2 }], Sistema: "Aérea; esquiva de projétil" },
 	"Kippup": { Tecnica: "Esportes", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", PC: 1, Vantagens: ["Knockdown"], PR: [{ "Esportes": 2 }], PP: [{ "Outros": 1 }], Sistema: "Passiva; o lutador sofre apenas -1 VEL após sofrer KD" },
-	"Rolling Attack": { Tecnica: "Esportes", ModVel: 0, ModDano: 3, ModMov: 4, FdV: 1, Vantagens: ["Aérea", "Move Depois"], Desvantagens: ["Mesmo Hex"], PR: [{ "Esportes": 3 }], PP: [{ "Capoeira": 3 }, { "Wu Shu": 3 }, { "Majestic Crow Kung Fu": 4 }, { "Outros": 5 }], Sistema: "Aérea; Linha Reta; o atacante termina o movimento 2 hex na frente do alvo; precisa entrar no hex do alvo" },
-	"Thunderstrike": { Tecnica: "Esportes", ModVel: 0, ModDano: 5, ModMov: -1, Vantagens: ["Move Depois"], Desvantagens: ["Mesmo Hex"], PR: [{ "Esportes": 2 }, "Jump"], PP: [{ "Luta-Livre Nativo Americana": 1 }, { "Pankration": 1 }, { "Garça Branca": 1 }], Sistema: "Precisa entrar no hex do alvo; Complete o movimento após o dano" },
-	"Vertical Rolling Attack": { Tecnica: "Esportes", ModVel: 0, ModDano: 3, ModMov: 0, FdV: 1, Vantagens: ["Anti-Aérea", "Aérea", "Esquiva de Projétil"], PR: [{ "Esportes": 3 }, "Jump"], PP: [{ "Capoeira": 2 }, { "Wu Shu": 2 }, { "Outros": 4 }], Sistema: "Aérea; esquiva de projétil; KD vs. Aérea" },
+	"Rolling Attack": { Tecnica: "Esportes", ModVel: 0, ModDano: 3, ModMov: 4, FdV: 1, Alcance: 0, Vantagens: ["Aérea", "Move Depois"], Desvantagens: ["Mesmo Hex"], PR: [{ "Esportes": 3 }], PP: [{ "Capoeira": 3 }, { "Wu Shu": 3 }, { "Majestic Crow Kung Fu": 4 }, { "Outros": 5 }], Sistema: "Aérea; Linha Reta; o atacante termina o movimento 2 hex na frente do alvo; precisa entrar no hex do alvo" },
+	"Thunderstrike": { Tecnica: "Esportes", ModVel: 0, ModDano: 5, ModMov: -1, Alcance: 0, Vantagens: ["Move Depois"], Desvantagens: ["Mesmo Hex"], PR: [{ "Esportes": 2 }, "Jump"], PP: [{ "Luta-Livre Nativo Americana": 1 }, { "Pankration": 1 }, { "Garça Branca": 1 }], Sistema: "Precisa entrar no hex do alvo; Complete o movimento após o dano" },
+	"Vertical Rolling Attack": { Tecnica: "Esportes", ModVel: 0, ModDano: 3, ModMov: 0, FdV: 1, Alcance: 0, Vantagens: ["Anti-Aérea", "Aérea", "Esquiva de Projétil"], PR: [{ "Esportes": 3 }, "Jump"], PP: [{ "Capoeira": 2 }, { "Wu Shu": 2 }, { "Outros": 4 }], Sistema: "Aérea; esquiva de projétil; KD vs. Aérea" },
 	"Wall Spring": { Tecnica: "Esportes", ModVel: 2, ModMov: 0, Vantagens: ["Aérea", "Esquiva de Projétil"], PR: [{ "Esportes": 3 }, "Jump"], PP: [{ "Wu Shu": 1 }, { "Ninjitsu Espanhol": 1 }, { "Jeet Kune Dô": 1 }, { "Tae Kwon Dô": 1 }, { "Lucha Libre": 1 }, { "Majestic Crow Kung Fu": 1 }, { "Karatê Rindoukan": 1 }, { "Bojutsu": 1 }, { "Serpente": 1 }, { "Outros": 2 }], Sistema: "Aérea; esquiva de projétil; o lutador pode pular em um obstáculo com +0 MOV, quando quica na direção oposta com +2; pode ser combinado com chutes e socos básicos (use o modificador de MOV do Wall Spring)" },
 	"Backflip": { Tecnica: "Esportes", ModVel: 3, ModMov: 2, FdV: 1, PR: [{ "Esportes": 3 }], PP: [{ "Capoeira": 2 }, { "Ninjitsu Espanhol": 2 }, { "Wu Shu": 2 }, { "Jeet Kune Dô": 2 }, { "Soul Power": 3 }, { "Macaco": 2 }, { "Outros": 4 }], Sistema: "Linha Reta; o lutador não pode ser atingido enquanto usa esta manobra, somente antes ou depois" },
 	"Flying Punch": { Tecnica: "Esportes", ModVel: -2, ModDano: 2, ModMov: 5, FdV: 1, Vantagens: ["Aérea", "Ignora Vigor"], Desvantagens: ["Perde Honra", "Mesmo Hex"], PR: [{ "Esportes": 4 }, { "Soco": 2 }, { "Foco": 3 }, "Jump"], PP: [{ "Ler Drit": 3 }], Sistema: "Aérea; o atacante precisa mover 2 hex para trás do alvo e voltar para atingi-lo, reduz a metade (arredondado para baixo) o Vigor efetivo do alvo; -1 Honra por uso; não há perda de Honra ou Vigor se o ataque for frontal" },
 	"Light Feet": { Tecnica: "Esportes", ModVel: "Especial", ModDano: "Especial", ModMov: "Especial", PC: 1, PR: [{ "Esportes": 4 }, "Jump"], PP: [{ "Lucha Libre": 3 }, { "Ninjitsu Espanhol": 3 }, { "Jeet Kune Dô": 3 }, { "Lua": 3 }, { "Glimae": 3 }, { "Tae Kwon Dô": 4 }, { "Kenjutsu": 4 }, { "Jiu Jitsu": 4 }, { "Vale-Tudo": 4 }, { "Outros": 5 }], Sistema: "+1 MOV passivo para todas manobras; pode gastar 1 FdV opcional para virar +3 MOV neste turno" },
-	"Tumbling Attack": { Tecnica: "Esportes", ModVel: -1, ModDano: -1, ModMov: 0, FdV: 1, Vantagens: ["Agachamento", "Impacto Dinâmico", "Knockback", "Move Depois"], Desvantagens: ["Mesmo Hex"], PR: [{ "Esportes": 3 }, "Backflip"], PP: [{ "Capoeira": 3 }, { "Ninjitsu Espanhol": 3 }, { "Escorpião": 3 }, { "Outros": 5 }], Sistema: "Agachamento; Linha Reta; precisa entrar no hex do alvo; após o dano o alvo recua 1 hex; role o dano para cada hex que entrar e continue se movendo" },
+	"Tumbling Attack": { Tecnica: "Esportes", ModVel: -1, ModDano: -1, ModMov: 0, FdV: 1, Alcance: 0, Vantagens: ["Agachamento", "Impacto Dinâmico", "Knockback", "Move Depois"], Desvantagens: ["Mesmo Hex"], PR: [{ "Esportes": 3 }, "Backflip"], PP: [{ "Capoeira": 3 }, { "Ninjitsu Espanhol": 3 }, { "Escorpião": 3 }, { "Outros": 5 }], Sistema: "Agachamento; Linha Reta; precisa entrar no hex do alvo; após o dano o alvo recua 1 hex; role o dano para cada hex que entrar e continue se movendo" },
 	"Dragons Tail": { Tecnica: "Híbrido Animal", ModVel: -1, ModDano: 5, ModMov: -2, Vantagens: ["Anti-Aérea", "Knockback"], PR: [{ "Esportes": 4 }, "Upper Tail Strike"], PP: [{ "Híbrido Animal": 3 }], Sistema: "KD vs. Aérea; oponentes em pé recuam 1 hex" },
 	"Esquives": { Tecnica: "Esportes", ModVel: 2, ModMov: "Dois", PR: [{ "Esportes": 2 }, { "Bloqueio": 1 }], PP: [{ "Savate": 2 }, { "Kenjutsu": 2 }, { "Boxe": 2 }, { "Aikidô": 2 }, { "Lucha Libre": 2 }, { "Sojutsu": 2 }, { "Macaco": 2 }, { "Punho Bêbado": 2 }, { "Outros": 3 }], Sistema: "Manobra de Interrupção, evita o ataque se for mais rápido" },
 	"Pounce": { Tecnica: "Híbrido Animal", ModVel: -1, ModDano: 2, ModMov: 4, FdV: 1, Vantagens: ["Knockdown", "Aérea", "Esquiva de Projétil"], PR: [{ "Esportes": 3 }, "Jump"], PP: [{ "Híbrido Animal": 2 }], Sistema: "Aérea; esquiva de projétil; KD; ambos os lutadores terminam no mesmo hex" },
@@ -1001,7 +1001,7 @@ function chaveManobra(nome) {
 	return Object.keys(manobras).find(k => k.toLowerCase() === alvo);
 }
 
-//valor de um pré-requisito com nível ("Soco", "Força", "Espada", "Paranormal"...) no lutador; null se não der para saber
+//valor de um pré-requisito com nível ("Soco", "Força", "Espada", "Paranormal"...) no lutador; 0 se ele não tiver
 function valorPreRequisito(npc, chave) {
 	if (chave === "Soco e/ou Chute") return Math.max(npc.Soco || 0, npc.Chute || 0);
 	const campo = semAcentoBuff(chave).replace(/\s+/g, "");
@@ -1009,13 +1009,25 @@ function valorPreRequisito(npc, chave) {
 	const nova = (npc.NovasTecnicas || []).find(nt => nt.Nome === chave);
 	if (nova) return Number(nova.Valor) || 0;
 	if (chave === "Arma Branca") return Math.max(0, ...(npc.NovasTecnicas || []).map(nt => Number(nt.Valor) || 0));
-	const an = (npc.Antecedentes || []).find(a => a.Nome === chave || (a.Nome || "").startsWith(chave + " ("));
+	//antecedente: "Elemental" vale qualquer Elemental; "Elemental (Ar ou Eletricidade)", "Elemental (Terra, Gelo ou Planta)" valem
+	//para qualquer um dos citados e "Elemental (Qualquer)", para todos
+	const m = /^(.+?)\s*\((.+)\)$/.exec(chave);
+	const opcoes = m ? m[2].split(/\s*,\s*|\s+ou\s+/).map(o => o.trim().toLowerCase()) : [];
+	const an = (npc.Antecedentes || []).find(a => {
+		const nome = (a.Nome || "").trim();
+		if (nome === chave || (!m && nome.startsWith(chave + " ("))) return true;
+		if (!m) return false;
+		const n = /^(.+?)\s*\((.+)\)$/.exec(nome);
+		const base = n ? n[1] : nome;
+		return base === m[1] && (opcoes.includes("qualquer") || (n && opcoes.includes(n[2].trim().toLowerCase())));
+	});
 	if (an) return Number(an.Valor) || 0;
-	if (Object.keys(armas).some(a => armas[a].Tecnica === chave)) return 0;//técnica de arma que o lutador não tem
-	return null;
+	return 0;//o lutador não tem (técnica de arma, antecedente, habilidade omitida na ficha...)
 }
 
-//o lutador cumpre o pré-requisito? (manobras = nomes, em minúsculas, das manobras que ele tem); desconhecido conta como cumprido
+//o lutador cumpre o pré-requisito? (manobras = nomes, em minúsculas, das manobras que ele tem); manobra que não está em
+//manobras.js (ex.: "Ansatsuken") conta como cumprida. Só sai a manobra cujo PR a ficha original cumpria (aplicarBuff), então
+//pré-requisito que o lutador não tem nem sem o buff não derruba nada
 function cumprePreRequisito(npc, manobrasNpc, pr) {
 	if (Array.isArray(pr)) return pr.every(item => cumprePreRequisito(npc, manobrasNpc, item));
 	if (typeof pr === "string" || pr.Manobra) {
@@ -1025,7 +1037,7 @@ function cumprePreRequisito(npc, manobrasNpc, pr) {
 	if (pr.Ou) return pr.Ou.some(item => cumprePreRequisito(npc, manobrasNpc, item));
 	return Object.keys(pr).filter(k => k !== "Obs").every(k => {
 		const valor = valorPreRequisito(npc, k);
-		return valor === null || valor >= pr[k];
+		return valor >= pr[k];
 	});
 }
 
