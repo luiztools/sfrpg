@@ -232,7 +232,7 @@ Listas de personagens em posts de franquia/história ficam **no final do post**,
 
 Formato do item: `<li><a href="https://www.sfrpg.com.br/post/<slug>">Nome</a> (<a href=".../post/<franquia>">Franquia</a>)</li>`. Nas listas de Facas, Bastões e Espadas entram **só personagens com nome** (nada de NPCs genéricos como Capangas, Matadores, Tarkatans). **Todo lutador citado nessas listas precisa de link para o próprio post** (confira o slug; ex.: Mike de SF1 é `mike-sf`, Mike Haggar é `haggar`, Juni e Juli dividem `juni-e-juli`). Só fica sem link quem não tem post. Linke a franquia só na primeira vez; nas seguintes use a sigla ("(AoF)", "(MK)"). Avise que links para posts em rascunho dão erro até serem publicados.
 
-Para achar quem usa um tipo de arma, não basta `grep` (o nome da técnica "Faca" é igual ao da arma, e há arquivos com vários personagens): carregue `manobras.js` e cada ficha em Node (`vm.runInNewContext`), chame cada função da ficha e filtre `Armas` pela `Tecnica` do objeto `armas` e `NovasTecnicas` pelo nome da técnica.
+Para achar quem usa um tipo de arma, não basta `grep` (o nome da técnica "Faca" é igual ao da arma, e há arquivos com vários personagens): carregue `manobras.js` e cada ficha em Node (`vm.runInNewContext`), chame cada função da ficha e filtre `Armas` pela `Tec` do objeto `armas` e `NovasTecnicas` pelo nome da técnica.
 
 Para achar personagens por estilo: `grep -rn 'Estilo: "[^"]*Bojutsu' v2`. Por antecedente: `grep -rln 'newCaracteristica("Arena"' v2`. Personagens sem ficha (ex.: Yoshimitsu) têm a planilha escrita no próprio post.
 

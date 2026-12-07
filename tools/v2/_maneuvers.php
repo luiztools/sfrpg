@@ -14,6 +14,7 @@
 //   /tools/v2/_maneuvers.php?tecnica=foco&oficial=1
 
 const BASE_URL = 'https://www.sfrpg.com.br/';
+// manobras-meta.js usa nomes curtos (Ofc, Tec, Desc, Sis); a API devolve os longos (Oficial, Tecnica, Descricao, Sistema)
 // as imagens das manobras ficam todas em wp-content/uploads/; o manobras-meta.js guarda só o resto (ex.: 2009/01/dragon-punch.gif)
 const UPLOADS_URL = BASE_URL . 'wp-content/uploads/';
 
@@ -146,17 +147,17 @@ $fOficial = isset($_GET['oficial']) && $_GET['oficial'] !== '' ? (bool)(int)$_GE
 $resultado = [];
 foreach ($manobras as $nome => $calc) {
     $m = isset($meta[$nome]) ? $meta[$nome] : [];
-    $tecnica = isset($m['Tecnica']) ? $m['Tecnica'] : $calc['Tecnica'];
+    $tecnica = isset($m['Tec']) ? $m['Tec'] : $calc['Tec'];
 
     if ($fNome !== '') {
         $n = semAcento($nome);
         if ($fExato ? $n !== $fNome : strpos($n, $fNome) === false) continue;
     }
     if ($fTecnica !== '') {
-        $tecnicas = array_map('semAcento', array_merge(explode('/', $tecnica), explode('/', $calc['Tecnica'])));
+        $tecnicas = array_map('semAcento', array_merge(explode('/', $tecnica), explode('/', $calc['Tec'])));
         if (!in_array($fTecnica, $tecnicas, true)) continue;
     }
-    $oficial = isset($m['Oficial']) ? (bool)$m['Oficial'] : null;
+    $oficial = isset($m['Ofc']) ? (bool)$m['Ofc'] : null;
     if ($fOficial !== null && $oficial !== $fOficial) continue;
 
     $slug = isset($m['ID']) ? $m['ID'] : null;
@@ -166,17 +167,19 @@ foreach ($manobras as $nome => $calc) {
         'Link' => $slug ? BASE_URL . 'post/' . $slug : null,
         'Oficial' => $oficial,
         'Tecnica' => $tecnica,
-        'TecnicaDano' => $calc['Tecnica'],
+        'TecnicaDano' => $calc['Tec'],
         'PreRequisitos' => isset($calc['PR']) ? $calc['PR'] : [],
         'PontosPoder' => isset($calc['PP']) ? $calc['PP'] : [],
-        'Descricao' => isset($m['Descricao']) ? $m['Descricao'] : '',
-        'Sistema' => isset($m['Sistema']) ? $m['Sistema'] : '',
-        'Resumo' => isset($calc['Sistema']) ? $calc['Sistema'] : '',
+        'Descricao' => isset($m['Desc']) ? $m['Desc'] : '',
+        'Sistema' => isset($m['Sis']) ? $m['Sis'] : '',
+        'Resumo' => isset($calc['Sis']) ? $calc['Sis'] : '',
         'Imagem' => urlCompleta(isset($m['Img']) ? $m['Img'] : null),
     ];
-    // modificadores e regras de cálculo do manobras.js (só os campos presentes)
-    foreach (['ModVel', 'ModDano', 'ModMov', 'Chi', 'FdV', 'Alcance', 'Vantagens', 'Desvantagens', 'PC'] as $campo)
-        if (array_key_exists($campo, $calc)) $item[$campo] = $calc[$campo];
+    // modificadores e regras de cálculo do manobras.js (só os campos presentes); no manobras.js os campos têm nomes
+    // curtos (Tec, Vel, Dano, Mov, Alc, Vant, Desv, Sis), mas a API mantém os nomes longos de antes
+    foreach (['Vel' => 'ModVel', 'Dano' => 'ModDano', 'Mov' => 'ModMov', 'Chi' => 'Chi', 'FdV' => 'FdV', 'Alc' => 'Alcance',
+        'Vant' => 'Vantagens', 'Desv' => 'Desvantagens', 'PC' => 'PC'] as $campo => $saida)
+        if (array_key_exists($campo, $calc)) $item[$saida] = $calc[$campo];
 
     $resultado[] = $item;
 }

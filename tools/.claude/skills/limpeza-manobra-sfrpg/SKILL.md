@@ -23,7 +23,7 @@ Trabalhe numa pasta própria no scratchpad (ex.: `<scratchpad>/limpeza-<slug>/`)
    SELECT ID, post_name, post_title, post_status FROM wp_posts
    WHERE post_type='post' AND (post_name IN ('<slug>','<slug>__trashed') OR post_title='<Nome>');
    ```
-   Baixe o conteúdo com `wp_post_get <ID> <pasta>/<ID>.manobra`, mesmo para post na lixeira. Ele é a fonte de **Pré-requisitos**, **Pontos de Poder**, tags (técnica) e de se a manobra é Aérea, de Agachamento, Anti-Aérea ou de Projétil. Sem post nenhum, use a entrada de `manobras.js` (`Tecnica`, `Vantagens`) e pergunte ao usuário o que faltar.
+   Baixe o conteúdo com `wp_post_get <ID> <pasta>/<ID>.manobra`, mesmo para post na lixeira. Ele é a fonte de **Pré-requisitos**, **Pontos de Poder**, tags (técnica) e de se a manobra é Aérea, de Agachamento, Anti-Aérea ou de Projétil. Sem post nenhum, use a entrada de `manobras.js` (`Tec`, `Vant`) e pergunte ao usuário o que faltar.
 2. **Verificar se foi fundida em outra manobra.** Procure o nome nas manobras publicadas (`post_content LIKE '%<Nome>%'` na categoria 17) e nos posts editados perto da data em que ela foi para a lixeira (`post_modified`). Sinais de fusão:
    - outro post passou a dizer "também chamada de <Nome>";
    - um trecho do texto dela (ex.: o parágrafo do Kongoshin da Counter Attack) aparece agora em outro post.
@@ -61,7 +61,7 @@ Os formatos dos itens estão na tabela de "Listas cruzadas" da skill `manobra-sf
 | Elemental / Sub-Elemental | se algum Pré-requisito for Elemental (mesmo como alternativa: "Foco 3 ou Elemental (Gelo) 2"); a manobra fica na coluna do elemento/sub-elemento | `elemental` 1024, `sub-elemental` 1836 |
 | Antecedente Único | se o pré-requisito for o antecedente (seções especiais da técnica ou posts próprios) | `furia-assassina` 516, `paranormal` 525, `cibernetico` 181; seções "Manobras com Tentáculos" (Soco), "Exclusivas para Híbridos Animais" (Esportes/Apresamento) e "Exclusivas para Cibernéticos" (Foco) |
 | Estilos | cada estilo nomeado nos **Pontos de Poder** (ignore "Outros"/"Qualquer Estilo") | post do estilo (`kung-fu` 368, `wu-shu` 412, `karate-shotokan` 430...), coluna da técnica |
-| Armas | se a manobra usa arma branca (arma no `Tecnica` do `manobras.js` ou nos Pré-requisitos, mesmo como alternativa, "arma escolhida"/"arma branca" ou estilo armado) | `espada` 3502, `faca` 3625, `bastao` 3622, `lanca` 15793 (listas "Manobras com Espadas/Facas/Bastões/Lanças"); com Lança, também a coluna Lança do `sojutsu` 15794 |
+| Armas | se a manobra usa arma branca (arma no `Tec` do `manobras.js` ou nos Pré-requisitos, mesmo como alternativa, "arma escolhida"/"arma branca" ou estilo armado) | `espada` 3502, `faca` 3625, `bastao` 3622, `lanca` 15793 (listas "Manobras com Espadas/Facas/Bastões/Lanças"); com Lança, também a coluna Lança do `sojutsu` 15794 |
 | Movimentos Comuns | se os Pontos de Poder tiverem "Outros", "Outros Estilos", "Qualquer" ou "Qualquer Estilo" | `movimentos-comuns` 293 |
 | Temáticas | se o post diz que é Manobra Aérea, de Agachamento, Anti-Aérea ou de Projétil (ou se a lista a cita) | `manobra-aerea` 855, `manobra-de-agachamento` 1885, `manobra-anti-aerea` 5695, `manobra-de-projetil` 790 |
 
