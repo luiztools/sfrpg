@@ -60,7 +60,7 @@ function Maxima() {
         NovasTecnicas: tecnicas,
         NovosTalentos: talentos,
         NovasPericias: pericias,
-        ManobrasEspeciais: "Jump, Throw, Argentine Back Breaker, Air Throw, Tameshiwari, Fist Sweep, Haymaker, Face Slam, Power Uppercut, Head Butt, Foot Sweep, Dashing Clothesline, Air Smash, Flying Tackle, Sonic Boom, Telepathy, Mind Reading",
+        ManobrasEspeciais: "Jump, Throw, Argentine Back Breaker, Air Throw, Tameshiwari, Fist Sweep, Haymaker, Face Slam, Power Uppercut, Head Butt, Foot Sweep, Hyper Tackle, Air Smash, Flying Tackle, Sonic Boom, Telepathy, Mind Reading",
         Combos: "Flying Tackle para Face Slam; Throw para Sonic Boom; Haymaker para Sonic Boom (Dizzy); Argentine Back Breaker para Head Butt (Dizzy)",
         Gloria: 7,
         Honra: 5,

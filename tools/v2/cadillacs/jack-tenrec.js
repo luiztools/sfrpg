@@ -51,7 +51,7 @@ function JackTenrec() {
         Esportes: 4,
         Foco: 0,
         NovasTecnicas: tecnicas,
-        ManobrasEspeciais: "Triple Strike, Ducking Fierce, Jump, Kippup, Punch Defense, Power Uppercut, Arm Wrist Lock, Spinning Back Fist, Throw, Slide Kick, Dashing Clothesline, Spinning Clothesline, Turbo Spinning Clothesline",
+        ManobrasEspeciais: "Triple Strike, Ducking Fierce, Jump, Kippup, Punch Defense, Power Uppercut, Arm Wrist Lock, Spinning Back Fist, Throw, Slide Kick, Hyper Tackle, Spinning Clothesline, Turbo Spinning Clothesline",
         Combos: "Movimento para Slide Kick (Dizzy), Jab para Fierce para Power Uppercut (Dizzy)",
         Gloria: 4,
         Honra: 5,

@@ -51,7 +51,7 @@ function MardukTk4() {
         Apresamento: 6,
         Esportes: 4,
         Foco: 2,
-        ManobrasEspeciais: "Buffalo Punch, Power Uppercut, Head Butt, Jumping Hammer Punch, Foot Sweep, Wounded Knee, Rhino Horn, Block And Grab, Grappling Defense, Throw, Back Breaker, Pile Driver, Argentine Back Breaker, Stomach Pump, Dislocate Limb, Flying Tackle, Pin, Improved Pin, Jump, Kippup, Breakfall, Hyper Tackle, Psychokinetic Channeling",
+        ManobrasEspeciais: "Buffalo Punch, Power Uppercut, Head Butt, Jumping Shoulder Butt, Foot Sweep, Wounded Knee, Rhino Horn, Block And Grab, Grappling Defense, Throw, Back Breaker, Pile Driver, Argentine Back Breaker, Stomach Pump, Dislocate Limb, Flying Tackle, Pin, Improved Pin, Jump, Kippup, Breakfall, Hyper Tackle, Psychokinetic Channeling",
         Combos: "Argentine Back Breaker para Argentine Back Breaker para Improved Pin, Improved Pin para Back Breaker para Pile Driver, Rhino Horn para Back Breaker para Dislocate Limb, Jump Roundhouse para Wounded Knee para Foot Sweep, Movimento para Hyper Tackle",
         Gloria: 8,
         Honra: 5,

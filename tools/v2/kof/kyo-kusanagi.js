@@ -54,7 +54,7 @@ function KyoKusanagi() {
         Esportes: 4,
         Foco: 5,
         NovosTalentos: talentos,
-        ManobrasEspeciais: "Jump, Throw, Power Uppercut, Dragon Punch, Flaming Dragon Punch, Fireball, Hurricane Kick, Punch Defense, Deflecting Punch, Flaming Fist, Fire Strike, Dashing Clothesline, Double Hit Kick, Foot Sweep, Kippup, Flying Tackle, Wheel Kick, Elemental Rage",
+        ManobrasEspeciais: "Jump, Throw, Power Uppercut, Dragon Punch, Flaming Dragon Punch, Fireball, Hurricane Kick, Punch Defense, Deflecting Punch, Flaming Fist, Fire Strike, Hyper Tackle, Double Hit Kick, Foot Sweep, Kippup, Flying Tackle, Wheel Kick, Elemental Rage",
         Combos: "Flying Tackle para Elemental Rage; Flaming Fist Jab para Flaming Fist Strong para Flaming Fist Strong (Dizzy); Flaming Fist Jab para Flaming Fist Strong para Flaming Fist Roundhouse (Dizzy); Flaming Fist Jab para Flaming Fist Strong para Flaming Dragon Punch (Dizzy)",
         Gloria: 9,
         Honra: 7,

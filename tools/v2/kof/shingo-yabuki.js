@@ -47,7 +47,7 @@ function ShingoYabuki() {
         Apresamento: 4,
         Esportes: 4,
         Foco: 3,
-        ManobrasEspeciais: "Jump, Throw, Power Uppercut, Dragon Punch, Hurricane Kick, Spinning Back Fist, Foot Sweep, Breakfall, Kippup, Haymaker, Double Hit Kick, Punch Defense, Deflecting Punch, Dashing Clothesline",
+        ManobrasEspeciais: "Jump, Throw, Power Uppercut, Dragon Punch, Hurricane Kick, Spinning Back Fist, Foot Sweep, Breakfall, Kippup, Haymaker, Double Hit Kick, Punch Defense, Deflecting Punch, Hyper Tackle",
         Combos: "Fierce para Dragon Punch; Jab para Strong para Fierce (Dizzy); Deflecting Punch para Power Uppercut para Dragon Punch (Dizzy)",
         Gloria: 5,
         Honra: 7,

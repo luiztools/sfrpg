@@ -53,7 +53,7 @@ function Commissioner() {
         Apresamento: 5,
         Esportes: 3,
         Foco: 0,
-        ManobrasEspeciais: "Dashing Punch, Haymaker, Hair Throw, Dashing Clothesline, Neck Choke, Grappling Defense, Throw",
+        ManobrasEspeciais: "Dashing Punch, Haymaker, Hair Throw, Hyper Tackle, Neck Choke, Grappling Defense, Throw",
         Combos: "Haymaker para Hair Throw, Jab para Dashing Punch",
         Gloria: 4,
         Honra: 0,

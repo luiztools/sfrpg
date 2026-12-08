@@ -70,7 +70,7 @@ function KainGarou() {
         NovosTalentos: talentos,
         NovasPericias: pericias,
         NovosConhecimentos: conhecimentos,
-        ManobrasEspeciais: "Jump, Power Uppercut, Jumping Hammer Punch, Buffalo Punch, Dive Kick, Throw, Haymaker, Widowmaker, Foot Sweep, Flash Kick, Flying Fireball, Jumping Shoulder Butt, Reverse Frontal Kick, Flaming Fist, Flaming Heel, Fireball",
+        ManobrasEspeciais: "Jump, Power Uppercut, Buffalo Punch, Dive Kick, Throw, Haymaker, Widowmaker, Foot Sweep, Flash Kick, Flying Fireball, Jumping Shoulder Butt, Reverse Frontal Kick, Flaming Fist, Flaming Heel, Fireball",
         Combos: "Jumping Shoulder Butt para Jab para Flaming Fist; Jumping Shoulder Butt para Roundhouse para Flaming Heel; Buffalo Punch para Flying Fireball; Flash Kick para Widowmaker",
         Gloria: 8,
         Honra: 4,

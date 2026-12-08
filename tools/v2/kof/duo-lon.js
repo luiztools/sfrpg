@@ -49,7 +49,7 @@ function DuoLon() {
         Apresamento: 0,
         Esportes: 5,
         Foco: 5,
-        ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Dim Mak, Extendible Limbs, Ashura Senku, Fireball, Dashing Clothesline, Yoga Teleport, Energy Ball, Hyper Tackle",
+        ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Dim Mak, Extendible Limbs, Ashura Senku, Fireball, Yoga Teleport, Energy Ball, Hyper Tackle",
         Combos: "Strong para Strong para Strong (Dizzy); Hyper Tackle para Energy Ball; Jump + Forward para Jab para Energy Ball",
         Gloria: 4,
         Honra: 7,

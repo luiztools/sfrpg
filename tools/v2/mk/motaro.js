@@ -61,7 +61,7 @@ function Motaro() {
         Foco: 6,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Brain Cracker, Sonic Boom, Power Uppercut, Yoga Teleport, Tail Sweep, Tail Slash, Upper Tail Strike, Head Butt, Bull Head, Bull Horn, Double Hit Kick, Face Slam, Throw, Missile Reflection, Energy Reflection",
+        ManobrasEspeciais: "Jump, Brain Cracker, Sonic Boom, Power Uppercut, Yoga Teleport, Tail Sweep, Tail Slash, Upper Tail Strike, Head Butt, Bull Head, Double Hit Kick, Face Slam, Throw, Missile Reflection, Energy Reflection",
         Combos: "nenhum",
         Gloria: 9,
         Honra: 0,

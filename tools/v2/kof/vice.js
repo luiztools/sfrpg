@@ -54,7 +54,7 @@ function Vice() {
         Esportes: 5,
         Foco: 4,
         NovasTecnicas: tecnicas,
-        ManobrasEspeciais: "Jump, Kippup, Throw, Extendible Limbs, Flying Tackle, Hyper Tackle, Balance, Foot Sweep, Widowmaker, Haymaker, Air Throw, Dashing Clothesline, Thunderstrike, Suplex, Thigh Press, Awakening Blood, Lightning Leg, Daikyou Burning, Pile Driver",
+        ManobrasEspeciais: "Jump, Kippup, Throw, Extendible Limbs, Flying Tackle, Hyper Tackle, Balance, Foot Sweep, Widowmaker, Haymaker, Air Throw, Thunderstrike, Suplex, Thigh Press, Awakening Blood, Lightning Leg, Daikyou Burning, Pile Driver",
         Combos: "Jump para Widowmaker; Thunderstrike para Widowmaker; Flying Tackle para Throw (Dizzy)",
         Gloria: 2,
         Honra: 3,

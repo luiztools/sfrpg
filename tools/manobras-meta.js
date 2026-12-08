@@ -269,14 +269,6 @@ const manobrasMeta = {
 		Sis: "esta Manobra permite ao lutador se esquivar de projéteis da mesma forma que o Jump, contudo apenas antes de iniciar o seu movimento. O lutador deve se mover em uma linha hexagonal reta, e a manobra causa knockdown.",
 		Img: "2025/08/bull-head.gif",
 	},
-	"Bull Horn": {
-		ID: "bull-horn",
-		Ofc: false,
-		Tec: "Soco",
-		Desc: "Esta violenta cabeçada é uma das mais potentes manobras possuídas por Birdie. O wrestler trabalha habilidosamente sua movimentação pela arena, colocando o oponente em posição para um golpe devastador. O wrestler gira seu torso para longe do oponente e então gira de volta conforme desfere a cabeçada, de forma similar ao Bull Head, mas podendo ser muito mais efetivo, dependendo do tempo empregado analisando o oponente. Desta forma, enquanto o Bull Head é uma manobra para abrir os combates, o Bull Horn é uma manobra para fechá-los com chave de ouro!",
-		Sis: "um jogador pode colocar a Carta de Combate Bull Horn no início de qualquer turno de combate. Isto mostra que o personagem está começando a avaliar o oponente ao se preparar para um Bull Horn. Durante este mesmo turno, o jogador pode usar qualquer outra manobra que quiser, mas a manobra tem uma penalidade de -1 na Velocidade, Dano e Movimento porque o wrestler está se concentrando em preparar seu Bull Horn.\n\nIsto pode continuar por um total de três turnos. O jogador continua a usar qualquer manobra que escolher, mas todas as manobras têm penalidades de -1 na Velocidade, Dano e Movimento. A qualquer momento, incluindo o primeiro turno em que colocou a Carta Bull Horn, ele pode escolher executar o Bull Horn ao invés de usar alguma outra Carta de Combate. Os modificadores do Bull Horn dependem de quantos turnos de combate o wrestler teve para prepará-lo:\n\nTurnos de Combate Vel.",
-		Img: "2009/01/head-butt.gif",
-	},
 	"Dashing Punch": {
 		ID: "dashing-punch",
 		Ofc: true,
@@ -349,14 +341,6 @@ const manobrasMeta = {
 		Sis: "use os modificadores abaixo.",
 		Img: "2009/01/head-butt-1.gif",
 	},
-	"Jumping Hammer Punch": {
-		ID: "jumping-hammer-punch",
-		Ofc: false,
-		Tec: "Soco",
-		Desc: "Manobra utilizada por King: o lutador pula e dá um soco com as duas mãos no inimigo.",
-		Sis: "Esta Manobra esquiva de Fireball como Jump e causa Knockdown se causar dano. Manobra Aérea.",
-		Img: "2022/10/jumping-hammer-punch.png",
-	},
 	"Electro Bolt": {
 		ID: null,
 		Ofc: false,
@@ -403,7 +387,7 @@ const manobrasMeta = {
 		Tec: "Soco",
 		Desc: "Esta Manobra Especial relativamente simples se origina do Kung Fu do Macaco. O lutador salta para a frente, agarrando e puxando para fora do caminho o braço de bloqueio do oponente com uma das mãos, desferindo então um soco rápido com a mão livre.",
 		Sis: "o Monkey Grab Punch funciona como a Manobra Básica Strong Punch, mas é mais lento e não é detido por Bloqueios. Se o alvo do lutador bloquear, ele não adicionará sua Técnica de Bloqueio ao total de Absorção contra o dano do Monkey Grab Punch.",
-		Img: "2024/03/monkey-grab-punch-1024x607.png",
+		Img: "2024/03/monkey-grab-punch.png",
 	},
 	"Power Uppercut": {
 		ID: "power-uppercut",
@@ -564,14 +548,6 @@ const manobrasMeta = {
 		Desc: "O lutador avança e desfere um soco baixo que pega seu oponente de surpresa. Pernas e ombros desempenham um grande papel na execução desta manobra, pois o atacante deve correr vários metros à frente e permanecer perto do chão.",
 		Sis: "Use os modificadores abaixo. O Lunging Punch ignora bloqueios, a menos que um oponente esteja fazendo um bloqueio agachado ou usando Kick Defense. O Lunging Punch é considerado um Manobra de agachamento.",
 		Img: "2025/09/lunging-punch.gif",
-	},
-	"Dashing Clothesline": {
-		ID: "dashing-clothesline",
-		Ofc: false,
-		Tec: "Soco",
-		Desc: "O lutador avança furiosamente abrindo seu braço pela lateral do seu corpo em uma tentativa de pegar seu oponente desprevenido com um golpe no pescoço.",
-		Sis: "causa knockdown se causar dano mas não afeta oponentes executando manobras de agachamento.",
-		Img: "2016/02/dashing-clothesline.jpg",
 	},
 	"Houzantou": {
 		ID: null,
@@ -2045,7 +2021,7 @@ const manobrasMeta = {
 		Tec: "Foco",
 		Desc: "Histórias são contadas sobre criptas encontradas em antigos templos no Himalaia. Lá, ossos de antigos monges aparecem fundidos a paredes de rocha sólida. Como os restos mortais dos monges puderam ficar enterrados assim, é um mistério para todos; todos, menos alguns poucos mestres de Kabaddi.\n\nEstes mestres sabem sobre disciplinas praticadas nos templos, que levaram muitos monges à morte, mas também levaram ao domínio da mente sobre a matéria. Os monges desenvolveram o poder de transformar seus corpos em uma forma fantasmagórica, insubstancial, que lhes permitia passar através de objetos sólidos sem serem feridos e então solidificar seus corpos, voltando ao normal.\n\nHá rumores de que os primeiros monges a aperfeiçoar esta técnica ficaram presos em suas formas fantasmagóricas, incapazes de transformar seus corpos de volta em matéria sólida. Os mesmos rumores dizem que estes antigos mestres ainda vagam pelo mundo.\n\nSub-Elementais do Vapor que dominam esta técnica a executam transformando seus corpos em vapor para atravessar obstáculos de forma quase intangível.",
 		Sis: "nada sólido afetará um personagem em Ghost Form. Energia como fogo e eletricidade ainda o afetarão, mas balas, rajadas de gelo (Ice Blast), socos e chutes passarão por ele sem feri-lo. O personagem não poderá atacar ou usar quaisquer outras Manobras Especiais enquanto estiver em Ghost Form, mas poderá se mover, passar através de paredes, pisos e até mesmo pessoas. Ghost Form pode ser jogado durante um turno no qual o personagem tenha sido preso em um Apresamento Sustentado, permitindo que ele simplesmente saia fora do apresamento.\n\nRoupas e pequenos objetos pessoais do personagem podem ser tornados insubstanciais e acompanhá-lo na Ghost Form.",
-		Img: "2025/04/Ghost-Form.jpg",
+		Img: "2026/11/ghost-form-1024x576.png",
 	},
 	"Ice Blast": {
 		ID: "ice-blast",
@@ -2070,6 +2046,14 @@ const manobrasMeta = {
 		Desc: "É uma manobra mais avançada do que o Improved Ice Blast, causando dano múltiplo no oponente. Seu nome deriva das tempestades de neve que assolam a Sibéria durante o inverno. Trovões sempre antecedem as borrascas que cobrem tudo de branco e congelam os incautos.",
 		Sis: "Funciona de forma similar ao Ice Blast, exceto que é mais rápido e o dano é rolado duas vezes com os modificadores abaixo.",
 		Img: "2010/03/trovao-aurora.webp",
+	},
+	"Ice Shower": {
+		ID: "ice-shower",
+		Ofc: false,
+		Tec: "Foco",
+		Desc: "O lutador que domine muito o Ice Blast pode, inclusive, supercongelar o ar acima do oponente, fazendo com que uma chuva de gelo o surpreenda!",
+		Sis: "funciona de forma similar ao Ice Blast, exceto que, como no Flying Fireball, o oponente não pode se esquivar com Manobras Aéreas e não é preciso ter trajeto livre até o alvo, pois o gelo cai sobre ele.",
+		Img: "2010/03/ice-shower.jpg",
 	},
 	"Aurora Execution": {
 		ID: "aurora-execution",
@@ -2991,7 +2975,7 @@ const manobrasMeta = {
 		Tec: "Bloqueio",
 		Desc: "Funciona de forma similar ao Deflecting Punch, mas válido apenas contra ataques da categoria de arma escolhida na aquisição.",
 		Sis: "o lutador deve interromper uma manobra de arma do oponente. O oponente testa dano para sua arma, mesmo tendo sido interrompido. O lutador ganha o total da sua Absorção de Aparar para absorver o dano do oponente. O bloqueio da manobra é útil apenas contra a arma escolhida na aquisição da manobra; se o oponente usa qualquer outra Técnica, o lutador não ganha nenhum bônus de bloqueio para seu total de Absorção (mas ainda pode atingir o oponente com a sua arma).\n\nUma vez que o oponente tenha feito seu dano, o lutador imediatamente o atinge com sua arma, a menos que ele tenha sido atordoado, jogado para trás ou derrubado. O lutador calcula o dano usando sua Técnica de arma.",
-		Img: "2016/03/haohmaru-kenjutsu.jpg",
+		Img: "2026/03/sakamoto-x-riptide-deflecting-weapon-672x372.png",
 	},
 	"Triple Blow": {
 		ID: "triple-blow",

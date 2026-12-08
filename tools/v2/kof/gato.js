@@ -66,7 +66,7 @@ function GatoGarou() {
         NovosTalentos: talentos,
         NovasPericias: pericias,
         NovosConhecimentos: conhecimentos,
-        ManobrasEspeciais: "Jump, Shikan Ken, Jumping Hammer Punch, Chi Kun Healing, Flying Knee Thrust, Rekka Ken, Slide Kick, Dive Kick, Dim Mak, Multiple Stomp, Throw, Thigh Press, Foot Sweep, Dragon Kick, Double Hit Punch, Double Hit Kick",
+        ManobrasEspeciais: "Jump, Shikan Ken, Jumping Shoulder Butt, Chi Kun Healing, Flying Knee Thrust, Rekka Ken, Slide Kick, Dive Kick, Dim Mak, Multiple Stomp, Throw, Thigh Press, Foot Sweep, Dragon Kick, Double Hit Punch, Double Hit Kick",
         Combos: "Rekka Ken para Shikan Ken; Rekka Ken para Slide Kick; Dim Mak para Thigh Press",
         Gloria: 8,
         Honra: 4,
