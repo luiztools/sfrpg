@@ -1273,7 +1273,7 @@ const manobrasMeta = {
 		Tec: "Apresamento",
 		Desc: "Um personagem que conheça essa manobra pode, imediatamente após um bloqueio bem sucedido, torcer o braço ou perna de um oponente e prendê-lo no chão, com a finalidade de imobilizar o oponente sem causar grandes danos (teoricamente).",
 		Sis: "este golpe é um Apresamento Sustentado e causa, além do dano normal, um knockdown no primeiro turno (e que é mantido até a vítima se soltar).\n\nPara que esta manobra seja bem sucedida, o lutador deve executá-la no turno seguinte após ter executado uma Manobra de Bloqueio. Além disso, ele deve ser mais rápido que seu oponente neste turno, para que possa torcer seu braço ou pulso logo depois de ter bloqueado seu ataque e antes do oponente executar outra manobra.\n\nEsta manobra somente pode ser utilizada caso o lutador tenha bloqueado uma Manobra de Soco (somente se o lutador possuir Soco 1 no mínimo) ou uma Manobra de Chute (somente se o lutador possuir Chute 1 no mínimo).",
-		Img: "2026/12/naldo-x-temjin-672x372.png",
+		Img: "2026/09/temjin-x-naldo-672x372.png",
 	},
 	"Back Breaker": {
 		ID: "back-breaker",
@@ -2030,6 +2030,14 @@ const manobrasMeta = {
 		Desc: "Street Fighters veteranos começaram a desenvolver métodos para evitar que seus oponentes capazes de altos saltos continuem saltando sobre suas Fireballs. Estes veteranos levaram a luta para o alto, saltando e desferindo suas Fireballs em pleno ar.",
 		Sis: "a Flying Fireball é idêntica à Fireball normal, exceto que os oponentes não podem se esquivar dela com Jump ou uma Manobra Aérea similar. As restrições de linha de visão ainda se aplicam.",
 		Img: "2025/04/Flying-Fireball.gif",
+	},
+	"Ground Fireball": {
+		ID: "ground-fireball",
+		Ofc: false,
+		Tec: "Foco",
+		Desc: "Alguns lutadores conseguem canalizar a sua energia Chi pelo solo para que suas Fireballs simplesmente emerjam abaixo de seus oponentes.",
+		Sis: "funciona como uma Fireball, mas, por surgir do chão, o lutador escolhe o hexágono em que o projétil irá surgir e, com isso, evita obstáculos e potencialmente pega seu alvo de surpresa. O lutador ainda deve ter linha de visão até o local da \"erupção\". Esta manobra provoca Knockdown em qualquer oponente que receba dano e não pode ser bloqueada ou esquivada de maneira tradicional com Jump. Em vez disso, o alvo tem de sair do hex a tempo: primeiro, sendo mais rápido que a manobra Ground Fireball; segundo, tendo movimento restante para deixar seu hex; e terceiro, vencendo uma ação resistida de Percepção + Mistérios contra o Foco do atacante.",
+		Img: "2026/12/ground-fireball.jpg",
 	},
 	"Ghost Form": {
 		ID: "ghost-form",

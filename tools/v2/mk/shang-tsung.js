@@ -48,7 +48,7 @@ function ShangTsungMK3() {
         Apresamento: 3,
         Esportes: 5,
         Foco: 6,
-        ManobrasEspeciais: "Jump, Fireball, Improved Fireball, Metamorphose, Leech, Power Uppercut, Repeating Fireball, Absorb Soul, Elbow Smash",
+        ManobrasEspeciais: "Jump, Fireball, Ground Fireball, Improved Fireball, Metamorphose, Leech, Power Uppercut, Repeating Fireball, Absorb Soul, Elbow Smash",
         Combos: "Jump + Forward para Power Uppercut; Forward para Forward para Roundhouse (Dizzy); Forward para Forward para Jab (dizzy); Jab para Jab para Power Uppercut (Dizzy);",
         Gloria: 9,
         Honra: 1,

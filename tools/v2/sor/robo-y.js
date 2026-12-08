@@ -1,0 +1,62 @@
+function RoboY() {
+    const antecedentes = [];
+    antecedentes[0] = newCaracteristica("Cibernético", 5);
+    antecedentes[1] = newCaracteristica("Apoio", 3);
+
+    return {
+        Nome: "Robô Y",
+        Estilo: "Forças Especiais",
+        Escola: "Laboratórios de Dr. Dahm",
+        Jogador: "NPC",
+        Assinatura: "Gira no ar sem parar",
+        Conceito: "Guarda-costas robótico de Mr. X",
+        Cronica: "Streets of Rage 3",
+        Equipe: "Sindicato",
+        Time: "Sindicato",
+        Forca: 6,
+        Destreza: 6,
+        Vigor: 7,
+        Carisma: 1,
+        Manipulacao: 1,
+        Aparencia: 1,
+        Percepcao: 4,
+        Inteligencia: 3,
+        Raciocinio: 4,
+        Prontidao: 3,
+        Interrogacao: 0,
+        Intimidacao: 5,
+        Perspicacia: 0,
+        Manha: 0,
+        Labia: 0,
+        LutaCega: 3,
+        Conducao: 0,
+        Lideranca: 0,
+        Seguranca: 2,
+        Furtividade: 2,
+        Sobrevivencia: 0,
+        Arena: 0,
+        Computador: 0,
+        Investigacao: 0,
+        Medicina: 0,
+        Misterios: 0,
+        Estilos: 0,
+        Antecedentes: antecedentes,
+        Soco: 5,
+        Chute: 2,
+        Bloqueio: 5,
+        Apresamento: 4,
+        Esportes: 5,
+        Foco: 3,
+        ManobrasEspeciais: "Flight, Spinning Clothesline, Turbo Spinning Clothesline, Spinning Knuckle, Spinning Back Fist, Air Throw, Throw",
+        Combos: "Spinning Knuckle para Spinning Clothesline, Air Throw para Turbo Spinning Clothesline",
+        Gloria: 3,
+        Honra: 0,
+        Chi: 5,
+        ForcaVontade: 7,
+        Saude: 20,
+        Divisao: "Duelistas",
+        Posto: 8
+    };
+}
+
+const npc = calcPC(RoboY());

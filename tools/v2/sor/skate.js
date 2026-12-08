@@ -1,0 +1,61 @@
+function Skate() {
+    const antecedentes = [];
+    antecedentes[0] = newCaracteristica("Aliados", 4);
+    antecedentes[1] = newCaracteristica("Contatos", 1);
+
+    return {
+        Nome: "Eddie \"Skate\" Hunter",
+        Estilo: "Briga",
+        Escola: "As ruas",
+        Jogador: "NPC",
+        Assinatura: "Gira sobre os patins",
+        Conceito: "Patinador",
+        Cronica: "Streets of Rage 2",
+        Time: "Streets of Rage",
+        Forca: 3,
+        Destreza: 5,
+        Vigor: 3,
+        Carisma: 3,
+        Manipulacao: 2,
+        Aparencia: 3,
+        Percepcao: 2,
+        Inteligencia: 2,
+        Raciocinio: 3,
+        Prontidao: 2,
+        Interrogacao: 0,
+        Intimidacao: 1,
+        Perspicacia: 2,
+        Manha: 2,
+        Labia: 0,
+        LutaCega: 1,
+        Conducao: 1,
+        Lideranca: 0,
+        Seguranca: 0,
+        Furtividade: 2,
+        Sobrevivencia: 0,
+        Arena: 0,
+        Computador: 1,
+        Investigacao: 0,
+        Medicina: 0,
+        Misterios: 0,
+        Estilos: 1,
+        Antecedentes: antecedentes,
+        Soco: 3,
+        Chute: 4,
+        Bloqueio: 2,
+        Apresamento: 2,
+        Esportes: 4,
+        Foco: 0,
+        ManobrasEspeciais: "Head Butt Hold, Elbow Smash, Flying Body Spear, Drunken Monkey Roll, Double Hit Kick, Jump",
+        Combos: "Head Butt Hold para Elbow Smash",
+        Gloria: 1,
+        Honra: 2,
+        Chi: 2,
+        ForcaVontade: 5,
+        Saude: 12,
+        Divisao: "Livre",
+        Posto: 4
+    };
+}
+
+const npc = calcPC(Skate());

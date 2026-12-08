@@ -1,0 +1,61 @@
+function Roo() {
+    const antecedentes = [];
+    antecedentes[0] = newCaracteristica("Híbrido Animal", 2);
+    antecedentes[1] = newCaracteristica("Aliados", 3);
+
+    return {
+        Nome: "Roo",
+        Estilo: "Kickboxe",
+        Escola: "Circo da cidade",
+        Jogador: "NPC",
+        Assinatura: "Bate as luvas uma na outra",
+        Conceito: "Canguru lutador",
+        Cronica: "Streets of Rage 3",
+        Time: "Streets of Rage",
+        Forca: 4,
+        Destreza: 5,
+        Vigor: 4,
+        Carisma: 2,
+        Manipulacao: 1,
+        Aparencia: 2,
+        Percepcao: 3,
+        Inteligencia: 1,
+        Raciocinio: 3,
+        Prontidao: 3,
+        Interrogacao: 0,
+        Intimidacao: 1,
+        Perspicacia: 0,
+        Manha: 0,
+        Labia: 0,
+        LutaCega: 0,
+        Conducao: 0,
+        Lideranca: 0,
+        Seguranca: 0,
+        Furtividade: 1,
+        Sobrevivencia: 2,
+        Arena: 1,
+        Computador: 0,
+        Investigacao: 0,
+        Medicina: 0,
+        Misterios: 0,
+        Estilos: 0,
+        Antecedentes: antecedentes,
+        Soco: 4,
+        Chute: 4,
+        Bloqueio: 2,
+        Apresamento: 2,
+        Esportes: 5,
+        Foco: 0,
+        ManobrasEspeciais: "Tail Slash, Double Hit Kick, Rolling Attack, Jump",
+        Combos: "Jab para Double Hit Kick",
+        Gloria: 1,
+        Honra: 2,
+        Chi: 1,
+        ForcaVontade: 4,
+        Saude: 13,
+        Divisao: "Duelistas",
+        Posto: 4
+    };
+}
+
+const npc = calcPC(Roo());
