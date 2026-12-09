@@ -57,7 +57,7 @@ function ReinaTk8() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 9
     };
 }
 

@@ -143,7 +143,7 @@ function BosconovitchTk4() {
         ForcaVontade: 6,
         Saude: 12,
         Divisao: "Duelistas",
-        Posto: 5
+        Posto: 4
     };
 }
 

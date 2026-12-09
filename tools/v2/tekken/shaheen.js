@@ -83,7 +83,7 @@ function ShaheenTk8() {
     personagem.Chi = 5;
     personagem.ForcaVontade = 9;
     personagem.Saude = 19;
-    personagem.Posto = 8;
+    personagem.Posto = 9;
     return personagem;
 }
 

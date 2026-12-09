@@ -67,7 +67,7 @@ function RogerTk1() {
     roger.Honra = 3;
     roger.Chi = 1;
     roger.ForcaVontade = 3;
-    roger.Posto = 5;
+    roger.Posto = 6;
     return roger;
 }
 

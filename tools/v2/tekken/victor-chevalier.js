@@ -80,7 +80,7 @@ function VictorTk8() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 9
     };
 }
 

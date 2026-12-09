@@ -75,7 +75,7 @@ function HeihachiTk1() {
     personagem.Honra = 3;
     personagem.Chi = 9;
     personagem.ForcaVontade = 9;
-    personagem.Posto = 10;
+    personagem.Posto = 9;
     return personagem;
 }
 

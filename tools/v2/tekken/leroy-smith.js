@@ -59,7 +59,7 @@ function LeroyTk4() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 9
     };
 }
 
@@ -77,7 +77,7 @@ function LeroyTk8() {
     personagem.Chi = 7;
     personagem.ForcaVontade = 10;
     personagem.Saude = 20;
-    personagem.Posto = 8;
+    personagem.Posto = 9;
     return personagem;
 }
 

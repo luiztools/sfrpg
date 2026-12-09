@@ -139,7 +139,7 @@ function KazuyaTk1() {
     personagem.Chi = 9;
     personagem.ForcaVontade = 9;
     personagem.Saude = 18;
-    personagem.Posto = 8;
+    personagem.Posto = 9;
     return personagem;
 }
 

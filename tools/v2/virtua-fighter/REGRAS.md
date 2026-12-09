@@ -20,7 +20,7 @@ Complementa a skill `personagem-sfrpg`: o que estiver lá vale aqui, e estas reg
 
 ## Eras (versões por jogo)
 
-Hoje todas as fichas têm uma versão só, a de Virtua Fighter 5 R. Para criar versões de outros jogos (decisão do usuário em dez/2026), use uma função por versão, escolhida pela `age`, e um botão por versão no topo do post (a mais recente em cima):
+Hoje há versões de Virtua Fighter 5 R (todas), de Virtua Fighter 4 (`vf4`; os 16 que estavam em VF4 ou na Evolution: todos menos Eileen, El Blaze, Jean Kujo e Taka-Arashi) e de Virtua Fighter 1 a 3 (`vf3`, com `vf1` e `vf2` como sinônimos: `=== 'vf3' || === 'vf2' || === 'vf1'`; os 13 de VF1 a VF3: Akira, Pai, Lau, Wolf, Jeffry, Kage-Maru, Sarah, Jacky, Dural, Lion, Shun Di, Aoi e Taka-Arashi). Os botões ficam um embaixo do outro, do mais novo para o mais antigo. Para criar versões de outros jogos (decisão do usuário em dez/2026), use uma função por versão, escolhida pela `age`, e um botão por versão no topo do post (a mais recente em cima):
 
 | Versão | `age` | `Cronica` | Botão (anexo) |
 |---|---|---|---|
@@ -37,3 +37,14 @@ Os botões ficam em `uploads/2026/12/`, 200x50, com `title="Planilha em <jogo>"`
 - Sinônimos/equivalências: Kick Throw → Thigh Press (sinônimo do post); Wrist Lock → Arm Wrist Lock; Chi Kung Healing → Chi Kun Healing; Dunking Fierce → Ducking Fierce; Butterfly Kick → Ax Kick (decisão do usuário; Lau já tinha Ax Kick); Push → Push Body (decisão do usuário; o Push do site é poder de Ar); Record (Dural) → Tanden Copy.
 - Estilos (um por ficha): Akira Bajiquan → `Karatê Shotokan` (como no PDF); Jacky, Sarah e Dural `Jeet Kune Dô` (sem o Wu Shu); Kage-Maru `Ninjitsu`; Shun Di `Kung Fu (Punho Bêbado)`; Eileen `Kung Fu (Macaco)`; Lau `Kung Fu (Tigre)`; Lion `Kung Fu (Louva-a-Deus)`; Pai e Lei-Fei `Kung Fu`; El Blaze `Lucha Libre` (o PDF diz Ninjitsu Espanhol na ficha, mas Lucha Libre na história; confirmado pelo usuário); Brad Muay Thai → `Thai Kickboxe` (o PDF diz Kickboxing; o post diz "Muay Thai (adaptado como Thai Kickboxe)"); Vanessa `Vale-Tudo` (o PDF diz Forças Especiais; decisão do usuário, pelo cânone; sem banner nem lista de Forças Especiais); Wolf `Luta-Livre Nativo Americana`; Goh Judô → `Jiu Jitsu` (decisão do usuário).
 - Combos com manobra fora da lista: Kage-Maru ganhou Flying Knee Thrust e Wolf, Heart Punch.
+
+## Versão VF4 (dez/2026)
+
+Criada a partir da VF5 (decisão do usuário): Saúde −2, Chi −1, FdV −1, Honra −1, Glória −1, sem o último combo da lista e Posto 1 abaixo do VF5, com as Técnicas reduzidas (as maiores primeiro) só até o PC cair na faixa desse Posto, sem ficar abaixo dos pré-requisitos das Manobras Especiais (nenhuma manobra precisou sair). Limites (regra geral da skill `personagem-sfrpg`, "Valores mínimos"):
+- Chi e FdV nunca abaixo dos iniciais do estilo (`chiFdVEstilos`, em `scripts.js`). Por isso a VF5 de Aoi (Chi 5), Goh (3), Kage-Maru (5) e Shun Di (4) subiu até o inicial, sem mudar o Posto, e o Chi da VF4 delas não cai.
+- Saúde nunca menor que 9 + Posto.
+- Honra + Glória nunca menor que 3.
+
+## Versão VF3 (dez/2026)
+
+Criada a partir da VF4 (Taka-Arashi, que não está em VF4, a partir da VF5) com as mesmas regras da VF4: Saúde −2, Chi −1, FdV −1, Honra −1, Glória −1 (dentro dos mínimos da skill `personagem-sfrpg`), sem o último combo da lista e Posto 1 abaixo da versão de que partiu. As Técnicas foram reduzidas pela combinação que tira menos pontos, sem ninguém abaixo de 2 nem dos pré-requisitos das manobras. Onde os pré-requisitos travaram a redução, saiu uma manobra com os combos dela: Lau perdeu o Hundred Hand Slap, Sarah o Forward Backflip Kick e Lion o Stepping Front Kick.

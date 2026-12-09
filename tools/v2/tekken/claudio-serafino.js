@@ -62,7 +62,7 @@ function ClaudioTk4() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 9
     };
 }
 
@@ -130,7 +130,7 @@ function ClaudioTk8() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 9
     };
 }
 

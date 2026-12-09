@@ -76,7 +76,7 @@ function YoshimitsuTk1() {
     personagem.Chi = 7;
     personagem.ForcaVontade = 7;
     personagem.Saude = 18;
-    personagem.Posto = 8;
+    personagem.Posto = 9;
     return personagem;
 }
 

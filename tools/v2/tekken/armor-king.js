@@ -56,7 +56,7 @@ function ArmorKingTk1() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 9
     };
 }
 
@@ -119,7 +119,7 @@ function ArmorKingIITk4() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 9
     };
 }
 

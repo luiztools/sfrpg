@@ -65,7 +65,7 @@ function AlexTk1() {
     alex.Honra = 3;
     alex.Chi = 1;
     alex.ForcaVontade = 3;
-    alex.Posto = 5;
+    alex.Posto = 6;
     return alex;
 }
 

@@ -59,7 +59,7 @@ function MardukTk4() {
         ForcaVontade: 10,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 9
     };
 }
 

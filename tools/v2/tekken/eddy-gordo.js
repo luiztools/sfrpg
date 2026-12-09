@@ -56,7 +56,7 @@ function EddyTk3() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Tradicional",
-        Posto: 8
+        Posto: 9
     };
 }
 

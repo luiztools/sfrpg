@@ -59,7 +59,7 @@ function FahkumramTk4() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 9
     };
 }
 
@@ -78,7 +78,7 @@ function FahkumramTk8() {
     personagem.Honra = 4;
     personagem.Chi = 4;
     personagem.ForcaVontade = 9;
-    personagem.Posto = 8;
+    personagem.Posto = 9;
     return personagem;
 }
 
