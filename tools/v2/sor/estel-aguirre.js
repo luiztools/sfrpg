@@ -17,7 +17,7 @@ function Estel() {
 
     return {
         Nome: "Estel Aguirre",
-        Estilo: "Krav Maga",
+        Estilo: "Forças Especiais",
         Escola: "Academia de polícia e as Operações Especiais",
         Jogador: "NPC",
         Assinatura: "Ajusta o boné e aponta para o alvo",

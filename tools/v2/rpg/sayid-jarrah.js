@@ -2,7 +2,7 @@
 function SayidJarrah() {
     const personagem = {
         Nome: "Sayid Jarrah",
-        Estilo: "Krav Maga",
+        Estilo: "Forças Especiais",
         Escola: "Guarda Republicana do Iraque",
         Assinatura: "Cospe sobre o terrorista",
         Conceito: "Contra-Terrorista",

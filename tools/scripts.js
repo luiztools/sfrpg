@@ -164,7 +164,6 @@ const chiFdVEstilos = {
     "Karatê Shotokan": { Chi: 3, FdV: 4 },
     "Kenjutsu": { Chi: 3, FdV: 4 },
     "Kickboxe": { Chi: 2, FdV: 5 },
-    "Krav Maga": { Chi: 2, FdV: 5 },
     "Kung Fu": { Chi: 4, FdV: 3 },
     "Ler Drit": { Chi: 5, FdV: 2 },
     "Lua": { Chi: 3, FdV: 4 },

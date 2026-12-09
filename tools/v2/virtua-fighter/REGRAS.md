@@ -1,0 +1,39 @@
+# Regras da franquia Virtua Fighter (pasta `v2/virtua-fighter/`)
+
+Complementa a skill `personagem-sfrpg`: o que estiver lá vale aqui, e estas regras valem só para personagens desta pasta.
+
+## Origem e crédito
+
+- Fonte: `~/Downloads/VirtuaFighter.pdf` (adaptação de Arnaldo Ferrão, Eric Souza e Felipe Vasconcellos, dos sites Drakontinos RPG e Shotokan RPG). Páginas 3-4: jogos de luta 3D (só a seção "Manobras proibidas" foi usada, no post principal); 5-6: enredo, J6 e envolvimento do J6 com Tsukikage e com os Bryants; 7-46: 20 personagens (página ímpar com a ficha, par com a tabela de manobras); 47-48: manobras novas (não cadastradas, ver abaixo); 49-57: mapas hexagonais sem texto (não usados).
+- **Crédito obrigatório em todo post desta franquia** (inclusive o principal e o J6), em itálico, antes dos banners: `<em><strong>* Fontes:</strong> Tradução e adaptação do game: Arnaldo Ferrão, Eric Souza e Felipe Vasconcellos dos sites Drakontinos RPG e Shotokan RPG.</em>`
+- **Tag obrigatória:** `virtua fighter` em todos os posts criados a partir do PDF.
+
+## Posts
+
+- Principal: **Virtua Fighter RPG** (slug `virtua-fighter-rpg`, ID 16567, categoria Adaptação, tags `adaptacao` e `virtua fighter`): capa do PDF (anexo 16524) no topo; destacada `virtua-fighter.jpg` (anexo 16569), enredo, Tsukikage, Bryants, Manobras proibidas, nota das manobras trocadas e a tabela de bustos "Lutadores de Virtua Fighter". Bloco no post `adaptacoes`.
+- **J6** (slug `j6`, ID 16566, categoria Personagens, tags `equipe`, `virtua fighter` e `j6`), no modelo do `nests`: texto da página 5, Chefe/Objetivo/Executivos/Agentes/Forças. Imagem `j6-banner.jpg` (anexo 16525, da página 5 do PDF) no topo, como destacada e como banner do J6 nos membros. Está na lista do post `equipes`.
+- Membros do J6: Goh Hinogami, Jean Kujo e Dural. Todo membro tem `Equipe: "J6"` e `Time: "J6"` na ficha, a tag `j6` e, no post, o banner `j6.jpg` (anexo 16574, 450x253, enviado pelo usuário como `j6-banner.jpg`; o nome `j6-banner.jpg` já era da imagem da página 5 do PDF, anexo 16525, que fica no topo do post do J6) linkando para `/post/j6`, logo abaixo do banner da franquia.
+- Personagens (IDs 16546 a 16565), slug = nome do arquivo. Desambiguações pelo primeiro nome: `akira` (Akira Yuki), `lei` (Lei-Fei), `blaze` (El Blaze), `sarah` (ID 16571, Sarah Bryant e Sarah Lewis), `jean` (ID 16572, Jean Kujo, Jean LeMonte e Jean Pierre) e `vanessa` (ID 16573; a Vanessa de KoF passou para `vanessa-kof`, com os links dos posts publicados corrigidos).
+- Modelo do post: o de The Master's Fighter (`takuya-kitazawa`), botão de planilha `planilha-vf-5` (anexo 16624, `uploads/2026/12/planilha-vf-5.jpg`, enviado pelo usuário), Altura/Peso/País/Nascimento, história, "X em Virtua Fighter", Aparência, Interpretando, seções (Arena, Cibernético de Dural, Herança de Clã de Kage-Maru), crédito e banners. Altura, peso e nascimento da Sega Retro (valores do VF2 em diante quando mudam). Nascimento oficial vale mais que a idade do PDF (idade recalculada na estreia: Aoi 17, Lau 53, Lion 14, Shun Di 82, Taka 27); sem data oficial, "??/??/<ano do jogo de estreia − idade do PDF> (N anos em <jogo de estreia>)". El Blaze: altura e peso "Segredo" (como no perfil oficial); Jean e Dural: "Desconhecida/Desconhecido". Pai Chan: país Hong Kong (tag `hong kong`). Vanessa: país Desconhecido (oficial; o PDF dizia EUA), sem tag de país e sem bandeira na tabela de bustos.
+- Imagens: a ilustração de cada personagem no PDF (`<slug>.webp`) e o busto `<slug>-face.jpg`.
+- Banners (enviados pelo usuário): `virtua-fighter.jpg` (anexo 16569, 450x253) é a destacada do post principal e a imagem do bloco no post `adaptacoes`; `virtua-fighter-banner.jpg` (anexo 16570, 450x253) vai logo depois do crédito em todos os outros posts (personagens e J6), linkando para `/post/virtua-fighter-rpg`, e é a destacada dos personagens (o J6 usa a `j6-banner.jpg`).
+
+## Eras (versões por jogo)
+
+Hoje todas as fichas têm uma versão só, a de Virtua Fighter 5 R. Para criar versões de outros jogos (decisão do usuário em dez/2026), use uma função por versão, escolhida pela `age`, e um botão por versão no topo do post (a mais recente em cima):
+
+| Versão | `age` | `Cronica` | Botão (anexo) |
+|---|---|---|---|
+| Padrão / Virtua Fighter 5 (5 R) | sem `age` ou `vf5` | `Virtua Fighter 5R` | `planilha-vf-5.jpg` (16624) |
+| Virtua Fighter 4 (4 Evolution) | `vf4` | `Virtua Fighter 4E` | `planilha-vf-4.jpg` (16625) |
+| Virtua Fighter 1 a 3 | `vf1`, `vf2` ou `vf3` | `Virtua Fighter` | `planilha-vf-1-3.jpg` (16626) |
+
+Os botões ficam em `uploads/2026/12/`, 200x50, com `title="Planilha em <jogo>"` e o link `_character.php?name=virtua-fighter/<slug>&amp;age=<age>`. O Posto segue a ordem dos jogos (skill `posto-sfrpg`): nunca cai num jogo mais novo.
+
+## Ficha
+
+- `Cronica: "Virtua Fighter 5R"`, `Jogador: "NPC"`, uma versão só. Posto pelo PC (tabela da skill `posto-sfrpg`), **sem teto** nesta franquia, por decisão do usuário, no lugar do Posto 7 do PDF: Aoi, Brad, Goh, Jean, Jeffry, Lei-Fei e Wolf 7; Kage-Maru (PC 293) e Dural (PC 316) 9; os demais 8. `Divisao: "Livre"` (Dural `Duelistas`, por ser Cibernética).
+- Manobras novas do PDF trocadas por existentes (decisão do usuário): Aiki Throw → Block And Grab; Esquiva → Esquives (incluída na lista de quem a usa em combos ou na tabela); Shoulder Throw → Face Slam; Displacement, Ground Fighting e Jump ficam.
+- Sinônimos/equivalências: Kick Throw → Thigh Press (sinônimo do post); Wrist Lock → Arm Wrist Lock; Chi Kung Healing → Chi Kun Healing; Dunking Fierce → Ducking Fierce; Butterfly Kick → Ax Kick (decisão do usuário; Lau já tinha Ax Kick); Push → Push Body (decisão do usuário; o Push do site é poder de Ar); Record (Dural) → Tanden Copy.
+- Estilos (um por ficha): Akira Bajiquan → `Karatê Shotokan` (como no PDF); Jacky, Sarah e Dural `Jeet Kune Dô` (sem o Wu Shu); Kage-Maru `Ninjitsu`; Shun Di `Kung Fu (Punho Bêbado)`; Eileen `Kung Fu (Macaco)`; Lau `Kung Fu (Tigre)`; Lion `Kung Fu (Louva-a-Deus)`; Pai e Lei-Fei `Kung Fu`; El Blaze `Lucha Libre` (o PDF diz Ninjitsu Espanhol na ficha, mas Lucha Libre na história; confirmado pelo usuário); Brad Muay Thai → `Thai Kickboxe` (o PDF diz Kickboxing; o post diz "Muay Thai (adaptado como Thai Kickboxe)"); Vanessa `Vale-Tudo` (o PDF diz Forças Especiais; decisão do usuário, pelo cânone; sem banner nem lista de Forças Especiais); Wolf `Luta-Livre Nativo Americana`; Goh Judô → `Jiu Jitsu` (decisão do usuário).
+- Combos com manobra fora da lista: Kage-Maru ganhou Flying Knee Thrust e Wolf, Heart Punch.
