@@ -1,4 +1,4 @@
-function Escorpiao() {
+function Scorpion() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Fama", 2);
     antecedentes[1] = newCaracteristica("Recursos", 4);
@@ -7,7 +7,7 @@ function Escorpiao() {
     antecedentes[4] = newCaracteristica("Aliados", 3);
 
     return {
-        Nome: "Escorpião",
+        Nome: "Scorpion",
         Estilo: "Kung Fu (Escorpião)",
         Escola: "",
         Jogador: "NPC",
@@ -62,4 +62,4 @@ function Escorpiao() {
     };
 }
 
-const npc = calcPC(Escorpiao());
+const npc = calcPC(Scorpion());

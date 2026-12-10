@@ -1,4 +1,4 @@
-function Huang() {
+function HuangFeihong() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Arena", 3);
     antecedentes[1] = newCaracteristica("Fama", 2);
@@ -9,7 +9,7 @@ function Huang() {
     antecedentes[6] = newCaracteristica("Sensei", 5);
 
     return {
-        Nome: "Huang",
+        Nome: "Huang Feihong",
         Estilo: "Wu Shu",
         Escola: "Po Chi Lam",
         Jogador: "NPC",
@@ -62,4 +62,4 @@ function Huang() {
     };
 }
 
-const npc = calcPC(Huang());
+const npc = calcPC(HuangFeihong());

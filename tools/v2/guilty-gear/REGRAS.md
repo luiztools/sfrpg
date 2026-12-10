@@ -13,6 +13,7 @@ Complementa a skill `personagem-sfrpg`: o que estiver lá vale aqui, e estas reg
 ## Post da franquia
 
 - **Guilty Gear RPG** (slug `guilty-gear-rpg`, ID 15474, categoria Adaptação, tags `adaptacao` e `guilty gear`): introdução, cap. 1 (O Mundo de Guilty Gear, com âncoras `#zepp`, `#ordem-sacra`, `#guilda-dos-assassinos`, `#mafia`, `#gears`) e cap. 2 (Regras), e no fim a tabela de bustos "Os Lutadores".
+- **Escopo: só o Guilty Gear de 1998** (decisão do usuário em 2026-12-10): os 13 lutadores do jogo (Sol, Ky, May, Millia, Axl, Potemkin, Chipp, Kliff, Zato, Baiken, Dr. Baldhead, Testament e Justice) estão todos fichados. O post diz na introdução, em negrito, que a adaptação não cobre as continuações (X, XX, 2, Xrd, Strive...). Personagens das continuações não entram nesta pasta nem no post sem pedido do usuário.
 - Decisões do usuário no cap. 2: a seção Concentrar Energia (manobra Charge Attack) saiu e virou a seção "Power Up e Condensed Energy"; Super Ataques (Super Move) e Armas foram ignorados; Renome e Posto, Música Tema, Super-poderes, Deficiências Físicas e "Uma nota sobre estilos" ficaram.
 
 ## Ficha

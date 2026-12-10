@@ -1,4 +1,4 @@
-function WuChen() {
+function Monk() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Arena", 3);
     antecedentes[1] = newCaracteristica("Fama", 1);
@@ -6,7 +6,7 @@ function WuChen() {
     antecedentes[3] = newCaracteristica("Contatos", 3);
 
     return {
-        Nome: "Wu Chen",
+        Nome: "Monk",
         Estilo: "Kung Fu (Palma de Ferro)",
         Escola: "Templo Shaolin",
         Jogador: "NPC",
@@ -59,4 +59,4 @@ function WuChen() {
     };
 }
 
-const npc = calcPC(WuChen());
+const npc = calcPC(Monk());

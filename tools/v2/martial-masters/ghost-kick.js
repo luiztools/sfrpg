@@ -1,4 +1,4 @@
-function ChuteFantasma() {
+function GhostKick() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Arena", 2);
     antecedentes[1] = newCaracteristica("Fama", 1);
@@ -6,7 +6,7 @@ function ChuteFantasma() {
     antecedentes[3] = newCaracteristica("Contatos", 3);
 
     return {
-        Nome: "Chute Fantasma",
+        Nome: "Ghost Kick",
         Estilo: "Wu Shu",
         Escola: "",
         Jogador: "NPC",
@@ -59,4 +59,4 @@ function ChuteFantasma() {
     };
 }
 
-const npc = calcPC(ChuteFantasma());
+const npc = calcPC(GhostKick());

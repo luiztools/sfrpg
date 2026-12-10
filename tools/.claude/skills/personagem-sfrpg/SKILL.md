@@ -187,6 +187,7 @@ wp_db_close   # sempre; o my.cnf contém a senha
 - O shell é **zsh**: variável sem aspas não se divide em palavras (`for t in $tags` roda uma vez só) e arrays associativos travam a checagem de segurança do `wp_db_close`. Gere SQL com Python (arquivo `.sql` + `wp_sql < arquivo`) quando houver listas, e use `while read` com heredoc para laços.
 - Grave o texto como hex (`CONVERT(0x... USING utf8mb4)`) para não quebrar acentos. Em `REPLACE` com literais, use `COLLATE utf8mb4_unicode_ci` (senão dá "Illegal mix of collations").
 - Novo post: `post_status='draft'`, `post_type='post'`, `post_author=1`, `post_date` no horário de São Paulo, `post_date_gmt='0000-00-00 00:00:00'`, depois `guid = CONCAT('https://www.sfrpg.com.br/?p=', ID)`. Metas: `_edit_last=1` e `_thumbnail_id=<anexo do banner>` (se o banner não for GIF animado).
+- **Título e slug** (decisão do usuário em 2026-12-10): personagem com nome verdadeiro conhecido tem o **slug do nome de luta** (`crane`, `red-snake`) e o **título** `Nome "Nome de Luta" Sobrenome` (ex.: `Hanzo "Scorpion" Hasashi`, `Ji "Crane" Yunhsiu`, com o sobrenome chinês primeiro como no original). Sem nome verdadeiro, título = nome de luta. O nome de luta e o nome verdadeiro são os **originais ocidentais** (os do jogo em inglês e dos perfis em inglês), nunca a tradução para o português nem uma romanização diferente da ocidental (ex.: `Wu "Monk" Chen`, não Shi Wuzhen).
 - **Categoria:** "Personagens" (`term_taxonomy_id` 20).
 - **Tags (post_tag) obrigatórias em todo post de personagem:**
   - `personagem`;

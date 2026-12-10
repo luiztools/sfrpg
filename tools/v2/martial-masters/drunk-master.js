@@ -1,4 +1,4 @@
-function MestreBebado() {
+function DrunkMaster() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 3);
     antecedentes[1] = newCaracteristica("Contatos", 3);
@@ -6,7 +6,7 @@ function MestreBebado() {
     antecedentes[3] = newCaracteristica("Recursos", 1);
 
     return {
-        Nome: "Mestre Bêbado",
+        Nome: "Drunk Master",
         Estilo: "Kung Fu (Punho Bêbado)",
         Escola: "",
         Jogador: "NPC",
@@ -59,4 +59,4 @@ function MestreBebado() {
     };
 }
 
-const npc = calcPC(MestreBebado());
+const npc = calcPC(DrunkMaster());

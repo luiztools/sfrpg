@@ -1,4 +1,4 @@
-function MeninoMacaco() {
+function MonkeyBoy() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Mascote", 3);
     antecedentes[1] = newCaracteristica("Fama", 1);
@@ -8,7 +8,7 @@ function MeninoMacaco() {
     tecnicas[0] = newCaracteristica("Arremesso", 3);
 
     return {
-        Nome: "Menino Macaco",
+        Nome: "Monkey Boy",
         Estilo: "Kung Fu (Macaco)",
         Escola: "",
         Jogador: "NPC",
@@ -62,4 +62,4 @@ function MeninoMacaco() {
     };
 }
 
-const npc = calcPC(MeninoMacaco());
+const npc = calcPC(MonkeyBoy());

@@ -1,4 +1,4 @@
-function CobraVermelha() {
+function RedSnake() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 4);
     antecedentes[1] = newCaracteristica("Contatos", 3);
@@ -8,7 +8,7 @@ function CobraVermelha() {
     antecedentes[5] = newCaracteristica("Staff", 3);
 
     return {
-        Nome: "Cobra Vermelha",
+        Nome: "Red Snake",
         Estilo: "Kung Fu (Serpente)",
         Escola: "",
         Jogador: "NPC",
@@ -63,4 +63,4 @@ function CobraVermelha() {
     };
 }
 
-const npc = calcPC(CobraVermelha());
+const npc = calcPC(RedSnake());
