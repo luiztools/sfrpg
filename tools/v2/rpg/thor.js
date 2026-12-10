@@ -10,7 +10,7 @@
 
     const thor = {
         Nome: "Thor",
-        Estilo: "Glimae",
+        Estilo: "Wrestling (Glimae)",
         Jogador: "NPC",
         Assinatura: "Aura congelante!",
         Conceito: "Viking",

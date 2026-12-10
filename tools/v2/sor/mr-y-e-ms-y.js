@@ -135,7 +135,7 @@ function MsY() {
         Foco: 3,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Dashing Blade, Hirazuki, Spinning Weapon, Weapon Channeling, Weapon Defense, Knee Basher, Throw, Jump",
+        ManobrasEspeciais: "Dashing Blade, Hirazuki, Hyper Weapon, Weapon Channeling, Weapon Defense, Knee Basher, Throw, Jump",
         Combos: "Rapier Strong para Dashing Blade, Knee Basher para Rapier Fierce",
         Gloria: 5,
         Honra: 1,

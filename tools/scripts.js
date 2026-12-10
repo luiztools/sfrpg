@@ -145,7 +145,8 @@ function chavePPAntecedente(chave, antecedentes) {
 
 //Chi e Força de Vontade iniciais de cada estilo (https://www.sfrpg.com.br/estilos-de-luta); a chave é o nome do estilo
 //igual ao título do post e ao Estilo das fichas. Judô segue Jiu Jitsu, Maculelê segue Capoeira; Briga vem do texto da página.
-//Especialização entre parênteses não é estilo (ex.: "Kung Fu (Kenpo)", "Kung Fu (Wing Chun)" usam Kung Fu)
+//Especialização entre parênteses não é estilo (ex.: "Kung Fu (Kenpo)", "Kung Fu (Wing Chun)" usam Kung Fu), salvo a que muda
+//o Chi e a FdV iniciais, com a chave completa (Wrestling (Glimae), post luta-livre)
 const chiFdVEstilos = {
     "Aikidô": { Chi: 5, FdV: 2 },
     "Baraqah": { Chi: 4, FdV: 3 },
@@ -154,7 +155,6 @@ const chiFdVEstilos = {
     "Briga": { Chi: 1, FdV: 6 },
     "Capoeira": { Chi: 2, FdV: 5 },
     "Forças Especiais": { Chi: 1, FdV: 6 },
-    "Glimae": { Chi: 4, FdV: 3 },
     "Jeet Kune Dô": { Chi: 1, FdV: 6 },
     "Jiu Jitsu": { Chi: 3, FdV: 4 },
     "Judô": { Chi: 3, FdV: 4 },
@@ -167,7 +167,6 @@ const chiFdVEstilos = {
     "Kung Fu": { Chi: 4, FdV: 3 },
     "Ler Drit": { Chi: 5, FdV: 2 },
     "Lua": { Chi: 3, FdV: 4 },
-    "Lucha Libre": { Chi: 1, FdV: 6 },
     "Luta-Livre Nativo Americana": { Chi: 3, FdV: 4 },
     "Maculelê": { Chi: 2, FdV: 5 },
     "Majestic Crow Kung Fu": { Chi: 3, FdV: 4 },
@@ -185,16 +184,18 @@ const chiFdVEstilos = {
     "Thai Kickboxe": { Chi: 2, FdV: 5 },
     "Vale-Tudo": { Chi: 1, FdV: 6 },
     "Wrestling": { Chi: 1, FdV: 6 },
-    "Wu Shu": { Chi: 3, FdV: 4 },
-    "Yagli Gures": { Chi: 1, FdV: 6 }
+    "Wrestling (Glimae)": { Chi: 2, FdV: 5 },
+    "Wu Shu": { Chi: 3, FdV: 4 }
 };
 
 //Pontos bônus da criação (15) que sobram depois de pagar o Chi e a FdV acima dos iniciais do estilo (chiFdVEstilos):
 //x = (chi - Chi inicial) + (fdv - FdV inicial), cada parte no mínimo 0 (abaixo do inicial não gasta nem devolve pontos);
-//retorna 15 - x. Usa o estilo principal (antes dos parênteses: "Kung Fu (Kenpo)" = Kung Fu); estilo fora de
+//retorna 15 - x. Usa o estilo completo se estiver na tabela ("Wrestling (Glimae)"), senão o principal (antes dos parênteses:
+//"Kung Fu (Kenpo)" = Kung Fu); estilo fora de
 //chiFdVEstilos retorna 15
 function usaPontosBonusChiFdV(estilo, chi, fdv) {
-    const iniciais = chiFdVEstilos[String(estilo || "").split("(")[0].trim()];
+    const nome = String(estilo || "").trim();
+    const iniciais = chiFdVEstilos[nome] || chiFdVEstilos[nome.split("(")[0].trim()];
     if (!iniciais) return 15;
     const x = Math.max(0, (chi || 0) - iniciais.Chi) + Math.max(0, (fdv || 0) - iniciais.FdV);
     return 15 - x;
@@ -1005,6 +1006,9 @@ function GeraLinkEstilo(estilo) {
         let linkEspecializacao = GeraHtmlLink(especializacao);
         if (GeraLinkValido(principal).endsWith("/kung-fu") && estilosComPost.indexOf(GeraLinkValido(especializacao).split("/").pop()) == -1)
             linkEspecializacao = "<a href=\"http://www.sfrpg.com.br/post/especializacoes-do-kung-fu\" target=\"_blank\" title=\"" + especializacao + "\">" + especializacao + "</a>";
+        //especializações de Wrestling (ex.: "Wrestling (Lucha Libre)") levam à seção delas no post Especializações de Luta-Livre
+        else if (GeraLinkValido(principal).endsWith("/wrestling"))
+            linkEspecializacao = "<a href=\"http://www.sfrpg.com.br/post/luta-livre#" + GeraLinkValido(especializacao).split("/").pop() + "\" target=\"_blank\" title=\"" + especializacao + "\">" + especializacao + "</a>";
         return FontPadrao(GeraHtmlLink(principal) + " (" + linkEspecializacao + ")");
     }
 }

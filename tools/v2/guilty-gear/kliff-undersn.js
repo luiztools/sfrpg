@@ -55,7 +55,7 @@ function KliffUndersnGG() {
         Foco: 6,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Sonic Boom, Jump, Spinning Weapon, Weapon Uppercut, Flying Body Spear, Power Up",
+        ManobrasEspeciais: "Sonic Boom, Jump, Hyper Weapon, Weapon Uppercut, Flying Body Spear, Power Up",
         Gloria: 7,
         Honra: 8,
         Chi: 8,

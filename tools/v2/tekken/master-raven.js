@@ -59,7 +59,7 @@ function MasterRavenTk4() {
         NovasTecnicas: tecnicas,
         NovosTalentos: talentos,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Kippup, Breakfall, Throw, Deflecting Weapon, Spinning Weapon, Backflip Kick, Cartwheel Kick, Handstand Kick, Slide Kick, Spin Kick, Double Hit Kick, Foot Sweep, Tumbling Attack, Backflip, Double Jump, Empty Step, Wall Spring, Missile Reflection, Sakki, Shrouded Moon, Soul Illusion, Speed Of The Mongoose, Ashura Senku",
+        ManobrasEspeciais: "Jump, Kippup, Breakfall, Throw, Deflecting Weapon, Hyper Weapon, Backflip Kick, Cartwheel Kick, Handstand Kick, Slide Kick, Spin Kick, Double Hit Kick, Foot Sweep, Tumbling Attack, Backflip, Double Jump, Empty Step, Wall Spring, Missile Reflection, Sakki, Shrouded Moon, Soul Illusion, Speed Of The Mongoose, Ashura Senku",
         Combos: "Shrouded Moon para Espada Fierce, Soul Illusion para Slide Kick, Deflecting Weapon para Backflip Kick, Tumbling Attack para Handstand Kick (Dizzy)",
         Gloria: 5,
         Honra: 6,

@@ -1,7 +1,7 @@
 ﻿function Arslan() {
     const personagem = {
         Nome: "Arslan",
-        Estilo: "Wrestling",
+        Estilo: "Wrestling (Yagli Gures)",
         Escola: "Kirkpinar",
         Jogador: "",
         Assinatura: "Braços e queixo erguidos",

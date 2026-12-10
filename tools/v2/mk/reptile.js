@@ -122,7 +122,7 @@ function ReptileMK4() {
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Kippup, Acid Breath, Slide Kick, Sonic Boom, Throw, Back Roll Throw, Power Uppercut, Bite, Claw, Ripping Bite, Tearing Bite, Jaw Spin, Spinning Weapon, Dashing Punch, Head Bite, Acid Puke",
+        ManobrasEspeciais: "Jump, Kippup, Acid Breath, Slide Kick, Sonic Boom, Throw, Back Roll Throw, Power Uppercut, Bite, Claw, Ripping Bite, Tearing Bite, Jaw Spin, Hyper Weapon, Dashing Punch, Head Bite, Acid Puke",
         Combos: "Jab para Power Uppercut (dizzy); Jump + Short para Slide Kick para Acid Breath; Sonic Boom para Acid Breath (dizzy); Forward para Forward para Roundhouse (dizzy); Forward para Forward para Jab (dizzy); Jab para Jab para Power Uppercut (dizzy)",
         Gloria: 5,
         Honra: 0,

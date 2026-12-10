@@ -285,13 +285,21 @@ const manobrasMeta = {
 		Sis: "o Dashing Uppercut pode atingir oponentes que estejam executando Manobras Aéreas. Contra tais oponentes, ele causa Knockdown além do dano.",
 		Img: "2009/01/dashing-uppercut.gif",
 	},
+	"Spring Punch": {
+		ID: "spring-punch",
+		Ofc: false,
+		Tec: "Soco",
+		Desc: "O lutador executa um soco, enquanto se impulsiona com seu pé de apoio tão fortemente que ele cruza a arena até seu oponente em um poderoso salto.",
+		Sis: "o lutador deve percorrer todo o seu movimento em linha reta. Empurra o alvo 1 hexágono para trás, e se ele não estiver bloqueando ainda sofrerá Knockdown.",
+		Img: "2016/04/spring-punch.gif",
+	},
 	"Dim Mak": {
 		ID: "dim-mak",
 		Ofc: true,
 		Tec: "Soco",
 		Desc: "Dim Mak é a arte do toque da morte. Mestres do Dim Mak possuem o conhecimento secreto sobre como o Chi flui dentro do corpo humano. Dizem que os padrões de Chi variam de acordo com a hora do dia, a estação do ano e outros fatores esotéricos. Um mestre de Dim Mak conhece todos esses fatores e os utiliza para localizar pontos vulneráveis nos corpos de seus oponentes. Portanto, um mero golpe com o dedo pode interromper o fluxo de Chi e trazer todo tipo de sofrimento para a vítima do Dim Mak.\n\nLendas sobre Dim Mak dizem que é possível para um mestre tocar a vítima e adiar a chegada do dano por segundos, minutos, dias e até meses. Certos pontos de pressão podem paralisar membros, afligir a vítima com doenças específicas e até mesmo matar com um único golpe.\n\nA arte do Kung Fu da Cobra é a que chega mais perto de manter o conhecimento do Dim Mak, mas um professor qualificado é extremamente raro.",
 		Sis: "embora existam muitos efeitos de Dim Mak, que o Narrador pode usar para dar dramaticidade a uma cena, o uso de Dim Mak em combate tem certos efeitos específicos.\n\nSempre que um lutador atinge um oponente com um toque de Dim Mak, o dano é rolado normalmente, mas o atacante inflige dois efeitos extras. O primeiro é que ele pode decidir retardar o dano do golpe por um número específico de turnos. O dano será aplicado contra a Saúde do oponente no início do turno escolhido. O personagem não precisa dizer ao oponente quando o dano chegará, mas o jogador deve informar ao Narrador ou anotar em um pedaço de papel.\n\nO segundo efeito é que o atacante pode reduzir temporariamente um dos Atributos Físicos da vítima, em um ponto por golpe bem sucedido de Dim Mak. Atributos Físicos não podem ser levados abaixo de 1 dessa forma. Velocidade, Dano e resistência natural da vítima podem cair temporariamente conforme a sua Destreza, Força e Vigor são reduzidos. Quaisquer testes envolvendo o Atributo afetado devem ser feitos usando o valor mais baixo. A vítima pode recuperar os pontos perdidos após o combate fazendo um teste bem sucedido de Honra, como se os pontos fossem Chi.\n\nExemplo: uma praticante de Dim Mak atinge um oponente. Ela tem três sucessos de dano. A lutadora pode aplicar isto à Saúde da vítima agora ou esperar para aplicá-lo em um turno futuro a sua escolha. A lutadora escolhe baixar a Força do oponente em um (ela atingiu um ponto nas costelas da vítima que deixa os braços dela dormentes e enfraquecidos).\n\nSaiba mais sobre o Dim Mak lendo o conto Renascimento da Honra.",
-		Img: "2009/01/dim-mak.jpg",
+		Img: "2024/03/dim-mak.gif",
 	},
 	"Zan Ei": {
 		ID: "zan-ei",
@@ -299,7 +307,7 @@ const manobrasMeta = {
 		Tec: "Soco",
 		Desc: "O Zan-ei é uma manobra proibida do estilo Ansatsuken de Kung Fu. O lutador que deseja aprender esta manobra deve ter grandes conhecimentos de medicina, do Chi e deve ter dominado a mortal técnica da Mão de Veneno (Dim Mak). Neste mortal golpe, o lutador se lança contra o oponente e aparentemente o atravessa. Isso mesmo, o lutador avança em direção ao oponente e termina seu movimento às costas do mesmo. Aparentemente nada acontece, mas basta um pensamento do mestre da Mão de Veneno, e o oponente cai morto!\n\nPoucos sabem, mas durante os milissegundos em que o lutador está passando pelo oponente, ele golpeia inúmeros pontos vitais no corpo do alvo, golpes estes que param a circulação sanguínea e principalmente: o fluxo de Chi. Imbuíndo eses pontos vitais do oponente com seu próprio Chi, o lutador está apto a escolher quando o oponente sofrerá as consequências do ataque e, possivelmente, venha a falecer.",
 		Sis: "primeiramente esta manobra exige que o lutador tenha movimento suficiente para atravessar o hexágono do oponente, devendo parar no mínimo a um hexágono atrás do mesmo. Esta manobra funciona de forma idêntica ao Dim Mak, inclusive os efeitos de adiar o dano e diminuir Atributos Físicos. As diferenças estão nos modificadores (veja abaixo) e no fato de todo o dano causado pelo Zan-ei ser uma manobra assassina. Além disso, os pontos de Atributo perdidos com esta manobra, ao contrário do Dim Mak, não podem ser restaurados com um teste de Honra. Ao invés disso, devem ser restaurados como se fossem Dano Agravado (um ponto de Atributo por dia).\n\nSendo uma Manobra Assassina (Ansatsuken), o Zan-ei causa dano agravado na vítima, e como tal, se a mesma tiver sua Saúde reduzida a zero ou menos por causa dele, estará morta. Usar o Zan-ei consome 1 ponto temporário da Honra do lutador, e ele perderá um ponto permanente em Honra caso assassine alguém com esta técnica.",
-		Img: "2025/04/Zanei.jpg",
+		Img: "2009/10/zanei.gif",
 	},
 	"Dragon Punch": {
 		ID: "dragon-punch",
@@ -581,14 +589,6 @@ const manobrasMeta = {
 		Sis: "KD",
 		Img: null,
 	},
-	"Snake Strike": {
-		ID: "snake-strike",
-		Ofc: false,
-		Tec: "Soco",
-		Desc: "O bote também pode ser feito sobre oponentes que não estejam no ar, mas nestas circunstâncias ele é menos eficiente.",
-		Sis: "Snake Strike é uma Manobra Aérea que pode escapar de projéteis assim como Jump. Contra oponentes que estejam executando uma Manobra Aérea, o lutador rola três vezes o dano com os modificadores abaixo e causa Knockdown. Se o oponente estiver no solo, role apenas uma vez o dano listado abaixo.",
-		Img: "2025/04/Snake-Strike-1.jpg",
-	},
 	"Thunderbolt": {
 		ID: "thunderbolt",
 		Ofc: false,
@@ -699,7 +699,7 @@ const manobrasMeta = {
 		Tec: "Soco",
 		Desc: "O lutador avança à frente de seu oponente e entrega um poderoso ataque com a palma de sua mão que derruba o oponente.",
 		Sis: "causa Knockdown se causar dano (modificador +4) e todo o movimento deve ser feito em uma linha hexagonal reta.\n\nEste golpe acerta alvos no mesmo hexágono ou adjacente, mas se o lutador gastar 1 Chi ele pode extender o alcance a 1 hexágono adicional mas usando o modificador de dano menor (+3).\n\nEste golpe pode ser usado para negar completamente um projétil que iria receber se for mais rápido e puder interrompê-lo, mas requer 2 sucessos em um teste de Raciocínio para fazê-lo. Se o teste de falhar, você não pode cancelar o projeto e levará o dano normalmente. Somente um projétil pode ser anulado desta forma por turno. Usar a manobra para esta finalidade consome 1 Chi e não causa dano quando usada desta forma.",
-		Img: "2016/03/Gouken-Senkugoshoha_crop.jpg",
+		Img: "2026/03/reaping-palm.gif",
 	},
 	"Metsu Shoryuken": {
 		ID: "metsu-shoryuken",
@@ -813,7 +813,7 @@ const manobrasMeta = {
 		Tec: "Chute",
 		Desc: "O lutador lança-se no ar com força desferindo dois rápidos chutes diretos.",
 		Sis: "role dois testes de dano com os modificadores e caso causar algum dano inflinge knockdown contra oponentes aéreos. Caso o oponente esteja agachado, inflinge apenas um teste de dano e não causa knockdown.\n\nEsta é uma manobra aérea que pode ser utilizada para esquivar de projéteis assim como Jump.",
-		Img: "2016/03/flying-kick.jpg",
+		Img: "2016/03/flying-twin-kick.gif",
 	},
 	"Two Sided Jumping Kick": {
 		ID: "two-sided-jumping-kick",
@@ -1149,7 +1149,7 @@ const manobrasMeta = {
 		Tec: "Chute",
 		Desc: "Girando o corpo em alta velocidade, o lutador consegue criar uma onda sônica à sua frente, atingindo o adversário com grande violência.",
 		Sis: "O ataque tem um alcance de 2 hexágonos em linha reta, atingindo o alvo mais próximo presente na área afetada.",
-		Img: "2026/10/SonicScythe.webp",
+		Img: "2026/10/sonic-scythe.gif",
 	},
 
 	//bloqueio
@@ -1304,7 +1304,7 @@ const manobrasMeta = {
 		Ofc: true,
 		Tec: "Apresamento",
 		Desc: "Derrotar um oponente não é o bastante para alguns lutadores. Eles querem enfiar algum juízo nos cérebros de seus oponentes. Um lutador empregando o Brain Cracker segura o cabelo, orelhas ou nariz do oponente, puxa a cabeça dele para baixo, e então desfere uma chuva de socos no crânio ou cotoveladas na face.\n\nAlguns lutadores como Yuri Sakazaki (de KoF) dão vários tapas na cara do oponente ao invés de socos, mas o efeito é o mesmo, embora mais humilhante.",
-		Sis: "este é um Apresamento Sustentado que permite ao lutador socar um oponente apresado a cada turno em que o apresamento é mantido. O dano é baseado na Técnica de Soco em vez de Apresamento.\n\nLutadores de Bojutsu calculam o dano usando a técnica Bastão ao invés de Soco.",
+		Sis: "este é um Apresamento Sustentado que permite ao lutador socar um oponente apresado a cada turno em que o apresamento é mantido. O dano é baseado na Técnica de Soco (ou Bastão) em vez de Apresamento.\n\nLutadores de Bojutsu calculam o dano usando a técnica Bastão ao invés de Soco.",
 		Img: "2026/04/brain-crakcer.gif",
 	},
 	"Bushin Musou Renge": {
@@ -2861,9 +2861,17 @@ const manobrasMeta = {
 		ID: "spinning-weapon",
 		Ofc: false,
 		Tec: "Bastão/Lança/Espada/Machado/Chicote/Faca/Mangual/Garra",
-		Desc: "Lutadores armados desenvolveram técnicas de girarem seus bastões, cassetetes e nunchakus enquanto atacam, atingindo o oponente diversas vezes numa única investida.\n\nEm casos excepcionais, o Narrador pode permitir que um personagem utilize a manobra com alguma arma cortante de tamanho médio, como faz Carlos Miyamoto. Facas também podem ser usadas, como faz Mack the Knife, que gira suas facas ao redor do corpo.",
-		Sis: "Role três vezes o dano abaixo.",
+		Desc: "Lutadores armados desenvolveram técnicas de girarem seus bastões, cassetetes e nunchakus enquanto atacam, atingindo todos ao redor.",
+		Sis: "Role o dano abaixo em todos personagens adjacentes (ao redor), aliados ou não.",
 		Img: "2025/04/Spinning-Baton.gif",
+	},
+	"Hyper Weapon": {
+		ID: "hyper-weapon",
+		Ofc: false,
+		Tec: "Bastão/Lança/Espada/Machado/Chicote/Faca/Mangual/Garra",
+		Desc: "Lutadores armados desenvolveram técnicas de desferirem múltiplos ataques rapidamente com suas armas, atingindo o oponente diversas vezes numa única investida.",
+		Sis: "Role três vezes o dano abaixo.",
+		Img: "2026/12/hyper-weapon.gif",
 	},
 	"Weapon Sweep": {
 		ID: "weapon-sweep",

@@ -6,7 +6,7 @@ function ElFuerte() {
 
     const elFuerte = {
         Nome: "El Fuerte",
-        Estilo: "Lucha Libre",
+        Estilo: "Wrestling (Lucha Libre)",
         Escola: "",
         Jogador: "NPC",
         Assinatura: "Cooking Time!",

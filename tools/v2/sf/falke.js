@@ -55,7 +55,7 @@ function Falke() {
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Baton Throw, Weapon Channeling, Foot Sweep, Spinning Foot Sweep, Flying Heel Stomp, Backflip Kick, Forward Backflip Kick, Fireball, Flying Fireball, Air Baton Throw, Spinning Weapon, Double Hit Blow, Weapon Uppercut, Accuracy",
+        ManobrasEspeciais: "Jump, Baton Throw, Weapon Channeling, Foot Sweep, Spinning Foot Sweep, Flying Heel Stomp, Backflip Kick, Forward Backflip Kick, Fireball, Flying Fireball, Air Baton Throw, Hyper Weapon, Double Hit Blow, Weapon Uppercut, Accuracy",
         Combos: "Apresamento para Throw; Apresamento para Bastão Fierce; Bloqueio para Bastão Berserk; Jump + Forward para Backflip Kick (Dizzy); Forward Backflip Kick para Jump + Bastão Fierce (Dizzy);",
         Gloria: 6,
         Honra: 7,

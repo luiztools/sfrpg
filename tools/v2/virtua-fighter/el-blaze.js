@@ -10,7 +10,7 @@ function ElBlaze() {
 
     return {
         Nome: "El Blaze",
-        Estilo: "Lucha Libre",
+        Estilo: "Wrestling (Lucha Libre)",
         Escola: "Academia familiar",
         Jogador: "NPC",
         Assinatura: "Ginga de um lado para o outro",

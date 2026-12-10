@@ -8,7 +8,7 @@ function HakanSF4() {
 
     var hakan = {
         Nome: "Hakan",
-        Estilo: "Yagli Gures",
+        Estilo: "Wrestling (Yagli Gures)",
         Escola: "Desconhecida",
         Jogador: "NPC",
         Assinatura: "Cabelos Azuis",

@@ -123,7 +123,7 @@ function HayateKamiteFEX() {
         Foco: 3,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Power Uppercut, Foot Sweep, Hyper Tackle, Killing Blade, Jump, Kippup, Battojutsu, Missile Reflection, Energy Reflection, Weapon Uppercut, Spinning Weapon",
+        ManobrasEspeciais: "Power Uppercut, Foot Sweep, Hyper Tackle, Killing Blade, Jump, Kippup, Battojutsu, Missile Reflection, Energy Reflection, Weapon Uppercut, Hyper Weapon",
         Combos: "Hyper Tackle para Katana Fierce (Dizzy); Katana Strong para Killing Blade (Dizzy); Jumping Katana Fierce para Foot Sweep; Katana Aparar para Killing Blade",
         Gloria: 6,
         Honra: 5,

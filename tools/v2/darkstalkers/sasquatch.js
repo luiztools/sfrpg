@@ -15,7 +15,7 @@ function SasquatchDS() {
 
     return {
         Nome: "Sasquatch",
-        Estilo: "Glimae",
+        Estilo: "Wrestling (Glimae)",
         Escola: "Líder Squatch",
         Jogador: "NPC",
         Assinatura: "Levanta os braços",

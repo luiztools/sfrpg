@@ -71,7 +71,7 @@ function VictorTk8() {
         NovosTalentos: talentos,
         NovosConhecimentos: conhecimentos,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Kippup, Breakfall, Throw, Deflecting Punch, Knife Hand Strike, Lunging Punch, Spinning Back Fist, Double Hit Punch, Stepping Front Kick, Double Hit Kick, Spin Kick, Foot Sweep, Deflecting Weapon, Weapon Uppercut, Spinning Weapon, Killing Blade, Battojutsu, Light Feet, Empty Step, Speed Of The Mongoose",
+        ManobrasEspeciais: "Jump, Kippup, Breakfall, Throw, Deflecting Punch, Knife Hand Strike, Lunging Punch, Spinning Back Fist, Double Hit Punch, Stepping Front Kick, Double Hit Kick, Spin Kick, Foot Sweep, Deflecting Weapon, Weapon Uppercut, Hyper Weapon, Killing Blade, Battojutsu, Light Feet, Empty Step, Speed Of The Mongoose",
         ItensDePoder: { "Camuflagem Óptica": "Ashura Senku, Shrouded Moon", "Takemikazuchi": "Weapon Channeling" },
         Combos: "Ashura Senku para Espada Fierce, Deflecting Weapon para Weapon Uppercut (Dizzy), Knife Hand Strike para Spin Kick, Double Hit Punch para Double Hit Kick, Shrouded Moon para Killing Blade (Dizzy)",
         Gloria: 7,

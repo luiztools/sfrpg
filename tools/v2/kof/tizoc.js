@@ -26,7 +26,7 @@ function TizocGarou() {
 
     const personagem = {
         Nome: "Tizoc",
-        Estilo: "Wrestling",
+        Estilo: "Wrestling (Lucha Libre)",
         Escola: "Professor Particular",
         Jogador: "NPC",
         Assinatura: "Põe uma das mãos no coração e depois aponta para o céu",

@@ -9,7 +9,7 @@ function KingITk1() {
 
     return {
         Nome: "King I",
-        Estilo: "Lucha Libre",
+        Estilo: "Wrestling (Lucha Libre)",
         Escola: "Professor Particular",
         Jogador: "NPC",
         Assinatura: "Grito de vitória!",
@@ -72,7 +72,7 @@ function KingTk3() {
 
     return {
         Nome: "King",
-        Estilo: "Lucha Libre",
+        Estilo: "Wrestling (Lucha Libre)",
         Escola: "Professor Particular",
         Jogador: "NPC",
         Assinatura: "Grito de vitória!",
@@ -135,7 +135,7 @@ function KingTk4() {
 
     return {
         Nome: "King",
-        Estilo: "Lucha Libre",
+        Estilo: "Wrestling (Lucha Libre)",
         Escola: "Professor Particular",
         Jogador: "NPC",
         Assinatura: "Grito de vitória!",

@@ -906,7 +906,7 @@ function Eliza() {
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Backflip, Spinning Weapon",
+        ManobrasEspeciais: "Backflip, Hyper Weapon",
         Combos: "",
         Gloria: 1,
         Honra: 0,

@@ -8,7 +8,7 @@ function ArmorKingTk1() {
 
     return {
         Nome: "Armor King",
-        Estilo: "Lucha Libre",
+        Estilo: "Wrestling (Lucha Libre)",
         Escola: "Professor Particular",
         Jogador: "NPC",
         Assinatura: "Rugido de jaguar sobre o oponente caído",
@@ -71,7 +71,7 @@ function ArmorKingIITk4() {
 
     return {
         Nome: "Armor King II",
-        Estilo: "Lucha Libre",
+        Estilo: "Wrestling (Lucha Libre)",
         Escola: "Professor Particular",
         Jogador: "NPC",
         Assinatura: "Cospe névoa venenosa para o alto e ruge sobre o oponente caído",

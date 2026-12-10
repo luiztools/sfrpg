@@ -54,7 +54,7 @@ function RamsesIII() {
         Foco: 3,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Snake Strike, Maka Wara, Cartwheel Kick, Hundred Hand Slap, Foot Sweep, Throw, Fireball",
+        ManobrasEspeciais: "Jump, Hundred Shots, Maka Wara, Cartwheel Kick, Hundred Hand Slap, Foot Sweep, Throw, Fireball",
         Combos: "Cartwheel Kick para Hundred Hand Slap (Dizzy), Bloqueio para Throw para Fireball (Dizzy)",
         Gloria: 4,
         Honra: 5,
