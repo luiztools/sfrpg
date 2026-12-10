@@ -56,7 +56,7 @@ function MaherlBreakers() {
         Foco: 6,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Dashing Blade, Killing Blade, Face Slam, Foot Sweep, San He, Brain Cracker, Jumping Shoulder Butt, Air Smash, Diving Hawk, Drunken Monkey Roll, Jump, Kippup, Breakfall, Fireball, Yoga Flame, Balance, Levitation, Chi Push, Tumbling Attack",
+        ManobrasEspeciais: "Dashing Blade, Killing Blade, Face Slam, Foot Sweep, San He, Brain Cracker, Jumping Shoulder Butt, Air Smash, Diving Hawk, Drunken Monkey Roll, Jump, Kippup, Breakfall, Fireball, Yoga Flame, Balance, Levitation, Chi Push, Tumbling Attack, Backflip",
         Combos: "Jumping Shoulder Butt para Short para Jumping Shoulder Butt (Dizzy); Short para Jumping Shoulder Butt para Short (Dizzy); Jumping Roundhouse para Jab para Dashing Blade; Drunken Monkey Roll para Yoga Flame; Levitation para Chi Push; Killing Blade para Espada Fierce para Dashing Blade (Dizzy)",
         Gloria: 7,
         Honra: 8,

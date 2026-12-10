@@ -47,7 +47,7 @@ function TJComboKI() {
         Apresamento: 4,
         Esportes: 4,
         Foco: 0,
-        ManobrasEspeciais: "Jump, Power Uppercut, Head Butt, Dashing Punch, Tumbling Attack, Foot Sweep, Flying Knee Thrust, Spinning Back Fist, Turn Punch",
+        ManobrasEspeciais: "Jump, Power Uppercut, Head Butt, Dashing Punch, Tumbling Attack, Foot Sweep, Flying Knee Thrust, Spinning Back Fist, Turn Punch, Backflip",
         Combos: "Dashing Punch para Tumbling Attack para Power Uppercut (Dizzy); Tumbling Attack para Strong para Power Uppercut (Dizzy); Tumbling Attack para Power Uppercut para Flying Knee Thrust (Dizzy)",
         Gloria: 8,
         Honra: 5,
@@ -55,7 +55,7 @@ function TJComboKI() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 9
     };
     return tjcombo;
 }

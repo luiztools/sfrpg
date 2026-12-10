@@ -49,7 +49,7 @@ function ChengFF() {
         Apresamento: 4,
         Esportes: 5,
         Foco: 5,
-        ManobrasEspeciais: "Jump, Air Smash, Psychokinetic Channeling, San He, Energy Ball, Slide Kick, Ground Fighting, Head Butt Hold, Head Butt, Drunken Monkey Roll, Wall, Stone, Rolling Attack, Tumbling Attack",
+        ManobrasEspeciais: "Jump, Air Smash, Psychokinetic Channeling, San He, Energy Ball, Slide Kick, Ground Fighting, Head Butt Hold, Head Butt, Drunken Monkey Roll, Wall, Stone, Rolling Attack, Tumbling Attack, Backflip",
         Combos: "Jab para Short; Forward para Energy Ball; Drunken Monkey Roll para Head Butt Hold (Dizzy)",
         Gloria: 5,
         Honra: 4,

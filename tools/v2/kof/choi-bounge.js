@@ -69,7 +69,7 @@ function ChoiBounge() {
         NovosTalentos: talentos,
         NovasPericias: pericias,
         NovosConhecimentos: conhecimentos,
-        ManobrasEspeciais: "Jump, Throw, Kippup, Air Throw, Light Feet, Spinning Clothesline, Rolling Attack, Foot Sweep, Flying Body Spear, Wall Spring",
+        ManobrasEspeciais: "Jump, Throw, Kippup, Air Throw, Light Feet, Spinning Clothesline, Rolling Attack, Foot Sweep, Flying Body Spear, Wall Spring, Backflip, Tumbling Claw",
         Combos: "Rolling Attack para Jumping Fierce; Garra Strong para Garra Strong para Garra Fierce (Dizzy); Spinning Clothesline para Spinning Clothesline (Dizzy)",
         Gloria: 7,
         Honra: 1,

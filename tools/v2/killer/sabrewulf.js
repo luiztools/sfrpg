@@ -46,7 +46,7 @@ function SabrewulfKI() {
         Apresamento: 4,
         Esportes: 6,
         Foco: 4,
-        ManobrasEspeciais: "Jump, Tumbling Attack, Power Uppercut, Pounce, Spinning Clothesline, Ripping Bite, Tearing Bite, Foot Sweep, Sonic Boom",
+        ManobrasEspeciais: "Jump, Tumbling Attack, Power Uppercut, Pounce, Spinning Clothesline, Ripping Bite, Tearing Bite, Foot Sweep, Sonic Boom, Backflip",
         Combos: "Pounce para Tumbling Attack para Power Uppercut (Dizzy); Tumbling Attack para Spinning Clothesline para Power Uppercut (Dizzy); Spinning Clothesline para Tumbling Attack para Power Uppercut (Dizzy)",
         Gloria: 6,
         Honra: 5,
@@ -54,7 +54,7 @@ function SabrewulfKI() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 9
     };
     return sabrewulf;
 }

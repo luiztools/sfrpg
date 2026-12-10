@@ -35,7 +35,7 @@ function GenSF1() {
         Sobrevivencia: 1,
         Arena: 2,
         Investigacao: 2,
-        Medicina: 3,
+        Medicina: 4,
         Misterios: 4,
         Estilos: 5,
         Antecedentes: antecedentes,
@@ -45,7 +45,7 @@ function GenSF1() {
         Apresamento: 4,
         Esportes: 5,
         Foco: 5,
-        ManobrasEspeciais: "Ansatsuken, Zan Ei, Tumbling Attack, Gekiro, Jump, Kippup, Foot Sweep, Throw, Hundred Hand Slap, Chi Kun Healing, Dim Mak, Drunken Monkey Roll, Punch Defense, Deflecting Punch, Air Throw, Wall Spring",
+        ManobrasEspeciais: "Ansatsuken, Zan Ei, Tumbling Attack, Gekiro, Jump, Kippup, Foot Sweep, Throw, Hundred Hand Slap, Chi Kun Healing, Dim Mak, Drunken Monkey Roll, Punch Defense, Deflecting Punch, Air Throw, Wall Spring, Backflip",
         Combos: "Dim Mak (Ansatsuken); Hundred Hand Slap (Ansatsuken); Drunken Monkey Roll para Hundred Hand Slap (Dizzy), Hundred Hand Slap para Dim Mak (Dizzy)",
         Gloria: 9,
         Honra: 3,
@@ -53,7 +53,7 @@ function GenSF1() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Tradicional",
-        Posto: 8
+        Posto: 9
     };
     return gen;
 }
@@ -109,7 +109,7 @@ function GenSF4() {
         Apresamento: 4,
         Esportes: 5,
         Foco: 5,
-        ManobrasEspeciais: "Ansatsuken, Zan Ei, Tumbling Attack, Gekiro, Jump, Kippup, Foot Sweep, Throw, Hundred Hand Slap, Chi Kun Healing, Dim Mak, Drunken Monkey Roll, Punch Defense, Deflecting Punch, Air Throw, Wall Spring, Mu No Hadou",
+        ManobrasEspeciais: "Ansatsuken, Zan Ei, Tumbling Attack, Gekiro, Jump, Kippup, Foot Sweep, Throw, Hundred Hand Slap, Chi Kun Healing, Dim Mak, Drunken Monkey Roll, Punch Defense, Deflecting Punch, Air Throw, Wall Spring, Mu No Hadou, Backflip",
         Combos: "Dim Mak (Ansatsuken); Hundred Hand Slap (Ansatsuken); Drunken Monkey Roll para Hundred Hand Slap (Dizzy), Hundred Hand Slap para Dim Mak (Dizzy), Jab para Jab para Short (Dizzy), Bloqueio para Dim Mak",
         Gloria: 10,
         Honra: 4,
@@ -173,7 +173,7 @@ function GenZ3() {
         Apresamento: 4,
         Esportes: 5,
         Foco: 5,
-        ManobrasEspeciais: "Ansatsuken, Zan Ei, Tumbling Attack, Gekiro, Jump, Kippup, Foot Sweep, Throw, Hundred Hand Slap, Chi Kun Healing, Dim Mak, Drunken Monkey Roll, Punch Defense, Deflecting Punch, Air Throw, Wall Spring",
+        ManobrasEspeciais: "Ansatsuken, Zan Ei, Tumbling Attack, Gekiro, Jump, Kippup, Foot Sweep, Throw, Hundred Hand Slap, Chi Kun Healing, Dim Mak, Drunken Monkey Roll, Punch Defense, Deflecting Punch, Air Throw, Wall Spring, Backflip",
         Combos: "Dim Mak (Ansatsuken); Hundred Hand Slap (Ansatsuken); Drunken Monkey Roll para Hundred Hand Slap (Dizzy), Hundred Hand Slap para Dim Mak (Dizzy), Jab para Jab para Short (Dizzy)",
         Gloria: 9,
         Honra: 3,
@@ -181,7 +181,7 @@ function GenZ3() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Tradicional",
-        Posto: 8
+        Posto: 9
     };
     return gen;
 }

@@ -48,7 +48,7 @@ function KenZ3() {
         Chute: 5,
         Bloqueio: 5,
         Apresamento: 4,
-        Esportes: 4,
+        Esportes: 3,
         Foco: 5,
         ManobrasEspeciais: "Dragon Punch, Flaming Dragon Punch, Power Uppercut, Foot Sweep, Back Roll Throw, Throw, Hurricane Kick, Air Hurricane Kick, Fireball, Jump, Kippup",
         Combos: "Fireball para Flaming Dragon Punch; Jump + Fierce para Strong para Flaming Dragon Punch (Dizzy); Dragon Punch (Dizzy);",
@@ -56,7 +56,7 @@ function KenZ3() {
         Honra: 7,
         Chi: 8,
         ForcaVontade: 8,
-        Saude: 18,
+        Saude: 17,
         Divisao: "Estilo Livre",
         Posto: 8
     };
