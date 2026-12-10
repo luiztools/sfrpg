@@ -14,7 +14,7 @@ function Gamp() {
 
     return {
         Nome: "Gamp",
-        Estilo: "Kabaddi",
+        Estilo: "Luta-Livre Nativo Americana",
         Escola: "Professor particular",
         Jogador: "NPC",
         Assinatura: "Prece",

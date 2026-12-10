@@ -1,4 +1,4 @@
-function BaekTk2() {
+function BaekTk4() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Contatos", 3);
     antecedentes[1] = newCaracteristica("Fama", 2);
@@ -14,10 +14,10 @@ function BaekTk2() {
         Jogador: "NPC",
         Assinatura: "Postura Flamingo",
         Conceito: "Mestre Atormentado",
-        Cronica: "Tekken 2",
+        Cronica: "Tekken 5",
         Forca: 4,
         Destreza: 5,
-        Vigor: 4,
+        Vigor: 3,
         Carisma: 2,
         Manipulacao: 2,
         Aparencia: 3,
@@ -52,16 +52,30 @@ function BaekTk2() {
         Foco: 3,
         ManobrasEspeciais: "Jump, Kippup, Flamingo Stance, Kick Defense, Double Hit Punch, Ax Kick, Double Hit Kick, Lightning Leg, Flying Twin Kick, Stepping Front Kick, Flying Kick, Foot Sweep, Spinning Foot Sweep, Slide Kick, Wounded Knee, Throw, Take Down, Psychokinetic Channeling",
         Combos: "Double Hit Kick para Ax Kick, Jump para Flying Twin Kick, Stepping Front Kick para Lightning Leg, Movimento para Slide Kick para Foot Sweep, Bloqueio para Wounded Knee",
-        Gloria: 5,
-        Honra: 5,
-        Chi: 3,
-        ForcaVontade: 8,
-        Saude: 18,
+        Gloria: 6,
+        Honra: 6,
+        Chi: 4,
+        ForcaVontade: 9,
+        Saude: 20,
         Divisao: "Livre",
         Posto: 8
     };
 }
 
-let npc = BaekTk2();
+function BaekTk1() {
+    const personagem = BaekTk4();
+    personagem.Cronica = "Tekken 2";
+    personagem.Bloqueio = 3;
+    personagem.Gloria = 5;
+    personagem.Honra = 5;
+    personagem.Chi = 3;
+    personagem.ForcaVontade = 8;
+    personagem.Saude = 18;
+    personagem.Posto = 7;
+    return personagem;
+}
 
+let npc;
+if (getParameterByName('age') === 'tk1') npc = BaekTk1();
+else npc = BaekTk4();
 npc = calcPC(npc);

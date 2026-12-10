@@ -1,4 +1,4 @@
-function EddyTk3() {
+function EddyTk4() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Contatos", 3);
     antecedentes[1] = newCaracteristica("Recursos", 5);
@@ -13,7 +13,7 @@ function EddyTk3() {
         Jogador: "NPC",
         Assinatura: "Ginga de batalha",
         Conceito: "Vingador",
-        Cronica: "Tekken 3",
+        Cronica: "Tekken 6",
         Forca: 4,
         Destreza: 5,
         Vigor: 5,
@@ -60,8 +60,22 @@ function EddyTk3() {
     };
 }
 
+function EddyTk3() {
+    const personagem = EddyTk4();
+    delete personagem.Equipe;
+    delete personagem.Time;
+    personagem.Cronica = "Tekken 3";
+    personagem.Gloria = 6;
+    personagem.Honra = 5;
+    personagem.Chi = 3;
+    personagem.ForcaVontade = 8;
+    personagem.Saude = 17;
+    personagem.Posto = 8;
+    return personagem;
+}
+
 function EddyTk8() {
-    const personagem = EddyTk3();
+    const personagem = EddyTk4();
     personagem.Cronica = "Tekken 8";
     personagem.Chute = 7;
     personagem.Esportes = 6;
@@ -75,6 +89,7 @@ function EddyTk8() {
 }
 
 let npc;
-if (getParameterByName('age') === 'tk8') npc = EddyTk8();
-else npc = EddyTk3();
+if (getParameterByName('age') === 'tk3') npc = EddyTk3();
+else if (getParameterByName('age') === 'tk8') npc = EddyTk8();
+else npc = EddyTk4();
 npc = calcPC(npc);

@@ -14,7 +14,7 @@ function Thanatos() {
 
     return {
         Nome: "Thanatos",
-        Estilo: "Kabaddi (Sojutsu)",
+        Estilo: "Sojutsu",
         Escola: "Nenhuma",
         Jogador: "NPC",
         Assinatura: "Aponta para o adversário",
@@ -61,7 +61,7 @@ function Thanatos() {
         Gloria: 6,
         Honra: 4,
         Chi: 6,
-        ForcaVontade: 4,
+        ForcaVontade: 5,
         Saude: 20,
         Divisao: "Duelistas",
         Posto: 7,
