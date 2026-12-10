@@ -61,6 +61,25 @@ function XiaoyuTk4() {
     };
 }
 
+// Tekken 3: parte da Tekken 4 com Chi, Força de Vontade, Honra, Glória e Posto 1 a menos (REGRAS.md).
+function XiaoyuTk3() {
+    const personagem = XiaoyuTk4();
+    personagem.Cronica = "Tekken 3";
+    personagem.Soco = 5;
+    personagem.Chute = 6;
+    personagem.Bloqueio = 4;
+    personagem.Apresamento = 4;
+    personagem.Esportes = 6;
+    personagem.Foco = 3;
+    personagem.Chi = 5;
+    personagem.ForcaVontade = 7;
+    personagem.Honra = 5;
+    personagem.Gloria = 5;
+    personagem.Saude = 17;
+    personagem.Posto = 8;
+    return personagem;
+}
+
 function XiaoyuTk8() {
     const personagem = XiaoyuTk4();
     personagem.Cronica = "Tekken 8";
@@ -74,7 +93,48 @@ function XiaoyuTk8() {
     return personagem;
 }
 
+// Miharu Hirano (Tekken Tag Tournament 2): amiga de escola de Ling, com quase as mesmas manobras,
+// mas menos experiente. PC na faixa do Posto 7: 1 Posto abaixo de Ling em Tekken 3 (XiaoyuTk3, Posto 8).
+function MiharuTk4() {
+    const personagem = XiaoyuTk4();
+    const antecedentes = [];
+    antecedentes[0] = newCaracteristica("Aliados", 3);
+    antecedentes[1] = newCaracteristica("Contatos", 1);
+    antecedentes[2] = newCaracteristica("Recursos", 2);
+    personagem.Nome = "Miharu Hirano";
+    personagem.Escola = "Treino com Ling Xiaoyu";
+    personagem.Assinatura = "Faz o sinal de V com os dedos e sorri";
+    personagem.Cronica = "Tekken Tag Tournament 2";
+    personagem.Antecedentes = antecedentes;
+    personagem.Forca = 3;
+    personagem.Destreza = 6;
+    personagem.Vigor = 4;
+    personagem.Manipulacao = 3;
+    personagem.Lideranca = 1;
+    personagem.LutaCega = 1;
+    personagem.Furtividade = 2;
+    personagem.Arena = 1;
+    personagem.Misterios = 1;
+    personagem.Estilos = 1;
+    personagem.Soco = 4;
+    personagem.Chute = 5;
+    personagem.Bloqueio = 3;
+    personagem.Apresamento = 3;
+    personagem.Esportes = 6;
+    personagem.ManobrasEspeciais = "Double Hit Punch, Ducking Fierce, Monkey Grab Punch, Triple Strike, Foot Sweep, Spinning Foot Sweep, Double Hit Kick, Handstand Kick, Backflip Kick, Cartwheel Kick, Jump, Kippup, Drunken Monkey Roll, Throw, Psychokinetic Channeling";
+    personagem.Combos = "Double Hit Punch para Double Hit Punch para Ducking Fierce, Double Hit Punch para Cartwheel Kick para Backflip Kick, Handstand Kick para Foot Sweep";
+    personagem.Gloria = 2;
+    personagem.Honra = 5;
+    personagem.Chi = 5;
+    personagem.ForcaVontade = 7;
+    personagem.Saude = 17;
+    personagem.Posto = 7;
+    return personagem;
+}
+
 let npc;
 if (getParameterByName('age') === 'tk8') npc = XiaoyuTk8();
+else if (getParameterByName('age') === 'tk3') npc = XiaoyuTk3();
+else if (getParameterByName('age') === 'miharu') npc = MiharuTk4();
 else npc = XiaoyuTk4();
 npc = calcPC(npc);

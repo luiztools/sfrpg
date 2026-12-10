@@ -61,14 +61,20 @@ function KumaTk4() {
 }
 
 function KumaTk1() {
-    const personagem = KumaTk4();
+    const personagem = KumaTk3();
     personagem.Cronica = "Tekken 2";
-    personagem.Gloria = 4;
-    personagem.Honra = 4;
-    personagem.Chi = 2;
-    personagem.ForcaVontade = 3;
-    personagem.Saude = 18;
-    personagem.Posto = 6;
+    personagem.Soco = 3;
+    personagem.Chute = 3;
+    personagem.Bloqueio = 3;
+    personagem.Apresamento = 4;
+    personagem.Esportes = 4;
+    personagem.Foco = 0;
+    personagem.Chi = 3;
+    personagem.ForcaVontade = 4;
+    personagem.Honra = 3;
+    personagem.Gloria = 3;
+    personagem.Saude = 16;
+    personagem.Posto = 5;
     return personagem;
 }
 
@@ -84,8 +90,28 @@ function KumaTk8() {
     return personagem;
 }
 
+// Tekken 3 (gerada): parte da Tekken 4, com Chi, Força de Vontade, Honra, Glória e Posto 1 a menos e PC na faixa do Posto.
+function KumaTk3() {
+    const personagem = KumaTk4();
+    personagem.Cronica = "Tekken 3";
+    personagem.Soco = 4;
+    personagem.Chute = 4;
+    personagem.Bloqueio = 4;
+    personagem.Apresamento = 4;
+    personagem.Esportes = 4;
+    personagem.Foco = 0;
+    personagem.Chi = 3;
+    personagem.ForcaVontade = 4;
+    personagem.Honra = 4;
+    personagem.Gloria = 4;
+    personagem.Saude = 18;
+    personagem.Posto = 6;
+    return personagem;
+}
+
 let npc;
-if (getParameterByName('age') === 'tk1') npc = KumaTk1();
+if (getParameterByName('age') === 'tk3') npc = KumaTk3();
+else if (getParameterByName('age') === 'tk1') npc = KumaTk1();
 else if (getParameterByName('age') === 'tk8') npc = KumaTk8();
 else npc = KumaTk4();
 npc = calcPC(npc);

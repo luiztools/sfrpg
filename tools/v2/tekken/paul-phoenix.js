@@ -48,8 +48,8 @@ function PaulTk4() {
         Bloqueio: 4,
         Apresamento: 4,
         Esportes: 5,
-        Foco: 4,
-        ManobrasEspeciais: "Power Uppercut, Double Hit Punch, Dashing Punch, Triple Strike, Double Hit Kick, Foot Sweep, Spinning Foot Sweep, Slide Kick, Wounded Knee, Kick Defense, Punch Defense, Block And Grab, Grappling Defense, Throw, Back Roll Throw, Pin, Improved Pin, Dislocate Limb, Flying Tackle, Jump, Kippup, Drunken Monkey Roll, Hyper Tackle, Tameshiwari, Psychokinetic Channeling",
+        Foco: 5,
+        ManobrasEspeciais: "Power Uppercut, Double Hit Punch, Dashing Punch, Triple Strike, Double Hit Kick, Foot Sweep, Spinning Foot Sweep, Slide Kick, Wounded Knee, Kick Defense, Punch Defense, Block And Grab, Grappling Defense, Throw, Back Roll Throw, Pin, Improved Pin, Dislocate Limb, Flying Tackle, Jump, Kippup, Drunken Monkey Roll, Hyper Tackle, Turn Punch, Tameshiwari, Psychokinetic Channeling",
         Combos: "Double Hit Punch para Double Hit Punch para Dashing Punch, Jump para Double Hit Kick para Roundhouse, Bloqueio para Block And Grab para Improved Pin, Bloqueio para Tameshiwari, Movimento para Hyper Tackle",
         Gloria: 9,
         Honra: 7,
@@ -62,14 +62,22 @@ function PaulTk4() {
 }
 
 function PaulTk1() {
-    const personagem = PaulTk4();
+    const personagem = PaulTk3();
     personagem.Cronica = "Tekken 2";
-    personagem.Gloria = 8;
-    personagem.Honra = 6;
-    personagem.Chi = 5;
-    personagem.ForcaVontade = 8;
-    personagem.Saude = 18;
-    personagem.Posto = 8;
+    personagem.Soco = 5;
+    personagem.Chute = 3;
+    personagem.Bloqueio = 3;
+    personagem.Apresamento = 3;
+    personagem.Esportes = 3;
+    personagem.Foco = 5;
+    personagem.Chi = 4;
+    personagem.ForcaVontade = 7;
+    personagem.Honra = 5;
+    personagem.Gloria = 7;
+    personagem.Saude = 16;
+    personagem.Posto = 7;
+    personagem.ManobrasEspeciais = "Power Uppercut, Double Hit Punch, Dashing Punch, Triple Strike, Double Hit Kick, Foot Sweep, Spinning Foot Sweep, Slide Kick, Wounded Knee, Kick Defense, Punch Defense, Block And Grab, Throw, Back Roll Throw, Pin, Improved Pin, Dislocate Limb, Flying Tackle, Jump, Kippup, Drunken Monkey Roll, Hyper Tackle, Turn Punch, Tameshiwari, Psychokinetic Channeling";
+    personagem.Combos = "Double Hit Punch para Double Hit Punch para Dashing Punch, Jump para Double Hit Kick para Roundhouse, Bloqueio para Block And Grab para Improved Pin, Bloqueio para Tameshiwari, Movimento para Hyper Tackle";
     return personagem;
 }
 
@@ -86,8 +94,28 @@ function PaulTk8() {
     return personagem;
 }
 
+// Tekken 3 (gerada): parte da Tekken 4, com Chi, Força de Vontade, Honra, Glória e Posto 1 a menos e PC na faixa do Posto.
+function PaulTk3() {
+    const personagem = PaulTk4();
+    personagem.Cronica = "Tekken 3";
+    personagem.Soco = 5;
+    personagem.Chute = 5;
+    personagem.Bloqueio = 4;
+    personagem.Apresamento = 4;
+    personagem.Esportes = 5;
+    personagem.Foco = 5;
+    personagem.Chi = 5;
+    personagem.ForcaVontade = 8;
+    personagem.Honra = 6;
+    personagem.Gloria = 8;
+    personagem.Saude = 18;
+    personagem.Posto = 8;
+    return personagem;
+}
+
 let npc;
-if (getParameterByName('age') === 'tk1') npc = PaulTk1();
+if (getParameterByName('age') === 'tk3') npc = PaulTk3();
+else if (getParameterByName('age') === 'tk1') npc = PaulTk1();
 else if (getParameterByName('age') === 'tk8') npc = PaulTk8();
 else npc = PaulTk4();
 npc = calcPC(npc);

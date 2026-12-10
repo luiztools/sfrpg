@@ -84,7 +84,48 @@ function JunTk8() {
     return jun;
 }
 
+// Unknown (Tekken Tag Tournament 1 e 2, não canônicos): Jun dominada por uma entidade sombria.
+// Parte da versão Tekken 8; a Criatura Sobrenatural substitui os outros antecedentes e, como
+// em Devil Jinpachi (possessão, sem garras nem presas), ela não tem as básicas de Híbrido Animal.
+function Unknown() {
+    const jun = JunTk8();
+    const antecedentes = [];
+    antecedentes[0] = newCaracteristica("Criatura Sobrenatural", 5);
+    jun.Nome = "Unknown";
+    jun.Conceito = "Jun Kazama dominada por uma entidade sombria";
+    jun.Cronica = "Tekken Tag Tournament 2";
+    jun.Assinatura = "Flutua em silêncio, de olhos vazios, enquanto a escuridão escorre à sua volta";
+    jun.Antecedentes = antecedentes;
+    jun.NovosConhecimentos = [];
+    jun.Forca = 4;
+    jun.Vigor = 5;
+    jun.Carisma = 2;
+    jun.Manipulacao = 4;
+    jun.Aparencia = 4;
+    jun.Interrogacao = 0;
+    jun.Intimidacao = 5;
+    jun.Labia = 0;
+    jun.Lideranca = 0;
+    jun.Conducao = 0;
+    jun.Computador = 0;
+    jun.Medicina = 0;
+    jun.Soco = 5;
+    jun.Esportes = 5;
+    jun.Foco = 6;
+    jun.ManobrasEspeciais = "Jump, Kippup, Throw, Knife Hand Strike, Double Hit Kick, Stepping Front Kick, Lightning Leg, Foot Sweep, Deflecting Punch, Punch Defense, Kick Defense, Block And Grab, Grappling Defense, Esquives, Zen No Mind, Empty Step, Regeneration, Fireball, Ground Fireball";
+    jun.Combos += ", Foot Sweep para Ground Fireball (Dizzy), Lightning Leg para Fireball";
+    jun.Gloria = 6;
+    jun.Honra = 0;
+    jun.Chi = 10;
+    jun.ForcaVontade = 10;
+    jun.Saude = 20;
+    jun.Divisao = "Duelistas";
+    jun.Posto = 9;
+    return jun;
+}
+
 let npc;
 if (getParameterByName('age') === 'tk1') npc = JunTk1();
+else if (getParameterByName('age') === 'unknown') npc = Unknown();
 else npc = JunTk8();
 npc = calcPC(npc);

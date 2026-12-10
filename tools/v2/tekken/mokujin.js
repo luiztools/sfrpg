@@ -42,9 +42,9 @@ function MokujinTk3() {
         Antecedentes: [],
         Soco: 5,
         Chute: 5,
-        Bloqueio: 5,
+        Bloqueio: 3,
         Apresamento: 5,
-        Esportes: 5,
+        Esportes: 4,
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -56,7 +56,7 @@ function MokujinTk3() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 6
     };
 }
 

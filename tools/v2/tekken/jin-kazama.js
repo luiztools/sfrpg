@@ -139,8 +139,28 @@ function JinTk8() {
     return personagem;
 }
 
+// Tekken 3 (gerada): parte da Tekken 4, com Chi, Força de Vontade, Honra, Glória e Posto 1 a menos e PC na faixa do Posto.
+function JinTk3() {
+    const personagem = JinTk4();
+    personagem.Cronica = "Tekken 3";
+    personagem.Soco = 5;
+    personagem.Chute = 6;
+    personagem.Bloqueio = 4;
+    personagem.Apresamento = 4;
+    personagem.Esportes = 4;
+    personagem.Foco = 3;
+    personagem.Chi = 7;
+    personagem.ForcaVontade = 9;
+    personagem.Honra = 8;
+    personagem.Gloria = 6;
+    personagem.Saude = 18;
+    personagem.Posto = 8;
+    return personagem;
+}
+
 let npc;
-if (getParameterByName('age') === 'devil') npc = DevilJin();
+if (getParameterByName('age') === 'tk3') npc = JinTk3();
+else if (getParameterByName('age') === 'devil') npc = DevilJin();
 else if (getParameterByName('age') === 'tk8') npc = JinTk8();
 else npc = JinTk4();
 npc = calcPC(npc);

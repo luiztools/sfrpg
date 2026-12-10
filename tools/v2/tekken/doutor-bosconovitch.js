@@ -55,15 +55,15 @@ function BosconovitchTk3() {
         Apresamento: 2,
         Esportes: 4,
         Foco: 0,
-        ManobrasEspeciais: "Jump, Kippup, Breakfall, Ground Fighting, Esquives, Drunken Monkey Roll, Kick Roll, Tumbling Attack, Rolling Attack, Foot Sweep, Slide Kick, Head Butt, Throw, Back Roll Throw",
-        Combos: "Drunken Monkey Roll para Kick Roll, Kick Roll para Tumbling Attack, Foot Sweep para Head Butt",
+        ManobrasEspeciais: "Jump, Kippup, Breakfall, Ground Fighting, Esquives, Drunken Monkey Roll, Kick Roll, Rolling Attack, Foot Sweep, Slide Kick, Head Butt, Throw, Back Roll Throw",
+        Combos: "Drunken Monkey Roll para Kick Roll, Foot Sweep para Head Butt",
         Gloria: 2,
         Honra: 5,
         Chi: 3,
-        ForcaVontade: 5,
+        ForcaVontade: 6,
         Saude: 12,
         Divisao: "Livre",
-        Posto: 4
+        Posto: 3
     };
 }
 
@@ -134,7 +134,7 @@ function BosconovitchTk4() {
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Kippup, Breakfall, Ground Fighting, Esquives, Drunken Monkey Roll, Kick Roll, Tumbling Attack, Rolling Attack, Foot Sweep, Slide Kick, Head Butt, Throw, Back Roll Throw, Zen No Mind",
+        ManobrasEspeciais: "Jump, Kippup, Breakfall, Ground Fighting, Esquives, Drunken Monkey Roll, Kick Roll, Backflip, Tumbling Attack, Rolling Attack, Foot Sweep, Slide Kick, Head Butt, Throw, Back Roll Throw",
         ItensDePoder: { "Invenções": "Shock Treatment" },
         Combos: "Drunken Monkey Roll para Kick Roll, Kick Roll para Tumbling Attack, Foot Sweep para Shock Treatment (Dizzy)",
         Gloria: 3,

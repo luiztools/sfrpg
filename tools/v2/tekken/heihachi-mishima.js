@@ -67,15 +67,22 @@ function HeihachiTekken4() {
 }
 
 function HeihachiTk1() {
-    const personagem = HeihachiTekken4();
+    const personagem = HeihachiTk3();
     personagem.Cronica = "Tekken 2";
     personagem.Equipe = "Mishima Zaibatsu";
     delete personagem.Time;
-    personagem.Gloria = 8;
-    personagem.Honra = 3;
-    personagem.Chi = 9;
-    personagem.ForcaVontade = 9;
-    personagem.Posto = 9;
+    personagem.Soco = 5;
+    personagem.Chute = 5;
+    personagem.Bloqueio = 3;
+    personagem.Apresamento = 5;
+    personagem.Esportes = 3;
+    personagem.Foco = 5;
+    personagem.Chi = 8;
+    personagem.ForcaVontade = 8;
+    personagem.Honra = 2;
+    personagem.Gloria = 7;
+    personagem.Saude = 17;
+    personagem.Posto = 8;
     return personagem;
 }
 
@@ -91,8 +98,28 @@ function HeihachiTk8() {
     return personagem;
 }
 
+// Tekken 3 (gerada): parte da Tekken 4, com Chi, Força de Vontade, Honra, Glória e Posto 1 a menos e PC na faixa do Posto.
+function HeihachiTk3() {
+    const personagem = HeihachiTekken4();
+    personagem.Cronica = "Tekken 3";
+    personagem.Soco = 6;
+    personagem.Chute = 6;
+    personagem.Bloqueio = 6;
+    personagem.Apresamento = 5;
+    personagem.Esportes = 5;
+    personagem.Foco = 5;
+    personagem.Chi = 9;
+    personagem.ForcaVontade = 9;
+    personagem.Honra = 3;
+    personagem.Gloria = 8;
+    personagem.Saude = 18;
+    personagem.Posto = 9;
+    return personagem;
+}
+
 let npc;
-if (getParameterByName('age') === 'tk1') npc = HeihachiTk1();
+if (getParameterByName('age') === 'tk3') npc = HeihachiTk3();
+else if (getParameterByName('age') === 'tk1') npc = HeihachiTk1();
 else if (getParameterByName('age') === 'tk8') npc = HeihachiTk8();
 else npc = HeihachiTekken4();
 

@@ -6,7 +6,7 @@ function NinaTk1() {
     antecedentes[3] = newCaracteristica("Recursos", 3);
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Armas de Fogo", 3);
+    tecnicas[0] = newCaracteristica("Armas de Fogo", 4);
 
     const talentos = [];
     talentos[0] = newCaracteristica("Procurar", 2);
@@ -50,24 +50,24 @@ function NinaTk1() {
         Misterios: 0,
         Estilos: 5,
         Antecedentes: antecedentes,
-        Soco: 5,
-        Chute: 5,
-        Bloqueio: 4,
-        Apresamento: 5,
-        Esportes: 5,
+        Soco: 4,
+        Chute: 4,
+        Bloqueio: 3,
+        Apresamento: 4,
+        Esportes: 4,
         Foco: 2,
         NovasTecnicas: tecnicas,
         NovosTalentos: talentos,
         NovasPericias: pericias,
-        ManobrasEspeciais: "Double Hit Punch, Double Hit Kick, Spinning Back Fist, Foot Sweep, Spinning Foot Sweep, Backflip Kick, Knee Basher, Deflecting Punch, Cross Counter, Block And Grab, Dislocate Limb, Choke Throw, Back Roll Throw, Sleeper, Grappling Defense, Throw, Esquives, Jump, Kippup",
+        ManobrasEspeciais: "Double Hit Punch, Double Hit Kick, Spinning Back Fist, Foot Sweep, Spinning Foot Sweep, Backflip Kick, Knee Basher, Deflecting Punch, Punch Defense, Cross Counter, Block And Grab, Dislocate Limb, Choke Throw, Back Roll Throw, Sleeper, Grappling Defense, Throw, Esquives, Jump, Kippup",
         Combos: "Double Hit Punch para Double Hit Kick (Dizzy), Foot Sweep para Backflip Kick, Bloqueio para Block And Grab para Dislocate Limb, Dislocate Limb para Back Roll Throw, Bloqueio para Cross Counter",
-        Gloria: 6,
-        Honra: 1,
-        Chi: 4,
-        ForcaVontade: 7,
-        Saude: 18,
+        Gloria: 5,
+        Honra: 0,
+        Chi: 5,
+        ForcaVontade: 6,
+        Saude: 16,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 
@@ -134,7 +134,7 @@ function NinaTk4() {
         NovasTecnicas: tecnicas,
         NovosTalentos: talentos,
         NovasPericias: pericias,
-        ManobrasEspeciais: "Double Hit Punch, Double Hit Kick, Spinning Back Fist, Foot Sweep, Spinning Foot Sweep, Backflip Kick, Knee Basher, Deflecting Punch, Cross Counter, Block And Grab, Dislocate Limb, Choke Throw, Back Roll Throw, Sleeper, Grappling Defense, Throw, Esquives, Jump, Kippup",
+        ManobrasEspeciais: "Double Hit Punch, Double Hit Kick, Spinning Back Fist, Foot Sweep, Spinning Foot Sweep, Backflip Kick, Knee Basher, Deflecting Punch, Punch Defense, Cross Counter, Block And Grab, Dislocate Limb, Choke Throw, Back Roll Throw, Sleeper, Grappling Defense, Throw, Esquives, Jump, Kippup",
         Combos: "Double Hit Punch para Double Hit Kick (Dizzy), Foot Sweep para Backflip Kick, Bloqueio para Block And Grab para Dislocate Limb, Dislocate Limb para Back Roll Throw, Bloqueio para Cross Counter",
         Gloria: 7,
         Honra: 2,
@@ -213,7 +213,7 @@ function NinaTk8() {
         NovosTalentos: talentos,
         NovasPericias: pericias,
         Armas: armas,
-        ManobrasEspeciais: "Double Hit Punch, Double Hit Kick, Spinning Back Fist, Foot Sweep, Spinning Foot Sweep, Backflip Kick, Knee Basher, Deflecting Punch, Cross Counter, Block And Grab, Dislocate Limb, Choke Throw, Back Roll Throw, Sleeper, Grappling Defense, Throw, Esquives, Empty Step, Jump, Kippup",
+        ManobrasEspeciais: "Double Hit Punch, Double Hit Kick, Spinning Back Fist, Foot Sweep, Spinning Foot Sweep, Backflip Kick, Knee Basher, Deflecting Punch, Punch Defense, Cross Counter, Block And Grab, Dislocate Limb, Choke Throw, Back Roll Throw, Sleeper, Grappling Defense, Throw, Esquives, Empty Step, Jump, Kippup",
         Combos: "Double Hit Punch para Double Hit Kick (Dizzy), Foot Sweep para Backflip Kick, Bloqueio para Block And Grab para Dislocate Limb, Dislocate Limb para Back Roll Throw, Bloqueio para Cross Counter",
         Gloria: 8,
         Honra: 2,
@@ -225,8 +225,29 @@ function NinaTk8() {
     };
 }
 
+// Tekken 3 (gerada): parte da Tekken 4, com Chi, Força de Vontade, Honra, Glória e Posto 1 a menos e PC na faixa do Posto.
+function NinaTk3() {
+    const personagem = NinaTk4();
+    personagem.Cronica = "Tekken 3";
+    personagem.NovasTecnicas = [newCaracteristica("Armas de Fogo", 4)];
+    personagem.Soco = 5;
+    personagem.Chute = 5;
+    personagem.Bloqueio = 5;
+    personagem.Apresamento = 5;
+    personagem.Esportes = 5;
+    personagem.Foco = 2;
+    personagem.Chi = 5;
+    personagem.ForcaVontade = 7;
+    personagem.Honra = 1;
+    personagem.Gloria = 6;
+    personagem.Saude = 18;
+    personagem.Posto = 8;
+    return personagem;
+}
+
 let npc;
-if (getParameterByName('age') === 'tk1') npc = NinaTk1();
+if (getParameterByName('age') === 'tk3') npc = NinaTk3();
+else if (getParameterByName('age') === 'tk1') npc = NinaTk1();
 else if (getParameterByName('age') === 'tk8') npc = NinaTk8();
 else npc = NinaTk4();
 npc = calcPC(npc);

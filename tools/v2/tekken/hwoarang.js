@@ -74,8 +74,28 @@ function HwoarangTk8() {
     return personagem;
 }
 
+// Tekken 3 (gerada): parte da Tekken 4, com Chi, Força de Vontade, Honra, Glória e Posto 1 a menos e PC na faixa do Posto.
+function HwoarangTk3() {
+    const personagem = HwoarangTk4();
+    personagem.Cronica = "Tekken 3";
+    personagem.Soco = 3;
+    personagem.Chute = 6;
+    personagem.Bloqueio = 4;
+    personagem.Apresamento = 4;
+    personagem.Esportes = 5;
+    personagem.Foco = 3;
+    personagem.Chi = 2;
+    personagem.ForcaVontade = 7;
+    personagem.Honra = 5;
+    personagem.Gloria = 5;
+    personagem.Saude = 16;
+    personagem.Posto = 7;
+    return personagem;
+}
+
 let npc;
-if (getParameterByName('age') === 'tk8') npc = HwoarangTk8();
+if (getParameterByName('age') === 'tk3') npc = HwoarangTk3();
+else if (getParameterByName('age') === 'tk8') npc = HwoarangTk8();
 else npc = HwoarangTk4();
 
 npc = calcPC(npc);
