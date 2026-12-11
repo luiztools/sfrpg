@@ -435,7 +435,7 @@ const manobrasMeta = {
 		Tec: "Soco",
 		Desc: "Este soco obtém seu poder da rotação do corpo do lutador. Para desferir o Spinning Back Fist, ele avança com o pé de trás e, tendo-o como base, gira 180 graus de trás pra frente para, com o braço esticado, atingir o oponente com as costas da mão. Esta manobra é poderosa e permite avançar sobre o oponente enquanto golpeia.",
 		Sis: "use os modificadores abaixo.",
-		Img: "2026/01/spinning-back-fist.gif",
+		Img: "2009/01/spinning-back-fist.gif",
 	},
 	"Spinning Clothesline": {
 		ID: "spinning-clothesline",
@@ -901,7 +901,7 @@ const manobrasMeta = {
 		Tec: "Chute",
 		Desc: "Este chute requer uma elaborada coordenação motora e pernas fortes. O lutador avança com uma passada rápida em direção ao oponente e desfere uma joelhada para cima. Isso força o oponente a recuar e abre espaço para um rápido chute frontal com a mesma perna. O oponente é, portanto, atingido duas vezes.",
 		Sis: "o lutador deve se mover para o mesmo hexágono que seu oponente, e então fazer o teste de dano para a joelhada. A força da joelhada joga o oponente para trás em um hexágono. O lutador pode então fazer o segundo teste de dano quando para o chute rápido.\n\nSe o lutador não tiver movimento o bastante para alcançar o hexágono do oponente, ainda poderá atingi-lo com o chute frontal rápido se conseguir alcançar um hexágono adjacente.",
-		Img: "2009/01/stepping-front-kick.png",
+		Img: "2024/03/stepping-front-kick.gif",
 	},
 	"Whirlwind Kick": {
 		ID: "whirlwind-kick",
@@ -1013,7 +1013,7 @@ const manobrasMeta = {
 		Tec: "Chute",
 		Desc: "Com um movimento simples e eficaz, o lutador gira o corpo e usa a rotação dos quadris para desferir um poderoso chute com o calcanhar em sua vítima, arremessando-a para trás. É um chute forte, apesar de lento em sua movimentação. É um golpe um pouco difícil de se executar com precisão no início, mas é uma arma eficaz, um dos movimentos característicos do Karatê Shotokan.",
 		Sis: "a manobra empurra a vítima em um hexágono para trás e causa Knockdown (se causar dano) em Manobras Aéreas.",
-		Img: "2026/11/power-kick.gif",
+		Img: "2026/11/power-kick-1.gif",
 	},
 	"Soccer Kick": {
 		ID: "soccer-kick",
@@ -1069,7 +1069,7 @@ const manobrasMeta = {
 		Tec: "Chute",
 		Desc: "Assumindo a postura do flamingo, levantando a perna do chute, o lutador consegue golpear com mais efetividade. Em contrapartida, seu movimento é reduzido no processo, pela dificuldade de locomoção com uma só perna.",
 		Sis: "Esta manobra não precisa de uma carta de combate, o lutador decide no começo de seu turno se vai usá-la ou não.\n\nSempre que utilizar sua stance, o lutador recebe um bônus de + 1 na velocidade de qualquer manobra especial de chute que for realizar naquele turno, porém seu movimento fica reduzido a um hexágono apenas (fixo).\n\nAs exceções são quando ele realiza uma manobra aérea, reduzindo pela metade o movimento, ou quando a manobra alterna entre golpes e movimentos, como o Double Dread Kick; neste caso, ele fica impossibilitado de realizar este tipo de manobra. No caso de movimento ímpar, arredonda-se para baixo, podendo inclusive virar nenhum (Mov 1 dividido pela metade).\n\nEssa redução de movimento se aplica mesmo a manobras com movimento fixo (Um, Dois, etc).\n\nA stance acaba quando o lutador sofre um Knock Down, fica atordoado, usa uma manobra que não é chute ou, claro, quando ele decidir encerrar a postura.",
-		Img: "2025/04/flamingo-stance.gif",
+		Img: "2025/04/flamingo-stance-1.gif",
 	},
 	"Bushin Sempu Kyaku": {
 		ID: "bushin-sempu-kyaku",
@@ -1085,7 +1085,7 @@ const manobrasMeta = {
 		Tec: "Apresamento",
 		Desc: "O lutador agarra seu oponente pelo braço e o puxa ligeiramente pra baixo, deixando suas costas expostas para então golpeá-lo com seu calcanhar e derrubá-lo no chão.",
 		Sis: "Causa Knockdown além do dano normal. O dano é calculado com Chute ao invés de Apresamento, enquanto que segue ignorando bloqueios assim como qualquer apresamento faria.",
-		Img: "2025/07/take-down.png",
+		Img: "2026/07/take-down.gif",
 	},
 	"Flying Kick": {
 		ID: "flying-kick",
@@ -1093,7 +1093,7 @@ const manobrasMeta = {
 		Tec: "Chute",
 		Desc: "Manobra tradicional do Kung Fu do Templo Shaolin, mas ninguém a executa tão bem quanto Liu Kang. Ele salta num poderoso chute horizontal, de modo que atinge o oponente tão fortemente que o derruba. Mestres conseguem cruzar o ar por até cinco metros, mas alguns já foram além.\n\nPossui uma variação na luta-livre, efetuada com os dois pés no peito do adversário ao mesmo tempo.",
 		Sis: "causa Knockdown, se causar dano, a menos que o oponente Bloqueie. É uma Manobra Aérea.",
-		Img: "2025/08/drop-kick.gif",
+		Img: "2026/08/flying-kick.gif",
 	},
 	"Bicycle Kick": {
 		ID: "bicycle-kick",
@@ -1215,7 +1215,7 @@ const manobrasMeta = {
 		Tec: "Bloqueio",
 		Desc: "Alguns estilos ensinam a seus praticantes a habilidade de enraizar seus corpos no solo usando sua energia Chi interior. Esta mesma energia pode ser espalhada por toda a superfície do corpo, fazendo com que todos os músculos enrijeçam. Esta postura rígida e irremovível é parte da forma San He do Kung Fu. Outros estilos se referem a ela por nomes diferentes. Quando um lutador assume esta postura, seu corpo se torna como um único sólido pedaço de ferro — irremovível e resistente a todos os ataques.",
 		Sis: "quando executa o San He, o personagem adiciona o dobro da sua Técnica de Bloqueio ao total de Absorção.\n\nAlém disso, o personagem usando San He não pode ser derrubado (knockdown) nem jogado para fora de seu hexágono, exceto por uma Manobra de Apresamento. A postura San He enraíza o lutador no solo, e nem poderes especiais como o Hurricane Kick e o Dragon Punch conseguirão jogá-lo para trás. Contra objetos realmente grandes que estejam em movimento, como carros, o Narrador pode pedir que o lutador faça um teste de Força + Bloqueio para se manter no lugar. Quanto maior o objeto, mais sucessos o lutador precisa obter em seu teste (um carro pode exigir quatro sucessos, mas um ônibus pode exigir sete sucessos). O lutador não ganha um bônus de +2 na Velocidade para bloqueios no turno seguinte ao que usou o San He.\n\nExemplo: um personagem com Vigor 3 e uma Técnica de Bloqueio de 4 terá um total de Absorção de 11 no turno em que usar o San He.",
-		Img: "2009/01/san-he.jpg",
+		Img: "2026/03/san-he-672x372.png",
 	},
 
 	//apresamento
@@ -1449,7 +1449,7 @@ const manobrasMeta = {
 		Tec: "Apresamento",
 		Desc: "Esta manobra é simplesmente um aperfeiçoamento da técnica Pin.",
 		Sis: "O lutador pode usar um Improved Pin sobre qualquer oponente no seu hex ou hex adjacente, independentemente se este oponente foi derrubado (Knock Down) ou sofreu Dizzy, utilizando os modificadores abaixo. Em todos os outros casos, funciona exatamente como um Pin.",
-		Img: "2009/08/laura-improved-pin.jpg",
+		Img: "2026/09/improved-pin.gif",
 	},
 	"Iron Claw": {
 		ID: "iron-claw",
@@ -1731,7 +1731,7 @@ const manobrasMeta = {
 		Tec: "Esportes",
 		Desc: "Alguns Street Fighters conseguem fazer o impossível, desafiando a gravidade: salto duplo!\n\nIsso requer um esforço sobrenatural mas torna ainda mais fácil se esquivar de projéteis (se você já previa que eles viriam) e também permite saltar ainda mais alto que o normal: um lutador pode saltar 1 metro no ar para cada ponto de Esportes + Foco. Então, um lutador com Esportes 3 e Foco 3 (requisitos mínimos) pode saltar 6 metros no ar!!!\n\nAlguns ninjas não dão literalmente um pulo duplo, mas sim um Super Jump, muito mais alto e distante que o normal.",
 		Sis: "funciona de forma similar ao Jump comum (aérea, combina com básicas e esquiva de projéteis), mas não é Manobra de Interrupção em nenhuma circunstância (abort), possui modificadores diferentes e a dificuldade para um projétil acertá-lo no teste de Foco é 7 ao invés de 6.\n\nEsta manobra permite esquivar de Flying Fireball, neste caso com dificuldade normal no teste de Foco (6).\n\nO movimento do Double Jump é Esportes + Foco.",
-		Img: "2026/10/Double_Jump_Up.gif",
+		Img: "2026/10/fuma-doublejump.gif",
 	},
 	"Ducking Blow": {
 		ID: "ducking-blow",
@@ -2085,7 +2085,7 @@ const manobrasMeta = {
 		Tec: "Foco",
 		Desc: "Conflagração instantânea! Inferno Strike eleva a Fireball a um nível muito mais alto de poder destrutivo. Em vez de enviar um projétil flamejante contra um oponente, o mestre de Inferno Strike lança uma rocha flamejante, do tamanho de um meteoro, que atinge uma área enorme — e qualquer um que esteja dentro dela. Devido à dificuldade de se dominar um poder dessa magnitude, ele é mais comumente visto entre os sub-elementalistas de magma.",
 		Sis: "o lutador deve escolher qualquer linha de visão hexagonal dentro do seu alcance. O Alcance é calculado com o Raciocínio + Foco, como nas outras manobras com Fireball.\n\nO Inferno Strike atinge o hexágono-alvo e explode atingindo os seis hexágonos adjacentes. Qualquer um nos hexágonos afetados sofre dano com os modificadores abaixo. Qualquer um que esteja usando Jump ou Manobras Especiais similares, que permitam se esquivar de projéteis, também pode tentar se esquivar do Inferno Strike.",
-		Img: "2009/01/inferno-strike.jpg",
+		Img: "2026/01/inferno-strike.gif",
 	},
 	"Mind Reading": {
 		ID: "mind-reading",
@@ -2181,7 +2181,7 @@ const manobrasMeta = {
 		Tec: "Foco",
 		Desc: "Sumotori são conhecidos por sua pele dura como uma armadura. Uma das Manobras Especiais menos conhecidas do estilo é a habilidade de focalizar o Chi na pele e músculos superficiais, fazendo com que sua já resistente pele se torne dura como pedra.\n\nÉ também comum entre os Sub-Elementais do Gelo o uso desta manobra, que eles invocam congelando a superfície da sua pele com uma fina camada de gelo, que protege dos ataques dos adversários. O mesmo para os Sub-Elementais das Plantas, que invocam raízes que protegem seu corpo, porém, para eles énecessário estar em contato com solo fértil, senão o poder não poderá ser utilizado.",
 		Sis: "o jogador pode usar a Carta de Combate Toughskin junto com qualquer outra manobra em um turno de combate. A Absorção do personagem aumenta em dois pela duração do turno. Se o lutador for um Elemental do Gelo, este bônus de Absroção não poderá ser usado contra ataques baseados em fogo.",
-		Img: "2009/01/toughskin-zangief-iron-muscle.jpg",
+		Img: "2025/01/toughskin-rasputin-x-fuuma-672x372.png",
 	},
 	"Yoga Flame": {
 		ID: "yoga-flame",
@@ -2692,7 +2692,7 @@ const manobrasMeta = {
 		Ofc: false,
 		Tec: "Foco",
 		Desc: "Shang Tsung consegue mudar seu corpo e se transformar em qualquer um que ele tenha roubado a alma. Ele desenvolveu habilidades místicas, a partir da técnica do Absorb Soul, que permitem que consiga roubar a alma de um ser que morreu recentemente (em no máximo uma rodada), para depois poder usar suas técnicas e poderes. A aparência física também é assumida com perfeição.",
-		Sis: "O personagem assumir a forma de qualquer um que tenha roubado a alma. A transformação leva um turno (o turno no qual ele jogou a carta desta mabobra), no qual o personagem poderá apenas se movimentar. Após transformado, o personagem utilizará os Atributos Físicos da vítima, sua Aparência, suas Técnicas, Manobras Especiais e Combos (e não as suas próprias características). Em combate, a transformação dura um número de turnos igual ao Foco do personagem – mas ele pode retornar à sua forma original quando desejar, ou mesmo jogar a manobra novamente e assumir outra forma. Fora de combate, ela dura um número de horas igual ao seu Foco.\n\nPor fim, o lutador também pode se transformar em alguém de quem não tenha roubado a alma, mas ele não terá seus poderes ou técnicas, apenas sua aparência física. Nesse caso, ele deverá ser bem-sucedido num teste de Perspicácia + Foco, devendo ter observado o alvo por três rodadas como nas regras normais de Perspicácia.\n\nComo regra opcional, o Narrador pode permitir que NPCs como Shang Tsung utilizem os poderes e características de qualquer lutador em que se transformem. Se ele, portanto, se transformar em Scorpion, terá seus Atributos, Técnicas, Manobras Especiais e Combos (substitua pelas estatísticas de Scorpion enquanto durar a transformação).",
+		Sis: "O personagem assumir a forma de qualquer um que tenha roubado a alma. A transformação leva um turno (o turno no qual ele jogou a carta desta mabobra), no qual o personagem poderá apenas se movimentar. Após transformado, o personagem utilizará os Atributos Físicos da vítima, sua Aparência, suas Técnicas, Manobras Especiais e Combos (e não as suas próprias características). Em combate, a transformação dura um número de turnos igual ao Foco do personagem – mas ele pode retornar à sua forma original quando desejar, ou mesmo jogar a manobra novamente e assumir outra forma. Fora de combate, ela dura um número de horas igual ao seu Foco.\n\nPor fim, o lutador também pode se transformar em alguém de quem não tenha roubado a alma (caso do Cibernético 5, por exemplo), mas ele não terá seus poderes ou técnicas, apenas sua aparência física. Nesse caso, ele deverá ser bem-sucedido num teste de Perspicácia + Foco, devendo ter observado o alvo por três rodadas como nas regras normais de Perspicácia.\n\nComo regra opcional, o Narrador pode permitir que NPCs como Shang Tsung utilizem os poderes e características de qualquer lutador em que se transformem. Se ele, portanto, se transformar em Scorpion, terá seus Atributos, Técnicas, Manobras Especiais e Combos (substitua pelas estatísticas de Scorpion enquanto durar a transformação).",
 		Img: "2025/09/shang-tsung.jpeg",
 	},
 	"Determination": {
@@ -2903,7 +2903,7 @@ const manobrasMeta = {
 		Tec: "Foco",
 		Desc: "Através de controle do Chi, o lutador pode canalizar o potencial de sua mente para aumentar o poder de sua arma. Energia envolve a área de contato de sua espada, bastão, etc, fazendo com que uma imensa energia Chi seja liberada durante o impacto.",
 		Sis: "Essa Manobra pode ser jogada com qualquer manobra básica com arma, a única diferença é que se gasta 1 Chi e se soma +2 ao Dano do ataque.",
-		Img: "2025/12/Tanjiro-Kamado-from-Kimetsu-no-Yaiba-Anime-4k-Ultra-HD-Wallpaper.jpg",
+		Img: "2025/12/weapon-channeling.gif",
 	},
 	"Weapon Uppercut": {
 		ID: "weapon-uppercut",
@@ -2940,7 +2940,7 @@ const manobrasMeta = {
 	"Dashing Blade": {
 		ID: "dashing-blade",
 		Ofc: false,
-		Tec: "Espada/Lança",
+		Tec: "Espada/Lança/Machado",
 		Desc: "Duelos de espadachins profissionais costumam muitas vezes ser decididos com um único ataque de espada quando o duelo começa, atravessando seu oponente ao meio!",
 		Sis: "use os modificadores abaixo. O personagem obrigatoriamente deve entrar no hexe do adversário ou atravessá-lo para causar dano (sim, ele pode completar seu movimento após o dano).",
 		Img: "2026/11/tsuji-hayate.png",

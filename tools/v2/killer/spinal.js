@@ -8,6 +8,7 @@ function SpinalKI() {
 
     const armas = [];
     armas[0] = "Cimitarra";
+    armas[1] = "Escudo";
 
     const spinal = {
         Nome: "Spinal",

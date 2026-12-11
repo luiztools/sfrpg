@@ -18,7 +18,7 @@ function Baraka() {
 
     const personagem = {
         Nome: "Baraka",
-        Estilo: "Kickboxe",
+        Estilo: "Silat",
         Escola: "Autodidata",
         Jogador: "NPC",
         Assinatura: "Exibe suas lâminas",
@@ -97,7 +97,7 @@ function BarakaMKX() {
 
     const personagem = {
         Nome: "Baraka",
-        Estilo: "Kickboxe",
+        Estilo: "Silat",
         Escola: "Autodidata",
         Jogador: "NPC",
         Assinatura: "Exibe suas lâminas",

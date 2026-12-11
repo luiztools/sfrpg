@@ -4,8 +4,9 @@ function LiliTk4() {
     antecedentes[1] = newCaracteristica("Arena", 2);
     antecedentes[2] = newCaracteristica("Contatos", 3);
     antecedentes[3] = newCaracteristica("Fama", 2);
-    antecedentes[4] = newCaracteristica("Recursos", 5);
-    antecedentes[5] = newCaracteristica("Staff", 2);
+    antecedentes[4] = newCaracteristica("Mascote", 1);
+    antecedentes[5] = newCaracteristica("Recursos", 5);
+    antecedentes[6] = newCaracteristica("Staff", 2);
 
     return {
         Nome: "Lili Rochefort",
