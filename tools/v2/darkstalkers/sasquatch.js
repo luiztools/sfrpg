@@ -10,9 +10,6 @@ function SasquatchDS() {
     
     const talentos = [];
     
-    const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Bastão", 4);
-
     return {
         Nome: "Sasquatch",
         Estilo: "Wrestling (Glimae)",
@@ -56,7 +53,6 @@ function SasquatchDS() {
         Apresamento: 6,
         Esportes: 4,
         Foco: 5,
-        NovasTecnicas: tecnicas,
         ManobrasEspeciais: "Drunken Monkey Roll, Ice Blast, Dankukyaku, Lightning Leg, Wall, Elemental Rage, Turn Punch, Improved Ice Blast, Ice Ground, Hyper Tackle, Jump, Throw, Back Breaker, Bite, Power Uppercut, Pile Driver, Toughskin, Stone, Aurora Execution",
         Combos: "Jab para Pile Driver; Jumping Strong para Ice Ground para Improved Ice Blast (Dizzy); Strong para Bear Hug; Ice Blast para Fierce para Back Breaker",
         Gloria: 4,

@@ -1185,7 +1185,12 @@ function AutoGerador(nome, jogador, cronica, estilo, escola, equipe, time, conce
             const ant = antecedentes[x];
             //detalhe entre parênteses (ex.: "Elemental (Fogo)") fica fora do link
             const nomeAnt = ant.Nome.split('(');
-            const linkAnt = nomeAnt.length > 1 ? GeraHtmlLink(nomeAnt[0].trim()) + " (" + nomeAnt.slice(1).join('(') : GeraHtmlLink(ant.Nome);
+            const baseAnt = nomeAnt[0].trim();
+            //nomes longos abreviados na ficha (o link e o title continuam com o nome completo)
+            const abreviados = { "Híbrido Animal": "H. Animal", "Criatura Sobrenatural": "C. Sobrenatural", "Fúria Assassina": "F. Assassina" };
+            const textoAnt = abreviados[baseAnt] || baseAnt;
+            const htmlBase = "<a href=\"" + GeraLinkValido(baseAnt) + "\" target=\"_blank\" title=\"" + baseAnt + "\">" + textoAnt + "</a>";
+            const linkAnt = nomeAnt.length > 1 ? htmlBase + " (" + nomeAnt.slice(1).join('(') : htmlBase;
             newWindow += "<tr><td>" + linkAnt + "</td><td>"
                 + PintaCaracteristica(8, ant.Valor) + "</td></tr>";
         }

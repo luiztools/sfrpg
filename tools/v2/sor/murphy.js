@@ -20,6 +20,7 @@ function John() {
 
     const armas = [];
     armas[0] = "Bazuca";
+    armas[1] = "Uniforme Tático Completo";
 
     return {
         Nome: "John",
@@ -104,6 +105,7 @@ function JohnSoR4() {
     const armas = [];
     armas[0] = "Cassetete";
     armas[1] = "Escudo";
+    armas[2] = "Uniforme Tático Completo";
 
     return {
         Nome: "John",
