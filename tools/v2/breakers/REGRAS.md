@@ -21,7 +21,7 @@ Complementa a skill `personagem-sfrpg`: o que estiver lá vale aqui, e estas reg
 - Divisão e Posto: o suplemento não define; Posto pelo PC até 9 (revisão de 2026-12-03, decisão do usuário: só chefes chegam a 10; hoje todos 9) e `Divisao: "Livre"`, ou `"Duelistas"` para quem porta arma (Pielle, Maherl, Saizo, Bai-Hu) ou tem Híbrido Animal ou Criatura Sobrenatural (Rila, Alsion III). Bai-Hu, chefe do jogo e, no cânone, o lutador mais forte do mundo, tem `Posto: 10`.
 - Os SUPER moves entram em `ManobrasEspeciais` como manobras comuns, e os SUPER Combos em `Combos`; o post explica que, pelas regras opcionais, eles só são ativados com a barra de SUPER.
 - Alsion III é uma múmia desperta: `Criatura Sobrenatural` 4 (Monstruosidade) com a básica `Claw`, seção "Criatura Sobrenatural" no post, tag `criatura sobrenatural`, banner do antecedente e lista do post `criatura-sobrenatural`.
-- Adaptações: Kickboxing Ocidental → `Kickboxe`; técnica Esgrima (Pielle) → `Espada`; Saizo é `Ninjitsu (Kenjutsu)`; Maherl é `Baraqah (Kenjutsu)`, com `Dashing Blade` e `Killing Blade` nos golpes de cimitarra (Punish Sword e Slash Sword); kunais de Saizo usam a arma `Shuriken` (o suplemento diz "igual ao shuriken"); "Aparar" das tabelas de armas não entra (não há Parry).
+- Adaptações: Kickboxing Ocidental → `Kickboxe`; técnica Esgrima (Pielle) → `Espada`; Saizo é `Ninjitsu (Kenjutsu)`; Maherl é `Baraqah (Kenjutsu)`, com `Dashing Blade` e `Dragon Punch` (que aceita arma com lâmina) nos golpes de cimitarra (Punish Sword e Slash Sword); kunais de Saizo usam a arma `Shuriken` (o suplemento diz "igual ao shuriken"); "Aparar" das tabelas de armas não entra (não há Parry).
 
 ## Post do personagem
 

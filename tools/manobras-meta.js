@@ -554,7 +554,7 @@ const manobrasMeta = {
 		Ofc: true,
 		Tec: "Soco",
 		Desc: "O lutador avança e desfere um soco baixo que pega seu oponente de surpresa. Pernas e ombros desempenham um grande papel na execução desta manobra, pois o atacante deve correr vários metros à frente e permanecer perto do chão.",
-		Sis: "Use os modificadores abaixo. O Lunging Punch ignora bloqueios, a menos que um oponente esteja fazendo um bloqueio agachado ou usando Kick Defense. O Lunging Punch é considerado um Manobra de agachamento.",
+		Sis: "Use os modificadores abaixo. O Lunging Punch ignora bloqueios, a menos que um oponente esteja fazendo um bloqueio agachado ou usando Kick Defense (não oficial: Weapon Defense no caso de ataque armado). O Lunging Punch é considerado um Manobra de agachamento.",
 		Img: "2025/09/lunging-punch.gif",
 	},
 	"Houzantou": {
@@ -1206,7 +1206,7 @@ const manobrasMeta = {
 		Ofc: true,
 		Tec: "Bloqueio",
 		Desc: "De forma similar ao Kick Defense, o Punch Defense incorpora uma variedade de esquivas e movimentos defensivos contra socos, mas deixa abertura contra outros ataques.",
-		Sis: "funciona como uma Manobra de Bloqueio padrão, exceto que o lutador tem +4 para Absorver socos (incluindo socos de manobras especiais) e -2 para Absorver qualquer outro tipo de manobra. Este modificador de Absorção é somado ou subtraído do total de Absorção de Bloqueio normal do lutador.",
+		Sis: "funciona como uma Manobra de Bloqueio padrão, exceto que o lutador tem +4 para Absorver socos (incluindo socos de manobras especiais) e -2 para Absorver qualquer outro tipo de manobra. Este modificador de Absorção é somado ou subtraído do total de Absorção de Aparar normal do lutador.",
 		Img: "2024/03/punch-defense-1.gif",
 	},
 	"San He": {
@@ -2905,28 +2905,20 @@ const manobrasMeta = {
 		Sis: "use os modificadores abaixo. O Dashing Blade viaja em linha reta em uma das seis direções possíveis ao lutador. O dano desta Manobra é calculado com Força + Técnica com Arma + Modificador de Dano da Arma + (1 para cada hexágono que o lutador percorreu antes de chegar no mesmo hexágono do oponente).\n\nO personagem obrigatoriamente deve entrar no hexe do adversário ou atravessá-lo para causar dano (sim, ele pode completar seu movimento após o dano).",
 		Img: "2026/11/tsuji-hayate.png",
 	},
-	"Killing Blade": {
-		ID: "killing-blade",
+	"Dashing Blade Uppercut": {
+		ID: "dashing-blade-uppercut",
 		Ofc: false,
-		Tec: "Espada/Machado/Faca/Garra",
-		Desc: "É um poderoso uppercut com um salto com a arma. Lembra muito o Dragon Punch.",
-		Sis: "o Killing Blade é um salto com um uppercut com a arma que conta como uma Manobra Aérea. O lutador escolhe um oponente aéreo ou no chão que esteja dentro do alcance do seu Movimento para sofrer o golpe. Oponentes que estejam no meio de uma Manobra Aérea sofrem um Knockdown (são derrubados) se o Killing Blade causar dano a eles.\n\nOponentes no solo são simplesmente jogados para trás em um hexágono pela força do golpe. A força do golpe joga o lutador alto no ar. O Killing Blade pode ser usado como a Manobra Especial de Esportes Jump para evitar ataques de projéteis, mas só se for usado para interromper e saltar sobre um ataque de projéteis. O Killing Blade não pode ser usado contra o oponente que está disparando os projéteis.",
-		Img: "2026/11/killing-blade.gif",
-	},
-	"Tumbling Claw": {
-		ID: "tumbling-claw",
-		Ofc: false,
-		Tec: "Garra/Faca/Espada/Machado",
-		Desc: "O lutador move-se para frente em uma série de cambalhotas enquanto desfere cortes em seu oponente. O Tumbling Claw pode ser utilizado para acertar diversas vezes o mesmo oponente se for utilizado de maneira correta.",
-		Sis: "Use os modificadores a seguir.\n\nComo um Hurricane Kick, o Tumbling Claw tem movimento e testes de dano simultâneos cada vez que o atacante se move um hex. Toda vez que o lutador entra no mesmo hex que seu oponente, ele rola o dano e automaticamente empurra seu oponente para trás um hex. Ele pode continuar \"rolando\" pra cima do seu oponente, empurrando-o para trás e causando dano uma vez pra cada hex, até o movimento completo do lutador. O lutador empurrará seu oponente para trás e fará testes de dano até que ele tenha movido até a distância total.\n\nO Tumbling Claw é uma Manobra de Agachamento. O atacante deve se mover em uma linha reta.",
-		Img: "2025/04/Tumbling-Attack.gif",
+		Tec: "Bastão/Lança/Espada/Machado/Faca/Garra/Mangual",
+		Desc: "Esta manobra é uma adaptação do Power Uppercut armado. A diferença é que o lutador desfere um golpe uppercut ao invés de um golpe direto no final do movimento.",
+		Sis: "o Dashing Blade Uppercut pode atingir oponentes que estejam executando Manobras Aéreas. Contra tais oponentes, ele causa Knockdown além do dano.",
+		Img: null,
 	},
 	"Weapon Defense": {
 		ID: "weapon-defense",
 		Ofc: false,
 		Tec: "Bloqueio",
 		Desc: "Funciona de forma similar ao Punch Defense, incorporando uma variedade de esquivas e movimentos defensivos contra uma categoria de armas brancas em particular, mas deixa abertura contra outros ataques.",
-		Sis: "funciona como uma Manobra Básica de Aparar (bloqueio com arma branca) padrão, exceto que o lutador tem +4 para Absorver golpes da arma-brancaálvo (escolhida na compra da manobra) e -2 para Absorver qualquer outro tipo de manobra (armada ou não). Este modificador de Absorção é somado ou subtraído do total de Absorção de Bloqueio normal do lutador.",
+		Sis: "funciona como uma Manobra Básica de Aparar (bloqueio com arma branca) padrão, exceto que o lutador tem +4 para Absorver golpes da arma-branca alvo (escolhida na compra da manobra) e -2 para Absorver qualquer outro tipo de manobra (armada ou não). Este modificador de Absorção é somado ou subtraído do total de Absorção de Aparar normal do lutador.",
 		Img: "2016/03/weapon-defense.gif",
 	},
 	"Deflecting Weapon": {
@@ -2936,14 +2928,6 @@ const manobrasMeta = {
 		Desc: "Funciona de forma similar ao Deflecting Punch, mas válido apenas contra ataques da técnica de arma escolhida na aquisição, geralmente a sua própria do estilo armado.",
 		Sis: "o lutador deve interromper uma manobra de arma do oponente. O oponente testa dano para sua arma, mesmo tendo sido interrompido. O lutador ganha o total da sua Absorção de Aparar para absorver o dano do oponente. O bloqueio da manobra é útil apenas contra a arma escolhida na aquisição da manobra; se o oponente usa qualquer outra Técnica, o lutador não ganha nenhum bônus de bloqueio para seu total de Absorção (mas ainda pode atingir o oponente com a sua arma).\n\nUma vez que o oponente tenha feito seu dano, o lutador imediatamente o atinge com sua arma, a menos que ele tenha sido atordoado, jogado para trás ou derrubado. O lutador calcula o dano usando sua Técnica de arma.",
 		Img: "2026/03/sakamoto-x-riptide-deflecting-weapon.png",
-	},
-	"Triple Blow": {
-		ID: "triple-blow",
-		Ofc: false,
-		Tec: "Bastão/Lança/Espada/Machado/Faca/Garra/Mangual",
-		Desc: "O lutador se recolhe a uma posição defensiva, quase como se estivesse bloqueando, e então parte com dois ataques com sua arma e um chute em qualquer alvo próximo.",
-		Sis: "o lutador rola o dano para os três golpes, mas o alvo sofre apenas o dano dos dois golpes que infligiram mais dano (assume-se que o terceiro errou o alvo). Os dois ataques armados têm modificador de dano +0; o chute tem um modificador de dano +1. Naturalmente, o dano do chute é calculado usando a Técnica de Chute do lutador, embora o Triple Blow seja uma Manobra Especial de arma.\n\nExemplo: o lutador rola o dano para os dois ataques armados e o chute, obtendo um, dois e três sucessos nos rolamentos de dano. Os golpes que fizeram dois e três pontos de dano são aplicados ao alvo; o ataque com arma que teve apenas um sucesso de dano é ignorado.\n\nNa aquisição dessa manobra o jogador deve informar qual categoria de arma ele vai usar com ela (Espada, Faca, etc) e deve cumprir os pré-requisitos de acordo com essa escolha.",
-		Img: "2026/04/triple-blow.png",
 	},
 	"Hurricane Strike": {
 		ID: "hurricane-strike",

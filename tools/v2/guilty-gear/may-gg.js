@@ -55,7 +55,7 @@ function MayGG() {
         Foco: 4,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Tumbling Claw, Backflip, Pile Driver, Power Uppercut, Hyper Fist, Fireball, Jump, Power Up, Condensed Energy",
+        ManobrasEspeciais: "Tumbling Attack, Backflip, Pile Driver, Power Uppercut, Hyper Fist, Fireball, Jump, Power Up, Condensed Energy",
         Gloria: 3,
         Honra: 5,
         Chi: 8,

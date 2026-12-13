@@ -51,7 +51,7 @@ function Ryofu() {
         Foco: 4,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Dive Kick, Fireball, Power Uppercut, Hyper Fist, Jump, Power Up, Throw, Psychokinetic Channeling, Fist Sweep, Yoga Flame",
+        ManobrasEspeciais: "Dive Kick, Fireball, Power Uppercut, Hyper Fist, Jump, Power Up, Throw, Psychokinetic Channeling, Foot Sweep, Yoga Flame",
         Combos: "Power Up para Hyper Fist, Lança Fierce para Yoga Flame (Dizzy), Dive Kick para Lança Strong para Fireball",
         Gloria: 6,
         Honra: 2,

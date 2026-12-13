@@ -72,7 +72,7 @@ function Stryker() {
         Foco: 4,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Foot Sweep, Power Uppercut, Throw, Fist Sweep",
+        ManobrasEspeciais: "Jump, Foot Sweep, Power Uppercut, Throw",
         Combos: "Power Uppercut para Roundhouse; Foot Sweep para Granada (dizzy); Short para Short para Foot Sweep (dizzy); Short para Short para Jab (dizzy); Jab para Jab para Power Uppercut (dizzy)",
         Gloria: 5,
         Honra: 5,

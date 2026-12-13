@@ -51,7 +51,7 @@ function DrBaldheadGG() {
         Foco: 3,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Ax Kick, Jump, Fist Sweep, Flying Body Spear, Power Uppercut, Hyper Fist, Dashing Blade, Power Up",
+        ManobrasEspeciais: "Ax Kick, Jump, Foot Sweep, Flying Body Spear, Power Uppercut, Hyper Fist, Dashing Blade, Power Up",
         Combos: "Lan\u00e7a Jab para Dashing Blade, Bloqueio para Hyper Fist (Dizzy)",
         Gloria: 2,
         Honra: 0,

@@ -7,11 +7,11 @@ function ChippZanuffGG() {
     tecnicas[0] = newCaracteristica("Espada", 5);
 
     const armas = [];
-    armas[0] = "Katana";
+    armas[0] = "Ninjato";
 
     return {
         Nome: "Chipp Zanuff",
-        Estilo: "Ninjitsu (Kenjutsu)",
+        Estilo: "Ninjitsu Espanhol",
         Escola: "Professor particular (Tsuyoshi)",
         Jogador: "NPC",
         Assinatura: "Velocidade sobrenatural",
@@ -53,8 +53,8 @@ function ChippZanuffGG() {
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Tumbling Claw, Fireball, Killing Blade, Ghost Form, Yoga Teleport, Jump, Flying Heel Stomp, Knife Hand Strike, Power Uppercut, Kippup, Backflip, Foot Sweep, Reverse Frontal Kick, Throw, Suplex, Power Up, Condensed Energy",
-        Combos: "Espada Jab para Espada Jab para Killing Blade (Dizzy), Tumbling Claw para Knife Hand Strike para Killing Blade, Yoga Teleport para Fireball para Espada Fierce, Jumping Short para Reverse Frontal Kick para Suplex",
+        ManobrasEspeciais: "Tumbling Attack, Fireball, Dragon Punch, Ghost Form, Yoga Teleport, Jump, Flying Heel Stomp, Knife Hand Strike, Power Uppercut, Kippup, Backflip, Foot Sweep, Reverse Frontal Kick, Throw, Suplex, Power Up, Condensed Energy",
+        Combos: "Espada Jab para Espada Jab para Dragon Punch (Dizzy), Tumbling Attack para Knife Hand Strike para Dragon Punch, Yoga Teleport para Fireball para Espada Fierce, Jumping Short para Reverse Frontal Kick para Suplex",
         Gloria: 3,
         Honra: 6,
         Chi: 9,

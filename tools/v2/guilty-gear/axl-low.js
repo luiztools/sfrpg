@@ -54,7 +54,7 @@ function AxlLowGG() {
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Throw, Suplex, Chi Push, Psychokinetic Channeling, Buffalo Punch, Fist Sweep, Power Up",
+        ManobrasEspeciais: "Throw, Suplex, Chi Push, Psychokinetic Channeling, Buffalo Punch, Foot Sweep, Power Up",
         Gloria: 3,
         Honra: 6,
         Chi: 7,

@@ -55,7 +55,7 @@ function Souther() {
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Backflip, Jump, Wall Spring, Tumbling Claw",
+        ManobrasEspeciais: "Backflip, Jump, Wall Spring, Tumbling Attack",
         Combos: "Jump para Garra Fierce",
         Gloria: 1,
         Honra: 0,

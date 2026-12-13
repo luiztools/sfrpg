@@ -204,7 +204,7 @@ function usaPontosBonusChiFdV(estilo, chi, fdv) {
 }
 
 //estilos que a chave "Estilos Armados" dos Pontos de Poder representa (inclua aqui os novos estilos armados)
-const estilosArmados = ["Kenjutsu", "Bojutsu", "Sojutsu", "Maculelê", "Medieval Europeu", "Kyujutsu"];
+const estilosArmados = ["Kenjutsu", "Bojutsu", "Sojutsu", "Maculelê", "Medieval Europeu", "Kyujutsu", "Ninjitsu Espanhol"];
 
 //Pontos de Poder de uma Manobra Especial para o personagem, conforme o campo PP de manobras.js:
 //1. antecedente do personagem listado na manobra (Elemental, Híbrido Animal, Paranormal...) tem prioridade (menor custo entre eles);

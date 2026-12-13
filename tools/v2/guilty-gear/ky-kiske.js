@@ -55,7 +55,7 @@ function KyKiskeGG() {
         Foco: 6,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Power Uppercut, Jump, Killing Blade, Chi Push, Fireball, Improved Fireball, Battojutsu, Flying Fireball, Slide Kick, Forward Flip Knee, Power Up, Condensed Energy",
+        ManobrasEspeciais: "Power Uppercut, Jump, Dragon Punch, Chi Push, Fireball, Improved Fireball, Battojutsu, Flying Fireball, Slide Kick, Forward Flip Knee, Power Up, Condensed Energy",
         Combos: "Slide Kick para Espada Jab, Espada Jab para Forward Flip Knee (Dizzy)",
         Gloria: 7,
         Honra: 8,

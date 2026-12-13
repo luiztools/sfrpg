@@ -53,7 +53,7 @@ function Sinclair() {
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Kippup, Fist Sweep, Hundred Hand Slap, Power Uppercut, Foot Sweep, Slide Kick, Breakfall",
+        ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Hundred Hand Slap, Power Uppercut, Slide Kick, Breakfall",
         Combos: "Cimitarra Jab para Hundred Hand Slap para Hundred Hand Slap (Dizzy); Aparar para Power Uppercut",
         Gloria: 6,
         Honra: 3,

@@ -61,7 +61,7 @@ function TatsunosukeSakamoto() {
         Soco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Buffalo Punch, Fireball, Ground Fireball, Jump, Kippup, Throw, Fist Sweep, Power Uppercut",
+        ManobrasEspeciais: "Buffalo Punch, Fireball, Ground Fireball, Jump, Kippup, Throw, Foot Sweep, Power Uppercut",
         Combos: "Espada Strong para Espada Strong para Buffalo Punch (Dizzy), Fireball para Fireball (Dizzy), Jump para Espada Strong para Espada Fierce (Dizzy)",
         Gloria: 7,
         Honra: 1,

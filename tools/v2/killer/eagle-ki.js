@@ -55,14 +55,14 @@ function EagleKI() {
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Throw, Foot Sweep, Power Uppercut, Accuracy, Hyper Tackle, Suplex, Backflip Kick, Missile Reflection",
-        Combos: "Arco Jab para Hyper Tackle (Dizzy); Foot Sweep para Power Uppercut; Jab para Strong para Suplex",
+        Combos: "Arco Curto Jab para Hyper Tackle (Dizzy); Foot Sweep para Power Uppercut; Jab para Strong para Suplex",
         Gloria: 3,
         Honra: 7,
         Chi: 4,
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 8
     };
     return ficha;
 }
