@@ -151,7 +151,7 @@ function ShaoKahn() {
         Foco: 8,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Tiger Knee, Power Uppercut, Fireball, Improved Fireball, Jumping Shoulder Butt, Brain Cracker, Leech, Absorb Soul, Face Slam, Regeneration, Energy Reflection, Missile Reflection, Weapon Channeling, Shockwave, Telekinesis, Wounded Knee",
+        ManobrasEspeciais: "Jump, Tiger Knee, Power Uppercut, Fireball, Improved Fireball, Jumping Shoulder Butt, Brain Cracker, Leech, Absorb Soul, Face Slam, Regeneration, Energy Reflection, Missile Reflection, Psychokinetic Channeling, Shockwave, Telekinesis, Wounded Knee",
         Combos: "Jab para Jab para Martelo Jab (Dizzy); Forward para Forward para Martelo Jab (Dizzy);",
         Gloria: 10,
         Honra: 0,

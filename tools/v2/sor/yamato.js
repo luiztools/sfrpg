@@ -14,7 +14,7 @@ function Yamato() {
 
     return {
         Nome: "Yamato",
-        Estilo: "Ninjitsu (Kenjutsu)",
+        Estilo: "Ninjitsu",
         Escola: "Clã ninja da cidade",
         Jogador: "NPC",
         Assinatura: "Desaparece numa nuvem de fumaça",

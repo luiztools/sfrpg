@@ -23,7 +23,7 @@ function Erick() {
         Carisma: 3,
         Manipulacao: 2,
         Aparencia: 2,
-        Percepcao: 3,
+        Percepcao: 2,
         Inteligencia: 2,
         Raciocinio: 3,
         Prontidao: 3,
@@ -45,7 +45,7 @@ function Erick() {
         Misterios: 2,
         Estilos: 3,
         Antecedentes: antecedentes,
-        Soco: 5,
+        Soco: 4,
         Chute: 4,
         Bloqueio: 4,
         Apresamento: 5,
@@ -53,15 +53,15 @@ function Erick() {
         Foco: 4,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Flying Head Butt, Head Butt, Ice Blast, Jump, Weapon Channeling, Pile Driver, Spinning Pile Driver, Throw, Buffalo Strike, Dashing Blade, Sonic Boom",
+        ManobrasEspeciais: "Flying Head Butt, Head Butt, Ice Blast, Jump, Psychokinetic Channeling, Pile Driver, Spinning Pile Driver, Throw, Buffalo Punch, Dashing Blade, Sonic Boom",
         Combos: "Ice Blast para Bull Head (Dizzy), Machado Fierce para Sonic Boom, Jumping Fierce para Head Butt para Spinning Pile Driver (Dizzy)",
         Gloria: 5,
         Honra: 6,
-        Chi: 5,
-        ForcaVontade: 8,
-        Saude: 18,
+        Chi: 4,
+        ForcaVontade: 7,
+        Saude: 16,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
 }
 

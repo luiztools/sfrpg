@@ -55,7 +55,7 @@ function XavierPendragon() {
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Ice Blast, Yoga Teleport, Telekinesis, Baton Throw, Slide Kick, San He, Constriction Snake, Extendible Limbs, Triple Blow, Double Hit Blow, Weapon Sweep",
+        ManobrasEspeciais: "Jump, Ice Blast, Yoga Teleport, Telekinesis, Baton Throw, Slide Kick, San He, Constriction Snake, Extendible Limbs, Triple Blow, Double Hit Punch, Fist Sweep",
         Combos: "Ice Blast para Bastão Fierce, Bloqueio para Baton Throw para Slide Kick (Dizzy)",
         Gloria: 4,
         Honra: 3,

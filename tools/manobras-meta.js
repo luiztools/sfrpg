@@ -2857,30 +2857,6 @@ const manobrasMeta = {
 	},
 
 	//Outros
-	"Spinning Weapon": {
-		ID: "spinning-weapon",
-		Ofc: false,
-		Tec: "Bastão/Lança/Espada/Machado/Chicote/Faca/Mangual/Garra",
-		Desc: "Lutadores armados desenvolveram técnicas de girarem seus bastões, cassetetes e nunchakus enquanto atacam, atingindo todos ao redor.",
-		Sis: "Role o dano abaixo em todos personagens adjacentes (ao redor), aliados ou não.",
-		Img: "2025/04/Spinning-Baton.gif",
-	},
-	"Hyper Weapon": {
-		ID: "hyper-weapon",
-		Ofc: false,
-		Tec: "Bastão/Lança/Espada/Machado/Chicote/Faca/Mangual/Garra",
-		Desc: "Lutadores armados desenvolveram técnicas de desferirem múltiplos ataques rapidamente com suas armas, atingindo o oponente diversas vezes numa única investida.",
-		Sis: "Role três vezes o dano abaixo.",
-		Img: "2026/12/hyper-weapon.gif",
-	},
-	"Weapon Sweep": {
-		ID: "weapon-sweep",
-		Ofc: false,
-		Tec: "Bastão/Lança/Chicote/Mangual/Espada",
-		Desc: "Duelistas que usem armas de contusão ou hastes longas (como lanças e naginatas) conseguem usar movimentos rápidos para golpear as duas pernas do adversário ao mesmo tempo, derrubando-os.",
-		Sis: "as vítimas de um Weapon Sweep sofrem um Knockdown, além do dano normal. O Weapon Sweep é uma Manobra de Agachamento.",
-		Img: "2026/01/weapon-sweep.gif",
-	},
 	"Weapon Choke": {
 		ID: "weapon-choke",
 		Ofc: false,
@@ -2896,22 +2872,6 @@ const manobrasMeta = {
 		Desc: "O lutador pega um oponente aéreo ou não pela garganta com sua arma e o joga no chão.",
 		Sis: "esta manobra acerta um oponente aéreo, assim como pode atacar um oponente no chão (agachado ou em pé). Qualquer dano indica um Knockdown. O lutador atingido termina o turno em um hexágono adjacente ao atacante, à escolha dele.\n\nO alcance é o mesmo da arma que estiver utilizando.",
 		Img: "2026/11/strangle-throw.gif",
-	},
-	"Weapon Channeling": {
-		ID: "weapon-channeling",
-		Ofc: false,
-		Tec: "Foco",
-		Desc: "Através de controle do Chi, o lutador pode canalizar o potencial de sua mente para aumentar o poder de sua arma. Energia envolve a área de contato de sua espada, bastão, etc, fazendo com que uma imensa energia Chi seja liberada durante o impacto.",
-		Sis: "Essa Manobra pode ser jogada com qualquer manobra básica com arma, a única diferença é que se gasta 1 Chi e se soma +2 ao Dano do ataque.",
-		Img: "2025/12/weapon-channeling.gif",
-	},
-	"Weapon Uppercut": {
-		ID: "weapon-uppercut",
-		Ofc: false,
-		Tec: "Bastão/Espada/Faca/Garra/Mangual/Lança",
-		Desc: "Um movimento ascendente com a arma, geralmente usado para eliminar um adversário após outros golpes.",
-		Sis: "se o Weapon Uppercut é usado para interromper a Manobra Aérea de um oponente, ele também causará um Knockdown (se causar dano), derrubando o oponente do ar antes que ele possa aterrissar com a sua própria manobra.",
-		Img: "2026/09/weapon-uppercut.gif",
 	},
 	"Battojutsu": {
 		ID: "battojutsu",
@@ -2942,7 +2902,7 @@ const manobrasMeta = {
 		Ofc: false,
 		Tec: "Espada/Lança/Machado",
 		Desc: "Duelos de espadachins profissionais costumam muitas vezes ser decididos com um único ataque de espada quando o duelo começa, atravessando seu oponente ao meio!",
-		Sis: "use os modificadores abaixo. O personagem obrigatoriamente deve entrar no hexe do adversário ou atravessá-lo para causar dano (sim, ele pode completar seu movimento após o dano).",
+		Sis: "use os modificadores abaixo. O Dashing Blade viaja em linha reta em uma das seis direções possíveis ao lutador. O dano desta Manobra é calculado com Força + Técnica com Arma + Modificador de Dano da Arma + (1 para cada hexágono que o lutador percorreu antes de chegar no mesmo hexágono do oponente).\n\nO personagem obrigatoriamente deve entrar no hexe do adversário ou atravessá-lo para causar dano (sim, ele pode completar seu movimento após o dano).",
 		Img: "2026/11/tsuji-hayate.png",
 	},
 	"Killing Blade": {
@@ -2961,14 +2921,6 @@ const manobrasMeta = {
 		Sis: "Use os modificadores a seguir.\n\nComo um Hurricane Kick, o Tumbling Claw tem movimento e testes de dano simultâneos cada vez que o atacante se move um hex. Toda vez que o lutador entra no mesmo hex que seu oponente, ele rola o dano e automaticamente empurra seu oponente para trás um hex. Ele pode continuar \"rolando\" pra cima do seu oponente, empurrando-o para trás e causando dano uma vez pra cada hex, até o movimento completo do lutador. O lutador empurrará seu oponente para trás e fará testes de dano até que ele tenha movido até a distância total.\n\nO Tumbling Claw é uma Manobra de Agachamento. O atacante deve se mover em uma linha reta.",
 		Img: "2025/04/Tumbling-Attack.gif",
 	},
-	"Buffalo Strike": {
-		ID: "buffalo-strike",
-		Ofc: false,
-		Tec: "Bastão/Lança/Espada/Machado/Mangual",
-		Desc: "O lutador segura sua arma com as duas mãos (ou as duas armas juntas) acima da sua cabeça e baixa ambas os braços atingindo com força a cabeça do seu oponente. Alguns lutadores dão ainda um pequeno salto, para aumentar a força do ataque com a gravidade.",
-		Sis: "use os modificadores abaixo.\n\nPode ser usado apenas com armas das categorias descritas nos pré-requisitos e desde que sejam armas grandes ou par de armas médias.",
-		Img: "2026/10/buffalo-strike.gif",
-	},
 	"Weapon Defense": {
 		ID: "weapon-defense",
 		Ofc: false,
@@ -2981,9 +2933,9 @@ const manobrasMeta = {
 		ID: "deflecting-weapon",
 		Ofc: false,
 		Tec: "Bloqueio",
-		Desc: "Funciona de forma similar ao Deflecting Punch, mas válido apenas contra ataques da categoria de arma escolhida na aquisição.",
+		Desc: "Funciona de forma similar ao Deflecting Punch, mas válido apenas contra ataques da técnica de arma escolhida na aquisição, geralmente a sua própria do estilo armado.",
 		Sis: "o lutador deve interromper uma manobra de arma do oponente. O oponente testa dano para sua arma, mesmo tendo sido interrompido. O lutador ganha o total da sua Absorção de Aparar para absorver o dano do oponente. O bloqueio da manobra é útil apenas contra a arma escolhida na aquisição da manobra; se o oponente usa qualquer outra Técnica, o lutador não ganha nenhum bônus de bloqueio para seu total de Absorção (mas ainda pode atingir o oponente com a sua arma).\n\nUma vez que o oponente tenha feito seu dano, o lutador imediatamente o atinge com sua arma, a menos que ele tenha sido atordoado, jogado para trás ou derrubado. O lutador calcula o dano usando sua Técnica de arma.",
-		Img: "2026/03/sakamoto-x-riptide-deflecting-weapon-672x372.png",
+		Img: "2026/03/sakamoto-x-riptide-deflecting-weapon.png",
 	},
 	"Triple Blow": {
 		ID: "triple-blow",
@@ -2993,13 +2945,13 @@ const manobrasMeta = {
 		Sis: "o lutador rola o dano para os três golpes, mas o alvo sofre apenas o dano dos dois golpes que infligiram mais dano (assume-se que o terceiro errou o alvo). Os dois ataques armados têm modificador de dano +0; o chute tem um modificador de dano +1. Naturalmente, o dano do chute é calculado usando a Técnica de Chute do lutador, embora o Triple Blow seja uma Manobra Especial de arma.\n\nExemplo: o lutador rola o dano para os dois ataques armados e o chute, obtendo um, dois e três sucessos nos rolamentos de dano. Os golpes que fizeram dois e três pontos de dano são aplicados ao alvo; o ataque com arma que teve apenas um sucesso de dano é ignorado.\n\nNa aquisição dessa manobra o jogador deve informar qual categoria de arma ele vai usar com ela (Espada, Faca, etc) e deve cumprir os pré-requisitos de acordo com essa escolha.",
 		Img: "2026/04/triple-blow.png",
 	},
-	"Double Hit Blow": {
-		ID: "double-hit-blow",
+	"Hurricane Strike": {
+		ID: "hurricane-strike",
 		Ofc: false,
-		Tec: "Bastão/Lança/Espada/Machado/Faca/Garra/Mangual",
-		Desc: "Muitos estilos armados têm combinações de golpes em que dois ataques rápidos são desferidos. Normalmente acertando um ataque mais alto e outro mais baixo.",
-		Sis: "o ataque acerta duas vezes, usando o modificador abaixo. Oponentes que estejam executando uma Manobra Aérea ou de Agachamento somente serão atingidos uma vez.",
-		Img: "2026/10/double-hit-blow.gif",
+		Tec: "Bastão/Lança/Espada/Machado/Chicote/Faca/Mangual/Garra",
+		Desc: "Abraçando o poder brutal do furacão, o lutador se eleva no ar e gira como um ciclone. Conforme gira, sua arma abre um caminho mortal entre seus oponentes, ceifando-os como trigo diante de uma foice.",
+		Sis: "um personagem que esteja executando este golpe pode avançar todo o seu Movimento em hexágonos, mas deve viajar em uma linha hexagonal reta. Cada vez que entra em um novo hexágono, qualquer pessoa que esteja ali ou em um dos seis hexágonos adjacentes deve Absorver o rolamento de dano do Hurricane Strike. O lutador deve fazer um rolamento de dano separado para cada pessoa atingida.\n\nQualquer que seja o dano, qualquer pessoa ao alcance do ataque é jogada a um hexágono de distância do lutador (ou jogada para trás, na direção de onde o lutador veio, se a vítima estiver no mesmo hexágono que ele).\n\nDepois que todos os rolamentos de dano e Knockbacks estejam resolvidos, o lutador pode avançar novamente. Para cada hexágono movido os rolamentos de dano e Knockbacks são calculados novamente. Este processo continua até que o personagem decida parar de se mover ou gaste todo o seu Movimento. Então, um personagem com Hurricane Strike pode se mover até um único oponente e continuar a jogá-lo para trás hexágono a hexágono, infligindo dano a cada vez, até gastar seu Movimento total em hexágonos.\n\nOponentes que bloqueiem podem continuar a usar seu Bloqueio contra cada rolamento de dano. Danos múltiplos não se combinam para atordoar (dizzy) um oponente. Hurricane Strike é uma Manobra Aérea.",
+		Img: "2026/12/hurricane-strike.png",
 	},
 	"Scuba Slash": {
 		ID: null,

@@ -55,7 +55,7 @@
         Apresamento: 3,
         Esportes: 3,
         Foco: 2,
-        ManobrasEspeciais: "Hyper Fist, Spinning Back Fist, Spinning Clothesline, Turbo Spinning Clothesline, Backflip Kick, Foot Sweep, Flash Kick, Spinning Foot Sweep, Neck Choke",
+        ManobrasEspeciais: "Power Uppercut, Hyper Fist, Spinning Back Fist, Spinning Clothesline, Turbo Spinning Clothesline, Backflip Kick, Foot Sweep, Flash Kick, Spinning Foot Sweep, Neck Choke",
         Combos: "Spinning Clothesline para Flash Kick para Neck Choke (Dizzy); Bloqueio para Spinning Back Fist para Backflip Kick (Dizzy);",
         Gloria: 3,
         Honra: 1,

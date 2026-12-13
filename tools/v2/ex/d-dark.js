@@ -4,13 +4,14 @@ function DoctrineDarkEX() {
     antecedentes.push(newCaracteristica("Item de Poder (Garrote Elétrico)", 3));
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Armas Pesadas", 3);
+    tecnicas[0] = newCaracteristica("Arremesso", 3);
     tecnicas[1] = newCaracteristica("Faca", 5);
     tecnicas[2] = newCaracteristica("Chicote", 6);
 
     const armas = [];
     armas[0] = "Garrote";
     armas[1] = "Faca";
+    armas[2] = "Faca Arremessada";
 
     return {
         Nome: "Doctrine Dark",

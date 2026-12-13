@@ -41,7 +41,7 @@ function SayidJarrah() {
         Bloqueio: 2,
         Apresamento: 3,
         Esportes: 2,
-        NovasTecnicas: [newCaracteristica("Pistola", 5)],
+        NovasTecnicas: [newCaracteristica("Armas de Fogo", 5)],
         ManobrasEspeciais: "Head Butt, Power Uppercut, Ducking Fierce, Jump, Air Smash, Throw, Brain Cracker, Arm Wrist Lock",
         Combos: "Jump + Jab para Arm Wrist Lock (Dizzy)",
         Gloria: 2,

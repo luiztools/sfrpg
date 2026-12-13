@@ -55,7 +55,7 @@ function SolBadguyGG() {
         Foco: 6,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Fireball, Improved Fireball, Killing Blade, Battojutsu, Wall Spring, Jump, Weapon Uppercut, Throw, Suplex, Elbow Smash, Foot Sweep, Ax Kick, Power Up, Condensed Energy",
+        ManobrasEspeciais: "Fireball, Improved Fireball, Killing Blade, Battojutsu, Wall Spring, Jump, Power Uppercut, Throw, Suplex, Elbow Smash, Foot Sweep, Ax Kick, Power Up, Condensed Energy",
         Combos: "Jumping Short para Short, Battojutsu + Killing Blade para Killing Blade (Dizzy), Improved Fireball para Foot Sweep para Suplex (Dizzy)",
         Gloria: 4,
         Honra: 3,

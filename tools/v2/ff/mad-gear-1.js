@@ -698,7 +698,7 @@ function ElGado() {
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Weapon Uppercut",
+        ManobrasEspeciais: "Jump, Power Uppercut",
         Combos: "",
         Gloria: 1,
         Honra: 0,

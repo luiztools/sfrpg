@@ -129,7 +129,7 @@ function Rick() {
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Weapon Uppercut",
+        ManobrasEspeciais: "Power Uppercut",
         Combos: "",
         Gloria: 2,
         Honra: 0,

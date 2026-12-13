@@ -12,12 +12,12 @@ function Rasputin() {
         Conceito: "Feiticeiro",
         Cronica: "World Heroes",
         Forca: 3,
-        Destreza: 3,
-        Vigor: 4,
+        Destreza: 2,
+        Vigor: 3,
         Carisma: 2,
         Manipulacao: 4,
         Aparencia: 2,
-        Percepcao: 4,
+        Percepcao: 3,
         Inteligencia: 5,
         Raciocinio: 5,
         Prontidao: 4,
@@ -44,16 +44,16 @@ function Rasputin() {
         Bloqueio: 4,
         Apresamento: 3,
         Esportes: 3,
-        Foco: 5,
+        Foco: 4,
         ManobrasEspeciais: "Buffalo Punch, Dankukyaku, Fireball, Ice Blast, Foot Sweep, Jump, Neck Choke, Spinning Clothesline, Extendible Limbs, Psychokinetic Channeling, Toughskin, Maka Wara, Lightning, Ashura Senku, Flying Fireball, Pin, Improved Pin",
         Combos: "Bloqueio para Neck Choke para Neck Choke (Dizzy), Fierce para Dankukyaku para Spinning Clothesline (Dizzy), Fireball para Buffalo Punch para Fireball (Dizzy)",
         Gloria: 5,
         Honra: 6,
-        Chi: 8,
-        ForcaVontade: 6,
-        Saude: 16,
+        Chi: 6,
+        ForcaVontade: 4,
+        Saude: 15,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 

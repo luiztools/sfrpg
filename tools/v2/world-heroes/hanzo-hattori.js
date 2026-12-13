@@ -6,7 +6,7 @@ function Hanzo() {
     antecedentes[3] = newCaracteristica("Recursos", 2);
     antecedentes[4] = newCaracteristica("Sensei", 5);
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Arremesso", 5);
+    tecnicas[0] = newCaracteristica("Arremesso", 4);
     tecnicas[1] = newCaracteristica("Espada", 5);
     const armas = [];
     armas[0] = "Ninjato";
@@ -21,13 +21,13 @@ function Hanzo() {
         Cronica: "World Heroes",
         Forca: 4,
         Destreza: 4,
-        Vigor: 5,
+        Vigor: 4,
         Carisma: 3,
         Manipulacao: 3,
         Aparencia: 4,
-        Percepcao: 3,
-        Inteligencia: 4,
-        Raciocinio: 4,
+        Percepcao: 2,
+        Inteligencia: 3,
+        Raciocinio: 3,
         Prontidao: 4,
         Interrogacao: 2,
         Intimidacao: 3,
@@ -55,15 +55,15 @@ function Hanzo() {
         Foco: 4,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Cartwheel Kick, Double Hit Kick, Dragon Punch, Foot Sweep, Jump, Kippup, Power Uppercut, Throw, Triple Strike, Wall Spring",
-        Combos: "Jumping Strong para Power Uppercut para Dragon Punch, Shuriken para Cartwheel Kick (Dizzy), Bloqueio para Strong para Throw (Dizzy)",
+        ManobrasEspeciais: "Double Hit Kick, Foot Sweep, Jump, Kippup, Power Uppercut, Throw, Triple Strike, Wall Spring, Shrouded Moon, Face Slam, Killing Blade, Flaming Killing Blade, Hurricane Strike",
+        Combos: "Jumping Strong para Power Uppercut para Killing Blade, Shuriken para Hurricane Strike (Dizzy), Bloqueio para Strong para Throw (Dizzy)",
         Gloria: 6,
         Honra: 7,
-        Chi: 7,
-        ForcaVontade: 6,
-        Saude: 17,
+        Chi: 5,
+        ForcaVontade: 5,
+        Saude: 16,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
 }
 

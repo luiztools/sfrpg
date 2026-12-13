@@ -53,7 +53,7 @@ function ChippZanuffGG() {
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Tumbling Claw, Fireball, Killing Blade, Ghost Form, Yoga Teleport, Jump, Flying Heel Stomp, Knife Hand Strike, Weapon Uppercut, Kippup, Backflip, Foot Sweep, Reverse Frontal Kick, Throw, Suplex, Power Up, Condensed Energy",
+        ManobrasEspeciais: "Tumbling Claw, Fireball, Killing Blade, Ghost Form, Yoga Teleport, Jump, Flying Heel Stomp, Knife Hand Strike, Power Uppercut, Kippup, Backflip, Foot Sweep, Reverse Frontal Kick, Throw, Suplex, Power Up, Condensed Energy",
         Combos: "Espada Jab para Espada Jab para Killing Blade (Dizzy), Tumbling Claw para Knife Hand Strike para Killing Blade, Yoga Teleport para Fireball para Espada Fierce, Jumping Short para Reverse Frontal Kick para Suplex",
         Gloria: 3,
         Honra: 6,

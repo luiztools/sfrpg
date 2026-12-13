@@ -165,11 +165,13 @@ const chiFdVEstilos = {
     "Kenjutsu": { Chi: 3, FdV: 4 },
     "Kickboxe": { Chi: 2, FdV: 5 },
     "Kung Fu": { Chi: 4, FdV: 3 },
+    "Kyujutsu": { Chi: 5, FdV: 2 },
     "Ler Drit": { Chi: 5, FdV: 2 },
     "Lua": { Chi: 3, FdV: 4 },
     "Luta-Livre Nativo Americana": { Chi: 3, FdV: 4 },
     "Maculelê": { Chi: 2, FdV: 5 },
     "Majestic Crow Kung Fu": { Chi: 3, FdV: 4 },
+    "Medieval Europeu": { Chi: 1, FdV: 6 },
     "Ninjitsu": { Chi: 5, FdV: 2 },
     "Ninjitsu Espanhol": { Chi: 2, FdV: 5 },
     "Pankration": { Chi: 1, FdV: 6 },
@@ -202,7 +204,7 @@ function usaPontosBonusChiFdV(estilo, chi, fdv) {
 }
 
 //estilos que a chave "Estilos Armados" dos Pontos de Poder representa (inclua aqui os novos estilos armados)
-const estilosArmados = ["Kenjutsu", "Bojutsu", "Sojutsu", "Maculelê"];
+const estilosArmados = ["Kenjutsu", "Bojutsu", "Sojutsu", "Maculelê", "Medieval Europeu", "Kyujutsu"];
 
 //Pontos de Poder de uma Manobra Especial para o personagem, conforme o campo PP de manobras.js:
 //1. antecedente do personagem listado na manobra (Elemental, Híbrido Animal, Paranormal...) tem prioridade (menor custo entre eles);

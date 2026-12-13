@@ -61,7 +61,7 @@ function Malin() {
         Foco: 3,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Kippup, Slide Kick, Shock Treatment, Handstand Kick, Ax Kick, Wall Spring, Weapon Uppercut, Light Feet, Shrouded Moon",
+        ManobrasEspeciais: "Jump, Kippup, Slide Kick, Shock Treatment, Handstand Kick, Ax Kick, Wall Spring, Power Uppercut, Light Feet, Shrouded Moon",
         Combos: "Handstand Kick para Faca Arremessada (Dizzy); Faca Strong para Garra Strong para Faca Fierce; Faca Jab para Faca Jab para Slide Kick",
         Gloria: 4,
         Honra: 4,

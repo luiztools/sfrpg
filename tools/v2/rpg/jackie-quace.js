@@ -41,7 +41,7 @@ function JackieQuace() {
         Bloqueio: 3,
         Apresamento: 3,
         Esportes: 3,
-        NovasTecnicas: [newCaracteristica("Pistola", 3)],
+        NovasTecnicas: [newCaracteristica("Armas de Fogo", 3)],
         ManobrasEspeciais: "Power Uppercut, Jump, Spinning Back Fist, Kippup, Air Throw, Grappling Defense, Improved Pin, Pin, Throw, Air Smash, Breakfall",
         Combos: "Throw para Pin (Dizzy); Bloqueio para Improved Pin",
         Gloria: 3,

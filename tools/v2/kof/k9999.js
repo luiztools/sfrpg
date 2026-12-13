@@ -48,7 +48,7 @@ function K9999() {
         Apresamento: 4,
         Esportes: 4,
         Foco: 5,
-        ManobrasEspeciais: "Jump, Throw, Elemental Rage, Elemental Explosion, Knife Hand Strike, Haymaker, Widowmaker, Slide Kick, Extendible Limbs, Regeneration, Air Throw, Rekka Ken, Fireball, Repeating Fireball, San He, Shock Treatment, Elemental Skin, Hyper Fist, Hundred Shots",
+        ManobrasEspeciais: "Jump, Throw, Elemental Rage, Elemental Explosion, Knife Hand Strike, Haymaker, Widowmaker, Slide Kick, Extendible Limbs, Regeneration, Air Throw, Rekka Ken, Fireball, Repeating Fireball, San He, Shock Treatment, Elemental Skin, Power Uppercut, Hyper Fist, Hundred Shots",
         Combos: "Jumping Forward para Rekka Ken para Slide Kick; Rekka Ken para Knife Hand Strike para Elemental Explosion; Fireball para Repeating Fireball (Dizzy); Fireball para Extendible Limbs para Extendible Limbs (Dizzy)",
         Gloria: 6,
         Honra: 1,

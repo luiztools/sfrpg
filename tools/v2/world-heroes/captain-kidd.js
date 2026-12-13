@@ -43,7 +43,7 @@ function CaptainKidd() {
         Misterios: 2,
         Estilos: 3,
         Antecedentes: antecedentes,
-        Soco: 5,
+        Soco: 4,
         Chute: 5,
         Bloqueio: 4,
         Apresamento: 3,
@@ -55,10 +55,10 @@ function CaptainKidd() {
         Gloria: 6,
         Honra: 4,
         Chi: 5,
-        ForcaVontade: 8,
-        Saude: 17,
+        ForcaVontade: 7,
+        Saude: 16,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
 }
 

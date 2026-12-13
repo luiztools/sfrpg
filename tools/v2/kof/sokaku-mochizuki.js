@@ -59,7 +59,7 @@ function SokakuFF() {
         Foco: 6,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Foot Sweep, Throw, Breakfall, Energy Ball, Shock Treatment, Spinning Weapon, Spinning Back Fist, Electro Bolt, Deaths Visage, Elemental Explosion, Pile Driver, Rolling Attack, Missile Reflection, Energy Reflection, Chi Kun Healing, Shrouded Moon",
+        ManobrasEspeciais: "Jump, Foot Sweep, Throw, Breakfall, Energy Ball, Shock Treatment, Spinning Clothesline, Spinning Back Fist, Electro Bolt, Deaths Visage, Elemental Explosion, Pile Driver, Rolling Attack, Missile Reflection, Energy Reflection, Chi Kun Healing, Shrouded Moon",
         Combos: "Bastão Jab para Bastão Jab para Bastão Jab; Bastão Jab para Shock Treatment (Dizzy); Bastão Strong para Elemental Explosion; Shock Treatment para Pile Driver",
         Gloria: 4,
         Honra: 5,

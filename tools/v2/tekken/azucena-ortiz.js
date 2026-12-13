@@ -60,7 +60,7 @@ function AzucenaTk8() {
         Apresamento: 4,
         Esportes: 6,
         Foco: 2,
-        ManobrasEspeciais: "Jump, Kippup, Throw, Esquives, Displacement, Ducking Blow, Backflip, Wall Spring, Take Down, Ground Fighting, Knee Basher, Spinning Back Fist, Hyper Fist, Double Hit Kick, Reverse Frontal Kick, Stepping Front Kick, Flying Knee Thrust, Foot Sweep, Kick Defense, Cross Counter",
+        ManobrasEspeciais: "Jump, Kippup, Throw, Esquives, Displacement, Ducking Blow, Backflip, Wall Spring, Take Down, Ground Fighting, Knee Basher, Spinning Back Fist, Power Uppercut, Hyper Fist, Double Hit Kick, Reverse Frontal Kick, Stepping Front Kick, Flying Knee Thrust, Foot Sweep, Kick Defense, Cross Counter",
         Combos: "Esquives para Displacement; Ducking Blow para Flying Knee Thrust; Double Hit Kick para Reverse Frontal Kick (Dizzy); Spinning Back Fist para Stepping Front Kick; Take Down para Knee Basher; Kick Defense para Cross Counter",
         Gloria: 6,
         Honra: 5,

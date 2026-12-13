@@ -34,7 +34,7 @@ function BrockLesnar() {
         Apresamento: 6,
         Esportes: 3,
         NovasTecnicas: [],
-        ManobrasEspeciais: "Ear Pop, Double Hit Punch, Air Smash, Throw, Suplex, Buffalo Punch, Bear Hug, Brain Cracker, Stomach Pump, Pin, Improved Pin, Foot Sweep, Head Butt, Hyper Fist, Double Hit Kick, Grappling Defense",
+        ManobrasEspeciais: "Ear Pop, Double Hit Punch, Air Smash, Throw, Suplex, Buffalo Punch, Bear Hug, Brain Cracker, Stomach Pump, Pin, Improved Pin, Foot Sweep, Head Butt, Power Uppercut, Hyper Fist, Double Hit Kick, Grappling Defense",
         Combos: "Foot Sweep para Pin (Dizzy); Throw para Air Smash (Dizzy); Buffalo Punch para Hyper Fist (Dizzy)), newCaracteristica(",
         Gloria: 9,
         Honra: 1,

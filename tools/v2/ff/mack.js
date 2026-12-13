@@ -54,7 +54,7 @@
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Throw, Spinning Clothesline, Turbo Spinning Clothesline, Spinning Weapon",
+        ManobrasEspeciais: "Jump, Throw, Spinning Clothesline, Turbo Spinning Clothesline",
         Combos: "Jumping Faca Strong para Strong para Faca Fierce (Dizzy)",
         Gloria: 4,
         Honra: 6,

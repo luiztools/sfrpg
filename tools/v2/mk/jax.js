@@ -7,7 +7,7 @@ function JaxMk2() {
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Armas de Fogo", 5);
-    tecnicas[1] = newCaracteristica("Arremessar", 2);
+    tecnicas[1] = newCaracteristica("Arremesso", 2);
 
     const talentos = [];
     talentos[0] = newCaracteristica("Procurar", 1);

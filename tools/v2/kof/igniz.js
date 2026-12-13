@@ -65,7 +65,7 @@ function Igniz() {
         NovosTalentos: talentos,
         NovosConhecimentos: conhecimentos,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Throw, Kippup, Fireball, Improved Fireball, Yoga Flame, Energy Ball, Extendible Limbs, Shock Treatment, Foot Sweep, Levitation, Inferno Strike, Repeating Fireball, Sonic Scythe, Hyper Fist, Jet Uppercut, Flying Tackle",
+        ManobrasEspeciais: "Jump, Throw, Kippup, Fireball, Improved Fireball, Yoga Flame, Energy Ball, Extendible Limbs, Shock Treatment, Foot Sweep, Levitation, Inferno Strike, Repeating Fireball, Sonic Scythe, Power Uppercut, Hyper Fist, Jet Uppercut, Flying Tackle",
         Combos: "Hyper Fist para Energy Ball (Dizzy); Sonic Scythe para Jet Uppercut; Shock Treatment para Inferno Strike; Flying Tackle para Throw para Extendible Limbs (Dizzy)",
         Gloria: 9,
         Honra: 0,

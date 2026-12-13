@@ -58,7 +58,7 @@ function TestamentGG() {
         NovasTecnicas: tecnicas,
         Armas: armas,
         NovosConhecimentos: conhecimentos,
-        ManobrasEspeciais: "Shockwave, Fireball, Improved Fireball, Acid Breath, Jump, Pin, Throw, Suplex, Weapon Uppercut, Power Up, Condensed Energy",
+        ManobrasEspeciais: "Shockwave, Fireball, Improved Fireball, Acid Breath, Jump, Pin, Throw, Suplex, Power Uppercut, Power Up, Condensed Energy",
         Combos: "Lança Jab para Lança Jab para Lança Jab (Dizzy)",
         Gloria: 4,
         Honra: 0,
