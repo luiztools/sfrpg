@@ -206,6 +206,14 @@ function usaPontosBonusChiFdV(estilo, chi, fdv) {
 //estilos que a chave "Estilos Armados" dos Pontos de Poder representa (inclua aqui os novos estilos armados)
 const estilosArmados = ["Kenjutsu", "Bojutsu", "Sojutsu", "Maculelê", "Medieval Europeu", "Kyujutsu", "Ninjitsu Espanhol"];
 
+//Wing Chun ("Kung Fu (Wing Chun)", post especializacoes-do-kung-fu): além do Kung Fu (sem as manobras de Foco, ver Exceto),
+//tem as manobras do estilo armado da arma que treina, deduzido das armas da ficha: Espada = Kenjutsu, Lança = Sojutsu, Bastão = Bojutsu
+const estiloArmadoWingChun = { "Espada": "Kenjutsu", "Lança": "Sojutsu", "Bastão": "Bojutsu" };
+function estilosArmadosWingChun(char) {
+    if (typeof armas === "undefined") return [];
+    return [...new Set((char.Armas || []).map(a => armas[a] && estiloArmadoWingChun[armas[a].Tec]).filter(Boolean))];
+}
+
 //Pontos de Poder de uma Manobra Especial para o personagem, conforme o campo PP de manobras.js:
 //1. antecedente do personagem listado na manobra (Elemental, Híbrido Animal, Paranormal...) tem prioridade (menor custo entre eles);
 //2. senão, o menor custo entre os estilos do personagem (o estilo entre parênteses também vale, ex.: "Karatê Shotokan (Kenjutsu)";
@@ -223,6 +231,7 @@ function getPontosPoder(nomeManobra, char) {
     if (porAntecedente.length) return Math.min(...porAntecedente);
 
     const estilos = String(char.Estilo || "").split(/[()]/).map(e => e.trim()).filter(Boolean);
+    if (estilos.includes("Wing Chun")) estilos.push(...estilosArmadosWingChun(char));
     //Exceto: especializações que perderam a manobra da lista do estilo (ex.: { "Kung Fu": 5, Exceto: ["Tigre"] }); para elas o custo do estilo não vale
     const custos = (manobras[nomeManobra].PP || []).filter(pp => !(Array.isArray(pp.Exceto) && pp.Exceto.some(e => estilos.includes(e))))
         .flatMap(pp => Object.entries(pp)).filter(([, custo]) => typeof custo === "number");
