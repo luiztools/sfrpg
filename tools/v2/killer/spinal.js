@@ -57,7 +57,7 @@ function SpinalKI() {
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Claw, Slide Kick, Fireball, Yoga Teleport, Missile Reflection, Energy Reflection, Repeating Fireball",
-        Combos: "Slide Kick para Espada Strong para Fireball (Dizzy); Escudo Jab para Espada Strong para Espada Fierce (Dizzy); Fireball para Slide Kick (Dizzy)",
+        Combos: "Slide Kick para Espada Strong para Fireball (Dizzy); Escudo Strike para Espada Strong para Espada Fierce (Dizzy); Fireball para Slide Kick (Dizzy)",
         Gloria: 7,
         Honra: 0,
         Chi: 4,

@@ -259,6 +259,8 @@ Sem banners, imagem nem tags de personagem. **Liste só posts que existem** (con
 
 ## Alterações em manobras.js / scripts.js
 
+**Só minifique e envie por FTP os arquivos minificados (`manobras.js`, `manobras-meta.js` e `scripts.js`, com os `.min.js` e as páginas que a minificação altera) quando o usuário mandar; no máximo pergunte se deve fazê-lo (decisão do usuário em dez/2026).**
+
 Confira antes se o arquivo em produção é igual ao `HEAD` (`git show HEAD:./scripts.js | cmp - <(curl -s https://www.sfrpg.com.br/tools/scripts.js)`), preserve o BOM, rode `node --check`, rode `node minificar.js` (gera `scripts-AAAAMMDDhhmm.min.js`/`manobras-AAAAMMDDhhmm.min.js` e atualiza `v2/_framework.html`, `gerador.html` e `personagem.html`; ver "Minificação" no CLAUDE.md) e envie o fonte e as páginas com `wp_ftp_put` e o `.min.js` com `wp_ftp_minificados` (envia o novo, confere e apaga do servidor o antigo).
 
 ## Commit

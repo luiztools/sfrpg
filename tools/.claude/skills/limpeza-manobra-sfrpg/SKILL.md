@@ -40,7 +40,7 @@ Trabalhe numa pasta própria no scratchpad (ex.: `<scratchpad>/limpeza-<slug>/`)
    ```
    Recalcule o `count` das tags e da categoria do post, contando só os publicados. Depois rode `wp_cache_purge <slug>`.
 5. **Listas** (ver "Listas onde a manobra aparece"). Remova a manobra de cada uma, mostre todos os diffs juntos e grave.
-6. **`manobras.js`.** Apague a linha da manobra e qualquer tratamento especial por nome (`if (manobra.Nome === "<Nome>")`). Preserve BOM e tabs; para confirmar o BOM, `head -c3 manobras.js | xxd` deve mostrar `efbb bf`. Depois de editar também o `manobras-meta.js` (abaixo), rode `node minificar.js` (ver "Minificação" no CLAUDE.md) e envie por FTP quando o usuário autorizar os fontes, os `.min.js` novos (`wp_ftp_minificados` envia e apaga do servidor os antigos) e as páginas:
+6. **`manobras.js`.** Apague a linha da manobra e qualquer tratamento especial por nome (`if (manobra.Nome === "<Nome>")`). Preserve BOM e tabs; para confirmar o BOM, `head -c3 manobras.js | xxd` deve mostrar `efbb bf`. Depois de editar também o `manobras-meta.js` (abaixo), só quando o usuário mandar (no máximo pergunte se deve fazê-lo), rode `node minificar.js` (ver "Minificação" no CLAUDE.md) e envie por FTP os fontes, os `.min.js` novos (`wp_ftp_minificados` envia e apaga do servidor os antigos) e as páginas:
    ```sh
    wp_ftp_put manobras.js public/tools/manobras.js
    wp_ftp_minificados

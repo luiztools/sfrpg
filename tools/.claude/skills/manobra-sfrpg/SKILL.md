@@ -19,7 +19,7 @@ Os scripts de banco e FTP são os da skill de personagens (`.claude/skills/perso
    ```
    Fichas que citam uma manobra que ainda não está em `manobras.js` contam 1 PC para ela e não a mostram na tabela de cálculos. Depois do cadastro, elas passam a mostrar.
 3. **Entrada em `manobras.js`.** Ver "manobras.js".
-4. **Validar o PC (eficiência) da manobra, minificar e enviar por FTP.** Ver "manobras.js". **PC 7 é a referência (baseline):** é o PC de toda manobra básica de soco e chute (Jab, Strong, Fierce, Short, Forward, Roundhouse), que o lutador tem de graça. Se uma manobra especial que causa dano ficar com PC menor que 7, avise o usuário que ela ficou fraca demais (rende menos que uma básica e não vale o XP), a menos que seja "escada" (pré-requisito de outras manobras). Antes de avisar, confira se algum efeito do Sistema ficou sem vantagem (ver "Cada Vantagem").
+4. **Validar o PC (eficiência) da manobra.** Ver "manobras.js". Minificar e enviar por FTP só quando o usuário mandar (no máximo pergunte). **PC 7 é a referência (baseline):** é o PC de toda manobra básica de soco e chute (Jab, Strong, Fierce, Short, Forward, Roundhouse), que o lutador tem de graça. Se uma manobra especial que causa dano ficar com PC menor que 7, avise o usuário que ela ficou fraca demais (rende menos que uma básica e não vale o XP), a menos que seja "escada" (pré-requisito de outras manobras). Antes de avisar, confira se algum efeito do Sistema ficou sem vantagem (ver "Cada Vantagem").
 5. **Imagem.** Ver "Imagem". Antes de subir qualquer arquivo, verifique se a imagem já existe no blog.
 6. **Post da manobra como rascunho.** Ver "Post da manobra".
 7. **Listas cruzadas** (posts publicados): post da técnica, Movimentos Comuns, posts de estilo, posts das armas (`espada`, `faca`, `bastao`, `lanca`) quando a manobra usa arma branca e, se for Aérea, Manobras Aéreas. Ver "Listas cruzadas".
@@ -66,7 +66,7 @@ Quando o usuário mandar correções uma por mensagem, aplique cada uma e siga e
   head -c3 manobras.js | xxd | head -1   # efbb bf
   node --check manobras.js && node -e 'const vm=require("vm");const c={};vm.createContext(c);vm.runInContext(require("fs").readFileSync("manobras.js","utf8")+";this.g=getPCManobra",c);for(const n of ["<Nova>","<Pré-requisito>"])console.log(n,c.g(n))'
   ```
-- Minificação (ver CLAUDE.md): depois de editar `manobras.js` e `manobras-meta.js`, rode `node minificar.js`; ele gera `manobras-AAAAMMDDhhmm.min.js` e `manobras-meta-AAAAMMDDhhmm.min.js` (o que não mudou mantém o nome), apaga os antigos e atualiza `v2/_framework.html`, `gerador.html` e `personagem.html`. Envie os fontes e as páginas, e os `.min.js` com `wp_ftp_minificados` (envia os novos, confere e apaga do servidor os antigos), e confira:
+- Minificação (ver CLAUDE.md): **Só minifique e envie por FTP os arquivos minificados (`manobras.js`, `manobras-meta.js` e `scripts.js`, com os `.min.js` e as páginas que a minificação altera) quando o usuário mandar; no máximo pergunte se deve fazê-lo (decisão do usuário em dez/2026).** Quando ele mandar, depois de editar `manobras.js` e `manobras-meta.js`, rode `node minificar.js`; ele gera `manobras-AAAAMMDDhhmm.min.js` e `manobras-meta-AAAAMMDDhhmm.min.js` (o que não mudou mantém o nome), apaga os antigos e atualiza `v2/_framework.html`, `gerador.html` e `personagem.html`. Envie os fontes e as páginas, e os `.min.js` com `wp_ftp_minificados` (envia os novos, confere e apaga do servidor os antigos), e confira:
   ```sh
   source .claude/skills/personagem-sfrpg/scripts/wp.sh
   node minificar.js
@@ -99,7 +99,7 @@ Quando o usuário mandar correções uma por mensagem, aplique cada uma e siga e
 - **Sinônimos não entram no `manobras-meta.js`:** nomes alternativos da manobra ("chamada de X no Kung Fu", "Em Breakers, Sho Kamui chama esta manobra de Y") ficam só no post. Ao acrescentar um sinônimo num post de manobra, altere apenas o post; não mexa na `Desc` nem envie o `manobras-meta.js` por isso.
 - `Img`: caminho dentro de `wp-content/uploads/`, **sem** `https://www.sfrpg.com.br/wp-content/uploads/` (ex.: `2023/09/x.png`); a API completa a URL. Preferência: o GIF do post; senão a imagem destacada (arquivo original, sem `-1024x...`); senão a única imagem do post. Sem imagem: `null`.
 
-Validar, enviar e conferir:
+Validar (minificar, enviar e conferir só quando o usuário mandar; no máximo pergunte):
 ```sh
 head -c3 manobras-meta.js | xxd | head -1   # efbb bf
 node --check manobras-meta.js && node -e 'const vm=require("vm"),fs=require("fs");const c={};vm.createContext(c);vm.runInContext(fs.readFileSync("manobras.js","utf8")+";"+fs.readFileSync("manobras-meta.js","utf8").replace(/^﻿/,"")+";this.a=Object.keys(manobras);this.b=Object.keys(manobrasMeta)",c);console.log(JSON.stringify(c.a)===JSON.stringify(c.b)?"chaves OK":"chaves DIFERENTES: "+c.a.filter(k=>!c.b.includes(k))+" / "+c.b.filter(k=>!c.a.includes(k)))'
