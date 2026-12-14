@@ -2,7 +2,7 @@
 
 Ferramentas do **Street Fighter RPG Brasil** (sfrpg.com.br): fichas de personagens/NPCs e cálculo de manobras do sistema Street Fighter RPG. Todo o conteúdo (código, nomes de campos, textos) é em **português**, exceto nomes de manobras, que ficam em inglês (ex.: "Dragon Punch").
 
-Não há build, bundler, testes nem package.json. É HTML + JavaScript puro (jQuery), servido estaticamente em produção a partir de `https://www.sfrpg.com.br/tools/`.
+Não há build, bundler, testes nem package.json. É HTML + JavaScript puro (sem jQuery nem outras bibliotecas), servido estaticamente em produção a partir de `https://www.sfrpg.com.br/tools/`.
 
 ## Estrutura
 

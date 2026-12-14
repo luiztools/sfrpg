@@ -5,9 +5,8 @@
 <head>
     <title>Street Fighter RPG| Brasil</title>
     <meta charset="utf-8" />
-    <script src="https://www.sfrpg.com.br/tools/jquery.js" type="text/javascript"></script>
     <script src="https://www.sfrpg.com.br/tools/manobras-202612132039.min.js" type="text/javascript"></script>
-    <script src="https://www.sfrpg.com.br/tools/scripts-202612132039.min.js" type="text/javascript"></script>
+    <script src="https://www.sfrpg.com.br/tools/scripts-202612141106.min.js" type="text/javascript"></script>
     <link href="https://www.sfrpg.com.br/tools/StyleSheet.css?date=202612052145" rel="stylesheet" type="text/css" />
 </head>
 
@@ -19,24 +18,23 @@
         </div>
     </div>
     <script>
-        $(document).ready(function () {
+        document.addEventListener('DOMContentLoaded', function () {
+            const divFicha = document.getElementById('divFicha');
+            const divFicha2 = document.getElementById('divFicha2');
             [NPCHERE]
             if (getParameterByName('buff') && typeof aplicarBuff === "function") aplicarBuff(npc, getParameterByName('buff'));//altera o próprio npc
             if (typeof calcXP === "function") calcXP(npc);//altera o próprio npc (algumas fichas usam const npc)
 
             if (getParameterByName('format') === 'json') {
-                $('#divFicha').html(JSON.stringify(npc));
+                divFicha.textContent = JSON.stringify(npc);
             }
-            if (getParameterByName('format') === 'cards') {
-                $('#divFicha').html(carregarCartas(npc));
+            else if (getParameterByName('format') === 'cards') {
+                divFicha.innerHTML = carregarCartas(npc);
             }
             else {
-                $('#divFicha2').html(carregarTabela(npc));
-                $('#divFicha').html(AutoGeradorP(npc));
-                $('#divFicha2').show();
+                divFicha2.innerHTML = carregarTabela(npc);
+                divFicha.innerHTML = AutoGeradorP(npc);
             }
-            $('#divFicha').show();
-
         });
     </script>
 </body>

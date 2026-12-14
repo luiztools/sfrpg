@@ -1647,6 +1647,8 @@ function carregarPersonagem() {
 }
 
 document.addEventListener("DOMContentLoaded", function () {
+    //o formulário só existe no gerador.html; as fichas também carregam este arquivo
+    if (!document.getElementById('btnGerarPlanilha')) return;
 
     dom('#btnGerarPlanilha').click(function () {
         const personagem = carregarPersonagem();
