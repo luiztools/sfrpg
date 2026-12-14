@@ -1,4 +1,4 @@
-# Regras da franquia Killer Instinct (pasta `v2/killer/`)
+# Regras da franquia Killer Instinct (pasta `v2/killer-instinct/`)
 
 Complementa a skill `personagem-sfrpg`: o que estiver lá vale aqui, e estas regras valem só para personagens desta pasta.
 
@@ -41,7 +41,7 @@ Complementa a skill `personagem-sfrpg`: o que estiver lá vale aqui, e estas reg
 ## Post do personagem
 
 - **Tag da franquia (obrigatória em todo personagem desta pasta):** `killer instinct` (`term_taxonomy_id` 329).
-- **Botão de planilha:** o genérico `planilha` (anexo 13516), com `title="Planilha em Killer Instinct"` e o link `_character.php?name=killer/<slug>` (sem `age`).
+- **Botão de planilha:** usar a imagem específica `planilha-ki.jpg` (anexo 17416; `https://www.sfrpg.com.br/wp-content/uploads/2026/12/planilha-ki.jpg`) no botão, com `title="Planilha em Killer Instinct"` e o link `_character.php?name=killer-instinct/<slug>` (sem `age`). Reutilizar essa imagem também nos botões de formas alternativas, como Shadow Jago e Shin Hisako.
 - **Nascimento:** o jogo não tem ano; use `? (<idade> anos em Killer Instinct)`, com as idades dos perfis oficiais. **Quando as versões do jogo divergirem** (altura, peso, idade), use os dados da mais recente, citando-a: `? (50 anos no Killer Instinct de 2013)` (Sabrewulf, Orchid).
 - **Tag obrigatória em todo post de Killer Instinct** (o post central `killer-instinct-rpg` e todos os personagens): `killer instinct`. **Banner obrigatório em todo post de personagem** (não no post central): ao final do post, o banner `killer-instinct-rpg.jpg` (anexo 14853, 450x253) com link para o post central Killer Instinct RPG. Ele fica logo depois do banner do personagem:
   ```html
