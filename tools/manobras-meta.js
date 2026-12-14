@@ -2869,8 +2869,8 @@ const manobrasMeta = {
 		ID: "strangle-throw",
 		Ofc: false,
 		Tec: "Chicote",
-		Desc: "O lutador pega um oponente aéreo ou não pela garganta com sua arma e o joga no chão.",
-		Sis: "esta manobra acerta um oponente aéreo, assim como pode atacar um oponente no chão (agachado ou em pé). Qualquer dano indica um Knockdown. O lutador atingido termina o turno em um hexágono adjacente ao atacante, à escolha dele.\n\nO alcance é o mesmo da arma que estiver utilizando.",
+		Desc: "O lutador pega um oponente aéreo ou não pela garganta com sua arma (ou membros esticados) e o joga no chão.",
+		Sis: "esta manobra acerta um oponente aéreo, assim como pode atacar um oponente no chão (agachado ou em pé). Qualquer dano indica um Knockdown. O lutador atingido termina o turno em um hexágono adjacente ao atacante, à escolha dele.\n\nO alcance é o mesmo da arma que estiver utilizando ou no caso de Extendible Limbs, seguem as regras normais de alcance da manobra.",
 		Img: "2026/11/strangle-throw.gif",
 	},
 	"Battojutsu": {

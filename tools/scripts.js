@@ -204,7 +204,7 @@ function usaPontosBonusChiFdV(estilo, chi, fdv) {
 }
 
 //estilos que a chave "Estilos Armados" dos Pontos de Poder representa (inclua aqui os novos estilos armados)
-const estilosArmados = ["Kenjutsu", "Bojutsu", "Sojutsu", "Maculelê", "Medieval Europeu", "Kyujutsu", "Ninjitsu Espanhol"];
+const estilosArmados = ["Kenjutsu", "Bojutsu", "Sojutsu", "Maculelê", "Medieval Europeu", "Kyujutsu", "Ninjitsu Espanhol", "Ninjitsu", "Kalaripayt"];
 
 //Wing Chun ("Kung Fu (Wing Chun)", post especializacoes-do-kung-fu): além do Kung Fu (sem as manobras de Foco, ver Exceto),
 //tem as manobras do estilo armado da arma que treina, deduzido das armas da ficha: Espada = Kenjutsu, Lança = Sojutsu, Bastão = Bojutsu
@@ -1020,6 +1020,9 @@ function GeraLinkEstilo(estilo) {
         //especializações de Wrestling (ex.: "Wrestling (Lucha Libre)") levam à seção delas no post Especializações de Luta-Livre
         else if (GeraLinkValido(principal).endsWith("/wrestling"))
             linkEspecializacao = "<a href=\"http://www.sfrpg.com.br/post/luta-livre#" + GeraLinkValido(especializacao).split("/").pop() + "\" target=\"_blank\" title=\"" + especializacao + "\">" + especializacao + "</a>";
+        //Ninjitsu (Mist), o ninjitsu armado, leva à seção Ninjas Armados do post Ninjitsu
+        else if (GeraLinkValido(principal).endsWith("/ninjitsu") && especializacao === "Mist")
+            linkEspecializacao = "<a href=\"http://www.sfrpg.com.br/post/ninjitsu#ninjas-armados\" target=\"_blank\" title=\"" + especializacao + "\">" + especializacao + "</a>";
         return FontPadrao(GeraHtmlLink(principal) + " (" + linkEspecializacao + ")");
     }
 }
