@@ -47,7 +47,7 @@ function ForestTk3() {
         Bloqueio: 4,
         Apresamento: 4,
         Esportes: 5,
-        Foco: 3,
+        Foco: 2,
         ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Power Uppercut, Throw, Flash Kick, Kick Defense, Punch Defense, Deflecting Punch, Brain Cracker, Knee Basher, Double Hit Punch, Double Hit Kick",
         Combos: "Double Hit Punch para Double Hit Punch para Fierce, Double Hit Kick para Double Hit Kick para Roundhouse, Bloqueio para Brain Cracker para Foot Sweep, Flash Kick para Flash Kick",
         Gloria: 5,

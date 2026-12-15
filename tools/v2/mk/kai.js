@@ -14,7 +14,7 @@ function Kai() {
 
     const personagem = {
         Nome: "Kai",
-        Estilo: "Jeet Kune Dô",
+        Estilo: "Kung Fu",
         Escola: "Templo da Luz",
         Jogador: "NPC",
         Assinatura: "Cumprimento oriental",

@@ -27,7 +27,7 @@ function ClaudioTk4() {
         Aparencia: 4,
         Percepcao: 5,
         Inteligencia: 4,
-        Raciocinio: 5,
+        Raciocinio: 4,
         Prontidao: 4,
         Interrogacao: 3,
         Intimidacao: 3,
@@ -52,7 +52,7 @@ function ClaudioTk4() {
         Bloqueio: 5,
         Apresamento: 3,
         Esportes: 4,
-        Foco: 5,
+        Foco: 4,
         NovosConhecimentos: conhecimentos,
         ManobrasEspeciais: "Jump, Kippup, Breakfall, Throw, Deflecting Punch, Displacement, Knife Hand Strike, Spinning Back Fist, Lunging Punch, Elbow Smash, Power Uppercut, Stepping Front Kick, Double Hit Kick, Reverse Frontal Kick, Ax Kick, Flash Kick, Foot Sweep, Power Up, Flaming Fist, Banishing Flat, Chi Push",
         Combos: "Lunging Punch para Stepping Front Kick, Deflecting Punch para Power Uppercut (Dizzy), Double Hit Kick para Flash Kick (Dizzy), Elbow Smash para Ax Kick, Displacement para Reverse Frontal Kick",
@@ -60,9 +60,9 @@ function ClaudioTk4() {
         Honra: 6,
         Chi: 7,
         ForcaVontade: 8,
-        Saude: 18,
+        Saude: 16,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
 }
 
@@ -95,7 +95,7 @@ function ClaudioTk8() {
         Aparencia: 4,
         Percepcao: 5,
         Inteligencia: 4,
-        Raciocinio: 5,
+        Raciocinio: 4,
         Prontidao: 4,
         Interrogacao: 3,
         Intimidacao: 3,
@@ -120,17 +120,17 @@ function ClaudioTk8() {
         Bloqueio: 5,
         Apresamento: 3,
         Esportes: 4,
-        Foco: 6,
+        Foco: 4,
         NovosConhecimentos: conhecimentos,
         ManobrasEspeciais: "Jump, Kippup, Breakfall, Throw, Deflecting Punch, Displacement, Knife Hand Strike, Spinning Back Fist, Lunging Punch, Elbow Smash, Power Uppercut, Stepping Front Kick, Double Hit Kick, Reverse Frontal Kick, Ax Kick, Flash Kick, Foot Sweep, Power Up, Flaming Fist, Banishing Flat, Chi Push, Fireball",
         Combos: "Lunging Punch para Stepping Front Kick, Deflecting Punch para Power Uppercut (Dizzy), Double Hit Kick para Flash Kick (Dizzy), Elbow Smash para Ax Kick, Displacement para Reverse Frontal Kick, Power Uppercut para Fireball",
         Gloria: 6,
         Honra: 7,
-        Chi: 8,
-        ForcaVontade: 9,
-        Saude: 20,
+        Chi: 7,
+        ForcaVontade: 8,
+        Saude: 18,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
 }
 

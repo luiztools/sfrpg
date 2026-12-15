@@ -8,11 +8,11 @@ function JubeiFF() {
     tecnicas[0] = newCaracteristica("Arremesso", 4);
 
     const armas = [];
-    armas[0] = "Chakram";
+    armas[0] = "Shuriken";
 
     const personagem = {
         Nome: "Jubei Yamada",
-        Estilo: "Judô",
+        Estilo: "Jiu Jitsu",
         Escola: "Desconhecida",
         Jogador: "NPC",
         Assinatura: "Chinelos de madeira",
@@ -56,8 +56,8 @@ function JubeiFF() {
         Foco: 4,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Pile Driver, Slide Kick, Jump, Throw, Back Roll Throw, Air Throw, Grappling Defense, Siberian Bear Crusher, Breakfall, Back Breaker",
-        Combos: "Short para Short para Pile Driver (Dizzy); Jab para Forward para Chakram (Dizzy)",
+        ManobrasEspeciais: "Pile Driver, Disengage, Jump, Throw, Back Roll Throw, Air Throw, Grappling Defense, Siberian Bear Crusher, Spinning Pile Driver, Breakfall, Back Breaker, Suplex, Neck Choke, Knee Basher, Rabbit Punch, Ducking Fierce",
+        Combos: "Short para Short para Pile Driver (Dizzy); Jab para Forward para Shuriken (Dizzy)",
         Gloria: 1,
         Honra: 4,
         Chi: 8,

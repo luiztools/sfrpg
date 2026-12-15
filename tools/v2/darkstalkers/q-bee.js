@@ -66,7 +66,7 @@ function QBeeDS() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 10
     };
 }
 

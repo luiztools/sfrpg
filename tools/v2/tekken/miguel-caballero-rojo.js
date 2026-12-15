@@ -45,7 +45,7 @@ function MiguelTk4() {
         Bloqueio: 4,
         Apresamento: 4,
         Esportes: 4,
-        Foco: 1,
+        Foco: 0,
         ManobrasEspeciais: "Jump, Kippup, Punch Defense, Haymaker, Power Uppercut, Dashing Punch, Turn Punch, Rekka Ken, Jumping Shoulder Butt, Head Butt, Head Butt Grab Attack, Elbow Smash, Knee Basher, Eye Rake, Throw, Hyper Tackle",
         Combos: "Jab para Strong para Haymaker (Dizzy), Rekka Ken para Power Uppercut (Dizzy), Dashing Punch para Jumping Shoulder Butt, Elbow Smash para Knee Basher, Head Butt para Haymaker (Dizzy)",
         Gloria: 4,

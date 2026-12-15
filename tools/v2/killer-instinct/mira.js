@@ -12,7 +12,7 @@ function MiraKI() {
 
     const ficha = {
         Nome: "Mira",
-        Estilo: "Jeet Kune Dô",
+        Estilo: "Ninjitsu Espanhol",
         Escola: "Guarda Noturna",
         Jogador: "NPC",
         Assinatura: "Lambe o sangue das garras",

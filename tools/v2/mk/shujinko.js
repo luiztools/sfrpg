@@ -12,7 +12,7 @@ function Shujinko() {
 
     const personagem = {
         Nome: "Shujinko",
-        Estilo: "Kung Fu",
+        Estilo: "Jeet Kune Dô",
         Escola: "Sun Do",
         Jogador: "NPC",
         Assinatura: "Cumprimento oriental",

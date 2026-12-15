@@ -16,7 +16,7 @@ function KunimitsuITk1() {
 
     return {
         Nome: "Kunimitsu I",
-        Estilo: "Ninjitsu",
+        Estilo: "Ninjitsu (Mist)",
         Escola: "Clã Manji",
         Jogador: "NPC",
         Assinatura: "Esconde o rosto atrás da máscara de raposa e aponta a kunai para o oponente.",
@@ -91,7 +91,7 @@ function KunimitsuIITk4() {
 
     return {
         Nome: "Kunimitsu II",
-        Estilo: "Ninjitsu",
+        Estilo: "Ninjitsu (Mist)",
         Escola: "Clã Manji",
         Jogador: "NPC",
         Assinatura: "Junta as mãos num selo ninja e some numa nuvem de pétalas.",

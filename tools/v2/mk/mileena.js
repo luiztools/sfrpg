@@ -19,7 +19,7 @@ function Mileena() {
 
     const personagem = {
         Nome: "Mileena",
-        Estilo: "Kung Fu",
+        Estilo: "Ninjitsu Espanhol",
         Escola: "Shao Kahn",
         Jogador: "NPC",
         Assinatura: "Golpeia com adagas",
@@ -99,7 +99,7 @@ function MileenaMKX() {
 
     const personagem = {
         Nome: "Mileena",
-        Estilo: "Kung Fu",
+        Estilo: "Ninjitsu Espanhol",
         Escola: "Shao Kahn",
         Jogador: "NPC",
         Assinatura: "Golpeia com adagas",

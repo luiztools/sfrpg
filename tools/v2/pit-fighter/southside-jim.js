@@ -8,7 +8,7 @@ function SouthsideJim() {
 
     return {
         Nome: "Southside Jim",
-        Estilo: "Briga",
+        Estilo: "Kickboxe",
         Escola: "",
         Jogador: "NPC",
         Assinatura: "Passa a língua na lâmina da faca",

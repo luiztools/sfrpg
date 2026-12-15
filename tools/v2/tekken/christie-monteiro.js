@@ -48,7 +48,7 @@ function ChristieTk4() {
         Bloqueio: 4,
         Apresamento: 3,
         Esportes: 5,
-        Foco: 2,
+        Foco: 3,
         ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Spinning Foot Sweep, Double Hit Kick, Handstand Kick, Backflip Kick, Throw, Cartwheel Kick, Rhino Horn, Take Down, Psychokinetic Channeling, Tumbling Attack, Backflip",
         Combos: "Double Hit Kick para Spinning Foot Sweep para Cartwheel Kick, Cartwheel Kick para Tumbling Attack, Double Hit Kick para Handstand Kick para Rhino Horn, Bloqueio para Take Down para Backflip Kick",
         Gloria: 2,

@@ -50,7 +50,7 @@ function WangTk4() {
         Bloqueio: 5,
         Apresamento: 4,
         Esportes: 4,
-        Foco: 4,
+        Foco: 3,
         ManobrasEspeciais: "Jump, Throw, Kippup, Breakfall, Empty Step, Foot Sweep, Wounded Knee, Ear Pop, Monkey Grab Punch, Spinning Back Fist, Elbow Smash, Knife Hand Strike, Reaping Palm, Jumping Shoulder Butt, Deflecting Punch, Punch Defense, Kick Defense, Block And Grab, Back Roll Throw, Dislocate Limb, Grappling Defense, Psychokinetic Channeling",
         Combos: "Jab para Elbow Smash para Reaping Palm (Dizzy), Wounded Knee para Spinning Back Fist, Monkey Grab Punch para Jumping Shoulder Butt, Bloqueio para Back Roll Throw",
         Gloria: 4,
@@ -115,7 +115,7 @@ function WangTk1() {
         Bloqueio: 5,
         Apresamento: 4,
         Esportes: 4,
-        Foco: 4,
+        Foco: 3,
         ManobrasEspeciais: "Jump, Throw, Kippup, Breakfall, Empty Step, Foot Sweep, Wounded Knee, Ear Pop, Monkey Grab Punch, Spinning Back Fist, Elbow Smash, Reaping Palm, Jumping Shoulder Butt, Deflecting Punch, Punch Defense, Kick Defense, Back Roll Throw, Dislocate Limb, Grappling Defense, Psychokinetic Channeling",
         Combos: "Jab para Elbow Smash para Reaping Palm (Dizzy), Wounded Knee para Spinning Back Fist, Bloqueio para Back Roll Throw",
         Gloria: 3,
@@ -124,7 +124,7 @@ function WangTk1() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 

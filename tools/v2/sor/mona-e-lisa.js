@@ -9,7 +9,7 @@ function Mona() {
 
     return {
         Nome: "Mona",
-        Estilo: "Judô",
+        Estilo: "Jiu Jitsu",
         Escola: "Treinamento com a irmã gêmea",
         Jogador: "NPC",
         Assinatura: "Pose de dança",
@@ -75,7 +75,7 @@ function Lisa() {
 
     return {
         Nome: "Lisa",
-        Estilo: "Judô",
+        Estilo: "Jiu Jitsu",
         Escola: "Treinamento com a irmã gêmea",
         Jogador: "NPC",
         Assinatura: "Pose de dança",
@@ -137,7 +137,7 @@ function MonaSoR1() {
 
     return {
         Nome: "Mona",
-        Estilo: "Judô",
+        Estilo: "Jiu Jitsu",
         Escola: "Treinamento com a irmã gêmea",
         Jogador: "NPC",
         Assinatura: "Gargalhada em sincronia",
@@ -198,7 +198,7 @@ function LisaSoR1() {
 
     return {
         Nome: "Lisa",
-        Estilo: "Judô",
+        Estilo: "Jiu Jitsu",
         Escola: "Treinamento com a irmã gêmea",
         Jogador: "NPC",
         Assinatura: "Gargalhada em sincronia",

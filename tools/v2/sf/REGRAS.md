@@ -19,3 +19,7 @@ Complementa a skill `personagem-sfrpg`: o que estiver lá vale aqui, e estas reg
 - Modelos de personagem armado: `v2/sf/vega.js`, `v2/sf/eagle.js`. Modelo de Sensei: post `gouken`.
 - **Itens de Poder:** C. Viper tem `Luvas da Battle Suit` 6 (acima do limite de 5, por decisão do usuário) e `Botas da Battle Suit` 5; o Balance das botas fica só no item, nunca repetido em `ManobrasEspeciais`. O Psycho Drive de M. Bison é instalação, não vai para a luta: fica fora da ficha dele, citado no post `psycho-drive` e na lista do `item-de-poder`.
 - **Botões de planilha** (anexos 200x50 em `uploads/2026/11/`, marcação na skill `personagem-sfrpg`): `planilha-sf1` 13499 (`sf1`), `planilha-sf-alpha` 13497 (`sfa`), `planilha-sf1-alpha-ff1-2` 13498 (uma ficha só para SF1 e Alpha), `planilha-sf2` 13501 e `planilha-sf2-sf4-ff3` 13500 (`sf2`/`sf4`), `planilha-sf4` 13503 (`sf4`), `planilha-sf5-sf3` 13504 e `planilha-sf5` 13505 (`sf5`/`sf3`), `planilha-sf6` 13506 (`sf6`). `planilha-sf3` 13502 existe, mas não é usado (SF3 é sinônimo de SF5).
+
+## Estilos de ninjas
+
+- Ninjas: Vega `Ninjitsu Espanhol` (ninja ocidental por origem); Ibuki e Geki `Ninjitsu`.

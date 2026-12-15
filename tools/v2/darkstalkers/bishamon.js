@@ -56,15 +56,15 @@ function BishamonDS() {
         Foco: 6,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Throw, Kippup, Power Uppercut, Dragon Punch, Double Hit Punch, Hyper Fist, Cobra Charm, Yoga Teleport, Deflecting Weapon, Dashing Blade, Battojutsu, Esquives, Displacement, Telekinesis, Fireball, Bear Hug, Foot Sweep, Toughskin",
-        Combos: "Espada Jab para Dashing Blade (Dizzy); Esquives para Cobra Charm para Hyper Fist (Dizzy); Jumping Forward para Yoga Teleport para Espada Fierce; Dashing Blade para Deflecting Weapon para Dragon Punch; Fireball para Dashing Blade (dizzy)",
+        ManobrasEspeciais: "Jump, Throw, Kippup, Power Uppercut, Dragon Punch, Double Hit Punch, Hundred Hand Slap, Cobra Charm, Yoga Teleport, Deflecting Weapon, Dashing Blade, Battojutsu, Esquives, Displacement, Telekinesis, Fireball, Bear Hug, Foot Sweep, Toughskin",
+        Combos: "Espada Jab para Dashing Blade (Dizzy); Esquives para Cobra Charm para Hundred Hand Slap (Dizzy); Jumping Forward para Yoga Teleport para Espada Fierce; Dashing Blade para Deflecting Weapon para Dragon Punch; Fireball para Dashing Blade (dizzy)",
         Gloria: 7,
         Honra: 4,
         Chi: 9,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 10
     };
 }
 

@@ -49,7 +49,7 @@ function LiliTk4() {
         Bloqueio: 3,
         Apresamento: 2,
         Esportes: 5,
-        Foco: 1,
+        Foco: 0,
         ManobrasEspeciais: "Jump, Kippup, Throw, Light Feet, Esquives, Backflip, Foot Sweep, Double Hit Kick, Handstand Kick, Cartwheel Kick, Backflip Kick, Stepping Front Kick, Ax Kick, Soccer Kick, Flying Heel Stomp, Forward Backflip Kick, Somersault Kick",
         Combos: "Esquives para Handstand Kick, Double Hit Kick para Foot Sweep, Foot Sweep para Flying Heel Stomp, Stepping Front Kick para Soccer Kick, Double Hit Kick para Cartwheel Kick (Dizzy)",
         Gloria: 3,

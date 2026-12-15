@@ -51,7 +51,7 @@ function MiaryZoTk8() {
         Bloqueio: 3,
         Apresamento: 2,
         Esportes: 5,
-        Foco: 4,
+        Foco: 2,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Kippup, Throw, Esquives, Backflip, Wall Spring, Monkey Grab Punch, Double Hit Kick, Foot Sweep, Cartwheel Kick, Handstand Kick, Backflip Kick, Tail Slash, Horn, Tail Sweep, Upper Tail Strike, Power Uppercut, Flight",

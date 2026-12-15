@@ -53,7 +53,7 @@ function RodyBirts() {
         Foco: 3,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Kippup, Breakfall, Double Hit Knee, Double Hit Punch, Hyper Fist, Power Uppercut, Throw",
+        ManobrasEspeciais: "Jump, Kippup, Breakfall, Double Hit Knee, Double Hit Punch, Hundred Hand Slap, Power Uppercut, Throw",
         Combos: "Tonfa Strong para Tonfa Fierce; Aparar (Tonfa) para Ataque Furioso (Tonfa)",
         Gloria: 0,
         Honra: 0,

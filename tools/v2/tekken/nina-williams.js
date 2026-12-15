@@ -55,7 +55,7 @@ function NinaTk1() {
         Bloqueio: 3,
         Apresamento: 4,
         Esportes: 4,
-        Foco: 2,
+        Foco: 0,
         NovasTecnicas: tecnicas,
         NovosTalentos: talentos,
         NovasPericias: pericias,
@@ -130,7 +130,7 @@ function NinaTk4() {
         Bloqueio: 5,
         Apresamento: 5,
         Esportes: 5,
-        Foco: 2,
+        Foco: 0,
         NovasTecnicas: tecnicas,
         NovosTalentos: talentos,
         NovasPericias: pericias,
@@ -208,7 +208,7 @@ function NinaTk8() {
         Bloqueio: 5,
         Apresamento: 5,
         Esportes: 5,
-        Foco: 2,
+        Foco: 0,
         NovasTecnicas: tecnicas,
         NovosTalentos: talentos,
         NovasPericias: pericias,
@@ -235,7 +235,6 @@ function NinaTk3() {
     personagem.Bloqueio = 5;
     personagem.Apresamento = 5;
     personagem.Esportes = 5;
-    personagem.Foco = 2;
     personagem.Chi = 5;
     personagem.ForcaVontade = 7;
     personagem.Honra = 1;

@@ -16,7 +16,7 @@ function ErronBlack() {
 
     const personagem = {
         Nome: "Erron Black",
-        Estilo: "Briga",
+        Estilo: "Forças Especiais",
         Escola: "Desconhecia",
         Jogador: "NPC",
         Assinatura: "Atira pra cima",

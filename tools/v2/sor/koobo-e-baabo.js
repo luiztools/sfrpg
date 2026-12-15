@@ -11,7 +11,7 @@ function KooboEBaabo() {
 
     return {
         Nome: "Koobo e Baabo",
-        Estilo: "Briga",
+        Estilo: "Kickboxe",
         Escola: "Laboratórios do Sindicato",
         Jogador: "NPC",
         Assinatura: "Pula sem parar, rindo",

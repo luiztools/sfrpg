@@ -13,7 +13,7 @@ function NoembeluSFZ3() {
 
     const personagem = {
         Nome: "Noembelu",
-        Estilo: "Forças Especiais",
+        Estilo: "Luta-Livre Nativo Americana",
         Escola: "Shadaloo",
         Jogador: "NPC",
         Assinatura: "Expressão Fria",
@@ -83,7 +83,7 @@ function NoembeluSF5() {
 
     const personagem = {
         Nome: "Noembelu",
-        Estilo: "Forças Especiais",
+        Estilo: "Luta-Livre Nativo Americana",
         Escola: "Shadaloo",
         Jogador: "NPC",
         Assinatura: "Expressão Fria",

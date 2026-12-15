@@ -5,8 +5,8 @@ function VictorTk8() {
     antecedentes[2] = newCaracteristica("Contatos", 5);
     antecedentes[3] = newCaracteristica("Recursos", 5);
     antecedentes[4] = newCaracteristica("Fama", 3);
-    antecedentes.push(newCaracteristica("Item de Poder (Visor Tático)", 3));
-    antecedentes.push(newCaracteristica("Item de Poder (Camuflagem Óptica)", 5));
+    antecedentes.push(newCaracteristica("Item de Poder (Visor Tático)", 2));
+    antecedentes.push(newCaracteristica("Item de Poder (Camuflagem Óptica)", 4));
     antecedentes.push(newCaracteristica("Item de Poder (Takemikazuchi)", 3));
 
     const tecnicas = [];
@@ -34,14 +34,14 @@ function VictorTk8() {
         Conceito: "Lendário militar e superespião",
         Cronica: "Tekken 8",
         Forca: 4,
-        Destreza: 6,
-        Vigor: 4,
+        Destreza: 5,
+        Vigor: 3,
         Carisma: 4,
         Manipulacao: 5,
         Aparencia: 4,
         Percepcao: 5,
-        Inteligencia: 4,
-        Raciocinio: 6,
+        Inteligencia: 3,
+        Raciocinio: 5,
         Prontidao: 5,
         Interrogacao: 4,
         Intimidacao: 4,
@@ -62,25 +62,25 @@ function VictorTk8() {
         Estilos: 4,
         Antecedentes: antecedentes,
         Soco: 4,
-        Chute: 5,
+        Chute: 4,
         Bloqueio: 4,
         Apresamento: 4,
-        Esportes: 6,
-        Foco: 1,
+        Esportes: 4,
+        Foco: 3,
         NovasTecnicas: tecnicas,
         NovosTalentos: talentos,
         NovosConhecimentos: conhecimentos,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Kippup, Breakfall, Throw, Deflecting Punch, Knife Hand Strike, Lunging Punch, Spinning Back Fist, Double Hit Punch, Stepping Front Kick, Double Hit Kick, Spin Kick, Foot Sweep, Deflecting Weapon, Power Uppercut, Hyper Fist, Dragon Punch, Battojutsu, Light Feet, Empty Step, Speed Of The Mongoose",
+        ManobrasEspeciais: "Jump, Kippup, Breakfall, Throw, Deflecting Punch, Knife Hand Strike, Lunging Punch, Spinning Back Fist, Double Hit Punch, Stepping Front Kick, Double Hit Kick, Spin Kick, Foot Sweep, Deflecting Weapon, Power Uppercut, Battojutsu, Light Feet, Empty Step, Speed Of The Mongoose",
         ItensDePoder: { "Camuflagem Óptica": "Ashura Senku, Shrouded Moon", "Takemikazuchi": "Psychokinetic Channeling" },
-        Combos: "Ashura Senku para Espada Fierce, Deflecting Weapon para Power Uppercut (Dizzy), Knife Hand Strike para Spin Kick, Double Hit Punch para Double Hit Kick, Shrouded Moon para Dragon Punch (Dizzy)",
+        Combos: "Ashura Senku para Espada Fierce, Deflecting Weapon para Power Uppercut (Dizzy), Knife Hand Strike para Spin Kick, Double Hit Punch para Double Hit Kick",
         Gloria: 7,
         Honra: 7,
-        Chi: 8,
-        ForcaVontade: 9,
-        Saude: 18,
+        Chi: 7,
+        ForcaVontade: 8,
+        Saude: 16,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
 }
 

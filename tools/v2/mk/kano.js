@@ -13,7 +13,7 @@ function KanoMK3() {
 
     const personagem = {
         Nome: "Kano",
-        Estilo: "Aikidô",
+        Estilo: "Forças Especiais",
         Escola: "Black Dragon",
         Jogador: "NPC",
         Assinatura: "Placa de metal na face",
@@ -86,7 +86,7 @@ function KanoMKX() {
 
     const personagem = {
         Nome: "Kano",
-        Estilo: "Aikidô",
+        Estilo: "Forças Especiais",
         Escola: "Black Dragon",
         Jogador: "NPC",
         Assinatura: "Placa de metal na face",

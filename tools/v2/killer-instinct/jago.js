@@ -11,7 +11,7 @@ function JagoKI() {
 
     const jago = {
         Nome: "Jago",
-        Estilo: "Kung Fu",
+        Estilo: "Kung Fu (Kenjutsu)",
         Escola: "Templo do Tigre",
         Jogador: "NPC",
         Assinatura: "Rugido de Tigre",

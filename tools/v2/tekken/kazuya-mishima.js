@@ -50,7 +50,7 @@ function KazuyaTk4() {
         Bloqueio: 5,
         Apresamento: 4,
         Esportes: 4,
-        Foco: 5,
+        Foco: 3,
         ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Double Hit Kick, Double Hit Punch, Power Uppercut, Dragon Punch, Head Butt, Spinning Back Fist, Throw, Head Butt Grab Attack, Take Down, Psychokinetic Channeling",
         Combos: "Double Hit Punch para Double Hit Punch para Head Butt Grab Attack, Double Hit Punch para Double Hit Punch para Spinning Back Fist, Double Hit Punch para Double Hit Kick para Dragon Punch, Double Hit Punch para Double Hit Kick para Roundhouse, Bloqueio para Throw para Foot Sweep",
         Gloria: 9,
@@ -115,7 +115,7 @@ function DevilKazuya() {
         Bloqueio: 5,
         Apresamento: 4,
         Esportes: 4,
-        Foco: 5,
+        Foco: 3,
         ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Double Hit Kick, Double Hit Punch, Power Uppercut, Dragon Punch, Head Butt, Spinning Back Fist, Throw, Head Butt Grab Attack, Take Down, Psychokinetic Channeling, Flight, Bite, Claw",
         Armas: ["Laser"],
         Combos: "Double Hit Punch para Double Hit Punch para Head Butt Grab Attack, Double Hit Punch para Double Hit Punch para Spinning Back Fist, Double Hit Punch para Double Hit Kick para Dragon Punch, Double Hit Punch para Double Hit Kick para Roundhouse, Bloqueio para Throw para Foot Sweep",
@@ -146,7 +146,6 @@ function KazuyaTk1() {
 function KazuyaTk8() {
     const personagem = KazuyaTk4();
     personagem.Cronica = "Tekken 8";
-    personagem.Foco = 6;
     personagem.Gloria = 10;
     personagem.Chi = 10;
     personagem.ForcaVontade = 10;

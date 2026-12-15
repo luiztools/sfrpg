@@ -13,7 +13,7 @@ function Oswald() {
 
     const personagem = {
         Nome: "Oswald",
-        Estilo: "Jeet Kune Dô",
+        Estilo: "Ninjitsu Espanhol",
         Escola: "Desconhecida",
         Jogador: "NPC",
         Assinatura: "Óculos e sorriso maquiavélico",
@@ -57,8 +57,8 @@ function Oswald() {
         Esportes: 5,
         Foco: 6,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Kippup, Slide Kick, Knife Hand Strike, Haymaker, Power Uppercut, Esquives, Widowmaker, Gekiro, Double Hit Punch, Hyper Fist, Two Sided Jumping Kick",
-        Combos: "Carta Jab para Carta Jab para Carta Jab; Haymaker para Power Uppercut para Gekiro (Dizzy); Power Uppercut para Widowmaker; Hyper Fist para Hyper Fist",
+        ManobrasEspeciais: "Jump, Kippup, Slide Kick, Knife Hand Strike, Haymaker, Power Uppercut, Esquives, Widowmaker, Gekiro, Double Hit Punch, Hundred Hand Slap, Two Sided Jumping Kick",
+        Combos: "Carta Jab para Carta Jab para Carta Jab; Haymaker para Power Uppercut para Gekiro (Dizzy); Power Uppercut para Widowmaker; Hundred Hand Slap para Hundred Hand Slap",
         Gloria: 8,
         Honra: 4,
         Chi: 10,

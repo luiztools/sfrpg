@@ -40,7 +40,7 @@ function KazumiBase(nome, antecedentes, manobras) {
         Bloqueio: 4,
         Apresamento: 3,
         Esportes: 4,
-        Foco: 4,
+        Foco: 3,
         ManobrasEspeciais: manobras,
         Combos: "Flicker Jab para Knife Hand Strike para Lightning Leg, Double Hit Punch para Stepping Front Kick, Punch Defense para Flicker Jab para Foot Sweep, Knife Hand Strike para Double Hit Kick (Dizzy)",
         Gloria: 6,

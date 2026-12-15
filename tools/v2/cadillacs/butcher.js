@@ -11,7 +11,7 @@ function Butcher() {
 
     return {
         Nome: "Butcher",
-        Estilo: "Sumô",
+        Estilo: "Maculelê",
         Escola: "Mercadores Negros",
         Jogador: "NPC",
         Assinatura: "Esfrega uma espada na outra",

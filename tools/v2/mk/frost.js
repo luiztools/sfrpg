@@ -12,7 +12,7 @@ function Frost() {
 
     const personagem = {
         Nome: "Frost",
-        Estilo: "Ninjitsu",
+        Estilo: "Ninjitsu (Kenjutsu)",
         Escola: "Clã Lin-Kuei",
         Jogador: "NPC",
         Assinatura: "Frieza",

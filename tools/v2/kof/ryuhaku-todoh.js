@@ -5,14 +5,14 @@ function RyuhakuTodoh() {
     antecedentes[2] = newCaracteristica("Recursos", 3);
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Espada", 4);
+    tecnicas[0] = newCaracteristica("Espada", 1);
 
     const armas = [];
     armas[0] = "Bokken";
 
     const personagem = {
         Nome: "Ryuhaku Todoh",
-        Estilo: "Karatê Rindoukan (Kenjutsu)",
+        Estilo: "Aikidô",
         Escola: "Dojô Todoh",
         Jogador: "NPC",
         Assinatura: "Cumprimento oriental",

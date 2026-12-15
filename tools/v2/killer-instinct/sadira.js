@@ -12,7 +12,7 @@ function SadiraKI() {
 
     const ficha = {
         Nome: "Sadira",
-        Estilo: "Thai Kickboxe",
+        Estilo: "Ninjitsu Espanhol",
         Escola: "Olhos Vermelhos de Rylai",
         Jogador: "NPC",
         Assinatura: "Pende de um fio de teia e ri",
@@ -56,8 +56,8 @@ function SadiraKI() {
         Foco: 3,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Throw, Air Throw, Wall Spring, Tumbling Attack, Flying Body Spear, Power Uppercut, Tiger Knee, Light Feet, Hyper Fist, Backflip",
-        Combos: "Tumbling Attack para Power Uppercut (Dizzy); Wall Spring para Air Throw; Garra Jab para Hyper Fist para Tiger Knee (Dizzy)",
+        ManobrasEspeciais: "Jump, Throw, Air Throw, Wall Spring, Tumbling Attack, Flying Body Spear, Power Uppercut, Tiger Knee, Light Feet, Hundred Hand Slap, Backflip",
+        Combos: "Tumbling Attack para Power Uppercut (Dizzy); Wall Spring para Air Throw; Garra Jab para Hundred Hand Slap para Tiger Knee (Dizzy)",
         Gloria: 4,
         Honra: 1,
         Chi: 5,

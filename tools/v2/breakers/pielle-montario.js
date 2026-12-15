@@ -15,7 +15,7 @@ function PielleBreakers() {
 
     return {
         Nome: "Pielle Montario",
-        Estilo: "Savate",
+        Estilo: "Savate (Kenjutsu)",
         Jogador: "NPC",
         Assinatura: "Espadachim mascarado",
         Conceito: "Lutador estiloso",
@@ -56,7 +56,7 @@ function PielleBreakers() {
         Foco: 4,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Forward Slide Kick, Thigh Press, Air Suplex, Fireball, Jumping Shoulder Butt, Dragon Punch, Power Uppercut, Hyper Fist, Spinning Clothesline, Jump, Kippup, Shock Treatment, Turbo Spinning Clothesline",
+        ManobrasEspeciais: "Forward Slide Kick, Thigh Press, Air Suplex, Fireball, Jumping Shoulder Butt, Dragon Punch, Power Uppercut, Hundred Hand Slap, Spinning Clothesline, Jump, Kippup, Shock Treatment, Turbo Spinning Clothesline",
         Combos: "Jumping Fierce para Jumping Jab para Jumping Fierce (Dizzy); Jumping Jab para Jumping Jab para Jumping Jab (Dizzy); Jumping Jab para Forward Slide Kick; Jumping Shoulder Butt para Spinning Clothesline; Fireball para Air Suplex; Dragon Punch para Dragon Punch",
         Gloria: 8,
         Honra: 6,

@@ -2,8 +2,8 @@ function KasumiTodoh() {
     const antecedentes = [];
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Espada", 3);
-    tecnicas[1] = newCaracteristica("Arco", 3);
+    tecnicas[0] = newCaracteristica("Espada", 1);
+    tecnicas[1] = newCaracteristica("Arco", 1);
 
     const armas = [];
     armas[0] = "Bokken";
@@ -11,7 +11,7 @@ function KasumiTodoh() {
 
     const personagem = {
         Nome: "Kasumi Todoh",
-        Estilo: "Karatê Rindoukan (Kenjutsu)",
+        Estilo: "Aikidô",
         Escola: "Dojô Todoh",
         Jogador: "NPC",
         Assinatura: "Cumprimento oriental",

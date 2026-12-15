@@ -6,10 +6,6 @@ function BaiHuBreakers() {
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Mangual", 6);
-    tecnicas[1] = newCaracteristica("Espada", 5);
-    tecnicas[2] = newCaracteristica("Bastão", 5);
-    tecnicas[3] = newCaracteristica("Lança", 4);
-    tecnicas[4] = newCaracteristica("Arremesso", 3);
 
     const armas = [];
     armas[0] = "Nunchaku";
@@ -57,7 +53,7 @@ function BaiHuBreakers() {
         Foco: 6,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Absorb Soul, Rekka Ken, Monkey Grab Punch, Heart Punch, Knife Hand Strike, Elbow Smash, Double Hit Kick, Slide Kick, Stepping Front Kick, Throw, Air Throw, Grappling Defense, Flying Heel Stomp, Light Feet, Toughskin, Fireball, Improved Fireball, Psychokinetic Channeling, Acid Breath, Psychic Vise, Telepathy, Mind Reading, Mind Control, Yoga Teleport, Zen No Mind, Power Uppercut, Hyper Fist, Inferno Strike, Zan Ei",
+        ManobrasEspeciais: "Absorb Soul, Rekka Ken, Monkey Grab Punch, Heart Punch, Knife Hand Strike, Elbow Smash, Double Hit Kick, Slide Kick, Stepping Front Kick, Throw, Air Throw, Grappling Defense, Flying Heel Stomp, Light Feet, Toughskin, Fireball, Improved Fireball, Psychokinetic Channeling, Acid Breath, Psychic Vise, Telepathy, Mind Reading, Mind Control, Yoga Teleport, Zen No Mind, Power Uppercut, Hundred Hand Slap, Inferno Strike, Zan Ei",
         Combos: "Improved Fireball para Improved Fireball para Improved Fireball; Movimento para Knife Hand Strike para Acid Breath; Bloqueio para Throw para Improved Fireball; Slide Kick para Rekka Ken para Elbow Smash (Dizzy); Psychokinetic Channeling para Psychokinetic Channeling (Dizzy); Rekka Ken para Psychokinetic Channeling para Rekka Ken (Dizzy); Monkey Grab Punch para Throw para Flying Heel Stomp (Dizzy); Rekka Ken para Improved Fireball (Dizzy)",
         Gloria: 10,
         Honra: 2,

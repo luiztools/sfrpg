@@ -6,10 +6,10 @@ function Philippe() {
     antecedentes[3] = newCaracteristica("Aliados", 2);
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Bastão", 4);
+    tecnicas[0] = newCaracteristica("Chicote", 4);
 
     const armas = [];
-    armas[0] = "Bengala";
+    armas[0] = "Pingalim";
 
     const npc = {
         Nome: "Philippe",
@@ -57,8 +57,8 @@ function Philippe() {
         Foco: 1,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Slide Kick, Brain Cracker, Power Uppercut, Hyper Fist, Backflip, Light Feet",
-        Combos: "Bengala Jab para Bengala Jab para Hyper Fist (Dizzy); Slide Kick para Brain Cracker",
+        ManobrasEspeciais: "Jump, Slide Kick, Brain Cracker, Power Uppercut, Hundred Hand Slap, Backflip, Light Feet",
+        Combos: "Pingalim Jab para Pingalim Jab para Hundred Hand Slap (Dizzy); Slide Kick para Brain Cracker",
         Gloria: 3,
         Honra: 0,
         Chi: 2,

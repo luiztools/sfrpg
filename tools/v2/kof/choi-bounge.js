@@ -22,7 +22,7 @@ function ChoiBounge() {
 
     const personagem = {
         Nome: "Choi Bounge",
-        Estilo: "Tae Kwon Dô",
+        Estilo: "Tae Kwon Dô (Maculelê)",
         Escola: "Professor Particular",
         Jogador: "NPC",
         Assinatura: "Gargalhada",

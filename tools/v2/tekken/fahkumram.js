@@ -16,15 +16,15 @@ function FahkumramTk4() {
         Assinatura: "Faz o Wai Kru antes da luta e encara o oponente do alto, em silêncio",
         Conceito: "Herói nacional coagido",
         Cronica: "Tekken 7",
-        Forca: 6,
+        Forca: 5,
         Destreza: 4,
-        Vigor: 6,
+        Vigor: 5,
         Carisma: 3,
         Manipulacao: 2,
         Aparencia: 3,
         Percepcao: 4,
         Inteligencia: 2,
-        Raciocinio: 4,
+        Raciocinio: 3,
         Prontidao: 3,
         Interrogacao: 1,
         Intimidacao: 5,
@@ -45,21 +45,21 @@ function FahkumramTk4() {
         Estilos: 3,
         Antecedentes: antecedentes,
         NovosTalentos: talentos,
-        Soco: 5,
-        Chute: 6,
+        Soco: 4,
+        Chute: 5,
         Bloqueio: 5,
         Apresamento: 4,
         Esportes: 4,
-        Foco: 2,
+        Foco: 0,
         ManobrasEspeciais: "Jump, Kippup, Throw, Elbow Smash, Power Uppercut, Jumping Shoulder Butt, Foot Sweep, Wounded Knee, Stepping Front Kick, Wheel Kick, Ax Kick, Power Kick, Tiger Knee, Double Hit Knee, Flying Knee Thrust, Clinch, Neck Choke, Knee Basher, Kick Defense, Maka Wara",
         Combos: "Wounded Knee para Power Kick, Elbow Smash 2x para Tiger Knee (Dizzy), Clinch para Knee Basher (Dizzy), Stepping Front Kick para Jumping Shoulder Butt",
         Gloria: 6,
         Honra: 5,
         Chi: 3,
         ForcaVontade: 8,
-        Saude: 18,
+        Saude: 16,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
 }
 
@@ -69,16 +69,16 @@ function FahkumramTk8() {
     personagem.Cronica = "Tekken 8";
     personagem.Assinatura = "Abre os braços como as asas de Garuda e avança sobre o oponente";
     personagem.Destreza = 5;
-    personagem.Bloqueio = 6;
-    personagem.Esportes = 5;
+    personagem.Bloqueio = 5;
     personagem.Misterios = 2;
     personagem.ManobrasEspeciais += ", Reverse Frontal Kick, Cross Counter, Power Up";
     personagem.Combos += ", Power Up para Reverse Frontal Kick, Bloqueio para Cross Counter";
     personagem.Gloria = 7;
     personagem.Honra = 4;
     personagem.Chi = 4;
-    personagem.ForcaVontade = 9;
-    personagem.Posto = 9;
+    personagem.ForcaVontade = 8;
+    personagem.Posto = 8;
+    personagem.Foco = 1;
     return personagem;
 }
 

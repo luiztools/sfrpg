@@ -86,10 +86,11 @@ function ShiraseFEX() {
     const armas = [];
     armas[0] = "Leque";
     armas[1] = "Arco Curto";
+    armas[2] = "Leque Arremessado";
 
     return {
         Nome: "Shirase",
-        Estilo: "Karatê Shotokan (Sojutsu)",
+        Estilo: "Karatê Shotokan (Kyujutsu)",
         Escola: "Clã Mizukami",
         Equipe: "",
         Time: "",

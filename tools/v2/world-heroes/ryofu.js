@@ -10,7 +10,7 @@ function Ryofu() {
 
     return {
         Nome: "Ryofu",
-        Estilo: "Kung Fu (Sojutsu)",
+        Estilo: "Sojutsu",
         Jogador: "NPC",
         Assinatura: "Bebe da cabaça antes de atacar",
         Conceito: "Guerreiro mais feroz dos Três Reinos",
@@ -51,8 +51,8 @@ function Ryofu() {
         Foco: 4,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Dive Kick, Fireball, Power Uppercut, Hyper Fist, Jump, Power Up, Throw, Psychokinetic Channeling, Foot Sweep, Yoga Flame",
-        Combos: "Power Up para Hyper Fist, Lança Fierce para Yoga Flame (Dizzy), Dive Kick para Lança Strong para Fireball",
+        ManobrasEspeciais: "Dive Kick, Fireball, Power Uppercut, Hundred Hand Slap, Jump, Power Up, Throw, Psychokinetic Channeling, Foot Sweep, Yoga Flame",
+        Combos: "Power Up para Hundred Hand Slap, Lança Fierce para Yoga Flame (Dizzy), Dive Kick para Lança Strong para Fireball",
         Gloria: 6,
         Honra: 2,
         Chi: 4,

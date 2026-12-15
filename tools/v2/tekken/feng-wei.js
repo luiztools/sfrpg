@@ -47,7 +47,7 @@ function FengTk4() {
         Bloqueio: 4,
         Apresamento: 3,
         Esportes: 4,
-        Foco: 3,
+        Foco: 1,
         ManobrasEspeciais: "Jump, Kippup, Breakfall, Throw, Punch Defense, Kick Defense, Deflecting Punch, Cross Counter, Esquives, Empty Step, Elbow Smash, Knife Hand Strike, Reaping Palm, Buffalo Punch, Power Uppercut, Spinning Back Fist, Hyper Tackle, Double Hit Kick, Wounded Knee, Foot Sweep",
         Combos: "Jab para Elbow Smash para Buffalo Punch (Dizzy), Elbow Smash para Reaping Palm (Dizzy), Esquives para Hyper Tackle, Deflecting Punch para Cross Counter, Wounded Knee para Spinning Back Fist",
         Gloria: 6,

@@ -110,7 +110,7 @@ function GuySF4() {
         Apresamento: 4,
         Esportes: 7,
         Foco: 5,
-        ManobrasEspeciais: "Jump, Foot Sweep, Throw, Suplex, Air Suplex, Knee Basher, Elbow Smash, Slide Kick, Heel Stamp, Bushin Sempu Kyaku, Choke Throw, Bushin Musou Renge, Rekka Ken, Light Feet, Push (Body)",
+        ManobrasEspeciais: "Jump, Foot Sweep, Throw, Suplex, Air Suplex, Knee Basher, Elbow Smash, Slide Kick, Heel Stamp, Bushin Sempu Kyaku, Choke Throw, Bushin Musou Renge, Rekka Ken, Light Feet, Push Body",
         Combos: "Knee Basher para Throw, Rekka Ken para Roundhouse (dizzy), Rekka Ken para Throw",
         Gloria: 5,
         Honra: 10,

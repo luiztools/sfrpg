@@ -52,7 +52,7 @@ function AnnaTk1() {
         Bloqueio: 4,
         Apresamento: 4,
         Esportes: 4,
-        Foco: 2,
+        Foco: 0,
         NovasTecnicas: tecnicas,
         NovasPericias: pericias,
         ManobrasEspeciais: "Double Hit Punch, Double Hit Kick, Spinning Back Fist, Foot Sweep, Spinning Foot Sweep, Backflip Kick, Knee Basher, Deflecting Punch, Punch Defense, Cross Counter, Block And Grab, Dislocate Limb, Choke Throw, Back Roll Throw, Grappling Defense, Throw, Esquives, Jump, Kippup",
@@ -123,7 +123,7 @@ function AnnaTk4() {
         Bloqueio: 5,
         Apresamento: 4,
         Esportes: 5,
-        Foco: 2,
+        Foco: 0,
         NovasTecnicas: tecnicas,
         NovasPericias: pericias,
         ManobrasEspeciais: "Double Hit Punch, Double Hit Kick, Spinning Back Fist, Foot Sweep, Spinning Foot Sweep, Ducking Fierce, Handstand Kick, Stepping Front Kick, Slide Kick, Knee Basher, Deflecting Punch, Punch Defense, Block And Grab, Dislocate Limb, Thigh Press, Back Roll Throw, Throw, Esquives, Backflip, Jump, Kippup",
@@ -197,7 +197,7 @@ function AnnaTk8() {
         Bloqueio: 5,
         Apresamento: 4,
         Esportes: 5,
-        Foco: 2,
+        Foco: 0,
         NovasTecnicas: tecnicas,
         NovasPericias: pericias,
         Armas: armas,
@@ -223,7 +223,6 @@ function AnnaTk3() {
     personagem.Bloqueio = 5;
     personagem.Apresamento = 4;
     personagem.Esportes = 5;
-    personagem.Foco = 2;
     personagem.Chi = 5;
     personagem.ForcaVontade = 7;
     personagem.Honra = 1;

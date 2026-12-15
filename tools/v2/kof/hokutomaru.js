@@ -24,7 +24,7 @@ function HokutomaruGarou() {
 
     const personagem = {
         Nome: "Hokutomaru",
-        Estilo: "Ninjitsu",
+        Estilo: "Ninjitsu (Kenjutsu)",
         Escola: "Dojô Shiranui",
         Jogador: "NPC",
         Assinatura: "Faz uma refeição toda atrapalhada (podem surgir bombas!)",

@@ -2,7 +2,7 @@
 function DanniClaw() {
     const personagem = {
         Nome: "Danni Claw",
-        Estilo: "Ninjitsu",
+        Estilo: "Ninjitsu Espanhol",
         Escola: "Clã Sakyo",
         Assinatura: "Some em meio a fumaça",
         Conceito: "Assassina Particular",

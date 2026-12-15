@@ -49,7 +49,7 @@ function SebastianTk4() {
         Bloqueio: 3,
         Apresamento: 2,
         Esportes: 4,
-        Foco: 1,
+        Foco: 0,
         ManobrasEspeciais: "Jump, Kippup, Throw, Light Feet, Esquives, Backflip, Foot Sweep, Double Hit Kick, Handstand Kick, Cartwheel Kick, Backflip Kick, Stepping Front Kick, Ax Kick, Soccer Kick, Flying Kick, Forward Backflip Kick, Somersault Kick, Forward Flip Knee, Spinning Back Fist, Wheel Kick",
         Combos: "Esquives para Handstand Kick, Double Hit Kick para Foot Sweep, Foot Sweep para Flying Kick, Kippup para Double Hit Kick, Handstand Kick para Forward Backflip Kick, Double Hit Kick para Cartwheel Kick (Dizzy)",
         Gloria: 1,

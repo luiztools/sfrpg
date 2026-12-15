@@ -10,7 +10,7 @@ function RyokoKano() {
 
     return {
         Nome: "Ryoko Kano",
-        Estilo: "Judô (Jiu Jitsu)",
+        Estilo: "Jiu Jitsu",
         Escola: "Dojô Gengorō",
         Jogador: "NPC",
         Assinatura: "Aceno positivo",

@@ -580,7 +580,7 @@ function HollyWood() {
 
     const personagem = {
         Nome: "Holly Wood",
-        Estilo: "Briga",
+        Estilo: "Maculelê",
         Escola: "Ruas de Metro City",
         Jogador: "NPC",
         Assinatura: "Dança com facas",

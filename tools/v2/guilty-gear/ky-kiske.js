@@ -13,7 +13,7 @@ function KyKiskeGG() {
 
     return {
         Nome: "Ky Kiske",
-        Estilo: "Silat (Kenjutsu)",
+        Estilo: "Kenjutsu",
         Escola: "Treinamento da Ordem Sacra",
         Jogador: "NPC",
         Assinatura: "Eletricidade",
@@ -63,7 +63,7 @@ function KyKiskeGG() {
         ForcaVontade: 10,
         Saude: 19,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 10
     };
 }
 

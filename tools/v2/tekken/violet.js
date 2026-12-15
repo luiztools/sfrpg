@@ -49,7 +49,7 @@ function VioletTk4() {
         Bloqueio: 4,
         Apresamento: 4,
         Esportes: 4,
-        Foco: 3,
+        Foco: 0,
         NovosConhecimentos: conhecimentos,
         ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Slide Kick, Double Hit Kick, Flying Knee Thrust, Throw, Back Roll Throw, Suplex, Knee Basher, Double Hit Punch",
         Combos: "Double Hit Kick para Double Hit Kick para Knee Basher, Double Hit Kick para Double Hit Kick para Roundhouse, Double Hit Punch para Double Hit Punch para Fierce",

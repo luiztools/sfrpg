@@ -12,7 +12,7 @@ function T660() {
 
     return {
         Nome: "T-660",
-        Estilo: "Jeet Kune Dô",
+        Estilo: "Maculelê",
         Escola: "Nenhuma",
         Jogador: "NPC",
         Assinatura: "Cruza os braços",

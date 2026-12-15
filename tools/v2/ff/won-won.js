@@ -13,7 +13,7 @@ function WonWon() {
 
     const npc = {
         Nome: "Won Won",
-        Estilo: "Kung Fu",
+        Estilo: "Kung Fu (Maculelê)",
         Escola: "Mad Gear",
         Jogador: "NPC",
         Assinatura: "Mostra a língua",
@@ -57,8 +57,8 @@ function WonWon() {
         Foco: 2,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Throw, Air Smash, Power Uppercut, Hyper Fist, Haymaker, Head Butt, Bear Hug, Toughskin",
-        Combos: "Hyper Fist para Throw (Dizzy); Faca Jab para Faca Strong para Hyper Fist (Dizzy); Bloqueio para Air Smash",
+        ManobrasEspeciais: "Jump, Throw, Air Smash, Power Uppercut, Hundred Hand Slap, Haymaker, Head Butt, Bear Hug, Toughskin",
+        Combos: "Hundred Hand Slap para Throw (Dizzy); Faca Jab para Faca Strong para Hundred Hand Slap (Dizzy); Bloqueio para Air Smash",
         Gloria: 3,
         Honra: 1,
         Chi: 3,

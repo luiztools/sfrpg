@@ -3,7 +3,6 @@ function Erick() {
     antecedentes[0] = newCaracteristica("Aliados", 3);
     antecedentes[1] = newCaracteristica("Fama", 2);
     antecedentes[2] = newCaracteristica("Recursos", 2);
-    antecedentes[3] = newCaracteristica("Elemental (Gelo)", 1);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Machado", 4);
     const armas = [];
@@ -12,7 +11,7 @@ function Erick() {
 
     return {
         Nome: "Erick",
-        Estilo: "Wrestling (Glimae)",
+        Estilo: "Medieval Europeu",
         Jogador: "NPC",
         Assinatura: "Toca a corneta viking",
         Conceito: "Chefe de um clã viking",
@@ -50,7 +49,7 @@ function Erick() {
         Bloqueio: 4,
         Apresamento: 5,
         Esportes: 4,
-        Foco: 4,
+        Foco: 3,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Flying Head Butt, Head Butt, Ice Blast, Jump, Psychokinetic Channeling, Pile Driver, Spinning Pile Driver, Throw, Buffalo Punch, Dashing Blade, Sonic Boom",

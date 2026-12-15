@@ -15,7 +15,7 @@ function FulgoreKI() {
 
     const fulgore = {
         Nome: "Fulgore",
-        Estilo: "Jeet Kune Dô",
+        Estilo: "Maculelê",
         Escola: "Banco de dados da Ultratech",
         Jogador: "NPC",
         Assinatura: "Levanta os braços",

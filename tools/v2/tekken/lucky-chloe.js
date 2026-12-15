@@ -54,7 +54,7 @@ function LuckyChloeTk4() {
         Bloqueio: 4,
         Apresamento: 1,
         Esportes: 5,
-        Foco: 3,
+        Foco: 2,
         ManobrasEspeciais: "Jump, Kippup, Throw, Esquives, Light Feet, Musical Accompaniment, Power Up, Backflip, Foot Sweep, Spinning Foot Sweep, Double Hit Kick, Handstand Kick, Cartwheel Kick, Backflip Kick, Forward Backflip Kick, Tumbling Attack, Wheel Kick, Slide Kick, Lightning Leg, Rolling Attack",
         Combos: "Double Hit Kick para Lightning Leg (Dizzy), Cartwheel Kick para Tumbling Attack, Foot Sweep para Handstand Kick, Esquives para Backflip Kick, Power Up para Forward Backflip Kick, Slide Kick para Wheel Kick (Dizzy)",
         Gloria: 4,

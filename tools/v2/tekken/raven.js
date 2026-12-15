@@ -46,7 +46,7 @@ function RavenTk4() {
         Bloqueio: 5,
         Apresamento: 3,
         Esportes: 6,
-        Foco: 4,
+        Foco: 5,
         ManobrasEspeciais: "Jump, Kippup, Breakfall, Throw, Back Roll Throw, Deflecting Punch, Shuto, Spinning Back Fist, Backflip Kick, Cartwheel Kick, Handstand Kick, Slide Kick, Spin Kick, Double Hit Kick, Foot Sweep, Backflip, Double Jump, Empty Step, Wall Spring, Sakki, Shrouded Moon, Soul Illusion, Speed Of The Mongoose",
         Combos: "Shuto para Spin Kick (Dizzy), Soul Illusion para Slide Kick, Deflecting Punch para Backflip Kick, Backflip para Cartwheel Kick, Jab para Jab para Spinning Back Fist (Dizzy)",
         Gloria: 4,
@@ -55,7 +55,7 @@ function RavenTk4() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 9
     };
 }
 

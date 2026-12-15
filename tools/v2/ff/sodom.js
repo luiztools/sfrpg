@@ -17,7 +17,7 @@ function Sodom() {
 
     var sodom = {
         Nome: "Sodom",
-        Estilo: "Ninjitsu",
+        Estilo: "Ninjitsu (Kenjutsu)",
         Escola: "Desconhecida",
         Jogador: "NPC",
         Assinatura: "Cumprimento Oriental",

@@ -10,8 +10,7 @@ function KarinZ3() {
     antecedentes[6] = newCaracteristica("Sensei", 3);
     antecedentes[7] = newCaracteristica("Staff", 5);
 
-    var tecnicas = [1];
-    tecnicas[0] = newCaracteristica("Espada", 4);
+    var tecnicas = [];
 
     var karin = {
         Nome: "Karin Kanzuki",
@@ -73,8 +72,7 @@ function KarinSF5() {
     antecedentes[6] = newCaracteristica("Sensei", 3);
     antecedentes[7] = newCaracteristica("Staff", 5);
 
-    var tecnicas = [1];
-    tecnicas[0] = newCaracteristica("Espada", 4);
+    var tecnicas = [];
 
     var karin = {
         Nome: "Karin Kanzuki",

@@ -602,7 +602,7 @@ function Kusanagi() {
 
     return {
         Nome: "Kusanagi",
-        Estilo: "Ninjitsu",
+        Estilo: "Ninjitsu (Kenjutsu)",
         Escola: "Clã ninja",
         Jogador: "NPC",
         Assinatura: "Some com um passo lateral",

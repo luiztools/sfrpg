@@ -20,7 +20,7 @@ function ShaoKahnMK2() {
 
     const personagem = {
         Nome: "Shao Kahn",
-        Estilo: "Thai Kickboxe",
+        Estilo: "Thai Kickboxe (Medieval Europeu)",
         Escola: "Desconhecida",
         Jogador: "NPC",
         Assinatura: "Gargalhada",
@@ -104,7 +104,7 @@ function ShaoKahn() {
 
     const personagem = {
         Nome: "Shao Kahn",
-        Estilo: "Thai Kickboxe",
+        Estilo: "Thai Kickboxe (Medieval Europeu)",
         Escola: "Desconhecida",
         Jogador: "NPC",
         Assinatura: "Gargalhada",

@@ -14,7 +14,7 @@ function Tasia() {
 
     const personagem = {
         Nome: "Tasia",
-        Estilo: "Ninjitsu (Kenjutsu)",
+        Estilo: "Kenjutsu",
         Escola: "Desconhecida",
         Jogador: "NPC",
         Assinatura: "Executa o oponente",
@@ -58,8 +58,8 @@ function Tasia() {
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Repeating Fireball, Yoga Teleport, Fireball, Accuracy, Power Uppercut, Hyper Fist, Spinning Clothesline, Kippup",
-        Combos: "Espada Jab para Espada Strong para Espada Roundhouse (Dizzy); Espada Jab para Espada Strong para Fireball (Dizzy); Bloqueio para Hyper Fist (Dizzy)",
+        ManobrasEspeciais: "Jump, Repeating Fireball, Yoga Teleport, Fireball, Accuracy, Power Uppercut, Hundred Hand Slap, Spinning Clothesline, Kippup",
+        Combos: "Espada Jab para Espada Strong para Espada Roundhouse (Dizzy); Espada Jab para Espada Strong para Fireball (Dizzy); Bloqueio para Hundred Hand Slap (Dizzy)",
         Gloria: 6,
         Honra: 5,
         Chi: 7,

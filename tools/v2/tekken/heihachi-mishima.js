@@ -52,7 +52,7 @@ function HeihachiTekken4() {
         Bloqueio: 6,
         Apresamento: 5,
         Esportes: 5,
-        Foco: 5,
+        Foco: 3,
         ManobrasEspeciais: "Buffalo Punch, Double Hit Punch, Ducking Fierce, Hurricane Kick, Power Uppercut, Dragon Punch, Head Butt, Spinning Back Fist, Double Hit Kick, Foot Sweep, Throw, Head Butt Grab Attack, Take Down, Brain Cracker, Pile Driver, Air Suplex, Suplex, Jump, Kippup, Hyper Tackle, Psychokinetic Channeling, Block And Grab, Cross Counter, Punch Defense, Kick Defense, Deflecting Punch, Zen No Mind",
         Combos: "Double Hit Punch para Power Uppercut para Power Uppercut; Double Hit Punch para Double Hit Punch para Buffalo Punch; Jump Foward para Foot Sweep para Dragon Punch; Fierce para Hurricane Kick para Foot Sweep; Bloqueio para Pile Driver para Foot Sweep; Movimento para Hyper Tackle",
         Gloria: 9,
@@ -76,7 +76,6 @@ function HeihachiTk1() {
     personagem.Bloqueio = 3;
     personagem.Apresamento = 5;
     personagem.Esportes = 3;
-    personagem.Foco = 5;
     personagem.Chi = 8;
     personagem.ForcaVontade = 8;
     personagem.Honra = 2;
@@ -89,7 +88,6 @@ function HeihachiTk1() {
 function HeihachiTk8() {
     const personagem = HeihachiTekken4();
     personagem.Cronica = "Tekken 8";
-    personagem.Foco = 6;
     personagem.Gloria = 10;
     personagem.Chi = 10;
     personagem.ForcaVontade = 10;
@@ -107,7 +105,6 @@ function HeihachiTk3() {
     personagem.Bloqueio = 6;
     personagem.Apresamento = 5;
     personagem.Esportes = 5;
-    personagem.Foco = 5;
     personagem.Chi = 9;
     personagem.ForcaVontade = 9;
     personagem.Honra = 3;

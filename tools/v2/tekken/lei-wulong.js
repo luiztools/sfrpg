@@ -47,7 +47,7 @@ function LeiTk1() {
         Bloqueio: 3,
         Apresamento: 3,
         Esportes: 4,
-        Foco: 3,
+        Foco: 1,
         ManobrasEspeciais: "Jump, Kippup, Breakfall, Ground Fighting, Backflip, Kick Roll, Drunken Monkey Roll, Flamingo Stance, Hundred Shots, Lunging Punch, Reaping Palm, Rekka Ken, Spin Kick, Spinning Back Fist, Double Hit Kick, Handstand Kick, Foot Sweep, Throw, Punch Defense, Kick Defense, Deflecting Punch",
         Combos: "Jab para Rekka Ken para Rekka Ken (Dizzy); Short para Spin Kick para Foot Sweep; Drunken Monkey Roll para Lunging Punch; Deflecting Punch para Hundred Shots",
         Gloria: 4,
@@ -109,7 +109,7 @@ function LeiTk4() {
         Bloqueio: 5,
         Apresamento: 3,
         Esportes: 6,
-        Foco: 4,
+        Foco: 3,
         ManobrasEspeciais: "Jump, Kippup, Breakfall, Ground Fighting, Backflip, Kick Roll, Drunken Monkey Roll, Flamingo Stance, Hundred Shots, Lunging Punch, Reaping Palm, Rekka Ken, Spin Kick, Spinning Back Fist, Double Hit Kick, Handstand Kick, Cartwheel Kick, Foot Sweep, Throw, Punch Defense, Kick Defense, Deflecting Punch, Psychokinetic Channeling",
         Combos: "Jab para Rekka Ken para Rekka Ken (Dizzy); Short para Spin Kick para Foot Sweep; Drunken Monkey Roll para Lunging Punch; Deflecting Punch para Hundred Shots; Kick Roll para Handstand Kick",
         Gloria: 6,
@@ -171,7 +171,7 @@ function LeiTk3() {
         Bloqueio: 4,
         Apresamento: 3,
         Esportes: 5,
-        Foco: 4,
+        Foco: 1,
         ManobrasEspeciais: "Jump, Kippup, Breakfall, Ground Fighting, Backflip, Kick Roll, Drunken Monkey Roll, Flamingo Stance, Hundred Shots, Lunging Punch, Reaping Palm, Rekka Ken, Spin Kick, Spinning Back Fist, Double Hit Kick, Handstand Kick, Cartwheel Kick, Foot Sweep, Throw, Punch Defense, Kick Defense, Deflecting Punch",
         Combos: "Jab para Rekka Ken para Rekka Ken (Dizzy); Short para Spin Kick para Foot Sweep; Drunken Monkey Roll para Lunging Punch; Deflecting Punch para Hundred Shots; Kick Roll para Handstand Kick",
         Gloria: 5,
@@ -233,7 +233,7 @@ function LeiTk8() {
         Bloqueio: 6,
         Apresamento: 3,
         Esportes: 6,
-        Foco: 4,
+        Foco: 3,
         ManobrasEspeciais: "Jump, Kippup, Breakfall, Ground Fighting, Backflip, Kick Roll, Drunken Monkey Roll, Flamingo Stance, Hundred Shots, Lunging Punch, Reaping Palm, Rekka Ken, Spin Kick, Spinning Back Fist, Double Hit Kick, Handstand Kick, Cartwheel Kick, Foot Sweep, Throw, Punch Defense, Kick Defense, Deflecting Punch, Cross Counter, Psychokinetic Channeling",
         Combos: "Jab para Rekka Ken para Rekka Ken (Dizzy); Short para Spin Kick para Foot Sweep; Drunken Monkey Roll para Lunging Punch; Deflecting Punch para Hundred Shots; Kick Roll para Handstand Kick; Punch Defense para Cross Counter",
         Gloria: 7,
@@ -242,7 +242,7 @@ function LeiTk8() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 10
+        Posto: 9
     };
 }
 

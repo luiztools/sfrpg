@@ -906,7 +906,7 @@ function Eliza() {
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Backflip, Power Uppercut, Hyper Fist",
+        ManobrasEspeciais: "Backflip, Power Uppercut, Hundred Hand Slap",
         Combos: "",
         Gloria: 1,
         Honra: 0,

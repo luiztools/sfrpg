@@ -1973,7 +1973,7 @@ const manobrasMeta = {
 		Tec: "Foco",
 		Desc: "Certos lutadores conseguem, através de extremo treino e força de vontade, encadear sequências avassaladoras de golpes que seriam impossíveis para humanos comuns, geralmente nocauteando o oponente no processo.",
 		Sis: "esta manobra pode ser comprada várias vezes e tem sua própria Carta de Combate, que deve ser apenas uma. Cada vez que o personagem comprar ela, ele deve anotar quais dois combos ele está encadeando e em qual ordem. Exemplo: personagem tem combo de Bloqueio para Fierce (C1) e quer encadeá-lo com outro combo de Jab para Strong para Short (C2), ele anota na carta de Dream Cancel C1 para C2.\n\nQuando o personagem executar completamente seu combo 1 (C1), se ele quiser no turno seguinte continuar o encadeamento com o combo 2 (C2), ele deve baixar a carta do Dream Cancel junto da primeira carta do segundo combo e pagar seu custo (1 Força de Vontade). Com isso, a primeira manobra do C2 já inicia com +2 Vel como se fosse parte do primeiro combo.\n\nNote que se ambos combos forem Dizzy, o dano de todas manobras dos dois combos se soma para atordoar!\n\nNão é permitido encadear mais de dois combos (C1 + C2) e se o segundo combo for executado com sucesso até o final, o próprio usuário do Dream Cancel estará Dizzy no turno seguinte devido à exaustão mas ganhando 1 ponto temporário de Glória pelo show.",
-		Img: "2009/01/dempsey-roll.jpeg",
+		Img: "2026/11/dream-cancel-672x372.webp",
 	},
 	"Extendible Limbs": {
 		ID: "extendible-limbs",
@@ -2548,8 +2548,16 @@ const manobrasMeta = {
 		Ofc: false,
 		Tec: "Foco",
 		Desc: "Depois de ficarem frustados com seus oponentes saltando sobre seus projéteis, muitos lutadores começaram a estudar como lançá-los em diferentes ângulos para justamente pegar esses oponentes aéreos.",
-		Sis: "jogue esta carta junto da sua manobra de projétil. A dificuldade para o oponente se esquivar dela com Jump ou similar é aumentada em 1.",
+		Sis: "jogue esta carta junto da sua manobra de projétil (ou ataque com Arremesso, decida no momento da compra). A dificuldade para o oponente se esquivar dela com Jump ou similar é aumentada em 1.",
 		Img: "2025/03/accuracy.gif",
+	},
+	"Aim Shot": {
+		ID: "aim-shot",
+		Ofc: false,
+		Tec: "Arco",
+		Desc: "Capacidade de carregar o seu Chi durante a mira para o disparo ou arremesso de um projétil, demorando mais para realizar o disparo, mas consequentemente causando mais dano no oponente. Alguns mestres descrevem este hábito como menos disciplinado, por haver maior carga emocional por parte do lutador que desfere o disparo/arremesso.",
+		Sis: "esta carta de combate pode ser jogada em conjunto com qualquer outra manobra com Arcos, Bestas e Arremesso. Ela irá adicionar +1 Força de Vontade ao custo da manobra em questão e reduzirá o modificador de velocidade da manobra, o alcance do ataque e a dificuldade da rolagem de dano (teste de dano), o que tornará mais fácil causar dano com ela conforme abaixo. O movimento sempre fica Nenhum quando usa o Aim Shot.\n\n-1 Velocidade, -2 Alcance, Movimento nenhum para causar dano com dificuldade 5;\n-2 Velocidade, -4 Alcance, Movimento nenhum para causar dano com dificuldade 4;\n\nNão esqueça de anunciar a velocidade da manobra já com o modificador quando declararem as velocidades das cartas no turno em que usar o Aim Shot.\n\nEsta manobra afeta apenas uma (a próxima) rolagem de dano com arma, pois é ela que foi \"mirada\".",
+		Img: null,
 	},
 	"Mu No Hadou": {
 		ID: "mu-no-hadou",
@@ -2796,8 +2804,8 @@ const manobrasMeta = {
 		Ofc: false,
 		Tec: "Foco",
 		Desc: "Capacidade de carregar mais o seu Chi durante a execução de um projétil, obviamente consumindo mais a energia do lutador, demorando mais para lançar o projétil, mas consequentemente causando mais dano no oponente. Alguns mestres descrevem este hábito (de maior carga no projétil) como menos disciplinado, por haver maior carga emocional por parte do lutador que desfere o projétil.",
-		Sis: "esta carta de combate pode ser jogada em conjunto com qualquer outra manobra de projétil (como Fireball, por exemplo). Ela irá adicionar +1 Chi ao custo da manobra em questão e reduzirá em -1 ou -2 o modificador de velocidade da manobra, o alcance do projétil e a dificuldade da rolagem de dano (teste de dano), o que tornará mais fácil causar dano com ela.\n\nNão esqueça de anunciar a velocidade da manobra de projétil já com o modificador quando declararem as velocidades das cartas no turno em que usar o Condensed Energy.",
-		Img: "2025/04/Ryu-canalizando-o-hadouko.jpg",
+		Sis: "esta carta de combate pode ser jogada em conjunto com qualquer outra manobra de projétil (como Fireball, por exemplo). Ela irá adicionar +1 Chi ao custo da manobra em questão e reduzirá em o modificador de velocidade da manobra, o alcance do projétil e a dificuldade da rolagem de dano (teste de dano), o que tornará mais fácil causar dano com ela conforme abaixo. O movimento sempre fica Nenhum quando usa o Condensed Energy.\n\n-1 Velocidade, -2 Alcance, Movimento nenhum para causar dano com dificuldade 5;\n-2 Velocidade, -4 Alcance, Movimento nenhum para causar dano com dificuldade 4;\n\nNão esqueça de anunciar a velocidade da manobra de projétil já com o modificador quando declararem as velocidades das cartas no turno em que usar o Condensed Energy.\n\nEsta manobra afeta apenas uma (a próxima) rolagem de dano com projétil, pois é ela que foi mais \"carregada\".",
+		Img: "2016/03/Ryu-denjin-hadouken.gif",
 	},
 	"Denjin Hadouken": {
 		ID: "denjin-hadouken",
@@ -2829,6 +2837,14 @@ const manobrasMeta = {
 		Tec: "Foco",
 		Desc: "",
 		Sis: "Linha de visão, Rola PER + CIBER dificuldade 5 + 1 por ponto de poder para copiar a manobra assistida",
+		Img: null,
+	},
+	"Confuse": {
+		ID: null,
+		Ofc: false,
+		Tec: "Foco",
+		Desc: "",
+		Sis: "Funciona como o Musical Accompaniment, mas em vez de dar bônus ao lutador aplica redutor ao(s) adversário(s); é acionado assim que o adversário recebe dano de uma manobra da Mizuki ou da sua mascote. Exclusiva de Mizuki.",
 		Img: null,
 	},
 	"Wolfshift": {

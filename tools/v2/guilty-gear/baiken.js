@@ -59,7 +59,7 @@ function BaikenGG() {
         NovasTecnicas: tecnicas,
         Armas: armas,
         NovosConhecimentos: conhecimentos,
-        ManobrasEspeciais: "Ax Kick, Jump, Power Uppercut, Hyper Fist, Rekka Ken, Fireball, Throw, Suplex, Air Throw, Double Hit Kick, Hurricane Strike, Foot Sweep, Power Up, Condensed Energy",
+        ManobrasEspeciais: "Ax Kick, Jump, Power Uppercut, Hundred Hand Slap, Rekka Ken, Fireball, Throw, Suplex, Air Throw, Double Hit Kick, Hurricane Strike, Foot Sweep, Power Up, Condensed Energy",
         Combos: "Espada Jab para Rekka Ken para Ax Kick (Dizzy)",
         Gloria: 3,
         Honra: 4,
@@ -67,7 +67,7 @@ function BaikenGG() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 10
     };
 }
 

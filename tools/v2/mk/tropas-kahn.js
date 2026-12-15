@@ -10,7 +10,7 @@ function TropasKahn() {
 
     const personagem = {
         Nome: "Soldado Kahn",
-        Estilo: "Briga",
+        Estilo: "Medieval Europeu",
         Escola: "Quartel da Fortaleza",
         Jogador: "NPC",
         Assinatura: "Por Shao Kahn!",

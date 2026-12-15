@@ -81,7 +81,7 @@ function Lita() {
     antecedentes[3] = newCaracteristica("Contatos", 4);
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Espada", 1);
+    tecnicas[0] = newCaracteristica("Espada", 2);
     tecnicas[1] = newCaracteristica("Arremesso", 3);
 
     const armas = [];
@@ -90,7 +90,7 @@ function Lita() {
 
     const personagem = {
         Nome: "Lita C. Luwanda",
-        Estilo: "Forças Especiais",
+        Estilo: "Forças Especiais (Kenjutsu)",
         Escola: "MI6",
         Jogador: "NPC",
         Assinatura: "Espada longa",

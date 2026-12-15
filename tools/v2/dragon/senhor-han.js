@@ -8,7 +8,7 @@ function SenhorHan() {
 
     return {
         Nome: "Senhor Han",
-        Estilo: "Kung Fu",
+        Estilo: "Ninjitsu Espanhol",
         Jogador: "NPC",
         Cronica: "Dragon",
         Forca: 4,

@@ -157,7 +157,6 @@ const chiFdVEstilos = {
     "Forças Especiais": { Chi: 1, FdV: 6 },
     "Jeet Kune Dô": { Chi: 1, FdV: 6 },
     "Jiu Jitsu": { Chi: 3, FdV: 4 },
-    "Judô": { Chi: 3, FdV: 4 },
     "Kabaddi": { Chi: 5, FdV: 2 },
     "Kalaripayt": { Chi: 3, FdV: 4 },
     "Karatê Rindoukan": { Chi: 1, FdV: 6 },
@@ -811,11 +810,19 @@ function DesformatarAcentos(texto) {
     return texto;
 }
 
-function GeraHtmlLink(titulo) {
+function GeraHtmlLink(titulo, texto) {
     if (titulo != null && titulo != '')
-        return "<a href=\"" + GeraLinkValido(titulo) + "\" target=\"_blank\" title=\"" + titulo + "\">" + titulo + "</a>";
+        return "<a href=\"" + GeraLinkValido(titulo) + "\" target=\"_blank\" title=\"" + titulo + "\">" + (texto || titulo) + "</a>";
     else return "";
 }
+
+//abreviações do estilo na ficha (só o texto; o link e o title continuam com o nome completo)
+const abreviacoesEstiloPrincipal = { "Luta-Livre Nativo Americana": "LLNA", "Majestic Crow Kung Fu": "Majestic Crow", "Medieval Europeu": "HEMA" };
+const abreviacoesEstiloSecundario = Object.assign({
+    "Jeet Kune Dô": "JKD", "Tae Kown Dô": "TKD", "Jiu Jitsu": "BJJ", "Forças Especiais": "F. Especiais", "Karatê Rindoukan": "K. Rindoukan",
+    "Karatê Shotokan": "K. Shotokan", "Majestic Crow Kung Fu": "MCKF", "Ninjitsu Espanhol": "N. Espanhol", "Soul Power": "S. Power",
+    "Thai Kickboxe": "T. Kickboxe", "Tai Chi Chuan": "Tai Chi", "Vale-Tudo": "MMA"
+}, { "Luta-Livre Nativo Americana": "LLNA", "Medieval Europeu": "HEMA" });
 
 function GerarHtmlManobrasEspeciais(manobras) {
     if (!manobras) return "";
@@ -1007,23 +1014,24 @@ function AutoGeradorP(p) {
 function GeraLinkEstilo(estilo) {
     if (estilo == null) return '';
     if (estilo.indexOf("(") == -1)
-        return FontPadrao(GeraHtmlLink(estilo));
+        return FontPadrao(GeraHtmlLink(estilo, abreviacoesEstiloPrincipal[estilo]));
     else {
         const principal = estilo.split('(')[0].trim();
         const especializacao = estilo.split('(')[1].replace(")", "").trim();
         //especializações de Kung Fu (ex.: "Kung Fu (Kenpo)") levam ao post das especializações;
         //estilos combinados com post próprio (ex.: "Kung Fu (Bojutsu)") mantêm o próprio link
-        const estilosComPost = ["bojutsu", "kenjutsu", "sojutsu"];
-        let linkEspecializacao = GeraHtmlLink(especializacao);
+        const estilosComPost = ["bojutsu", "kenjutsu", "sojutsu", "kyujutsu"];
+        const textoEspecializacao = abreviacoesEstiloSecundario[especializacao] || especializacao;
+        let linkEspecializacao = GeraHtmlLink(especializacao, textoEspecializacao);
         if (GeraLinkValido(principal).endsWith("/kung-fu") && estilosComPost.indexOf(GeraLinkValido(especializacao).split("/").pop()) == -1)
-            linkEspecializacao = "<a href=\"http://www.sfrpg.com.br/post/especializacoes-do-kung-fu\" target=\"_blank\" title=\"" + especializacao + "\">" + especializacao + "</a>";
+            linkEspecializacao = "<a href=\"http://www.sfrpg.com.br/post/especializacoes-do-kung-fu\" target=\"_blank\" title=\"" + especializacao + "\">" + textoEspecializacao + "</a>";
         //especializações de Wrestling (ex.: "Wrestling (Lucha Libre)") levam à seção delas no post Especializações de Luta-Livre
         else if (GeraLinkValido(principal).endsWith("/wrestling"))
-            linkEspecializacao = "<a href=\"http://www.sfrpg.com.br/post/luta-livre#" + GeraLinkValido(especializacao).split("/").pop() + "\" target=\"_blank\" title=\"" + especializacao + "\">" + especializacao + "</a>";
+            linkEspecializacao = "<a href=\"http://www.sfrpg.com.br/post/luta-livre#" + GeraLinkValido(especializacao).split("/").pop() + "\" target=\"_blank\" title=\"" + especializacao + "\">" + textoEspecializacao + "</a>";
         //Ninjitsu (Mist), o ninjitsu armado, leva à seção Ninjas Armados do post Ninjitsu
         else if (GeraLinkValido(principal).endsWith("/ninjitsu") && especializacao === "Mist")
-            linkEspecializacao = "<a href=\"http://www.sfrpg.com.br/post/ninjitsu#ninjas-armados\" target=\"_blank\" title=\"" + especializacao + "\">" + especializacao + "</a>";
-        return FontPadrao(GeraHtmlLink(principal) + " (" + linkEspecializacao + ")");
+            linkEspecializacao = "<a href=\"http://www.sfrpg.com.br/post/ninjitsu#ninjas-armados\" target=\"_blank\" title=\"" + especializacao + "\">" + textoEspecializacao + "</a>";
+        return FontPadrao(GeraHtmlLink(principal, abreviacoesEstiloPrincipal[principal]) + " (" + linkEspecializacao + ")");
     }
 }
 

@@ -47,7 +47,7 @@ function AsukaTk4() {
         Bloqueio: 5,
         Apresamento: 4,
         Esportes: 4,
-        Foco: 2,
+        Foco: 0,
         ManobrasEspeciais: "Jump, Kippup, Throw, Punch Defense, Kick Defense, Deflecting Punch, Block And Grab, Arm Wrist Lock, Cross Counter, Esquives, Knife Hand Strike, Double Hit Punch, Foot Sweep, Double Hit Kick, Stepping Front Kick, Lightning Leg",
         Combos: "Punch Defense para Arm Wrist Lock, Kick Defense para Block And Grab, Esquives para Cross Counter, Double Hit Punch para Knife Hand Strike para Foot Sweep, Double Hit Kick para Lightning Leg (Dizzy)",
         Gloria: 4,

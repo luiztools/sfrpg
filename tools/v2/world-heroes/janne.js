@@ -13,7 +13,7 @@ function Janne() {
 
     return {
         Nome: "Janne",
-        Estilo: "Savate (Kenjutsu)",
+        Estilo: "Kenjutsu",
         Jogador: "NPC",
         Assinatura: "Joga os cabelos para trás",
         Conceito: "Espadachim",

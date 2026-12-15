@@ -55,7 +55,7 @@ function SlashEC() {
         Foco: 1,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Drunken Monkey Roll, Buffalo Punch, Maka Wara, Bear Hug, Head Butt, Air Smash, Pile Driver, Stepping Crescent, Claw, Shockwave, Bite",
+        ManobrasEspeciais: "Jump, Drunken Monkey Roll, Buffalo Punch, Maka Wara, Bear Hug, Head Butt, Air Smash, Pile Driver, Claw, Shockwave, Bite",
         Combos: "Bloqueio para Bastão Fierce, Bloqueio para Shockwave para Buffalo Punch (Dizzy)",
         Gloria: 5,
         Honra: 3,

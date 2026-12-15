@@ -13,7 +13,7 @@ function MaiFF() {
 
     const personagem = {
         Nome: "Mai Shiranui",
-        Estilo: "Ninjitsu",
+        Estilo: "Ninjitsu (Mist)",
         Escola: "Hanzo Shiranui / Jubei Yamada",
         Jogador: "NPC",
         Assinatura: "Aponta para o oponente com o leque e pisca",
@@ -85,7 +85,7 @@ function MaiSF6() {
 
     const personagem = {
         Nome: "Mai Shiranui",
-        Estilo: "Ninjitsu",
+        Estilo: "Ninjitsu (Mist)",
         Escola: "Hanzo Shiranui / Jubei Yamada",
         Jogador: "NPC",
         Assinatura: "Posa e abre o leque, piscando",

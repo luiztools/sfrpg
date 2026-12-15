@@ -46,7 +46,7 @@ function MichelleChangTk1() {
         Bloqueio: 4,
         Apresamento: 4,
         Esportes: 4,
-        Foco: 2,
+        Foco: 0,
         ManobrasEspeciais: "Power Uppercut, Elbow Smash, Hyper Tackle, Spinning Back Fist, Knee Basher, Foot Sweep, Double Hit Kick, Backflip Kick, Throw, Suplex, Back Roll Throw, Jump, Kippup",
         Combos: "Jab para Power Uppercut (Dizzy), Elbow Smash para Hyper Tackle, Double Hit Kick para Spinning Back Fist (Dizzy), Short para Foot Sweep",
         Gloria: 3,

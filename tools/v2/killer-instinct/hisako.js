@@ -10,7 +10,7 @@ function HisakoKI() {
 
     const ficha = {
         Nome: "Hisako",
-        Estilo: "Jeet Kune Dô (Sojutsu)",
+        Estilo: "Sojutsu",
         Escola: "Treinada pelo pai, na era Sengoku",
         Jogador: "NPC",
         Assinatura: "Rasteja de cabeça baixa e solta um grito agudo",
@@ -52,8 +52,8 @@ function HisakoKI() {
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Throw, Yoga Teleport, Power Uppercut, Hyper Fist, Deflecting Weapon, Cross Counter, Slide Kick, Ghost Form, Deaths Visage, Neck Choke, Levitation",
-        Combos: "Deflecting Weapon para Power Uppercut (Dizzy); Slide Kick para Neck Choke; Yoga Teleport para Lança Fierce para Hyper Fist (Dizzy)",
+        ManobrasEspeciais: "Jump, Throw, Yoga Teleport, Power Uppercut, Hundred Hand Slap, Deflecting Weapon, Cross Counter, Slide Kick, Ghost Form, Deaths Visage, Neck Choke, Levitation",
+        Combos: "Deflecting Weapon para Power Uppercut (Dizzy); Slide Kick para Neck Choke; Yoga Teleport para Lança Fierce para Hundred Hand Slap (Dizzy)",
         Gloria: 3,
         Honra: 5,
         Chi: 6,
@@ -77,7 +77,7 @@ function ShinHisakoKI() {
 
     const ficha = {
         Nome: "Shin Hisako",
-        Estilo: "Jeet Kune Dô",
+        Estilo: "Kenjutsu",
         Escola: "Treinada pelo pai, renascida como ser celestial",
         Jogador: "NPC",
         Assinatura: "Ergue a katana astral envolta em luz",
@@ -119,8 +119,8 @@ function ShinHisakoKI() {
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Throw, Yoga Teleport, Power Uppercut, Hyper Fist, Deflecting Weapon, Cross Counter, Slide Kick, Ghost Form, Fireball, Levitation, Flying Body Spear",
-        Combos: "Deflecting Weapon para Power Uppercut (Dizzy); Fireball para Yoga Teleport para Espada Fierce; Flying Body Spear para Hyper Fist (Dizzy)",
+        ManobrasEspeciais: "Jump, Throw, Yoga Teleport, Power Uppercut, Hundred Hand Slap, Deflecting Weapon, Cross Counter, Slide Kick, Ghost Form, Fireball, Levitation, Flying Body Spear",
+        Combos: "Deflecting Weapon para Power Uppercut (Dizzy); Fireball para Yoga Teleport para Espada Fierce; Flying Body Spear para Hundred Hand Slap (Dizzy)",
         Gloria: 5,
         Honra: 8,
         Chi: 10,

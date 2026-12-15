@@ -53,7 +53,7 @@ function YoshimitsuTk4() {
         Bloqueio: 4,
         Apresamento: 4,
         Esportes: 4,
-        Foco: 5,
+        Foco: 4,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Double Hit Punch, Power Uppercut, Double Hit Kick, Slide Kick, Foot Sweep, Jump, Kippup, Throw, Suplex, Air Suplex, Flying Body Spear, Hyper Tackle, Chi Kun Healing, Regeneration, Shrouded Moon",
@@ -77,7 +77,6 @@ function YoshimitsuTk1() {
     personagem.Bloqueio = 3;
     personagem.Apresamento = 3;
     personagem.Esportes = 3;
-    personagem.Foco = 4;
     personagem.Chi = 6;
     personagem.ForcaVontade = 6;
     personagem.Honra = 4;
@@ -90,7 +89,6 @@ function YoshimitsuTk1() {
 function YoshimitsuTk8() {
     const personagem = YoshimitsuTk4();
     personagem.Cronica = "Tekken 8";
-    personagem.Foco = 6;
     personagem.Gloria = 7;
     personagem.Honra = 7;
     personagem.Chi = 9;
@@ -110,7 +108,6 @@ function YoshimitsuTk3() {
     personagem.Bloqueio = 4;
     personagem.Apresamento = 4;
     personagem.Esportes = 4;
-    personagem.Foco = 5;
     personagem.Chi = 7;
     personagem.ForcaVontade = 7;
     personagem.Honra = 5;

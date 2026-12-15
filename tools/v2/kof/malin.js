@@ -17,7 +17,7 @@ function Malin() {
 
     const personagem = {
         Nome: "Malin",
-        Estilo: "Ninjitsu",
+        Estilo: "Ninjitsu Espanhol",
         Escola: "Desconhecida",
         Jogador: "NPC",
         Assinatura: "Armas, muitas armas",

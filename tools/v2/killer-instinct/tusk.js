@@ -11,7 +11,7 @@ function TuskKI() {
 
     const ficha = {
         Nome: "Tusk",
-        Estilo: "Kenjutsu",
+        Estilo: "Medieval Europeu",
         Escola: "Arenas dos bárbaros",
         Jogador: "NPC",
         Assinatura: "Ergue a espada e solta um grito de guerra",
@@ -53,8 +53,8 @@ function TuskKI() {
         Foco: 2,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Throw, Power Uppercut, Hyper Fist, Stepping Front Kick, Jumping Shoulder Butt, Deflecting Weapon, Head Butt, Toughskin, Regeneration",
-        Combos: "Stepping Front Kick para Power Uppercut (Dizzy); Jumping Shoulder Butt para Espada Fierce; Hyper Fist para Stepping Front Kick",
+        ManobrasEspeciais: "Jump, Throw, Power Uppercut, Hundred Hand Slap, Stepping Front Kick, Jumping Shoulder Butt, Deflecting Weapon, Head Butt, Toughskin, Regeneration",
+        Combos: "Stepping Front Kick para Power Uppercut (Dizzy); Jumping Shoulder Butt para Espada Fierce; Hundred Hand Slap para Stepping Front Kick",
         Gloria: 6,
         Honra: 7,
         Chi: 4,

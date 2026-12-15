@@ -23,14 +23,14 @@ function ShaheenTk4() {
         Conceito: "Soldado em busca de vingança",
         Cronica: "Tekken 7",
         Forca: 4,
-        Destreza: 5,
+        Destreza: 4,
         Vigor: 4,
         Carisma: 3,
         Manipulacao: 3,
         Aparencia: 4,
-        Percepcao: 5,
+        Percepcao: 4,
         Inteligencia: 3,
-        Raciocinio: 5,
+        Raciocinio: 4,
         Prontidao: 4,
         Interrogacao: 3,
         Intimidacao: 3,
@@ -55,7 +55,7 @@ function ShaheenTk4() {
         Bloqueio: 4,
         Apresamento: 4,
         Esportes: 5,
-        Foco: 1,
+        Foco: 0,
         NovosConhecimentos: conhecimentos,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -75,15 +75,11 @@ function ShaheenTk8() {
     const personagem = ShaheenTk4();
     personagem.Cronica = "Tekken 8";
     personagem.Antecedentes[0] = newCaracteristica("Aliados", 3);
-    personagem.Chute = 6;
     personagem.ManobrasEspeciais += ", Spinning Knuckle, Dashing Punch";
     personagem.Combos += ", Spinning Foot Sweep para Dashing Punch";
     personagem.Gloria = 4;
     personagem.Honra = 7;
-    personagem.Chi = 5;
-    personagem.ForcaVontade = 9;
-    personagem.Saude = 19;
-    personagem.Posto = 9;
+    personagem.Posto = 8;
     return personagem;
 }
 

@@ -8,8 +8,7 @@ function RalfJones() {
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Armas de Fogo", 5);
-    tecnicas[1] = newCaracteristica("Faca", 3);
-    tecnicas[2] = newCaracteristica("Arremesso", 3);
+    tecnicas[1] = newCaracteristica("Arremesso", 3);
 
     const pericias = [];
     pericias[0] = newCaracteristica("Demolições", 2);

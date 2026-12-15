@@ -11,7 +11,7 @@ function Ripper() {
 
     const personagem = {
         Nome: "Ripper",
-        Estilo: "Briga",
+        Estilo: "Kickboxe",
         Escola: "",
         Jogador: "NPC",
         Assinatura: "Gira uma faca entre os dedos",
@@ -84,7 +84,7 @@ function Hopper() {
 
     const personagem = {
         Nome: "Hopper",
-        Estilo: "Briga",
+        Estilo: "Kickboxe",
         Escola: "",
         Jogador: "NPC",
         Assinatura: "Ajusta os óculos escuros",

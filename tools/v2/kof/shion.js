@@ -10,7 +10,7 @@ function Shion() {
 
     const armas = [];
     armas[0] = "Lança";
-    armas[1] = "Kusari";
+    armas[1] = "Martelo Meteoro";
     armas[2] = "Shuriken";
 
     const personagem = {
@@ -59,8 +59,8 @@ function Shion() {
         Foco: 1,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Kippup, Hyper Fist, Hundred Hand Slap, Power Uppercut, Punch Defense, Kick Defense, Flying Heel Stomp, Wall Spring, Drunken Monkey Roll, Spinning Foot Sweep, Backflip, Double Hit Punch, Slide Kick, Face Slam",
-        Combos: "Lança Jab para Lança Strong para Lança Fierce; Hundred Hand Slap para Power Uppercut (Dizzy); Double Hit Punch para Hyper Fist (Dizzy); Forward Slide Kick para Shuriken",
+        ManobrasEspeciais: "Jump, Kippup, Hundred Hand Slap, Hundred Hand Slap, Power Uppercut, Punch Defense, Kick Defense, Flying Heel Stomp, Wall Spring, Drunken Monkey Roll, Spinning Foot Sweep, Backflip, Double Hit Punch, Slide Kick, Face Slam",
+        Combos: "Lança Jab para Lança Strong para Lança Fierce; Hundred Hand Slap para Power Uppercut (Dizzy); Double Hit Punch para Hundred Hand Slap (Dizzy); Forward Slide Kick para Shuriken",
         Gloria: 3,
         Honra: 6,
         Chi: 4,

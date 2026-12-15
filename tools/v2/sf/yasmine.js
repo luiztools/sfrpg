@@ -13,7 +13,7 @@ function YasmineSF6() {
 
     const personagem = {
         Nome: "Yasmine",
-        Estilo: "Silat (Maculelê)",
+        Estilo: "Silat",
         Escola: "Professor Particular (avô)",
         Jogador: "NPC",
         Assinatura: "Facas karambit",

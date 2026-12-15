@@ -16,7 +16,7 @@ function KotalKahn() {
 
     const personagem = {
         Nome: "Kotal Kahn",
-        Estilo: "Luta-Livre Nativo Americana",
+        Estilo: "Luta-Livre Nativo Americana (Medieval Europeu)",
         Escola: "Osh-Tekk",
         Jogador: "NPC",
         Assinatura: "Cruza os Braços",

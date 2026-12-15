@@ -6,6 +6,7 @@ function MonkeyBoy() {
     antecedentes[3] = newCaracteristica("Arena", 2);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Arremesso", 3);
+    const armas = ["Pedra"];
 
     return {
         Nome: "Monkey Boy",
@@ -50,6 +51,7 @@ function MonkeyBoy() {
         Esportes: 5,
         Foco: 3,
         NovasTecnicas: tecnicas,
+        Armas: armas,
         ManobrasEspeciais: "Backflip, Brain Cracker, Ducking Fierce, Elbow Smash, Flying Body Spear, Jump, Kippup, Lunging Punch, Slide Kick",
         Combos: "Flying Body Spear para Elbow Smash para Ducking Fierce (Dizzy), Lunging Punch para Elbow Smash para Ducking Fierce (Dizzy)",
         Gloria: 6,

@@ -14,7 +14,7 @@ function Fujin() {
 
     const personagem = {
         Nome: "Fujin",
-        Estilo: "Kung Fu",
+        Estilo: "Kung Fu (Kyujutsu)",
         Escola: "Elder Gods",
         Jogador: "NPC",
         Assinatura: "Levita no Ar",

@@ -17,14 +17,14 @@ function LeroyTk4() {
         Conceito: "Mestre recluso",
         Cronica: "Tekken 7",
         Forca: 3,
-        Destreza: 6,
-        Vigor: 4,
+        Destreza: 5,
+        Vigor: 3,
         Carisma: 3,
         Manipulacao: 2,
         Aparencia: 3,
-        Percepcao: 6,
+        Percepcao: 5,
         Inteligencia: 3,
-        Raciocinio: 6,
+        Raciocinio: 5,
         Prontidao: 4,
         Interrogacao: 2,
         Intimidacao: 3,
@@ -46,20 +46,20 @@ function LeroyTk4() {
         Antecedentes: antecedentes,
         Soco: 6,
         Chute: 3,
-        Bloqueio: 7,
+        Bloqueio: 6,
         Apresamento: 3,
-        Esportes: 5,
-        Foco: 3,
+        Esportes: 4,
+        Foco: 0,
         NovosConhecimentos: conhecimentos,
         ManobrasEspeciais: "Jump, Kippup, Breakfall, Throw, Dislocate Limb, Punch Defense, Kick Defense, Deflecting Punch, Displacement, Cross Counter, Hundred Hand Slap, Rekka Ken, Lunging Punch, Knife Hand Strike, Elbow Smash, Shikan Ken, Foot Sweep, Stepping Front Kick",
         Combos: "Punch Defense para Cross Counter, Deflecting Punch para Elbow Smash, Jab para Jab para Hundred Hand Slap (Dizzy), Displacement para Knife Hand Strike, Lunging Punch para Rekka Ken",
         Gloria: 3,
         Honra: 7,
         Chi: 6,
-        ForcaVontade: 9,
-        Saude: 18,
+        ForcaVontade: 8,
+        Saude: 16,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
 }
 
@@ -67,17 +67,15 @@ function LeroyTk8() {
     const personagem = LeroyTk4();
     personagem.Cronica = "Tekken 8";
     personagem.Antecedentes[3] = newCaracteristica("Fama", 2);
-    personagem.Percepcao = 7;
-    personagem.Soco = 7;
-    personagem.Bloqueio = 8;
+    personagem.Percepcao = 6;
+    personagem.Bloqueio = 7;
     personagem.ManobrasEspeciais += ", Dashing Punch, Spinning Back Fist";
     personagem.Combos += ", Dashing Punch para Hundred Hand Slap";
     personagem.Gloria = 5;
     personagem.Honra = 8;
-    personagem.Chi = 7;
-    personagem.ForcaVontade = 10;
-    personagem.Saude = 20;
-    personagem.Posto = 9;
+    personagem.Chi = 6;
+    personagem.Saude = 18;
+    personagem.Posto = 8;
     return personagem;
 }
 

@@ -18,15 +18,15 @@ function LidiaTk4() {
         Assinatura: "Encerra a luta com uma reverência em kamae e ajeita o rabo de cavalo",
         Conceito: "Primeira-ministra guerreira",
         Cronica: "Tekken 7",
-        Forca: 4,
+        Forca: 3,
         Destreza: 5,
         Vigor: 4,
         Carisma: 5,
         Manipulacao: 4,
         Aparencia: 4,
-        Percepcao: 4,
-        Inteligencia: 5,
-        Raciocinio: 5,
+        Percepcao: 3,
+        Inteligencia: 4,
+        Raciocinio: 4,
         Prontidao: 4,
         Interrogacao: 2,
         Intimidacao: 3,
@@ -48,20 +48,20 @@ function LidiaTk4() {
         Antecedentes: antecedentes,
         Soco: 5,
         Chute: 5,
-        Bloqueio: 6,
+        Bloqueio: 5,
         Apresamento: 3,
-        Esportes: 5,
-        Foco: 4,
+        Esportes: 4,
+        Foco: 0,
         NovosConhecimentos: conhecimentos,
-        ManobrasEspeciais: "Jump, Kippup, Throw, Stepping Front Kick, Lunging Punch, Dashing Punch, Shikan Ken, Elbow Smash, Knife Hand Strike, Shuto, Power Uppercut, Tameshiwari, Ax Kick, Reverse Frontal Kick, Double Hit Kick, Power Kick, Foot Sweep, Punch Defense, Kick Defense, Displacement, Maka Wara",
+        ManobrasEspeciais: "Jump, Kippup, Throw, Stepping Front Kick, Lunging Punch, Dashing Punch, Shikan Ken, Elbow Smash, Knife Hand Strike, Shuto, Power Uppercut, Turn Punch, Ax Kick, Reverse Frontal Kick, Double Hit Kick, Power Kick, Foot Sweep, Punch Defense, Kick Defense, Displacement, Maka Wara",
         Combos: "Lunging Punch para Stepping Front Kick (Dizzy), Displacement para Shikan Ken, Punch Defense para Dashing Punch, Double Hit Kick para Ax Kick (Dizzy)",
         Gloria: 5,
         Honra: 8,
         Chi: 5,
-        ForcaVontade: 9,
-        Saude: 18,
+        ForcaVontade: 8,
+        Saude: 16,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
 }
 
@@ -69,16 +69,13 @@ function LidiaTk8() {
     const personagem = LidiaTk4();
     personagem.Cronica = "Tekken 8";
     personagem.Antecedentes[3] = newCaracteristica("Fama", 5);
-    personagem.Soco = 6;
     personagem.Chute = 6;
     personagem.ManobrasEspeciais += ", Lightning Leg";
     personagem.Combos += ", Knife Hand Strike para Shuto para Power Kick";
     personagem.Gloria = 6;
     personagem.Honra = 9;
-    personagem.Chi = 6;
-    personagem.ForcaVontade = 10;
-    personagem.Saude = 20;
-    personagem.Posto = 9;
+    personagem.Saude = 18;
+    personagem.Posto = 8;
     return personagem;
 }
 

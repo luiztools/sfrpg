@@ -48,7 +48,7 @@ function LarsTk4() {
         Bloqueio: 4,
         Apresamento: 3,
         Esportes: 5,
-        Foco: 2,
+        Foco: 0,
         ManobrasEspeciais: "Jump, Kippup, Breakfall, Throw, Light Feet, Empty Step, Esquives, Double Hit Punch, Elbow Smash, Lunging Punch, Power Uppercut, Dashing Punch, Hyper Tackle, Rekka Ken, Flying Knee Thrust, Forward Flip Knee, Cartwheel Kick, Backflip Kick, Double Hit Kick, Foot Sweep, Slide Kick",
         Combos: "Double Hit Punch para Elbow Smash para Hyper Tackle (Dizzy), Lunging Punch para Dashing Punch, Flying Knee Thrust para Power Uppercut (Dizzy), Esquives para Cartwheel Kick, Double Hit Kick para Backflip Kick",
         Gloria: 6,

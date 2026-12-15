@@ -46,7 +46,7 @@ function KatarinaTk4() {
         Bloqueio: 4,
         Apresamento: 2,
         Esportes: 5,
-        Foco: 1,
+        Foco: 0,
         ManobrasEspeciais: "Jump, Kippup, Throw, Double Hit Kick, Reverse Frontal Kick, Stepping Front Kick, Lightning Leg, Ax Kick, Slide Kick, Foot Sweep, Knee Basher, Spinning Back Fist, Haymaker, Kick Defense",
         Combos: "Reverse Frontal Kick para Lightning Leg, Double Hit Kick para Ax Kick (Dizzy), Kick Defense para Stepping Front Kick, Spinning Back Fist para Slide Kick",
         Gloria: 3,

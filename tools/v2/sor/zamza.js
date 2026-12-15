@@ -11,7 +11,7 @@ function Zamza() {
 
     return {
         Nome: "Zamza",
-        Estilo: "Briga",
+        Estilo: "Maculelê",
         Escola: "Ruas da cidade",
         Jogador: "NPC",
         Assinatura: "Ruge e mostra as garras",
@@ -80,7 +80,7 @@ function ZamzaSoR4() {
 
     return {
         Nome: "Zamza",
-        Estilo: "Briga",
+        Estilo: "Maculelê",
         Escola: "Ruas da cidade",
         Jogador: "NPC",
         Assinatura: "Ruge e mostra as garras",

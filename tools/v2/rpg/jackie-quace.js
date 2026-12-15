@@ -2,7 +2,7 @@
 function JackieQuace() {
     const personagem = {
         Nome: "Jackie Quace",
-        Estilo: "Judô",
+        Estilo: "Jiu Jitsu",
         Escola: "Polícia de Miami",
         Assinatura: "Quebra cabeças",
         Conceito: "Tira dura-na-queda",

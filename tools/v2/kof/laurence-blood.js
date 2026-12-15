@@ -56,7 +56,7 @@ function LaurenceFF() {
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Slide Kick, Head Butt, Flying Head Butt, Air Throw, Knee Basher, Flying Body Spear, Wall Spring, Power Uppercut, Hyper Fist",
+        ManobrasEspeciais: "Jump, Slide Kick, Head Butt, Flying Head Butt, Air Throw, Knee Basher, Flying Body Spear, Wall Spring, Power Uppercut, Hundred Hand Slap",
         Combos: "Espada Jab para Espada Strong para Espada Fierce; Wall Spring para Espada Fierce",
         Gloria: 5,
         Honra: 1,

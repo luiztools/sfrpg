@@ -2,8 +2,9 @@
 function MatsuoSakyo() {
     const personagem = {
         Nome: "Matsuo Sakyo",
-        Estilo: "Ninjitsu",
+        Estilo: "Ninjitsu (Kenjutsu)",
         Escola: "Clã Sakyo",
+        Divisao: "Duelistas",
         Assinatura: "Fuma um cigarro",
         Conceito: "Ninja dos Negócios",
         Forca: 4,
@@ -39,6 +40,7 @@ function MatsuoSakyo() {
         Esportes: 5,
         Foco: 3,
         NovasTecnicas: [newCaracteristica("Espada", 5)],
+        Armas: ["Katana"],
         ManobrasEspeciais: "Jump, Kippup, Rekka Ken, Ear Pop, Backflip Kick, Double Hit Kick, Deflecting Punch, Drunken Monkey Roll, Wall Spring, Throw, Dislocate Limb, Air Throw, Zen No Mind, Sakki",
         Combos: "Wall Spring + Espada Jab para Double Hit Kick; Wall Spring + Espada Strong para Ear Pop",
         Gloria: 7,

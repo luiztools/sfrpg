@@ -45,7 +45,7 @@ function BobTk4() {
         Bloqueio: 4,
         Apresamento: 3,
         Esportes: 5,
-        Foco: 1,
+        Foco: 0,
         ManobrasEspeciais: "Jump, Kippup, Breakfall, Throw, Punch Defense, Esquives, Light Feet, Double Hit Punch, Spinning Back Fist, Power Uppercut, Dashing Uppercut, Hyper Tackle, Rolling Attack, Whirlwind Kick, Spinning Foot Sweep, Foot Sweep, Cartwheel Kick",
         Combos: "Double Hit Punch para Spinning Back Fist (Dizzy), Esquives para Dashing Uppercut, Spinning Foot Sweep para Rolling Attack, Jab para Jab para Power Uppercut",
         Gloria: 5,

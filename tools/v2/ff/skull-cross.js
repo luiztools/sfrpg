@@ -779,7 +779,7 @@ function Fritz() {
 
     const personagem = {
         Nome: "Fritz",
-        Estilo: "Briga",
+        Estilo: "Forças Especiais",
         Escola: "Ruas de Metro City",
         Jogador: "NPC",
         Assinatura: "Boooom!",

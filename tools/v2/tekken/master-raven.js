@@ -55,11 +55,11 @@ function MasterRavenTk4() {
         Bloqueio: 4,
         Apresamento: 2,
         Esportes: 6,
-        Foco: 4,
+        Foco: 5,
         NovasTecnicas: tecnicas,
         NovosTalentos: talentos,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Kippup, Breakfall, Throw, Deflecting Weapon, Power Uppercut, Hyper Fist, Backflip Kick, Cartwheel Kick, Handstand Kick, Slide Kick, Spin Kick, Double Hit Kick, Foot Sweep, Tumbling Attack, Backflip, Double Jump, Empty Step, Wall Spring, Missile Reflection, Sakki, Shrouded Moon, Soul Illusion, Speed Of The Mongoose, Ashura Senku",
+        ManobrasEspeciais: "Jump, Kippup, Breakfall, Throw, Deflecting Weapon, Power Uppercut, Hundred Hand Slap, Backflip Kick, Cartwheel Kick, Handstand Kick, Slide Kick, Spin Kick, Double Hit Kick, Foot Sweep, Tumbling Attack, Backflip, Double Jump, Empty Step, Wall Spring, Missile Reflection, Sakki, Shrouded Moon, Soul Illusion, Speed Of The Mongoose, Ashura Senku",
         Combos: "Shrouded Moon para Espada Fierce, Soul Illusion para Slide Kick, Deflecting Weapon para Backflip Kick, Tumbling Attack para Handstand Kick (Dizzy)",
         Gloria: 5,
         Honra: 6,
@@ -67,7 +67,7 @@ function MasterRavenTk4() {
         ForcaVontade: 8,
         Saude: 16,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 9
     };
 }
 

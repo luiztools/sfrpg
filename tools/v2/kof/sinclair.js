@@ -11,7 +11,7 @@ function Sinclair() {
 
     const personagem = {
         Nome: "Sinclair",
-        Estilo: "Baraqah (Kenjutsu)",
+        Estilo: "Kalaripayt",
         Escola: "Desconhecida",
         Jogador: "NPC",
         Assinatura: "Demonstra golpes com sua espada",
@@ -57,7 +57,7 @@ function Sinclair() {
         Combos: "Cimitarra Jab para Hundred Hand Slap para Hundred Hand Slap (Dizzy); Aparar para Power Uppercut",
         Gloria: 6,
         Honra: 3,
-        Chi: 2,
+        Chi: 3,
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Duelistas",
