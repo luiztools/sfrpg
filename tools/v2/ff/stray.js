@@ -7,6 +7,9 @@ function Stray() {
 
     const tecnicas = [];
 
+    const armas = [];
+    armas[0] = "Soco Inglês";
+
     const npc = {
         Nome: "Stray",
         Estilo: "Boxe",
@@ -52,6 +55,7 @@ function Stray() {
         Esportes: 5,
         Foco: 0,
         NovasTecnicas: tecnicas,
+        Armas: armas,
         ManobrasEspeciais: "Jump, Fist Sweep, Power Uppercut, Dashing Punch, Dashing Uppercut, Lunging Punch, Jumping Shoulder Butt, Haymaker, Widowmaker, Suplex",
         Combos: "Bloqueio para Dashing Punch para Fist Sweep (Dizzy); Bloqueio para Widowmaker para Haymaker (dizzy); Bloqueio para Lunging Punch para Fist Sweep (Dizzy); Bloqueio para Suplex;",
         Gloria: 4,

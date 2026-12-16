@@ -58,7 +58,7 @@ function Fuuma() {
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Dashing Blade, Double Hit Kick, Dragon Punch, Foot Sweep, Jump, Kippup, Power Uppercut, Throw, Triple Strike, Wall Spring, Double Jump, Inferno Strike, Hurricane Strike, Power Up, Fireball, Improved Fireball, Criminal Upper",
+        ManobrasEspeciais: "Dashing Blade, Double Hit Kick, Dragon Punch, Foot Sweep, Jump, Kippup, Power Uppercut, Throw, Triple Strike, Wall Spring, Double Jump, Inferno Strike, Hurricane Kick, Power Up, Fireball, Improved Fireball, Criminal Upper",
         Combos: "Faca Arremessada para Dashing Blade (Dizzy), Jumping Fierce para Strong para Dragon Punch (Dizzy)",
         Gloria: 7,
         Honra: 6,
