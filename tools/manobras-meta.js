@@ -2927,7 +2927,7 @@ const manobrasMeta = {
 		Tec: "Bastão/Lança/Espada/Machado/Faca/Garra/Mangual",
 		Desc: "Esta manobra é uma adaptação do Power Uppercut armado. A diferença é que o lutador desfere um golpe uppercut ao invés de um golpe direto no final do movimento.",
 		Sis: "o Dashing Blade Uppercut pode atingir oponentes que estejam executando Manobras Aéreas. Contra tais oponentes, ele causa Knockdown além do dano.",
-		Img: null,
+		Img: "2026/12/sinclair-x-electra-dashing-blade-uppercut-672x372.png",
 	},
 	"Weapon Defense": {
 		ID: "weapon-defense",
