@@ -58,6 +58,7 @@ function Tasia() {
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
+        DuasArmas: true,
         ManobrasEspeciais: "Jump, Repeating Fireball, Yoga Teleport, Fireball, Accuracy, Power Uppercut, Hundred Hand Slap, Spinning Clothesline, Kippup",
         Combos: "Espada Jab para Espada Strong para Espada Roundhouse (Dizzy); Espada Jab para Espada Strong para Fireball (Dizzy); Bloqueio para Hundred Hand Slap (Dizzy)",
         Gloria: 6,

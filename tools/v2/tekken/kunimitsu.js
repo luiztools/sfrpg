@@ -134,6 +134,7 @@ function KunimitsuIITk4() {
         NovasTecnicas: tecnicas,
         NovasPericias: pericias,
         Armas: armas,
+        DuasArmas: true,
         ManobrasEspeciais: "Double Hit Punch, Double Hit Kick, Slide Kick, Foot Sweep, Cartwheel Kick, Flying Thrust Kick, Power Uppercut, Jump, Kippup, Throw, Air Throw, Yoga Flame, Shrouded Moon",
         Combos: "Double Hit Punch para Double Hit Kick (dizzy), Faca Jab para Power Uppercut, Shrouded Moon para Espada Fierce (dizzy), Shrouded Moon para Slide Kick para Foot Sweep, Kunai Arremessada para Yoga Flame",
         Gloria: 4,

@@ -59,6 +59,7 @@ function FulgoreKI() {
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
+        DuasArmas: true,
         ManobrasEspeciais: "Jump, Power Uppercut, Dragon Punch, Dashing Punch, Fireball, Foot Sweep, Missile Reflection, Energy Reflection, Repeating Fireball, Double Hit Kick, Yoga Teleport, Maka Wara, Slide Kick",
         Combos: "Dashing Punch para Double Hit Kick para Dragon Punch (Dizzy); Fireball para Dashing Punch (Dizzy); Dashing Punch para Slide Kick para Dragon Punch (Dizzy)",
         Gloria: 8,

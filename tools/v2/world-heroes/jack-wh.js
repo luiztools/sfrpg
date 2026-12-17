@@ -51,6 +51,7 @@ function JackWH() {
         Foco: 3,
         NovasTecnicas: tecnicas,
         Armas: armas,
+        DuasArmas: true,
         ManobrasEspeciais: "Backflip, Flying Body Spear, Jump, Kippup, Knee Basher, Shock Treatment, Throw, Tumbling Attack",
         Combos: "Tumbling Attack para Knee Basher (Dizzy), Garra Strong para Garra Strong para Shock Treatment (Dizzy), Backflip para Flying Body Spear",
         Gloria: 4,

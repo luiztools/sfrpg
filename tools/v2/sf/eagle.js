@@ -54,6 +54,7 @@ function EagleZ3() {
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
+        DuasArmas: true,
         ManobrasEspeciais: "Jump, Buffalo Punch, Triple Strike, Foot Sweep, Energy Reflection, Missile Reflection, Spinning Clothesline, Double Hit Punch",
         Combos: "Jump + Bastão Fierce para Bastão Strong (Dizzy), Bastão Jab para Bastão Jab para Bastão Berserk (Dizzy), Bastão Strong para Bastão Strong para Bastão Berserk (Dizzy), Bastão Fierce para Bastão Fierce para Bastão Berserk (Dizzy), Aparar para Triple Strike",
         Gloria: 6,

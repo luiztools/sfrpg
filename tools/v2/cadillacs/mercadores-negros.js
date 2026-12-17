@@ -185,7 +185,7 @@ function Punk() {
     pericias[0] = newCaracteristica("Demolições", 1);
 
     const armas = [];
-    armas[0] = "TNT";
+    armas[0] = "Bomba de TNT";
 
     return {
         Nome: "Punk",
@@ -256,7 +256,7 @@ function Thug() {
     pericias[0] = newCaracteristica("Demolições", 1);
 
     const armas = [];
-    armas[0] = "TNT";
+    armas[0] = "Bomba de TNT";
 
     return {
         Nome: "Thug",

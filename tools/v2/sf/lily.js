@@ -55,6 +55,7 @@ function LilySF6() {
         Foco: 3,
         NovasTecnicas: tecnicas,
         Armas: armas,
+        DuasArmas: true,
         ManobrasEspeciais: "Jump, Throw, Foot Sweep, Diving Hawk, Thunderstrike, Storm Hammer, Spinning Clothesline",
         Combos: "Diving Hawk para Forward para Clava Fierce (Dizzy); Bloqueio para Storm Hammer; Diving Hawk para Spinning Clothesline (Dizzy)",
         Gloria: 5,

@@ -56,6 +56,7 @@ function Kabal() {
         Foco: 2,
         NovasTecnicas: tecnicas,
         Armas: armas,
+        DuasArmas: true,
         ManobrasEspeciais: "Jump, Foot Sweep, Power Uppercut, Throw, Fireball, Flying Fireball, Web Spin",
         Combos: "Espada Jab para Espada Strong para Power Uppercut; Foot Sweep para Web Spin; Short para Short para Roundhouse (dizzy); Short para Short para Jab (Dizzy); Jab para Jab para Power Uppercut (dizzy);",
         Gloria: 6,

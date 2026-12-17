@@ -57,6 +57,7 @@ function AriaKI() {
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
+        DuasArmas: true,
         ManobrasEspeciais: "Jump, Throw, Fireball, Repeating Fireball, Sonic Boom, Dashing Punch, Flying Body Spear, Power Uppercut, Shockwave, Missile Reflection, Hundred Hand Slap",
         Combos: "Dashing Punch para Power Uppercut (Dizzy); Sonic Boom para Flying Body Spear; Garra Jab para Hundred Hand Slap para Repeating Fireball (Dizzy)",
         Gloria: 7,

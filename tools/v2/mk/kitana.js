@@ -8,7 +8,7 @@ function Kitana() {
     tecnicas[0] = newCaracteristica("Leque", 5);
     tecnicas[1] = newCaracteristica("Arremesso", 5);
 
-    const armas = ["Leque", "Leque Arremessado"];
+    const armas = ["Leque de Aço", "Leque Arremessado"];
 
     const talentos = [];
     talentos[0] = newCaracteristica("Procurar", 2);
@@ -64,6 +64,7 @@ function Kitana() {
         Foco: 3,
         NovasTecnicas: tecnicas,
         Armas: armas,
+        DuasArmas: true,
         ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Power Uppercut, Throw, Back Roll Throw, Wall Spring, Stunning Shout",
         Combos: "Jab para Short para Leque Fierce; Stunning Shout para Power Uppercut; Forward para Forward para Roundhouse (Dizzy); Jab para Jab para Forward (Dizzy);",
         Gloria: 3,
@@ -87,7 +88,7 @@ function KitanaMKA() {
     tecnicas[0] = newCaracteristica("Leque", 5);
     tecnicas[1] = newCaracteristica("Arremesso", 5);
 
-    const armas = ["Leque", "Leque Arremessado"];
+    const armas = ["Leque de Aço", "Leque Arremessado"];
 
     const talentos = [];
     talentos[0] = newCaracteristica("Procurar", 2);
@@ -143,6 +144,7 @@ function KitanaMKA() {
         Foco: 3,
         NovasTecnicas: tecnicas,
         Armas: armas,
+        DuasArmas: true,
         ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Throw, Back Roll Throw, Wall Spring, Stunning Shout, Power Uppercut, Dragon Punch, Jumping Shoulder Butt, Missile Reflection, Energy Reflection",
         Combos: "Jab para Short para Leque Fierce; Stunning Shout para Power Uppercut; Forward para Forward para Roundhouse (Dizzy); Jab para Jab para Forward (Dizzy);",
         Gloria: 3,

@@ -125,6 +125,7 @@ function Ferra() {
         Esportes: 4,
         Foco: 0,
         Armas: armas,
+        DuasArmas: true,
         ManobrasEspeciais: "Jump",
         Combos: "",
         Gloria: 1,

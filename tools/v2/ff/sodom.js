@@ -61,6 +61,7 @@ function Sodom() {
         Foco: 3,
         NovasTecnicas: tecnicas,
         Armas: armas,
+        DuasArmas: true,
         ManobrasEspeciais: "Jump, Slide Kick, Throw, Suplex, Air Suplex, Pile Driver, Spinning Pile Driver, Daikyou Burning",
         Combos: "Jitte Jab para Jitte Strong para Jitte Fierce (Dizzy); Bloqueio para Spinning Pile Driver; Bloqueio para Daikyou Burning",
         Gloria: 4,

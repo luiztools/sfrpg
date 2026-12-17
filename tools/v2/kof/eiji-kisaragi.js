@@ -53,6 +53,7 @@ function EijiKisaragi() {
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
+        DuasArmas: true,
         ManobrasEspeciais: "Jump, Kippup, Throw, Flying Heel Stomp, Multiple Stomp, Fireball, Improved Fireball, Psychokinetic Channeling, Wall Spring, Foot Sweep, Double Hit Kick, Sakki",
         Combos: "Strong para Roundhouse para Fierce (Dizzy); Strong para Fierce para Faca Fierce (Dizzy)",
         Gloria: 2,

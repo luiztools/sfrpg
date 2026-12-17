@@ -59,6 +59,7 @@ function AlisaTk4() {
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
+        DuasArmas: true,
         ManobrasEspeciais: "Jump, Kippup, Breakfall, Throw, Flight, Cannon Drill, Extendible Limbs, Fireball, Psychokinetic Channeling, Double Hit Kick, Cartwheel Kick, Handstand Kick, Backflip Kick, Stepping Front Kick, Foot Sweep, Dive Kick",
         Combos: "Cannon Drill para Serra Elétrica Fierce, Double Hit Kick para Cartwheel Kick (Dizzy), Foot Sweep para Dive Kick, Serra Elétrica Jab para Serra Elétrica Strong, Backflip Kick para Fireball",
         Gloria: 2,

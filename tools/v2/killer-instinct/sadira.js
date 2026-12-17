@@ -56,6 +56,7 @@ function SadiraKI() {
         Foco: 3,
         NovasTecnicas: tecnicas,
         Armas: armas,
+        DuasArmas: true,
         ManobrasEspeciais: "Jump, Throw, Air Throw, Wall Spring, Tumbling Attack, Flying Body Spear, Power Uppercut, Tiger Knee, Light Feet, Hundred Hand Slap, Backflip",
         Combos: "Tumbling Attack para Power Uppercut (Dizzy); Wall Spring para Air Throw; Garra Jab para Hundred Hand Slap para Tiger Knee (Dizzy)",
         Gloria: 4,

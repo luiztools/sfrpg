@@ -54,6 +54,7 @@ function MiraKI() {
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
+        DuasArmas: true,
         ManobrasEspeciais: "Jump, Throw, Bite, Claw, Air Throw, Flying Body Spear, Fireball, Repeating Fireball, Head Bite, Leech, Ghost Form, Regeneration, Flight",
         Combos: "Flying Body Spear para Head Bite (Dizzy); Fireball para Flying Body Spear; Garra Jab para Leech",
         Gloria: 3,

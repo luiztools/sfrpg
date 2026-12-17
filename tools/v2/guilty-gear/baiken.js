@@ -58,6 +58,7 @@ function BaikenGG() {
         Foco: 6,
         NovasTecnicas: tecnicas,
         Armas: armas,
+        DuasArmas: true,
         NovosConhecimentos: conhecimentos,
         ManobrasEspeciais: "Ax Kick, Jump, Power Uppercut, Hundred Hand Slap, Rekka Ken, Fireball, Throw, Suplex, Air Throw, Double Hit Kick, Hurricane Kick, Foot Sweep, Power Up, Condensed Energy",
         Combos: "Espada Jab para Rekka Ken para Ax Kick (Dizzy)",

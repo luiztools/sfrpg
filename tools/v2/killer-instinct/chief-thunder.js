@@ -56,6 +56,7 @@ function ChiefThunderKI() {
         Foco: 4,
         NovasTecnicas: tecnicas,
         Armas: armas,
+        DuasArmas: true,
         ManobrasEspeciais: "Jump, Foot Sweep, Power Uppercut, Stunning Shout, Spinning Clothesline, Head Butt, Thunderstrike, Diving Hawk, Double Hit Knee",
         Combos: "Spinning Clothesline para Strong para Thunderstrike (Dizzy); Machadinha para Spinning Clothesline para Foot Sweep (Dizzy); Diving Hawk para Spinning Clothesline para Thunderstrike (Dizzy)",
         Gloria: 6,

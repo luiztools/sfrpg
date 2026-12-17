@@ -56,6 +56,7 @@ function Rebecca() {
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
+        DuasArmas: true,
         ManobrasEspeciais: "Buffalo Punch, Double Hit Punch, Power Uppercut, Triple Strike, Double Hit Kick, Foot Sweep, Punch Defense, Kick Defense, Deflecting Punch, Air Throw, Throw, Jump, Kippup, Fireball, Flying Fireball, Improved Fireball",
         Combos: "Flying Fireball para Fireball para Improved Fireball (Dizzy), Double Hit Punch para Foot Sweep para Improved Fireball (Dizzy), Jumping Forward para Double Hit Kick para Double Hit Kick (Dizzy)",
         Gloria: 6,

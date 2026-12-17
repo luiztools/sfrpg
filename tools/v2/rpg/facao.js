@@ -58,6 +58,7 @@ function Facao() {
         Foco: 1,
         NovasTecnicas: tecnicas,
         Armas: armas,
+        DuasArmas: true,
         ManobrasEspeciais: "Jump, Rolling Attack, Double Hit Knee, Forward Flip Knee, Power Uppercut, Buffalo Punch, Musical Accompaniment",
         Combos: "Bloqueio para Faca Strong; Bloqueio para Faca Fierce para Faca Jab (Dizzy)",
         Gloria: 7,

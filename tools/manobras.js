@@ -143,7 +143,7 @@ const manobras = {
 	"Wind Kick": { Tec: "Chute", Vel: 0, Dano: 3, Mov: 2, FdV: 1, Vant: ["Aérea", "Esquiva de Projétil"], Sis: "Roundhouse voador com giro de corpo; Aérea; esquiva de projétil como o Jump" },
 	"Gekiro": { Tec: "Chute", Vel: 1, Dano: -1, Mov: "Um", FdV: 2, Alc: 0, Vant: ["Impacto Técnico", "Knockdown", "Aérea", "Esquiva de Projétil"], PR: [{ "Chute": 4 }, { "Esportes": 3 }, "Jump"], PP: [{ "Wu Shu": 3 }, { "Silat": 3 }, { "Kung Fu": 4 }, { "Karatê Shotokan": 4 }, { "Tae Kwon Dô": 4 }, { "Karatê Rindoukan": 4 }, { "Jiu Jitsu": 4 }, { "Outros": 5 }], Sis: "Mesmo hex; Hits = Esportes; Causa KD; Aérea; esquiva de projétil como Jump" },
 	"Flamingo Stance": { Tec: "Chute", Vel: "Especial", Dano: "Nenhum", Mov: "Especial", PR: [{ "Chute": 3 }, { "Esportes": 1 }], PP: [{ "Tae Kwon Dô": 1 }, { "Outros": 2 }], Sis: "+1 Vel em chutes; Movimento vira Um ou 1/2 (Aéreas)" },
-	"Bushin Sempu Kyaku": { Tec: "Chute", Vel: 1, Dano: -1, Mov: "Um", Chi: 1, FdV: 1, Vant: ["Impacto Técnico", "Knockdown", "Aérea", "Esquiva de Projétil", "Área"], Desv: ["Mesmo Hex"], PR: [{ "Chute": 4 }, { "Esportes": 3 }, "Jump", { Ou: [{ "Herança de Clã": 4, Obs: "somente ninjas" }, { Manobra: "Hurricane Kick", Obs: "somente Shotokan" }, { "Elemental": 4, Obs: "somente Elementais" }] }], PP: [{ "Ninjitsu": 4 }, { "Karatê Shotokan": 4 }, { "Elemental (Ar)": 4 }], Sis: "Tem de entrar no hex. Acerta todos ao redor. Hits = Esportes. Se não causar dano, acaba. KD. Manobra Aérea; esquiva de projétil como Jump." },
+	"Bushin Sempu Kyaku": { Tec: "Chute/Bastão", Vel: 1, Dano: -1, Mov: "Um", Chi: 1, FdV: 1, Vant: ["Impacto Técnico", "Knockdown", "Aérea", "Esquiva de Projétil", "Área"], Desv: ["Mesmo Hex"], PR: [{ Ou: [{ "Chute": 4 }, { "Bastão": 4 }] }, { "Esportes": 3 }, "Jump", { Ou: [{ "Herança de Clã": 4, Obs: "somente ninjas" }, { Manobra: "Hurricane Kick", Obs: "somente Shotokan" }, { "Elemental": 4, Obs: "somente Elementais" }] }], PP: [{ "Ninjitsu": 4 }, { "Karatê Shotokan": 4 }, { "Elemental (Ar)": 4 }, { "Bojutsu": 4 }], Sis: "Tem de entrar no hex. Acerta todos ao redor. Hits = Esportes. Se não causar dano, acaba. KD. Manobra Aérea; esquiva de projétil como Jump." },
 	"Take Down": { Tec: "Chute", Vel: "+0", Dano: 2, Mov: "Um", Vant: ["Knockdown"], PR: [{ "Apresamento": 3 }, { "Chute": 3 }], PP: [{ "Tae Kwon Dô": 2 }, { "Ninjitsu": 2 }, { "Maculelê": 2 }, { "Lua": 2 }, { "Ninjitsu Espanhol": 2 }, { "Kung Fu": 3 }, { "Wu Shu": 3 }, { "Outros": 4 }], Sis: "Apresamento. KD." },
 	"Flying Kick": { Tec: "Chute", Vel: "+0", Dano: 3, Mov: 2, FdV: 1, Vant: ["Knockdown", "Aérea"], PR: [{ "Chute": 3 }, { "Esportes": 4 }, "Jump"], PP: [{ "Kung Fu": 2, Exceto: ["Tigre", "Louva-a-Deus"] }, { "Jeet Kune Dô": 3 }, { "Wu Shu": 3 }, { "Forças Especiais": 4 }, { "Outros": 5 }], Sis: "Aérea. KD." },
 	"Bicycle Kick": { Tec: "Chute", Vel: 0, Dano: 0, Mov: 1, FdV: 1, Vant: ["Aérea", "Impacto Dinâmico", "Knockback"], PR: [{ "Chute": 4 }, "Flying Kick"], PP: [{ "Kung Fu": 4, Exceto: ["Wudang"] }, { "Wu Shu": 5 }], Sis: "Linha Reta; causando dano toda vez que entra no hex da vítima; o alvo recua um hex; Aérea" },
@@ -408,8 +408,8 @@ const armas = {
 	"Clava Grande": { Tec: "Bastão", Vel: -1, Dano: 3, Mov: 0, Estr: 3, Durab: 8, Sis: "Clava enorme e pesada, às vezes cravejada de espinhos. Empunhadura: Duas Mãos." },
 	"Bastão": { Tec: "Bastão", Vel: 1, Dano: 1, Mov: 1, Estr: 2, Durab: 8, Sis: "" },
 	"Bastão Curto": { Tec: "Bastão", Vel: 1, Dano: 0, Mov: 1, Estr: 3, Durab: 8, Sis: "" },
-	"Bastão Curto Reforçado": { Tec: "Bastão", Vel: -1, Dano: 1, Mov: 1, Estr: 4, Durab: 8, Sis: "" },
-	"Bazuca": { Tec: "Armas de Fogo", Vel: -4, Dano: 12, Mov: "-", Sis: "A explosão do míssil atinge todos dentro de uma área de 5 hex de raio. Recarregar uma bazuca requer um turno inteiro." },
+	"Bastão Curto Reforçado": { Tec: "Bastão", Vel: 1, Dano: 1, Mov: 1, Estr: 4, Durab: 8, Sis: "" },
+	"Bazuca": { Tec: "Armas de Fogo", Vel: -4, Dano: "Doze", Mov: "-", Sis: "A explosão do míssil atinge todos dentro de uma área de 5 hex de raio. Recarregar uma bazuca requer um turno inteiro." },
 	"Bo": { Tec: "Bastão", Vel: 0, Dano: 2, Mov: 1, Estr: 2, Durab: 8, Sis: "Duas Mãos" },
 	"Bokken": { Tec: "Espada", Vel: 1, Dano: 3, Mov: 0, Estr: 2, Durab: 4, Sis: "" },
 	"Bumerangue": { Tec: "Soco", Vel: 2, Dano: 1, Mov: "Nenhum", Estr: 4, Durab: 6, Sis: "Bumerangue de lâmina afiada usado de perto, na mão. Empunhadura: Uma Mão." },
@@ -418,11 +418,12 @@ const armas = {
 	"Cassetete": { Tec: "Bastão", Vel: 1, Dano: 0, Mov: 1, Estr: 3, Durab: 8, Sis: "" },
 	"Canivete": { Tec: "Faca", Vel: 2, Dano: 2, Mov: 0, Estr: 3, Durab: 4, Sis: "Empunhadura: Uma Mão." },
 	"Chakram": { Tec: "Arremesso", Vel: 1, Dano: 1, Mov: -3, Alc: "Força+Arremesso", Sis: "Precisa ser buscado após arremessado." },
+	"Guarda-Chuva": { Tec: "Arremesso", Vel: 1, Dano: 1, Mov: -3, Alc: "Força+Arremesso", Sis: "Precisa ser buscado após arremessado." },
 	"Chapéu-Lâmina": { Tec: "Chapéu", Vel: 0, Dano: 2, Mov: 0, Estr: 4, Durab: 4 },
 	"Chapéu Arremessado": { Tec: "Arremesso", Vel: 0, Dano: 2, Mov: "Nenhum", Alc: "Força+Arremesso", Sis: "Precisa ser buscado após arremessado." },
 	"Carta de Baralho": { Tec: "Garra", Vel: 1, Dano: 1, Mov: 0, Sis: "Cartas de baralho afiadas. Empunhadura: Uma Mão." },
 	"Carta Arremessada": { Tec: "Arremesso", Vel: 1, Dano: -2, Mov: 0, Alc: "Força+Arremesso", Sis: "1 hit por ponto em Arremesso" },
-	"Cestus": { Tec: "Soco", Passiva: true, Vel: 0, Dano: 2, Mov: 0, Estr: 5, Durab: 6, Sis: "Deve ser usado com manobras de Soco. +1 ABS em Bloqueios." },
+	"Cestus": { Tec: "Soco", Passiva: true, Vel: 0, Dano: 2, Mov: 0, Estr: 5, Durab: 6, BloqueioAbs: 1, Sis: "Deve ser usado com manobras de Soco. +1 ABS em Bloqueios." },
 	"Chicote": { Tec: "Chicote", Vel: -1, Dano: 2, Mov: "Nenhum", Alc: 6, Estr: 3, Durab: 6 },
 	"Escudo": { Tec: "Soco", Vel: 0, Dano: 0, Mov: -1, Escudo: true, Estr: 4, Durab: 10, Sis: "+3 ABS em Aparar, +2 ABS em manobras de Bloqueio. Empunhadura: Uma Mão." },
 	"Escudo de Madeira": { Tec: "Soco", Vel: 0, Dano: 0, Mov: -1, Escudo: true, Estr: 4, Durab: 6, Sis: "+3 ABS em Aparar, +2 ABS em manobras de Bloqueio. Empunhadura: Uma Mão." },
@@ -432,6 +433,7 @@ const armas = {
 	"Chicote Elétrico": { Tec: "Chicote", Vel: -1, Dano: 2, Mov: "Nenhum", Alc: 6, Sis: "Chicote com a ponta eletrificada; gastando 1 Chi, +1 de Dano (choque) no golpe." },
 	"Cimitarra": { Tec: "Espada", Vel: 0, Dano: 3, Mov: 0, Estr: 4, Durab: 8, Sis: "Empunhadura: Variável" },
 	"Corrente": { Tec: "Chicote", Vel: 0, Dano: 2, Mov: -2, Alc: 2, Estr: 5, Durab: 6 },
+	"Pilar de Pedra": { Tec: "Machado", Vel: -2, Dano: 5, Mov: -2, Estr: 5, Durab: 10, Sis: "Pilar de pedra, como o de Wan Fu. Empunhadura: Duas Mãos." },
 	"Bola de Ferro": { Tec: "Chicote", Vel: -2, Dano: 5, Mov: -2, Estr: 5, Durab: 10, Sis: "Bola de ferro de prisioneiro presa a uma corrente, como a de Chang Koehan. Empunhadura: Duas Mãos." },
 	"Bola de Basquete": { Tec: "Arremesso", Vel: 0, Dano: 0, Mov: 0, Alc: "Força+Arremesso", Sis: "Projétil; volta à mão do dono, exceto em falha crítica ou se o oponente esquivar. Usada por Lucky Glauber." },
 	"Escopeta": { Tec: "Armas de Fogo", Vel: 1, Dano: 2, Mov: "-", Sis: "2 Hits" },
@@ -455,6 +457,7 @@ const armas = {
 	"Garra": { Tec: "Garra", Passiva: true, Vel: 1, Dano: 1, Mov: 0, Estr: 5, Durab: 6, Sis: "Pode usar Apresamentos pois não restringe as mãos. Modificadores somam ao Tumbling Attack e outras manobras que aceitam garras." },
 	"Katana": { Tec: "Espada", Vel: 1, Dano: 3, Mov: 0, Estr: 4, Durab: 8, Sis: "Empunhadura: Variável" },
 	"Katar": { Tec: "Faca", Vel: 2, Dano: 3, Mov: 0, Estr: 5, Durab: 6, Sis: "+1 ABS contra armas com lâmina ao bloquear." },
+	"Krayfish Klaw": { Tec: "Soco", Passiva: true, ItemComManobras: true, Post: "neinhalt-sieger", Vel: -1, Dano: 2, Mov: 1, BloqueioAbs: 2, Sis: "Manopla mecânica exclusiva de Neinhalt Sieger. Deve ser usada com manobras de Soco. +2 ABS em Bloqueios." },
 	"Kris": { Tec: "Faca", Vel: 2, Dano: 2, Mov: 0, Estr: 4, Durab: 8, Sis: "" },
 	"Kunai Arremessada": { Tec: "Arremesso", Vel: 1, Dano: -1, Mov: -1, Alc: "Força+Arremesso", Sis: "1 Hit para cada 2 pontos em Arremesso (arredondado para baixo). Carrega cerca de 9, gastas após o arremesso. Nas manobras especiais, só uma kunai (manobra de um hit) ou o número de kunais que a manobra permite (2 hits, 3 hits etc.)." },
 	"Kunai": { Tec: "Faca", Vel: 1, Dano: -1, Mov: -1, Estr: 4, Durab: 6 },
@@ -462,15 +465,16 @@ const armas = {
 	"Kusarigama": { Tec: "Chicote", Vel: 0, Dano: 3, Mov: -2, Alc: 2, Estr: 5, Durab: 6, Sis: "Alcance: 2 hex" },
 	"Lança": { Tec: "Lança", Vel: 0, Dano: 3, Mov: 1, Estr: 2, Durab: 8, Sis: "Empunhadura: Variável" },
 	"Lança Arremessada": { Tec: "Arremesso", Vel: -1, Dano: 3, Mov: "Nenhum", Alc: "Força+Arremesso" },
-	"Laser": { Tec: "Armas de Fogo", Vel: 2, Dano: 5, Mov: "-", Sis: "Dano fixo agravado Agravado. Apresamento Sustentado (se causar dano), max 6 turnos" },
+	"Laser": { Tec: "Armas de Fogo", Vel: 2, Dano: "Cinco", Mov: "-", Sis: "Dano fixo agravado Agravado. Apresamento Sustentado (se causar dano), max 6 turnos" },
 	"Leque": { Tec: "Leque", Vel: 0, Dano: 2, Mov: 0, Estr: 4, Durab: 4 },
 	"Leque Arremessado": { Tec: "Arremesso", Vel: 0, Dano: 2, Mov: "Nenhum", Alc: "Força+Arremesso", Sis: "Precisa ser buscado após arremessado." },
+	"Leque de Aço": { Tec: "Leque", Vel: 0, Dano: 2, Mov: 1, Estr: 4, Durab: 4, Sis: "Armação de aço e pontas afiadas. Empunhadura: Uma Mão." },
 	"Machadinha": { Tec: "Faca", Vel: 1, Dano: 2, Mov: 0, Estr: 4, Durab: 6, Sis: "" },
 	"Machadinha Arremessada": { Tec: "Arremesso", Vel: 1, Dano: 2, Mov: 0, Alc: "Força+Arremesso", Sis: "Precisa ser buscada após arremessada." },
 	"Machado Curto": { Tec: "Machado", Vel: 1, Dano: 2, Mov: 0, Estr: 4, Durab: 8, Sis: "" },
 	"Machado Grande": { Tec: "Machado", Vel: -1, Dano: 4, Mov: -1, Estr: 4, Durab: 10, Sis: "Empunhadura: Duas Mãos" },
 	"Maça-Estrela": { Tec: "Chicote", Vel: -1, Dano: 2, Mov: "Nenhum", Alc: 2, Estr: 5, Durab: 10, Sis: "Alcance: 2 hex. A corrente estrangula como um Garrote no mesmo hex, usando também a outra mão." },
-	"Martelo de Guerra": { Tec: "Martelo", Vel: -1, Dano: 3, Mov: 0, Estr: 5, Durab: 10, Sis: "Empunhadura: Duas Mãos" },
+	"Martelo de Guerra": { Tec: "Machado", Vel: -1, Dano: 3, Mov: 0, Estr: 5, Durab: 10, Sis: "Empunhadura: Duas Mãos" },
 	"Martelo Arremessado": { Tec: "Arremesso", Vel: -1, Dano: 4, Mov: "Nenhum", Alc: "Força" },
 	"Naginata": { Tec: "Lança", Vel: 0, Dano: 4, Mov: 0, Estr: 3, Durab: 8, Sis: "Empunhadura: Duas Mãos" },
 	"Naginata Arremessada": { Tec: "Arremesso", Vel: 0, Dano: 4, Mov: "Nenhum", Alc: "Força+Arremesso" },
@@ -481,9 +485,9 @@ const armas = {
 	"Nunchaku": { Tec: "Mangual", Vel: 1, Dano: 2, Mov: 0, Estr: 4, Durab: 6, Sis: "Empunhadura: Uma Mão" },
 	"Garrafa": { Tec: "Mangual", Vel: 1, Dano: 0, Mov: 0, Sis: "Empunhadura: Uma Mão. Cabaça presa a um cordão curto, como a de Chin Gentsai." },
 	"Pata": { Tec: "Espada", Vel: -2, Dano: 3, Mov: 0, Estr: 4, Durab: 8, Sis: "ver descrição" },
-	"Molotov": { Tec: "Arremesso", Vel: 0, Dano: 6, Mov: "Nenhum", Alc: "Força+Arremesso", Sis: "Raio de 3 hexes." },
-	"Granada": { Tec: "Arremesso", Vel: 0, Dano: 6, Mov: "Nenhum", Alc: "Força+Arremesso", Sis: "Raio de 3 hexes." },
-	"Granada de Gelo": { Tec: "Arremesso", Vel: 0, Dano: 0, Mov: "Nenhum", Alc: "Força+Arremesso", Sis: "Raio de 3 hexes. Igual Ice Blast." },
+	"Molotov": { Tec: "Arremesso", Vel: 0, Dano: "Seis", Mov: "Nenhum", Alc: "Força+Arremesso", Sis: "Raio de 3 hexes." },
+	"Granada": { Tec: "Arremesso", Vel: 0, Dano: "Seis", Mov: "Nenhum", Alc: "Força+Arremesso", Sis: "Raio de 3 hexes." },
+	"Granada de Gelo": { Tec: "Arremesso", Vel: 0, Dano: "Seis", Mov: "Nenhum", Alc: "Força+Arremesso", Sis: "Raio de 3 hexes. Igual Ice Blast." },
 	"Flashbang": { Tec: "Arremesso", Vel: 0, Dano: "Nenhum", Mov: "Nenhum", Alc: "Força+Arremesso", Sis: "Granada de luz (Estel Aguirre, Streets of Rage 4). Raio de 3 hexes. Não causa dano: quem estiver no raio fica Dizzy no turno seguinte se falhar num teste de Vigor (dif. 6). Uso único." },
 	"Frasco de Veneno": { Tec: "Arremesso", Vel: 0, Dano: 2, Mov: "Nenhum", Alc: "Força+Arremesso", Sis: "Frasco que se quebra numa poça de veneno de 1 hex de raio. Como a Venom: quem for atingido perde 1 Saúde automática e tem -1 de Velocidade em cada um dos 2 turnos seguintes. Uso único." },
 	"Frasco Elétrico": { Tec: "Arremesso", Vel: 0, Dano: 2, Mov: "Nenhum", Alc: "Força+Arremesso", Sis: "Frasco que se quebra num choque de 1 hex de raio. Como a Flashbang: quem for atingido fica Dizzy no turno seguinte se falhar num teste de Vigor (dif. 6). Uso único." },
@@ -494,7 +498,7 @@ const armas = {
 	"Pistola Pesada": { Tec: "Armas de Fogo", Vel: 2, Dano: 4, Mov: "-", Sis: "" },
 	"Rapier": { Tec: "Espada", Vel: 2, Dano: 1, Mov: 1, Estr: 3, Durab: 6, Sis: "Empunhadura: Uma Mão." },
 	"Sabre": { Tec: "Espada", Vel: 1, Dano: 3, Mov: 0, Estr: 4, Durab: 8, Sis: "" },
-	"Sabre de Esgrima": { Tec: "Espada", Vel: 1, Dano: 1, Mov: 1, Estr: 3, Durab: 6, Sis: "+1 ABS em Bloqueios." },
+	"Sabre de Esgrima": { Tec: "Espada", Vel: 1, Dano: 1, Mov: 1, Estr: 3, Durab: 6, BloqueioAbs: 1, Sis: "+1 ABS em Bloqueios." },
 	"Sai": { Tec: "Faca", Vel: 1, Dano: 0, Mov: 0, Estr: 4, Durab: 8, Sis: "+1 ABS para Aparar e +2 para desarmar" },
 	"Sai Arremessada": { Tec: "Arremesso", Vel: 0, Dano: 0, Mov: 0, Alc: "Força+Arremesso" },
 	"Shinai": { Tec: "Espada", Vel: 1, Dano: 3, Mov: 0, Estr: 2, Durab: 4, Sis: "" },
@@ -504,7 +508,7 @@ const armas = {
 	"Shuko": { Tec: "Soco", Passiva: true, Vel: 0, Dano: 1, Mov: 0, Estr: 5, Durab: 6, Sis: "Deve ser usado com manobras de Soco." },
 	"Soco Inglês": { Tec: "Soco", Passiva: true, Vel: 0, Dano: 1, Mov: 0, Estr: 5, Durab: 6, Sis: "Deve ser usado com manobras de Soco." },
 	"Submetralhadora": { Tec: "Armas de Fogo", Vel: 2, Dano: "1/1", Mov: "-", Sis: "2 Hits" },
-	"Tonfa": { Tec: "Bastão", Vel: 0, Dano: 1, Mov: 0, Estr: 3, Durab: 8, Sis: "+1 ABS ao bloquear." },
+	"Tonfa": { Tec: "Bastão", Vel: 0, Dano: 1, Mov: 0, Estr: 3, Durab: 8, BloqueioAbs: 1, Sis: "+1 ABS ao bloquear." },
 	"Bengala": { Tec: "Bastão", Vel: 0, Dano: 1, Mov: 0, Estr: 2, Durab: 4, Sis: "Empunhadura: Uma Mão." },
 	"Tonfa de Ferro": { Tec: "Bastão", Vel: 0, Dano: 3, Mov: 0, Estr: 4, Durab: 8, Sis: "" },
 	"Wakizashi": { Tec: "Faca", Vel: 1, Dano: 2, Mov: 0, Estr: 4, Durab: 8, Sis: "Empunhadura: Uma Mão." },
@@ -517,12 +521,13 @@ const armas = {
 	"Metralhadora Grande": { Tec: "Armas de Fogo", Vel: -2, Dano: "4/4/4/4", Mov: "-", Sis: "4 Hits (faz o teste de dano 4 vezes). Empunhadura: Duas Mãos." },
 	"Metralhadora Acoplada": { Tec: "Armas de Fogo", Vel: 1, Dano: "2/2/2/2", Mov: "-", Sis: "Metralhadora embutida no corpo (Fulgore). Precisa de um turno para armá-la. 4 Hits (faz o teste de dano 4 vezes)." },
 	"Serra Elétrica": { Tec: "Serra Elétrica", Vel: -2, Dano: 5, Mov: -1, Estr: 4, Durab: 10, Sis: "Empunhadura: Duas Mãos." },
+	"Engrenagens": { Tec: "Cibernético", Post: "ocha-maro", Vel: -2, Dano: 5, Mov: -1, Estr: 4, Durab: 10, Sis: "Engrenagens de ferro exclusivas de Ocha-Maro, parte do seu corpo mecânico; usadas também no lugar dos chutes." },
 	"Tridente": { Tec: "Lança", Vel: 0, Dano: 2, Mov: 1, Alc: 2, Estr: 3, Durab: 8, Sis: "Empunhadura: Variável" },
 	//armas de Cadillacs & Dinossauros
 	"Espingarda": { Tec: "Armas de Fogo", Vel: 0, Dano: "4/4", Mov: "-", Sis: "Espingarda de dois canos. 2 Hits (faz o teste de dano 2 vezes). Distância: 18 hex + Destreza. Munição: 6." },
 	"Uzi": { Tec: "Armas de Fogo", Vel: 2, Dano: 3, Mov: "-", Sis: "Metralhadora de mão automática, de disparo rápido. Distância: 48 hex + Destreza. Munição: 33." },
 	"M-16": { Tec: "Armas de Fogo", Vel: 1, Dano: 4, Mov: "-", Sis: "Rifle de combate automático. Distância: 48 hex + Destreza. Munição: 43. Sem balas, pode ser usado como arma branca." },
-	"TNT": { Tec: "Arremesso", Vel: 0, Dano: 6, Mov: "Nenhum", Alc: "Força+Arremesso", Sis: "Banana de dinamite acesa: explode 1 turno depois de lançada. Raio de 3 hexes." },
+	"Bomba de TNT": { Tec: "Arremesso", Vel: -6, Dano: "Nove", Mov: "Nenhum", Alc: "Força+Arremesso", Sis: "Banana de dinamite acesa: explode 1 turno depois de lançada. Raio de 6 hexes." },
 	"Barril": { Tec: "Arremesso", Vel: 0, Dano: 2, Mov: "Nenhum", Sis: "Exige Força + Arremesso 8 para levantar; pode ser atirado a Força - 2 hexes. Empunhadura: Duas Mãos. Não pode ser usada com manobras especiais." },
 	"Pedra": { Tec: "Arremesso", Vel: -2, Dano: 0, Mov: "Nenhum", Alc: "Força", Sis: "Projétil. Alcance e dano iguais à Força; só pode ser usada uma vez. Empunhadura: Uma Mão. Não pode ser usada com manobras especiais." },
 	"Tocha": { Tec: "Bastão", Vel: 0, Dano: 1, Mov: 0, Estr: 2, Durab: 4, Sis: "Dano por fogo." },
@@ -538,7 +543,7 @@ const armas = {
 	"Baioneta": { Tec: "Lança", Vel: 0, Dano: 2, Mov: 0, Alc: 2, Estr: 4, Durab: 8, Sis: "Deve ser acoplada em um rifle. Alcance 2 hex. Empunhadura: Duas Mãos." },
 	"Bisento": { Tec: "Lança", Vel: -1, Dano: 4, Mov: 0, Alc: 2, Estr: 3, Durab: 8, Sis: "Alcance 2 hex. Empunhadura: Duas Mãos." },
 	"Jumonji Yari": { Tec: "Lança", Vel: 0, Dano: 2, Mov: 1, Alc: 2, Estr: 3, Durab: 8, Sis: "Alcance 2 hex. Empunhadura: Duas Mãos." },
-	"Nagamaki": { Tec: "Lança", Vel: 0, Dano: 3, Mov: 1, Estr: 3, Durab: 8, Alc: 2, Sis: "Empunhadura: Duas Mãos." },
+	"Nagamaki": { Tec: "Lança", Vel: 0, Dano: 3, Mov: 1, Estr: 3, Durab: 8, Sis: "Empunhadura: Duas Mãos." },
 	"Sodegarami": { Tec: "Lança", Vel: 0, Dano: 1, Mov: 1, Alc: 2, Estr: 3, Durab: 8, Sis: "Alcance 2 hex, imobiliza. Empunhadura: Duas Mãos." },
 	"Sasumata": { Tec: "Lança", Vel: 0, Dano: 1, Mov: 1, Alc: 2, Estr: 3, Durab: 8, Sis: "Alcance 2 hex, imobiliza. Empunhadura: Duas Mãos." },
 	"Nodachi": { Tec: "Espada", Vel: 0, Dano: 4, Mov: 0, Estr: 4, Durab: 8, Sis: "Empunhadura: Duas Mãos." },
@@ -549,9 +554,9 @@ const armas = {
 	"Kukri": { Tec: "Faca", Vel: 2, Dano: 2, Mov: 0, Estr: 4, Durab: 8, Sis: "Empunhadura: Uma Mão." },
 	"Cutelo": { Tec: "Machado", Vel: 0, Dano: 2, Mov: 0, Estr: 4, Durab: 6, Sis: "Empunhadura: Uma Mão." },
 	"Escudo Pesado": { Tec: "Soco", Vel: -1, Dano: 1, Mov: -1, Escudo: true, Estr: 4, Durab: 10, Sis: "+3 ABS em Aparar, +2 ABS em manobras de Bloqueio. Empunhadura: Uma Mão." },
-	"Maça de Combate": { Tec: "Martelo", Vel: 0, Dano: 3, Mov: 0, Estr: 5, Durab: 10, Sis: "Empunhadura: Variável." },
-	"Marreta": { Tec: "Martelo", Vel: -1, Dano: 4, Mov: 0, Estr: 5, Durab: 10, Sis: "Empunhadura: Duas Mãos." },
-	"Martelo Comum": { Tec: "Martelo", Vel: 0, Dano: 1, Mov: 0, Estr: 5, Durab: 10, Sis: "Empunhadura: Uma Mão." },
+	"Maça de Combate": { Tec: "Machado", Vel: 0, Dano: 3, Mov: 0, Estr: 5, Durab: 10, Sis: "Empunhadura: Variável." },
+	"Marreta": { Tec: "Machado", Vel: -1, Dano: 4, Mov: 0, Estr: 5, Durab: 10, Sis: "Empunhadura: Duas Mãos." },
+	"Martelo Comum": { Tec: "Machado", Vel: 0, Dano: 1, Mov: 0, Estr: 5, Durab: 10, Sis: "Empunhadura: Uma Mão." },
 	"Macuahuitl": { Tec: "Bastão", Vel: 0, Dano: 3, Mov: -1, Estr: 3, Durab: 6, Sis: "Clava com lâminas de obsidiana. Empunhadura: Duas Mãos." },
 	"Mangual": { Tec: "Mangual", Vel: 0, Dano: 3, Mov: -1, Estr: 4, Durab: 8, Sis: "Empunhadura: Variável." },
 	"San Tien Kwan": { Tec: "Mangual", Vel: -1, Dano: 3, Mov: 1, Estr: 4, Durab: 8, Sis: "+1 ABS em Aparar. Empunhadura: Duas Mãos." },
@@ -707,9 +712,10 @@ function npcComItem(npc, manobra, item) {
 }
 
 //Arma Mágica com modificadores reforçados (entrada própria em armas, com o nome do item, como Fuenken e Furaiken) não pode ter
-//manobras, e Item Mágico com manobras não reforça a arma (post item-de-poder). Devolve a mensagem de erro ou "".
+//manobras, e Item Mágico com manobras não reforça a arma (post item-de-poder). ItemComManobras marca a arma exclusiva cujos modificadores
+//são os da própria fonte, e não um reforço (Krayfish Klaw). Devolve a mensagem de erro ou "".
 function erroItemArmaComManobras(npc) {
-	const ruins = itensDePoder(npc).filter(i => i.Manobras.length && armas[i.Nome] && (npc.Armas || []).includes(i.Nome));
+	const ruins = itensDePoder(npc).filter(i => i.Manobras.length && armas[i.Nome] && !armas[i.Nome].ItemComManobras && (npc.Armas || []).includes(i.Nome));
 	return ruins.map(i => `Item de Poder ${i.Nome}: arma reforçada não pode ter manobras`).join("; ");
 }
 
@@ -916,8 +922,12 @@ function calculaVelocidadeArmaFogo(npc, arma) {
 	return npc.Raciocinio + parseInt(arma.Vel);
 }
 
+//Dano por extenso nas armas (explosivos: Granada "Seis", Bomba de TNT "Nove", Bazuca "Doze") é fixo: não soma Força nem técnica
+const DANOS_FIXOS = { "Seis": 6, "Nove": 9, "Doze": 12 };
+
 function calculaDanoArmaFogo(npc, arma) {
 	if (arma.Dano === "Especial") return "Esp.";
+	if (DANOS_FIXOS[arma.Dano]) return DANOS_FIXOS[arma.Dano];
 	const modTecnica = tecnicaDaArma(npc, arma);
 
 	//metralhadoras e outras armas de vários hits
@@ -979,6 +989,7 @@ function calculaDanoArma(npc, arma, manobra) {
 	}
 
 	if (manobra.Dano === undefined || arma.Dano === undefined || semModificador(manobra.Dano) || semModificador(arma.Dano)) return "-";
+	if (DANOS_FIXOS[arma.Dano]) return DANOS_FIXOS[arma.Dano];
 
 	//dano de manobras que dão vários hits
 	if (typeof manobra.Dano === "string" && manobra.Dano.indexOf("/") !== -1) {
@@ -990,6 +1001,7 @@ function calculaDanoArma(npc, arma, manobra) {
 }
 
 function calculaDanoArmaDistancia(npc, arma) {
+	if (DANOS_FIXOS[arma.Dano]) return DANOS_FIXOS[arma.Dano];
 	const modTecnica = tecnicaDaArma(npc, arma);
 	return npc.Forca + modTecnica + arma.Dano;
 }
@@ -1113,7 +1125,7 @@ function calculaDanoBase(npc, manobra) {
 		return "ABS" + (npc["Vigor"] + npc["Bloqueio"] + 4) + " ou " + (npc["Vigor"] + npc["Bloqueio"] - 2);
 
 	if (manobra.Nome === "Weapon Defense")
-		return absWeaponDefense(npc);
+		return npc.DuasArmas ? somaAbs(absWeaponDefense(npc), 1) : absWeaponDefense(npc);
 
 	if (manobra.Nome === "Stone")
 		return npc["Força"] + npc["Foco"];
@@ -1594,6 +1606,13 @@ function armaCorpoACorpo() {
 	return Object.assign({}, armas["Bastão Improvisado"], { Sis: "Como bastão improvisado" });
 }
 
+//Ficha com DuasArmas: true (luta com duas armas brancas corpo-a-corpo ao mesmo tempo; post armas-brancas, "Lutando com Duas Armas"):
+//+1 ABS na defesa, em vermelho, na Aparar e na Weapon Defense; no Deflecting Weapon (a coluna Dano é do contra-ataque) vira aviso no Especial
+function danoArmaNaTabela(npc, arma, manobra) {
+	const dano = calculaDanoArma(npc, arma, manobra);
+	return manobra.Nome === "Aparar" && npc.DuasArmas ? somaAbs(dano, 1) : dano;
+}
+
 function linhasManobrasComArma(npc, nomeArma, arma) {
 	let html = "";
 	MANOBRAS_COM_ARMAS.forEach((nomeManobra) => {
@@ -1602,7 +1621,7 @@ function linhasManobrasComArma(npc, nomeArma, arma) {
 
 		html += `<tr><td>${nomeArma} ${nomeManobra}</td>
 			<td>${calculaVelocidadeArma(npc, arma, manobra)}</td>
-			<td>${calculaDanoArma(npc, arma, manobra)}</td>
+			<td>${danoArmaNaTabela(npc, arma, manobra)}</td>
 			<td>${calculaMovimentoArma(npc, arma, manobra)}</td>
 			<td>${nomeManobra === "Aparar" ? "" : calculaAlcanceArma(arma)}</td>
 			<td>${manobra.FdV ? manobra.FdV + " FdV" : ""}</td>
@@ -1631,6 +1650,10 @@ function linhasManobrasComEscudo(npc, nomeEscudo, escudo) {
 	return html;
 }
 
+function bonusBloqueioArmas(npc) {
+	return Math.max(0, ...(npc.Armas || []).map(n => (armas[(n + "").trim()] || {}).BloqueioAbs || 0));
+}
+
 function escudosDoNpc(npc) {
 	return (npc.Armas || []).map(n => (n + "").trim()).filter(n => armas[n] && armas[n].Escudo);
 }
@@ -1656,9 +1679,9 @@ function erroEscudoDuasMaos(npc) {
 	return duasMaos.length ? `${duasMaos.join(", ")}: arma de duas mãos não pode ser usada com escudo!` : "";
 }
 
-//ABS com bônus de escudo ou armadura: em vermelho, como a Vel e o Mov com penalidade
+//ABS com bônus de escudo, armadura ou arma: em vermelho, como a Vel e o Mov com penalidade
 function absVermelho(texto) {
-	return `<span style="color:red;" title="Com o bônus de Absorção de armadura/escudo">${texto}</span>`;
+	return `<span style="color:red;" title="Com o bônus de Absorção de armadura/escudo/arma">${texto}</span>`;
 }
 
 //soma o bônus nos valores de ABS de uma célula de Dano ("ABS9", "ABS13 ou 7", "ABS12 vs. Espada; ABS6 vs. outros", "ABS9 e 8")
@@ -1669,7 +1692,7 @@ function somaAbs(texto, bonus) {
 	return absVermelho(limpo.replace(/ABS(\d+)(?: ou (\d+))?/g, (m, a, b) => "ABS" + (parseInt(a) + bonus) + (b !== undefined ? " ou " + (parseInt(b) + bonus) : "")));
 }
 
-function aplicaPenalidade(valor, mod, minimo) {
+function aplicaPenalidade(valor, mod, minimo, titulo = "Com a penalidade de armadura/escudo") {
 	//valor já em vermelho (Tumbling Attack com arma): soma a penalidade ao número e mantém o vermelho
 	const vermelho = /^<span style="color:red;"( title="[^"]*")>(-?\d+)<\/span>$/.exec(valor);
 	if (vermelho) {
@@ -1683,7 +1706,7 @@ function aplicaPenalidade(valor, mod, minimo) {
 		const v = parseInt(p) + mod;
 		return minimo !== undefined && v < minimo ? minimo : v;
 	}).join("/");
-	return mudou ? `<span style="color:red;" title="Com a penalidade de armadura/escudo">${novo}</span>` : valor;
+	return mudou ? `<span style="color:red;" title="${titulo}">${novo}</span>` : valor;
 }
 
 //aplica nas linhas da tabela geral (7 colunas) as penalidades de Vel e Mov e o bônus de Absorção (Abs) das armaduras nas defesas;
@@ -1730,12 +1753,18 @@ function linhasArmasPassivas(npc) {
 	const sinal = (n) => (parseInt(n) >= 0 ? "+" : "") + parseInt(n);
 	let html = "";
 	const vistas = [];
+	//arma passiva de Soco que soma nas manobras (só a de maior soma); as de outras técnicas já entram nas linhas da própria arma
+	const emUso = armaPassivaSoco(npc, { Tec: "Soco" });
 	(npc.Armas || []).map(n => (n + "").trim()).forEach(nome => {
 		const a = armas[nome];
 		if (!a || !a.Passiva || vistas.includes(nome)) return;
 		vistas.push(nome);
 		const efeito = `Arma passiva: ${sinal(a.Vel)} VEL, ${sinal(a.Dano)} DAN, ${sinal(a.Mov)} MOV nas manobras que usam a arma.${a.Sis ? " " + a.Sis : ""}`;
-		html += `<tr><td><a href='/post/armas-brancas' target='_blank'>${nome}</a></td><td></td><td>${estilizaSistema(efeito)}</td></tr>\r\n`;
+		let aviso = `VEL, DAN e MOV já aplicados nas linhas de ${nome} na tabela`;
+		if (a.Tec === "Soco")
+			aviso = emUso && emUso.nome === nome ? "VEL, DAN e MOV já aplicados em vermelho nas manobras de Soco da tabela" : `Não somada: nas manobras de Soco vale ${emUso.nome}`;
+		if (a.BloqueioAbs && a.BloqueioAbs === bonusBloqueioArmas(npc)) aviso += `; +${a.BloqueioAbs} ABS já somado nas manobras de Bloqueio`;
+		html += `<tr><td><a href='/post/${a.Post || "armas-brancas"}' target='_blank'>${nome}</a></td><td></td><td>${estilizaSistema(efeito)} <span style="color:red;">(${aviso})</span></td></tr>\r\n`;
 	});
 	return html;
 }
@@ -1747,6 +1776,34 @@ function custoManobra(manobra) {
 	return custo;
 }
 
+//Light Feet (post light-feet): +1 MOV passivo em todas as manobras, também em vermelho e sem mudar movimento fixo ou Nenhum;
+//aplicado na tabela pronta, antes das penalidades de armadura/escudo, e soma com o Balance
+function aplicaLightFeet(html) {
+	return html.replace(/<tr([^>]*)>([\s\S]*?)<\/tr>/g, (linha, atributos, inner) => {
+		const celulas = celulasDaLinha(inner);
+		if (celulas.length !== 7) return linha;
+		const m = /^(<td[^>]*>)([\s\S]*)(<\/td>)$/.exec(celulas[3]);
+		if (m && m[2].trim()) celulas[3] = m[1] + aplicaPenalidade(m[2].trim(), 1, 0, "Com o +1 de Light Feet") + m[3];
+		return `<tr${atributos}>${celulas.join("")}</tr>`;
+	});
+}
+
+//Balance (post balance): +1 MOV nas manobras aéreas (Vant "Aérea"), em vermelho; movimento fixo (Um, Dois...) ou Nenhum não muda
+//observação na tabela de Buffs/Passivas (só nela: as cartas não somam esses bônus)
+const AVISOS_BONUS_APLICADO = {
+	"Balance": "Bônus já aplicado em vermelho na tabela",
+	"Light Feet": "O +1 passivo já está aplicado em vermelho na tabela"
+};
+
+function temManobra(npc, nome) {
+	return (npc.ManobrasEspeciais || "").split(/[,;]/).concat(manobrasSoDoItem(npc)).some(m => normalizarNomeManobra(m) === nome);
+}
+
+function aplicaBalance(mov, manobra) {
+	if (typeof mov !== "number" || !(manobra.Vant || []).includes("Aérea")) return mov;
+	return `<span style="color:red;" title="Com o +1 de Balance">${mov + 1}</span>`;
+}
+
 function carregarTabela(npc) {
 
 	npc = prepareNpc(npc);
@@ -1754,7 +1811,8 @@ function carregarTabela(npc) {
 	//preenchendo manobras básicas
 	const manobrasBasicas = getManobrasBasicas(npc);
 	//escudo: +2 ABS nas manobras de Bloqueio (básica e especiais)
-	const bonusBloqueioEscudo = escudosDoNpc(npc).length ? 2 : 0;
+	//armas com bônus de ABS em Bloqueios (BloqueioAbs: Cestus, Tonfa...): vale a maior, somada à do escudo
+	const bonusBloqueioEscudo = (escudosDoNpc(npc).length ? 2 : 0) + bonusBloqueioArmas(npc);
 
 	let html = "";
 	manobrasBasicas.forEach((v) => {
@@ -1849,6 +1907,7 @@ function carregarTabela(npc) {
 
 	let htmlBuffs = "";
 	const soDoItem = manobrasSoDoItem(npc);
+	const balance = temManobra(npc, "Balance");
 	if (npc.ManobrasEspeciais || soDoItem.length) {
 		npc.ManobrasEspeciais = npc.ManobrasEspeciais || "";
 		//especiais em ordem alfabética (depois das básicas e das armas, que mantêm a ordem fixa)
@@ -1873,7 +1932,7 @@ function carregarTabela(npc) {
 			manobra.Nome = nome;
 
 			if (isBuffPassiva(manobra)) {
-				htmlBuffs += `<tr>${celulaNome}<td>${custoManobra(manobra)}</td><td>${estilizaSistema(manobra.Sis)}</td></tr>\r\n`;
+				htmlBuffs += `<tr>${celulaNome}<td>${custoManobra(manobra)}</td><td>${estilizaSistema(manobra.Sis)}${AVISOS_BONUS_APLICADO[nome] ? ` <span style="color:red;">(${AVISOS_BONUS_APLICADO[nome]})</span>` : ""}</td></tr>\r\n`;
 				return;
 			}
 
@@ -1885,13 +1944,16 @@ function carregarTabela(npc) {
 			//Tumbling Attack com arma leve com lâmina (Garra, Faca) ou manobra de Soco com arma passiva de Soco: células que a arma modifica em vermelho
 			const tumbling = armaModificadoraManobra(calc, manobra);
 			const celulaArma = (valor, mod) => tumbling && mod ? `<span style="color:red;" title="Com os modificadores de ${tumbling.nome}">${valor}</span>` : valor;
-			const linha = `<tr>${celulaNome}
+			let mov = calculaMovimento(calc, manobra);
+		if (tumbling) mov = celulaArma(mov, tumbling.mov);
+		if (balance) mov = aplicaBalance(mov, manobra);
+		const linha = `<tr>${celulaNome}
 				<td>${tumbling ? celulaArma(calculaVelocidade(calc, manobra), tumbling.vel) : calculaVelocidade(calc, manobra)}</td>
 				<td>${tumbling ? celulaArma(dano, tumbling.dano) : dano}</td>
-				<td>${tumbling ? celulaArma(calculaMovimento(calc, manobra), tumbling.mov) : calculaMovimento(calc, manobra)}</td>
+				<td>${mov}</td>
 				<td>${calculaAlcance(calc, manobra)}</td>
 				<td>${custoManobra(manobra)}</td>
-				${celulaEspecial(estilizaSistema(manobra.Sis) + (erroArmaDistanciaManobra(calc, manobra) ? " " + erroTabela(erroArmaDistanciaManobra(calc, manobra)) : ""))}</tr>\r\n`;
+				${celulaEspecial(estilizaSistema(manobra.Sis) + (npc.DuasArmas && nome === "Deflecting Weapon" ? ' <span style="color:red;">(+1 ABS na defesa por usar duas armas)</span>' : "") + (erroArmaDistanciaManobra(calc, manobra) ? " " + erroTabela(erroArmaDistanciaManobra(calc, manobra)) : ""))}</tr>\r\n`;
 			if (isBasicaHibrido(nome)) htmlHibridas += linha;
 			else html += linha;
 		})
@@ -1900,6 +1962,7 @@ function carregarTabela(npc) {
 	html = html.substring(0, fimBasicas) + htmlHibridas + html.substring(fimBasicas);
 
 	//armaduras e escudos (post armaduras-e-escudos): penalidades em todas as manobras e dados na tabela de Buffs/Passivas
+	if (temManobra(npc, "Light Feet")) html = aplicaLightFeet(html);
 	html = aplicaPenalidadesTabela(html, penalidadesEquipamento(npc));
 	htmlBuffs = linhasEquipamentoPassivas(npc) + linhasArmasPassivas(npc) + htmlBuffs;
 
@@ -2291,7 +2354,7 @@ function getManobrasComArmas(npc) {
 		});
 		let lista;
 		if (semManobrasBasicas.includes(arma.Tec)) {
-			lista = [{ Tec: arma.Tec, Vel: arma.Vel, Dano: arma.Dano, Mov: arma.Mov, Alc: arma.Alc }];
+			lista = [{ Tec: arma.Tec, Vel: arma.Vel, Dano: DANOS_FIXOS[arma.Dano] || arma.Dano, Mov: arma.Mov, Alc: arma.Alc }];
 			//arcos e bestas também valem como bastão improvisado no corpo a corpo
 			if (["Arco", "Arquearia", "Besta"].includes(arma.Tec)) lista = lista.concat(basicasComArma(armaCorpoACorpo()));
 		}
