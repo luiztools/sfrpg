@@ -1965,7 +1965,7 @@ const manobrasMeta = {
 		Tec: "Foco",
 		Desc: "Praticantes de Kabaddi são mestres dos poderes mentais. Tendo dominado o truque hipnótico de encantar cobras com uma flauta, eles são capazes de usar sua influência hipnótica sobre outros humanos.",
 		Sis: "um artista marcial que esteja usando Cobra Charm deve estar perto o bastante de sua vítima para olhar nos olhos dela, estabelecendo o contato hipnótico. Ele deve estar a três hexágonos de distância do oponente. Uma vez que esteja olhando nos olhos dele, o encantador faz uma ação resistida de Raciocínio + Mistérios contra a vítima. Se o encantador vencer, o feitiço hipnótico é estabelecido; caso contrário, não há efeito.\n\nUma vez que o Cobra Charm tenha começado, ele funciona de forma similar a um Apresamento Sustentado, exceto que a cada turno a vítima e o encantador comparam rolamentos de Inteligência para ver se o apresamento hipnótico é quebrado. Se a vítima for ferida, o encantamento é imediatamente quebrado. Enquanto estiver hipnotizada, a vítima não fará nada além de seguir comandos básicos dados pelo hipnotizador, como mover-se, deitar-se, etc. O hipnotizador pode usar apenas a manobra Movimento enquanto mantiver o apresamento hipnótico, porque ele deve se concentrar em sua presa. Se o encantador e sua vítima forem separados a mais de três hexágonos de distância, o apresamento é quebrado.",
-		Img: "2009/01/cobra-charm.jpeg",
+		Img: "2025/01/cobra-charm-672x372.png",
 	},
 	"Dream Cancel": {
 		ID: "dream-cancel",

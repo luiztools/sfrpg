@@ -301,7 +301,7 @@ const manobras = {
 	"Brain Mulch": { Tec: "Foco", Vel: 0, Dano: "Especial", Mov: "Nenhum", Chi: 1, Sis: "Canto em área: atinge todos que puderem ouvir. Cada alvo testa Força de Vontade para resistir; quem falhar sofre 3 dados de dano. Custa 1 Chi por turno de canto." },
 	"Psycho Shield": { Tec: "Foco", Vel: 2, Dano: "Nenhum", Mov: "Nenhum", Chi: 1, PR: ["Telekinesis"], PP: [{ "Ler Drit": 1 }, { "Baraqah": 1 }, { "Soul Power": 1 }, { "Elemental (Luz ou Trevas)": 1 }, { "Paranormal": 1 }, { "Outros": 2 }], Sis: "Como Bloqueio, mas ABS = VIG + Foco/Paranormal + 2; vale contra Apresamentos; não é Interrupção; +2 Vel na próxima manobra; dois turnos seguidos: maior velocidade automática, pagando o Chi; proteger outra pessoa adjacente: 1 FdV" },
 	"Psychokinetic Channeling": { Tec: "Foco", Vel: "Especial", Dano: "Especial", Mov: "Especial", Chi: 1, PC: 2, PR: [{ "Foco": 3 }], PP: [{ "Ler Drit": 3 }, { "Soul Power": 3 }, { "Elemental (Luz, Trevas ou Eletricidade)": 3 }, { "Paranormal": 3 }, { "Aikidô": 4 }, { "Baraqah": 4 }, { "Silat": 4 }, { "Vale-Tudo": 4 }, { "Maculelê": 4 }, { "Medieval Europeu": 4 }, { "Palma de Ferro": 3 }, { "Mão de Veneno": 3 }, { "Mist": 5 }, { "Outros": 5 }], Sis: "Passiva com socos e chutes básicos (ou com as manobras básicas com armas, declarado na compra); +2 DANO no turno" },
-	"Air Blast": { Tec: "Foco", Vel: -1, Dano: 3, Chi: 1, Alc: "Inteligencia+Elemental", PR: [{ "Foco": 2 }, { "Elemental (Ar ou Vapor)": 2 }, { Ou: [{ "Soco": 1 }, { "Espada": 2, Obs: "ver descrição" }] }], PP: [{ "Elemental (Ar ou Vapor)": 3 }, { "Kenjutsu": 3 }], Sis: "linha de visão; alvo precisa passar em um teste de Percepção + Luta às Cegas para perceber e interromper este ataque" },
+	"Air Blast": { Tec: "Foco", Vel: -1, Dano: 3, Chi: 1, Alc: "Inteligencia+Elemental", PR: [{ "Foco": 2 }, { Ou: [[{ "Elemental (Ar ou Vapor)": 2 }, { "Soco": 1 }], { "Espada": 2, Obs: "ver descrição" }] }], PP: [{ "Elemental (Ar ou Vapor)": 3 }, { "Kenjutsu": 3 }], Sis: "linha de visão; alvo precisa passar em um teste de Percepção + Luta às Cegas para perceber e interromper este ataque" },
 	"Balance": { Tec: "Foco", Vel: "Especial", Dano: "Especial", Mov: "Especial", PC: 1, PR: [{ "Foco": 4 }], PP: [{ "Wu Shu": 2 }, { "Tai Chi Chuan": 2 }, { "Sojutsu": 2 }, { "Kyujutsu": 2 }, { "Kenjutsu": 3 }, { "Ninjitsu": 3 }, { "Kabaddi": 3 }, { "Kung Fu": 3, Exceto: ["Wing Chun"] }, { "Baraqah": 3 }, { "Lua": 3 }, { "Silat": 3 }, { "Maculelê": 3 }, { "Kalaripayt": 3 }, { "Karatê Shotokan": 4 }, { "Capoeira": 4 }, { "Karatê Rindoukan": 4 }], Sis: "O lutador ganha +1 MOV para Manobra Aérea; automático" },
 	"Deaths Visage": { Tec: "Foco", Vel: 1, Chi: 1, PR: [{ Ou: [{ "Foco": 3 }, { "Elemental (Trevas)": 3 }] }], PP: [{ "Ninjitsu": 3 }, { "Elemental (Trevas)": 3 }], Sis: "Todos no alcance de visão precisam vencer uma disputa de FdV vs. Manipulação + Foco do atacante ou irão para o mais longe possível do atacante; vítimas podem tentar novamente no final de cada turno; dura 3 turnos a menos que seja quebrado" },
 	"Drain": { Tec: "Foco", Vel: -1, Dano: "Especial", Mov: -1, Chi: 1, PR: [{ "Foco": 2 }, { "Elemental": 2 }], PP: [{ "Elemental (Água)": 3 }], Sis: "Testemunhas precisam passar num teste de Percepção + Mistérios para perceber (e tentar esquivar) do projétil; a vítima perde 1 de Saúde e terá -1 VEL e MOV no próximo turno" },
@@ -402,6 +402,7 @@ const armas = {
 	"Adaga Psíquica": { Tec: "Faca", Vel: 1, Dano: 1, Mov: 0, Sis: "Exclusiva de Decapre." },
 	"Bagh Nakh": { Tec: "Faca", Passiva: true, Vel: 1, Dano: 1, Mov: 0, Estr: 5, Durab: 6, Sis: "" },
 	"Balisong": { Tec: "Faca", Vel: 2, Dano: 1, Mov: 0, Estr: 4, Durab: 6, Sis: "Empunhadura: Uma Mão." },
+	"Faca Borboleta": { Tec: "Faca", Vel: 2, Dano: 1, Mov: 0, Estr: 4, Durab: 6, Sis: "Empunhadura: Uma Mão." },
 	"Bastão Longo": { Tec: "Bastão", Vel: 0, Dano: 2, Mov: 1, Estr: 2, Durab: 8, Sis: "Duas Mãos" },
 	"Bastão Improvisado": { Tec: "Bastão", Vel: -1, Dano: 1, Mov: -1, Estr: 2, Durab: 4, Sis: "" },
 	"Clava": { Tec: "Bastão", Vel: 1, Dano: 0, Mov: 0, Estr: 3, Durab: 6, Sis: "Pedaço de madeira resistente. Perto do fogo, vira uma Tocha." },
@@ -409,10 +410,12 @@ const armas = {
 	"Bastão": { Tec: "Bastão", Vel: 1, Dano: 1, Mov: 1, Estr: 2, Durab: 8, Sis: "" },
 	"Bastão Curto": { Tec: "Bastão", Vel: 1, Dano: 0, Mov: 1, Estr: 3, Durab: 8, Sis: "" },
 	"Bastão Curto Reforçado": { Tec: "Bastão", Vel: 1, Dano: 1, Mov: 1, Estr: 4, Durab: 8, Sis: "" },
+	"Tetsu-bo Longo": { Tec: "Bastão", Vel: 0, Dano: 3, Mov: 1, Estr: 4, Durab: 8, Sis: "Duas Mãos" },
+	"Tetsu-bo Curto": { Tec: "Bastão", Vel: 1, Dano: 1, Mov: 1, Estr: 4, Durab: 8, Sis: "" },
 	"Bazuca": { Tec: "Armas de Fogo", Vel: -4, Dano: "Doze", Mov: "-", Sis: "A explosão do míssil atinge todos dentro de uma área de 5 hex de raio. Recarregar uma bazuca requer um turno inteiro." },
 	"Bo": { Tec: "Bastão", Vel: 0, Dano: 2, Mov: 1, Estr: 2, Durab: 8, Sis: "Duas Mãos" },
 	"Bokken": { Tec: "Espada", Vel: 1, Dano: 3, Mov: 0, Estr: 2, Durab: 4, Sis: "" },
-	"Bumerangue": { Tec: "Soco", Vel: 2, Dano: 1, Mov: "Nenhum", Estr: 4, Durab: 6, Sis: "Bumerangue de lâmina afiada usado de perto, na mão. Empunhadura: Uma Mão." },
+	"Bumerangue": { Tec: "Soco/Bastão", Vel: 2, Dano: 1, Mov: "Nenhum", Estr: 4, Durab: 6, Sis: "Bumerangue de lâmina afiada usado de perto, na mão. Empunhadura: Uma Mão." },
 	"Bumerangue Arremessado": { Tec: "Arremesso", Vel: 0, Dano: 0, Mov: 0, Alc: "Força+Arremesso", Sis: "Volta ao dono, exceto em falha crítica" },
 	"Iô-Iô": { Tec: "Arremesso", Vel: 0, Dano: 0, Mov: 0, Alc: "Força", Sis: "Volta ao dono" },
 	"Cassetete": { Tec: "Bastão", Vel: 1, Dano: 0, Mov: 1, Estr: 3, Durab: 8, Sis: "" },
@@ -441,13 +444,11 @@ const armas = {
 	"Espada Gancho": { Tec: "Espada", Vel: 0, Dano: 3, Mov: 0, Estr: 4, Durab: 8, Sis: "ver descrição" },
 	"Espada Improvisada": { Tec: "Espada", Vel: -2, Dano: 3, Mov: -1, Estr: 3, Durab: 6, Sis: "" },
 	"Espada Larga": { Tec: "Espada", Vel: -2, Dano: 4, Mov: -1, Estr: 4, Durab: 8, Sis: "Empunhadura: Duas Mãos." },
-	"Espada Chicote": { Tec: "Espada", Vel: -1, Dano: 3, Mov: -1, Estr: 4, Durab: 8, Sis: "Espada longa que também vira chicote (veja a linha Espada Chicote (Chicote)). Empunhadura: Variável." },
-	"Espada Chicote (Chicote)": { Tec: "Chicote", Vel: 0, Dano: 2, Mov: -2, Alc: 2, Estr: 4, Durab: 8, Sis: "Forma de chicote da Espada Chicote, com os modificadores da Corrente. Alcance: 2 hex. Tipo de Dano: Corte." },
 	"Faca": { Tec: "Faca", Vel: 2, Dano: 1, Mov: 0, Estr: 4, Durab: 6, Sis: "" },
 	"Faca Arremessada": { Tec: "Arremesso", Vel: 0, Dano: 0, Mov: 0, Alc: "Força+Arremesso" },
 	"Faca de Combate": { Tec: "Faca", Vel: 0, Dano: 3, Mov: 0, Estr: 4, Durab: 6, Sis: "" },
 	"Faca Improvisada": { Tec: "Faca", Vel: 2, Dano: 2, Mov: 0, Estr: 3, Durab: 6, Sis: "" },
-	"Faca Borboleta": { Tec: "Espada", Vel: 0, Dano: 2, Mov: 0, Estr: 4, Durab: 6, Sis: "Empunhadura: Uma Mão." },
+	"Espada Borboleta": { Tec: "Espada", Vel: 0, Dano: 2, Mov: 0, Estr: 4, Durab: 6, Sis: "Empunhadura: Uma Mão." },
 	"Ferramenta Grande": { Tec: "Bastão", Vel: 0, Dano: 3, Mov: 0, Estr: 4, Durab: 10, Sis: "" },
 	"Foice": { Tec: "Faca", Vel: 0, Dano: 3, Mov: 0, Estr: 4, Durab: 6, Sis: "" },
 	"Funda": { Tec: "Arremesso", Vel: -1, Dano: 0, Mov: "Nenhum", Alc: 5, Sis: "Lança pedras." },
@@ -482,6 +483,8 @@ const armas = {
 	"Alabarda": { Tec: "Lança", Vel: -1, Dano: 4, Mov: 0, Alc: 2, Estr: 3, Durab: 8, Sis: "Empunhadura: Duas Mãos" },
 	"Navalha": { Tec: "Faca", Vel: 2, Dano: 2, Mov: 0, Estr: 3, Durab: 6, Sis: "" },
 	"Ninjato": { Tec: "Espada", Vel: 1, Dano: 2, Mov: 1, Estr: 4, Durab: 8, Sis: "Empunhadura: Uma Mão." },
+	"Kodachi": { Tec: "Espada", Vel: 1, Dano: 2, Mov: 1, Estr: 4, Durab: 8, Sis: "Empunhadura: Uma Mão." },
+	"Espada Curta": { Tec: "Espada", Vel: 1, Dano: 2, Mov: 1, Estr: 4, Durab: 8, Sis: "Empunhadura: Uma Mão." },
 	"Nunchaku": { Tec: "Mangual", Vel: 1, Dano: 2, Mov: 0, Estr: 4, Durab: 6, Sis: "Empunhadura: Uma Mão" },
 	"Garrafa": { Tec: "Mangual", Vel: 1, Dano: 0, Mov: 0, Sis: "Empunhadura: Uma Mão. Cabaça presa a um cordão curto, como a de Chin Gentsai." },
 	"Pata": { Tec: "Espada", Vel: -2, Dano: 3, Mov: 0, Estr: 4, Durab: 8, Sis: "ver descrição" },
@@ -489,6 +492,11 @@ const armas = {
 	"Granada": { Tec: "Arremesso", Vel: 0, Dano: "Seis", Mov: "Nenhum", Alc: "Força+Arremesso", Sis: "Raio de 3 hexes." },
 	"Granada de Gelo": { Tec: "Arremesso", Vel: 0, Dano: "Seis", Mov: "Nenhum", Alc: "Força+Arremesso", Sis: "Raio de 3 hexes. Igual Ice Blast." },
 	"Flashbang": { Tec: "Arremesso", Vel: 0, Dano: "Nenhum", Mov: "Nenhum", Alc: "Força+Arremesso", Sis: "Granada de luz (Estel Aguirre, Streets of Rage 4). Raio de 3 hexes. Não causa dano: quem estiver no raio fica Dizzy no turno seguinte se falhar num teste de Vigor (dif. 6). Uso único." },
+	"Metsubishi": { Tec: "Arremesso", Vel: 0, Dano: "Nenhum", Mov: "Nenhum", Alc: "Um", Sis: "Pó/spray que cega. Alvo testa Vigor dif.8, se falhar fica Dizzy. Nos dois turnos seguintes, testa PER + Luta às Cegas para conseguir agir ou continua Dizzy." },
+	"Tetsubishi": { Tec: "Arremesso", Vel: 2, Dano: "Nenhum", Mov: "Nenhum", Alc: "Um", Sis: "Estrepes jogados num hex adjacente: quem pisar perde 1 Saúde (sem teste) e mais 1 por turno até sentar ou deitar para removê-los. Depois de pisado, o hex fica livre." },
+	"Estrepes": { Tec: "Arremesso", Vel: 2, Dano: "Nenhum", Mov: "Nenhum", Alc: "Um", Sis: "Estrepes jogados num hex adjacente: quem pisar perde 1 Saúde (sem teste) e mais 1 por turno até sentar ou deitar para removê-los. Depois de pisado, o hex fica livre." },
+	"Spray de Pimenta": { Tec: "Arremesso", Vel: 0, Dano: "Nenhum", Mov: "Nenhum", Alc: "Um", Sis: "Pó/spray que cega. Alvo testa Vigor dif.8, se falhar fica Dizzy. Nos dois turnos seguintes, testa PER + Luta às Cegas para conseguir agir ou continua Dizzy." },
+	"Bomba de Fumaça": { Tec: "Arremesso", Vel: 0, Dano: "Nenhum", Mov: "Nenhum", Alc: "Força+Arremesso", Sis: "Raio de 3 hexes. Não causa dano: quem estiver no raio sofre os efeitos da Shrouded Moon contra os outros personagens, dentro e fora da área. Uso único." },
 	"Frasco de Veneno": { Tec: "Arremesso", Vel: 0, Dano: 2, Mov: "Nenhum", Alc: "Força+Arremesso", Sis: "Frasco que se quebra numa poça de veneno de 1 hex de raio. Como a Venom: quem for atingido perde 1 Saúde automática e tem -1 de Velocidade em cada um dos 2 turnos seguintes. Uso único." },
 	"Frasco Elétrico": { Tec: "Arremesso", Vel: 0, Dano: 2, Mov: "Nenhum", Alc: "Força+Arremesso", Sis: "Frasco que se quebra num choque de 1 hex de raio. Como a Flashbang: quem for atingido fica Dizzy no turno seguinte se falhar num teste de Vigor (dif. 6). Uso único." },
 	"Pistola": { Tec: "Armas de Fogo", Vel: 2, Dano: 3, Mov: "-", Sis: "" },
@@ -500,11 +508,13 @@ const armas = {
 	"Sabre": { Tec: "Espada", Vel: 1, Dano: 3, Mov: 0, Estr: 4, Durab: 8, Sis: "" },
 	"Sabre de Esgrima": { Tec: "Espada", Vel: 1, Dano: 1, Mov: 1, Estr: 3, Durab: 6, BloqueioAbs: 1, Sis: "+1 ABS em Bloqueios." },
 	"Sai": { Tec: "Faca", Vel: 1, Dano: 0, Mov: 0, Estr: 4, Durab: 8, Sis: "+1 ABS para Aparar e +2 para desarmar" },
+	"Jitte": { Tec: "Bastão", Vel: 1, Dano: 0, Mov: 0, Estr: 2, Durab: 4, Sis: "+1 ABS para Aparar e +2 para desarmar" },
 	"Sai Arremessada": { Tec: "Arremesso", Vel: 0, Dano: 0, Mov: 0, Alc: "Força+Arremesso" },
 	"Shinai": { Tec: "Espada", Vel: 1, Dano: 3, Mov: 0, Estr: 2, Durab: 4, Sis: "" },
 	"Shikomi-Zue": { Tec: "Bastão", Vel: 0, Dano: 1, Mov: 2, Estr: 2, Durab: 4, Sis: "Bengala com lâmina escondida; esta é a arma usada como bastão." },
 	"Shikomi-Zue (Lâmina)": { Tec: "Lança", Vel: 1, Dano: 2, Mov: 1, Estr: 2, Durab: 4, Sis: "Bengala com a lâmina exposta." },
 	"Shuriken": { Tec: "Arremesso", Vel: 2, Dano: -2, Mov: 0, Alc: "Força+Arremesso", Sis: "1 hit por ponto em Arremesso. Carrega de 12 a 18, gastas após o uso. Não pode ser usada com manobras especiais." },
+	"Fukumibari": { Tec: "Arremesso", Vel: 2, Dano: -2, Mov: 0, Alc: "Vigor", Sis: "Agulha soprada, fácil de ocultar: atacante rola Destreza + Furtividade e vítima resiste com Percepção + Perspicácia, se falhar, não pode bloquear. Gasta após o uso. Não pode ser usada com manobras especiais." },
 	"Shuko": { Tec: "Soco", Passiva: true, Vel: 0, Dano: 1, Mov: 0, Estr: 5, Durab: 6, Sis: "Deve ser usado com manobras de Soco." },
 	"Soco Inglês": { Tec: "Soco", Passiva: true, Vel: 0, Dano: 1, Mov: 0, Estr: 5, Durab: 6, Sis: "Deve ser usado com manobras de Soco." },
 	"Submetralhadora": { Tec: "Armas de Fogo", Vel: 2, Dano: "1/1", Mov: "-", Sis: "2 Hits" },
@@ -1461,6 +1471,12 @@ function prepareNpc(npc) {
 	if (npc["Irmãos das Sombras"] > npc["Irmão das Sombras"]) npc["Irmão das Sombras"] = npc["Irmãos das Sombras"];
 	if (npc["Herança do Clã"] > npc["Herança de Clã"]) npc["Herança de Clã"] = npc["Herança do Clã"];
 	if (npc["Centaurean"] > npc["Centaurian"]) npc["Centaurian"] = npc["Centaurean"];
+	//Item de Elemento (post item-de-poder): campo ItensDeElemento { "<nome do item>": "<elemento>" } da ficha; cada nível do
+	//Item de Poder vale um nível de Elemental nas manobras (no PC o item continua valendo só 1 por ponto)
+	Object.keys(npc.ItensDeElemento || {}).forEach(nome => {
+		const item = npc.Antecedentes.find(a => a.Nome === `Item de Poder (${nome})`);
+		if (item) npc["Elemental"] = Math.max(Number(npc["Elemental"]) || 0, Number(item.Valor) || 0);
+	});
 	if (npc["Sub-Elemental"] > npc["Elemental"]) npc["Elemental"] = npc["Sub-Elemental"];
 
 	//compensando antecedentes equivalentes
@@ -1654,8 +1670,11 @@ function bonusBloqueioArmas(npc) {
 	return Math.max(0, ...(npc.Armas || []).map(n => (armas[(n + "").trim()] || {}).BloqueioAbs || 0));
 }
 
+//escudo que não está sempre com o lutador (ex.: uma das formas da Arma Mutante de Asura) vai no campo ArmasAlternadas da ficha:
+//fica só com as linhas próprias ("Escudo Strike"/"Escudo Aparar"), sem penalidades, sem +2 ABS nos Bloqueios e sem erro de duas mãos
 function escudosDoNpc(npc) {
-	return (npc.Armas || []).map(n => (n + "").trim()).filter(n => armas[n] && armas[n].Escudo);
+	const alternadas = npc.ArmasAlternadas || [];
+	return (npc.Armas || []).map(n => (n + "").trim()).filter(n => armas[n] && armas[n].Escudo && !alternadas.includes(n));
 }
 
 function armadurasDoNpc(npc) {
@@ -1727,6 +1746,15 @@ function aplicaPenalidadesTabela(html, pen) {
 	});
 }
 
+//aviso em vermelho, como o das armas passivas, do que a armadura já mudou na tabela geral
+function avisoArmadura(a) {
+	const partes = [];
+	if (a.Abs) partes.push(`+${a.Abs} ABS já somado nas defesas`);
+	const pen = [[a.Vel, "Vel"], [a.Mov, "Mov"]].filter(p => p[0]).map(p => `${p[0]} ${p[1]}`);
+	if (pen.length) partes.push(`${pen.join(" e ")} já aplicado${pen.length > 1 ? "s" : ""} em vermelho nas manobras`);
+	return partes.join("; ") || "Bônus situacionais não somados na tabela";
+}
+
 //linhas da tabela de Buffs/Passivas com os dados das armaduras e dos escudos do lutador
 function linhasEquipamentoPassivas(npc) {
 	const sinal = (n) => (n >= 0 ? "+" : "") + n;
@@ -1734,15 +1762,15 @@ function linhasEquipamentoPassivas(npc) {
 	armadurasDoNpc(npc).forEach(nome => {
 		const a = armaduras[nome];
 		const abs = [];
-		if (a.Abs) abs.push(`+${a.Abs} ABS contra todos os ataques, mesmo sem se defender (VIG + ${a.Abs} = ABS${npc["Vigor"] + a.Abs}; já somado nas defesas da tabela)`);
+		if (a.Abs) abs.push(`+${a.Abs} ABS contra todos os ataques, mesmo sem se defender (VIG + ${a.Abs} = ABS${npc["Vigor"] + a.Abs})`);
 		Object.keys(a.AbsContra || {}).forEach(contra => abs.push(`+${a.AbsContra[contra]} ABS contra ${contra}`));
 		const efeito = `Armadura: ${abs.join("; ")}. ${sinal(a.Vel)} Vel e ${sinal(a.Mov)} Mov em todas as manobras. Os apresamentos sustentados podem ignorar a ABS da armadura. ${a.Sis}`;
-		html += `<tr><td><a href='/post/armaduras-e-escudos' target='_blank'>${nome}</a></td><td></td><td>${estilizaSistema(efeito)}</td></tr>\r\n`;
+		html += `<tr><td><a href='/post/armaduras-e-escudos' target='_blank'>${nome}</a></td><td></td><td>${estilizaSistema(efeito)} <span style="color:red;">(${avisoArmadura(a)})</span></td></tr>\r\n`;
 	});
 	escudosDoNpc(npc).forEach(nome => {
 		const e = armas[nome];
-		const efeito = `Escudo: +${bonusAparar(e)} ABS em ${nome} Aparar e +2 ABS em manobras de Bloqueio (já somados na tabela). ${sinal(parseInt(e.Vel))} Vel e ${sinal(parseInt(e.Mov))} Mov em todas as manobras. Ocupa uma mão: sem armas ou golpes de duas mãos. Largá-lo é ação livre entre os turnos. Os apresamentos ignoram o escudo.`;
-		html += `<tr><td><a href='/post/armaduras-e-escudos' target='_blank'>${nome}</a></td><td></td><td>${estilizaSistema(efeito)}</td></tr>\r\n`;
+		const efeito = `Escudo: +${bonusAparar(e)} ABS em ${nome} Aparar e +2 ABS em manobras de Bloqueio. ${sinal(parseInt(e.Vel))} Vel e ${sinal(parseInt(e.Mov))} Mov em todas as manobras. Ocupa uma mão: sem armas ou golpes de duas mãos. Largá-lo é ação livre entre os turnos. Os apresamentos ignoram o escudo.`;
+		html += `<tr><td><a href='/post/armaduras-e-escudos' target='_blank'>${nome}</a></td><td></td><td>${estilizaSistema(efeito)} <span style="color:red;">(ABS do escudo já somada e penalidades de Vel e Mov já aplicadas em vermelho na tabela)</span></td></tr>\r\n`;
 	});
 	return html;
 }

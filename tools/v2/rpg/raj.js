@@ -149,6 +149,7 @@ function RajSF2() {
     antecedentes[5] = newCaracteristica("Apoio", 1);
     antecedentes[6] = newCaracteristica("Empresário", 3);
     antecedentes[7] = newCaracteristica("Paranormal", 1);
+    antecedentes[8] = newCaracteristica("Anel Kumari", 1);
 
     const tecnicas = [];
 

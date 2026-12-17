@@ -133,10 +133,11 @@ function calcXPCombos(combos) {
 
 //a chave de Pontos de Poder (campo PP de manobras.js) é um antecedente do personagem? "Elemental (Fogo ou Magma)" e
 //"Sub-Elemental (Magma)" valem para qualquer um dos elementos citados; "Elemental" e "Elemental (Qualquer)", para todos
-function chavePPAntecedente(chave, antecedentes) {
+function chavePPAntecedente(chave, char) {
+    const antecedentes = char.Antecedentes || [];
     const elemental = chave.match(/^(?:Sub-)?Elemental(?:\s*\((.+)\))?$/i);
     if (!elemental) return antecedentes.some(an => an.Nome === chave);
-    const elementos = antecedentes.map(an => an.Nome.match(/^Elemental\s*\((.+)\)/i)).filter(Boolean).map(m => m[1].trim());
+    const elementos = antecedentes.map(an => an.Nome.match(/^Elemental\s*\((.+)\)/i)).filter(Boolean).map(m => m[1].trim()).concat(Object.values(char.ItensDeElemento || {}));
     if (!elementos.length) return false;
     if (!elemental[1] || /^qualquer$/i.test(elemental[1].trim())) return true;
     const aceitos = elemental[1].split(/,|\s+ou\s+|\s+e\s+/).map(e => e.trim());
@@ -225,8 +226,7 @@ function getPontosPoder(nomeManobra, char) {
     const todos = (manobras[nomeManobra].PP || []).flatMap(pp => Object.entries(pp)).filter(([, custo]) => typeof custo === "number");//ignora Obs e Exceto
     if (!todos.length) return 0;
 
-    const antecedentes = char.Antecedentes || [];
-    const porAntecedente = todos.filter(([chave]) => chavePPAntecedente(chave, antecedentes)).map(([, custo]) => custo);
+    const porAntecedente = todos.filter(([chave]) => chavePPAntecedente(chave, char)).map(([, custo]) => custo);
     if (porAntecedente.length) return Math.min(...porAntecedente);
 
     const estilos = String(char.Estilo || "").split(/[()]/).map(e => e.trim()).filter(Boolean);
