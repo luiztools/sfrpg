@@ -1,0 +1,62 @@
+function DreParker() {
+    const antecedentes = [];
+    antecedentes[0] = newCaracteristica("Sensei", 4);
+
+    return {
+        Nome: "Dre Parker",
+        Estilo: "Kung Fu",
+        Escola: "Mr. Han",
+        Jogador: "NPC",
+        Assinatura: "Sorri e levanta a jaqueta no ar",
+        Conceito: "Estudante",
+        Cronica: "Karatê Kid (2010)",
+        Equipe: "Nenhuma",
+        Time: "Nenhum",
+        Forca: 2,
+        Destreza: 4,
+        Vigor: 3,
+        Carisma: 3,
+        Manipulacao: 3,
+        Aparencia: 3,
+        Percepcao: 3,
+        Inteligencia: 2,
+        Raciocinio: 3,
+        Prontidao: 1,
+        Interrogacao: 0,
+        Intimidacao: 1,
+        Perspicacia: 1,
+        Manha: 2,
+        Labia: 1,
+        LutaCega: 1,
+        Conducao: 1,
+        Lideranca: 0,
+        Seguranca: 0,
+        Furtividade: 1,
+        Sobrevivencia: 0,
+        Arena: 0,
+        Computador: 1,
+        Investigacao: 0,
+        Medicina: 0,
+        Misterios: 0,
+        Estilos: 1,
+        Antecedentes: antecedentes,
+        Soco: 5,
+        Chute: 4,
+        Bloqueio: 2,
+        Apresamento: 0,
+        Esportes: 2,
+        Foco: 2,
+        ManobrasEspeciais: "Jump, Punch Defense, Kick Defense, Flamingo Stance, Kippup, Drunken Monkey Roll, Entrancing Cobra",
+        Combos: "Punch Defense para Kippup",
+        Gloria: 1,
+        Honra: 2,
+        Chi: 3,
+        ForcaVontade: 4,
+        Saude: 10,
+        Divisao: "Tradicional",
+        Posto: 1
+    };
+}
+
+let npc = DreParker();
+npc = calcPC(npc);

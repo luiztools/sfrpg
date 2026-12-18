@@ -1,0 +1,126 @@
+function HawkKarateKid() {
+    const antecedentes = [];
+    antecedentes[0] = newCaracteristica("Aliados", 2);
+    antecedentes[1] = newCaracteristica("Sensei", 3);
+
+    return {
+        Nome: "Falcão",
+        Estilo: "Karatê Rindoukan",
+        Escola: "Cobra Kai",
+        Jogador: "NPC",
+        Assinatura: "Passa a mão no moicano e grita como um falcão",
+        Conceito: "Estudante",
+        Cronica: "Cobra Kai",
+        Equipe: "Cobra Kai",
+        Time: "Cobra Kai",
+        Forca: 3,
+        Destreza: 4,
+        Vigor: 3,
+        Carisma: 3,
+        Manipulacao: 2,
+        Aparencia: 2,
+        Percepcao: 3,
+        Inteligencia: 2,
+        Raciocinio: 3,
+        Prontidao: 2,
+        Interrogacao: 0,
+        Intimidacao: 3,
+        Perspicacia: 1,
+        Manha: 2,
+        Labia: 1,
+        LutaCega: 1,
+        Conducao: 1,
+        Lideranca: 2,
+        Seguranca: 0,
+        Furtividade: 2,
+        Sobrevivencia: 1,
+        Arena: 1,
+        Computador: 2,
+        Investigacao: 0,
+        Medicina: 0,
+        Misterios: 0,
+        Estilos: 1,
+        Antecedentes: antecedentes,
+        Soco: 3,
+        Chute: 2,
+        Bloqueio: 1,
+        Apresamento: 0,
+        Esportes: 2,
+        Foco: 0,
+        ManobrasEspeciais: "Jump, Haymaker, Foot Sweep, Double Hit Kick",
+        Combos: "Jab para Haymaker",
+        Gloria: 1,
+        Honra: 2,
+        Chi: 3,
+        ForcaVontade: 5,
+        Saude: 10,
+        Divisao: "Tradicional",
+        Posto: 1
+    };
+}
+
+function HawkGame() {
+    const antecedentes = [];
+    antecedentes[0] = newCaracteristica("Aliados", 2);
+    antecedentes[1] = newCaracteristica("Sensei", 3);
+
+    return {
+        Nome: "Falcão",
+        Estilo: "Jeet Kune Dô",
+        Escola: "Cobra Kai",
+        Jogador: "NPC",
+        Assinatura: "Passa a mão no moicano e grita como um falcão",
+        Conceito: "Estudante",
+        Cronica: "Cobra Kai: The Game",
+        Equipe: "Cobra Kai",
+        Time: "Cobra Kai",
+        Forca: 3,
+        Destreza: 4,
+        Vigor: 3,
+        Carisma: 3,
+        Manipulacao: 2,
+        Aparencia: 2,
+        Percepcao: 3,
+        Inteligencia: 2,
+        Raciocinio: 3,
+        Prontidao: 2,
+        Interrogacao: 0,
+        Intimidacao: 3,
+        Perspicacia: 1,
+        Manha: 2,
+        Labia: 1,
+        LutaCega: 1,
+        Conducao: 1,
+        Lideranca: 2,
+        Seguranca: 0,
+        Furtividade: 2,
+        Sobrevivencia: 1,
+        Arena: 1,
+        Computador: 2,
+        Investigacao: 0,
+        Medicina: 0,
+        Misterios: 0,
+        Estilos: 1,
+        Antecedentes: antecedentes,
+        Soco: 3,
+        Chute: 2,
+        Bloqueio: 1,
+        Apresamento: 0,
+        Esportes: 2,
+        Foco: 0,
+        ManobrasEspeciais: "Jump, Haymaker, Foot Sweep, Double Hit Kick, Hurricane Kick, Air Hurricane Kick, Hyper Fist, Dragon Kick, Flash Kick, Spinning Foot Sweep, Drunken Monkey Roll, Shock Treatment",
+        Combos: "Jab para Haymaker, Foot Sweep para Dragon Kick (Dizzy), Hyper Fist para Hurricane Kick",
+        Gloria: 1,
+        Honra: 2,
+        Chi: 3,
+        ForcaVontade: 5,
+        Saude: 10,
+        Divisao: "Livre",
+        Posto: 4
+    };
+}
+
+let npc;
+if (getParameterByName('age') === 'game') npc = HawkGame();
+else npc = HawkKarateKid();
+npc = calcPC(npc);

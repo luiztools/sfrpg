@@ -10,6 +10,8 @@ Requer Pillow (crie um venv: python3 -m venv venv && venv/bin/pip install pillow
       Se a origem for GIF animado, copie o .gif original como arquivo principal (preserva a
       animação) e use este script só para gerar as miniaturas.
 
+A origem pode ser AVIF, GIF, PNG, JPG...: a saída é sempre WebP (main) ou JPG (banner), nunca AVIF.
+
 Imprime as dimensões finais (use-as no _wp_attachment_metadata e no width/height do <img>).
 """
 import sys
@@ -26,6 +28,12 @@ def letterbox(im):
 
 
 mode, src, out, name = sys.argv[1:5]
+# Qualquer origem (AVIF, HEIC, GIF...) é decodificada pelo Pillow e regravada em WebP (main) ou JPG (banner):
+# nunca sobe AVIF para o WordPress. Sem suporte a AVIF no Pillow, converta antes com `avifdec in.avif out.png`.
+try:
+    Image.open(src).close()
+except Exception as e:
+    sys.exit(f"Não consegui abrir {src}: {e}. Se for AVIF, atualize o Pillow (pip install -U pillow) ou use avifdec.")
 if mode == "main":
     im = Image.open(src).convert("RGBA")
     im.save(f"{out}/{name}.webp", "WEBP", quality=85)

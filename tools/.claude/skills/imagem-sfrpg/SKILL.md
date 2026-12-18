@@ -100,7 +100,7 @@ wp_db_close
 
 O slug do post nem sempre é o nome do personagem (`kai-mk`, `mike-sf`, `drake-ff`...). Em caso de dúvida, veja "Ficha → post" na skill `personagem-sfrpg`.
 
-A API aceita PNG, JPG e WebP: converta GIF para PNG antes. Para baixar imagens, veja "Origem da imagem".
+A API aceita PNG, JPG e WebP: converta GIF e AVIF para PNG antes (o `gerar_imagem.py` já converte sozinho as `--ref` que não forem desses formatos). Para baixar imagens, veja "Origem da imagem".
 
 ## Origem da imagem
 
@@ -113,6 +113,8 @@ A API aceita PNG, JPG e WebP: converta GIF para PNG antes. Para baixar imagens, 
 - **Downloads:** coloque cada download numa pasta nova e vazia do scratchpad e rode o Python com `-I`.
 
 ## Conversão
+
+**AVIF (e HEIC) nunca vai para o WordPress nem para a OpenAI.** Se o usuário mandar um `.avif`, converta sempre: `img.py main` (WebP) ou `img.py banner` (JPG), que decodificam com o Pillow (13+ suporta AVIF). Se o Pillow não abrir, `avifdec in.avif out.png` (Homebrew) e converta o PNG. Confira que nenhum arquivo `.avif` está na lista de envio (`wp_upload_imgs`) e que o `_wp_attached_file` e o `post_mime_type` são de WebP/JPG/PNG. Imagem destacada: use `img.py banner` (JPG).
 
 Use `scripts/img.py`, que requer Pillow (sem Pillow no sistema, crie o venv de "Criação de imagens"):
 

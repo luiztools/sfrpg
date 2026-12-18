@@ -1,0 +1,62 @@
+function JuliePierce() {
+    const antecedentes = [];
+    antecedentes[0] = newCaracteristica("Sensei", 5);
+
+    return {
+        Nome: "Julie Pierce",
+        Estilo: "Karatê Rindoukan",
+        Escola: "Sr. Miyagi",
+        Jogador: "NPC",
+        Assinatura: "Ergue o queixo e encara o oponente",
+        Conceito: "Estudante",
+        Cronica: "Karatê Kid IV",
+        Equipe: "Nenhuma",
+        Time: "Nenhum",
+        Forca: 2,
+        Destreza: 4,
+        Vigor: 3,
+        Carisma: 3,
+        Manipulacao: 2,
+        Aparencia: 3,
+        Percepcao: 3,
+        Inteligencia: 2,
+        Raciocinio: 3,
+        Prontidao: 1,
+        Interrogacao: 0,
+        Intimidacao: 1,
+        Perspicacia: 1,
+        Manha: 2,
+        Labia: 1,
+        LutaCega: 1,
+        Conducao: 1,
+        Lideranca: 0,
+        Seguranca: 0,
+        Furtividade: 1,
+        Sobrevivencia: 0,
+        Arena: 0,
+        Computador: 1,
+        Investigacao: 0,
+        Medicina: 0,
+        Misterios: 0,
+        Estilos: 1,
+        Antecedentes: antecedentes,
+        Soco: 4,
+        Chute: 3,
+        Bloqueio: 2,
+        Apresamento: 0,
+        Esportes: 2,
+        Foco: 0,
+        ManobrasEspeciais: "Jump, Punch Defense, Kick Defense, Flamingo Stance, Kippup",
+        Combos: "Punch Defense para Flamingo Roundhouse",
+        Gloria: 1,
+        Honra: 2,
+        Chi: 3,
+        ForcaVontade: 4,
+        Saude: 10,
+        Divisao: "Tradicional",
+        Posto: 1
+    };
+}
+
+let npc = JuliePierce();
+npc = calcPC(npc);

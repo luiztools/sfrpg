@@ -63,9 +63,15 @@ def multipart(campos, arquivos):
     for k, v in campos.items():
         partes.append(f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode())
     for k, caminho in arquivos:
-        mime = mimetypes.guess_type(caminho)[0] or "image/png"
-        partes.append(f'--{b}\r\nContent-Disposition: form-data; name="{k}"; filename="{os.path.basename(caminho)}"\r\n'
-                      f'Content-Type: {mime}\r\n\r\n'.encode() + open(caminho, "rb").read() + b"\r\n")
+        dados, nome, mime = open(caminho, "rb").read(), os.path.basename(caminho), None
+        with Image.open(io.BytesIO(dados)) as im:
+            if im.format in ("PNG", "JPEG", "WEBP"):
+                mime = Image.MIME[im.format]
+            else:  # AVIF, GIF, HEIC etc.: a API só aceita PNG, JPG e WebP
+                buf = io.BytesIO(); im.seek(0); im.convert("RGBA").save(buf, "PNG")
+                dados, nome, mime = buf.getvalue(), os.path.splitext(nome)[0] + ".png", "image/png"
+        partes.append(f'--{b}\r\nContent-Disposition: form-data; name="{k}"; filename="{nome}"\r\n'
+                      f'Content-Type: {mime}\r\n\r\n'.encode() + dados + b"\r\n")
     partes.append(f"--{b}--\r\n".encode())
     return b"".join(partes), f"multipart/form-data; boundary={b}"
 
