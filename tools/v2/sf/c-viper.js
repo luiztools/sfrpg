@@ -5,8 +5,8 @@ function CViper() {
     antecedentes[2] = newCaracteristica("Contatos", 5);
     antecedentes[3] = newCaracteristica("Recursos", 3);
     antecedentes[4] = newCaracteristica("Staff", 3);
-    antecedentes.push(newCaracteristica("Item de Poder (Luvas da Battle Suit)", 6));
-    antecedentes.push(newCaracteristica("Item de Poder (Botas da Battle Suit)", 5));
+    antecedentes.push(newCaracteristica("Artefato (Luvas da Battle Suit)", 6));
+    antecedentes.push(newCaracteristica("Artefato (Botas da Battle Suit)", 5));
 
     const tecnicas = [];
     
@@ -56,7 +56,7 @@ function CViper() {
         Foco: 2,
         NovasTecnicas: tecnicas,
         ManobrasEspeciais: "Jump, Double Hit Kick, Elbow Smash, Foot Sweep, Light Feet",
-        ItensDePoder: { "Luvas da Battle Suit": "Psychokinetic Channeling, Shockwave", "Botas da Battle Suit": "Flaming Heel, Double Jump, Balance" },
+        Artefatos: { "Luvas da Battle Suit": "Psychokinetic Channeling, Shockwave", "Botas da Battle Suit": "Flaming Heel, Double Jump, Balance" },
         Combos: "Psychokinetic + Strong para Forward para Psychokinetic + Strong (Dizzy); Shockwave para Jump + Psychokinetic + Forward (Dizzy)",
         Gloria: 7,
         Honra: 4,
@@ -76,8 +76,8 @@ function CViperSF6() {
     antecedentes[2] = newCaracteristica("Contatos", 5);
     antecedentes[3] = newCaracteristica("Recursos", 3);
     antecedentes[4] = newCaracteristica("Staff", 3);
-    antecedentes.push(newCaracteristica("Item de Poder (Luvas da Battle Suit)", 6));
-    antecedentes.push(newCaracteristica("Item de Poder (Botas da Battle Suit)", 5));
+    antecedentes.push(newCaracteristica("Artefato (Luvas da Battle Suit)", 6));
+    antecedentes.push(newCaracteristica("Artefato (Botas da Battle Suit)", 5));
 
     const tecnicas = [];
     
@@ -127,7 +127,7 @@ function CViperSF6() {
         Foco: 2,
         NovasTecnicas: tecnicas,
         ManobrasEspeciais: "Jump, Double Hit Kick, Elbow Smash, Foot Sweep, Light Feet",
-        ItensDePoder: { "Luvas da Battle Suit": "Psychokinetic Channeling, Shockwave", "Botas da Battle Suit": "Flaming Heel, Double Jump, Balance" },
+        Artefatos: { "Luvas da Battle Suit": "Psychokinetic Channeling, Shockwave", "Botas da Battle Suit": "Flaming Heel, Double Jump, Balance" },
         Combos: "Psychokinetic + Strong para Forward para Psychokinetic + Strong (Dizzy); Shockwave para Jump + Psychokinetic + Forward (Dizzy); Bloqueio para Elbow Smash; Bloqueio para Double Hit Kick; Bloqueio para Foot Sweep",
         Gloria: 7,
         Honra: 4,

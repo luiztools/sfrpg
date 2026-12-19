@@ -3,7 +3,7 @@ function SonGokuu() {
     antecedentes[0] = newCaracteristica("Criatura Sobrenatural", 4);
     antecedentes[1] = newCaracteristica("Fama", 3);
     antecedentes[2] = newCaracteristica("Aliados", 2);
-    antecedentes[3] = newCaracteristica("Item de Poder (Bastão Mágico)", 4);
+    antecedentes[3] = newCaracteristica("Artefato (Bastão Mágico)", 4);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Bastão", 5);
     const armas = [];
@@ -52,7 +52,7 @@ function SonGokuu() {
         Foco: 2,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ItensDePoder: { "Bastão Mágico": "Extendible Limbs" },
+        Artefatos: { "Bastão Mágico": "Extendible Limbs" },
         ManobrasEspeciais: "Air Smash, Flight, Flying Kick, Power Uppercut, Hundred Hand Slap, Jump, Kippup, Tail Slash, Throw, Toughskin",
         Combos: "Jump para Bastão Fierce para Hundred Hand Slap (Dizzy), Flying Kick para Bastão Fierce, Flight para Air Smash",
         Gloria: 5,

@@ -5,7 +5,7 @@ function RoseSF5() {
     antecedentes[2] = newCaracteristica("Fama", 2);
     antecedentes[3] = newCaracteristica("Recursos", 2);
     antecedentes[4] = newCaracteristica("Paranormal", 7);
-    antecedentes.push(newCaracteristica("Item de Poder (Echarpe)", 4));
+    antecedentes.push(newCaracteristica("Artefato (Echarpe)", 4));
 
     const talentos = [];
     talentos[0] = newCaracteristica("Instrução", 3);
@@ -54,7 +54,7 @@ function RoseSF5() {
         Esportes: 4,
         Foco: 6,
         ManobrasEspeciais: "Telekinesis, Jump, Soul Throw, Throw, Air Throw, Ducking Fierce, Slide Kick, Fireball, Missile Reflection, Energy Reflection, Power Uppercut, Telepathy, Mind Reading, Psychic Vise, Psychokinetic Channeling, Soul Spiral, Soul Illusion, Ashura Senku, Zen No Mind",
-        ItensDePoder: { "Echarpe": "Extendible Limbs" },
+        Artefatos: { "Echarpe": "Extendible Limbs" },
         Combos: "Energy Reflection para Fireball (dizzy), Slide Kick para Ducking Fierce (dizzy), Short para Soul Throw",
         Gloria: 4,
         Honra: 10,
@@ -74,7 +74,7 @@ function RoseSF4() {
     antecedentes[2] = newCaracteristica("Fama", 1);
     antecedentes[3] = newCaracteristica("Recursos", 2);
     antecedentes[4] = newCaracteristica("Paranormal", 6);
-    antecedentes.push(newCaracteristica("Item de Poder (Echarpe)", 4));
+    antecedentes.push(newCaracteristica("Artefato (Echarpe)", 4));
 
     const talentos = [];
     talentos[0] = newCaracteristica("Instrução", 2);
@@ -123,7 +123,7 @@ function RoseSF4() {
         Esportes: 4,
         Foco: 6,
         ManobrasEspeciais: "Telekinesis, Jump, Soul Throw, Throw, Air Throw, Ducking Fierce, Slide Kick, Fireball, Missile Reflection, Energy Reflection, Power Uppercut, Telepathy, Mind Reading, Psychic Vise, Psychokinetic Channeling, Soul Spiral, Soul Illusion, Ashura Senku, Zen No Mind",
-        ItensDePoder: { "Echarpe": "Extendible Limbs" },
+        Artefatos: { "Echarpe": "Extendible Limbs" },
         Combos: "Energy Reflection para Fireball (dizzy), Slide Kick para Ducking Fierce (dizzy), Short para Soul Throw",
         Gloria: 3,
         Honra: 9,
@@ -142,7 +142,7 @@ function RoseZ3() {
     antecedentes[1] = newCaracteristica("Arena", 2);
     antecedentes[2] = newCaracteristica("Recursos", 2);
     antecedentes[3] = newCaracteristica("Paranormal", 5);
-    antecedentes.push(newCaracteristica("Item de Poder (Echarpe)", 4));
+    antecedentes.push(newCaracteristica("Artefato (Echarpe)", 4));
 
     const talentos = [];
     talentos[0] = newCaracteristica("Instrução", 1);
@@ -191,7 +191,7 @@ function RoseZ3() {
         Esportes: 4,
         Foco: 6,
         ManobrasEspeciais: "Telekinesis, Jump, Soul Throw, Throw, Air Throw, Ducking Fierce, Slide Kick, Fireball, Missile Reflection, Energy Reflection, Power Uppercut, Telepathy, Mind Reading, Psychic Vise, Psychokinetic Channeling, Soul Spiral, Soul Illusion, Ashura Senku, Zen No Mind",
-        ItensDePoder: { "Echarpe": "Extendible Limbs" },
+        Artefatos: { "Echarpe": "Extendible Limbs" },
         Combos: "Energy Reflection para Fireball (dizzy), Slide Kick para Ducking Fierce (dizzy), Short para Soul Throw",
         Gloria: 2,
         Honra: 8,

@@ -4,8 +4,8 @@ function JonathanBlade() {
     antecedentes[1] = newCaracteristica("Recursos", 2);
     antecedentes[2] = newCaracteristica("Fama", 1);
     antecedentes[3] = newCaracteristica("Contatos", 2);
-    antecedentes.push(newCaracteristica("Item de Poder (Bracelete Congelante)", 3));
-    antecedentes.push(newCaracteristica("Item de Poder (Bracelete de Choque)", 3));
+    antecedentes.push(newCaracteristica("Artefato (Bracelete Congelante)", 3));
+    antecedentes.push(newCaracteristica("Artefato (Bracelete de Choque)", 3));
 
     return {
         Nome: "Jonathan Blade",
@@ -50,7 +50,7 @@ function JonathanBlade() {
         Esportes: 3,
         Foco: 0,
         ManobrasEspeciais: "Jump, Throw, Back Roll Throw, Maka Wara, Flying Body Spear, Disarming",
-        ItensDePoder: { "Bracelete Congelante": "Ice Blast", "Bracelete de Choque": "Shock Treatment" },
+        Artefatos: { "Bracelete Congelante": "Ice Blast", "Bracelete de Choque": "Shock Treatment" },
         Combos: "Strong para Strong para Fierce (Dizzy), Bloqueio para Throw",
         Gloria: 4,
         Honra: 5,

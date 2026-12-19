@@ -4,7 +4,7 @@ function NeinhaltSieger() {
     antecedentes[1] = newCaracteristica("Apoio", 5);
     antecedentes[2] = newCaracteristica("Contatos", 4);
     antecedentes[3] = newCaracteristica("Fama", 2);
-    antecedentes[4] = newCaracteristica("Item de Poder (Krayfish Klaw)", 5);
+    antecedentes[4] = newCaracteristica("Artefato (Krayfish Klaw)", 5);
     antecedentes[5] = newCaracteristica("Mascote", 2);
     antecedentes[6] = newCaracteristica("Recursos", 4);
     const armas = [];
@@ -59,7 +59,7 @@ function NeinhaltSieger() {
         Foco: 4,
         Armas: armas,
         ManobrasEspeciais: "Power Uppercut, Buffalo Punch, Handstand Kick, Slide Kick, Missile Reflection, Energy Reflection, Air Throw, Back Breaker, Brain Cracker, Pile Driver, Air Smash, Jump, Flying Tackle",
-        ItensDePoder: { "Krayfish Klaw": "Flaming Fist, Fire Strike" },
+        Artefatos: { "Krayfish Klaw": "Flaming Fist, Fire Strike" },
         Combos: "Slide Kick para Power Uppercut para Pile Driver (Dizzy), Jumping Fierce para Strong para Brain Cracker (Dizzy), Jumping Fierce para Strong para Fire Strike (Dizzy), Bloqueio para Energy Reflection para Fire Strike, Bloqueio para Flying Tackle",
         Gloria: 8,
         Honra: 7,

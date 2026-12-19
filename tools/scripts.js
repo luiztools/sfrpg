@@ -137,7 +137,7 @@ function chavePPAntecedente(chave, char) {
     const antecedentes = char.Antecedentes || [];
     const elemental = chave.match(/^(?:Sub-)?Elemental(?:\s*\((.+)\))?$/i);
     if (!elemental) return antecedentes.some(an => an.Nome === chave);
-    const elementos = antecedentes.map(an => an.Nome.match(/^Elemental\s*\((.+)\)/i)).filter(Boolean).map(m => m[1].trim()).concat(Object.values(char.ItensDeElemento || {}));
+    const elementos = antecedentes.map(an => an.Nome.match(/^Elemental\s*\((.+)\)/i)).filter(Boolean).map(m => m[1].trim()).concat(Object.values(char.ArtefatosElementais || {}));
     if (!elementos.length) return false;
     if (!elemental[1] || /^qualquer$/i.test(elemental[1].trim())) return true;
     const aceitos = elemental[1].split(/,|\s+ou\s+|\s+e\s+/).map(e => e.trim());
@@ -592,7 +592,7 @@ function calcPC(char) {
      * Combos = soma os 'para', '2x', '3x' (vale 2) e os dizzy (maiúsculo ou minúsculo) dos combos de maior PC
      *          até 10 manobras executadas (11 aceito); os demais são ignorados (calcComboPC)
      * FdV e Chi = soma x2 (peso 2)
-     * Item de Poder = 1 por ponto de cada item (as manobras que só o item dá não contam)
+     * Artefato = 1 por ponto de cada item (as manobras que só o item dá não contam)
      * Saúde = soma x2 (peso 2)
      * */
 
@@ -635,11 +635,11 @@ function calcPC(char) {
     //de técnicas (acima) e os demais antecedentes não contam
     const backgroundPC = (char.Antecedentes || []).some(an => /Fúria Assassina/i.test(an.Nome)) ? 1 : 0;
 
-    //Item de Poder: 1 PC por ponto de cada item, independente do efeito; as manobras que só o item dá (campo ItensDePoder,
+    //Artefato: 1 PC por ponto de cada item, independente do efeito; as manobras que só o item dá (campo Artefatos,
     //fora de ManobrasEspeciais) não entram no PC das manobras
-    const itemPC = (char.Antecedentes || []).filter(an => /^Item de Poder/i.test(an.Nome)).reduce((t, an) => t + (Number(an.Valor) || 0), 0);
+    const artefatoPC = (char.Antecedentes || []).filter(an => /^Artefato/i.test(an.Nome)).reduce((t, an) => t + (Number(an.Valor) || 0), 0);
 
-    char.PC = attrPC + techPC + manPC + comboPC + fdvChiPC + saudePC + backgroundPC + itemPC;
+    char.PC = attrPC + techPC + manPC + comboPC + fdvChiPC + saudePC + backgroundPC + artefatoPC;
     return char;
 }
 
@@ -995,11 +995,11 @@ function AutoGeradorA(nome, jogador, cronica, estilo, escola, equipe, time, conc
     return personagem;
 }
 
-//manobras exibidas na ficha: as aprendidas e, depois, as que só o Item de Poder dá (ver itensDePoder em manobras.js)
+//manobras exibidas na ficha: as aprendidas e, depois, as que só o Artefato dá (ver artefatosDoNpc em manobras.js)
 function manobrasDaFicha(p) {
-    const doItem = typeof manobrasSoDoItem === "function" ? manobrasSoDoItem(p) : [];
-    if (!doItem.length) return p.ManobrasEspeciais;
-    return (p.ManobrasEspeciais || "").replace(/[;,\s]+$/, "") + ";" + doItem.join(";");
+    const doArtefato = typeof manobrasSoDoArtefato === "function" ? manobrasSoDoArtefato(p) : [];
+    if (!doArtefato.length) return p.ManobrasEspeciais;
+    return (p.ManobrasEspeciais || "").replace(/[;,\s]+$/, "") + ";" + doArtefato.join(";");
 }
 
 function AutoGeradorP(p) {

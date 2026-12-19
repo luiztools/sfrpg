@@ -5,7 +5,7 @@ function Amakusa() {
     antecedentes[2] = newCaracteristica("Contatos", 5);
     antecedentes[3] = newCaracteristica("Fama", 4);
     antecedentes[4] = newCaracteristica("Criatura Sobrenatural", 4);
-    antecedentes[5] = newCaracteristica("Item de Poder (Gema de Gadamer)", 4);
+    antecedentes[5] = newCaracteristica("Artefato (Gema de Gadamer)", 4);
     antecedentes[6] = newCaracteristica("Recursos", 5);
     const novasPericias = [];
     novasPericias[0] = newCaracteristica("Etiqueta", 4);
@@ -54,7 +54,7 @@ function Amakusa() {
         Esportes: 6,
         Foco: 6,
         ManobrasEspeciais: "Jump, Kippup, Claw, Forward Slide Kick, Slide Kick, Fireball, Improved Fireball, Inferno Strike, Yoga Teleport, Hundred Hand Slap, Air Smash, Throw, Brain Cracker, Levitation, Air Throw, Missile Reflection, Energy Reflection, Flying Tackle",
-        ItensDePoder: { "Gema de Gadamer": "Extendible Limbs" },
+        Artefatos: { "Gema de Gadamer": "Extendible Limbs" },
         Combos: "Yoga Teleport para Yoga Teleport para Inferno Strike, Jumping Fierce para Strong para Improved Fireball (Dizzy), Strong para Slide Kick para Hundred Hand Slap (Dizzy), Yoga Teleport para Improved Fireball para Flying Tackle (Dizzy), Bloqueio para Brain Cracker para Hundred Hand Slap (Dizzy)",
         Gloria: 8,
         Honra: 4,

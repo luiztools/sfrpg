@@ -371,6 +371,7 @@ const manobras = {
 	"Metsu Hadouken": { Tec: "Foco", Vel: 0, Dano: 5, FdV: 1, Chi: 1, Alc: "Raciocinio+Foco", Vant: ["Knockdown", "Dano Agravado"], Desv: ["Perde Honra", "Ataque Condicional"], PR: [{ "Foco": 5 }, { "Fúria Assassina": 4 }, "Improved Fireball"], PP: [{ "Karatê Shotokan": 3 }], Sis: "Projétil, KD, linha de visão, Dano Agravado, tem de estar com a Fúria Assassina ativada e não acumula com os efeitos dela, -1 Honra" },
 	"Tanden Vortex": { Tec: "Foco", Vel: 0, Dano: "Especial", Chi: 1, Alc: "Raciocinio", Sis: "Linha de visão, Rola INT + CIBER absorvendo com INT, Dano em FdV do alvo e se passar INT do alvo, Dizzy e suga para hex adjacente." },
 	"Tanden Copy": { Tec: "Foco", Vel: 0, Dano: "Especial", Chi: 1, Alc: "Percepção", Sis: "Linha de visão, Rola PER + CIBER dificuldade 5 + 1 por ponto de poder para copiar a manobra assistida" },
+	"Record": { Tec: "Foco", Vel: 4, Mov: -1, Chi: 1, PR: [{ "Foco": 4 }, { "Inteligência": 4 }], PP: [{ "Kabaddi": 4 }, { "Outros": 5 }], Sis: "Rola Inteligência + Foco (ou Inteligência + Cibernético, se a manobra foi aprendida pelo antecedente) e precisa de 3 sucessos para gravar um golpe logo após vê-lo executado por inteiro (a vítima pode ser o próprio lutador). O golpe gravado dura só uma cena e só pode ser executado por quem cumpre os pré-requisitos dele. Pode ser jogada sozinha ou junto de uma manobra de Bloqueio. Exclusiva de Shinnok." },
 	"Confuse": { Tec: "Foco", Vel: "Especial", Dano: "Especial", Mov: "Especial", PC: 1, Sis: "Funciona como o Musical Accompaniment, mas em vez de dar bônus ao lutador aplica redutor ao(s) adversário(s); é acionado assim que o adversário recebe dano de uma manobra da Mizuki ou da sua mascote. Exclusiva de Mizuki." },
 	"Wolfshift": { Tec: "Foco", Vel: 1, Dano: "Nenhum", Mov: "Nenhum", PC: 0, Sis: "Exclusiva de Jon Talbain. Alterna entre a forma humana e a de lobisomem com um teste de Raciocínio + Foco (dif. 7): com 3 sucessos a mudança é instantânea e completa, e cada sucesso a menos custa 1 turno; dura Foco + sucessos em horas e falha crítica impede a mudança. Na forma humana perde o Híbrido Animal: -2 em Atributos Físicos, +1 em Sociais e +1 em Mentais, -1 em Esportes e sem as manobras de Híbrido" },
 	"Catshift": { Tec: "Foco", Vel: 1, Dano: "Nenhum", Mov: "Nenhum", PC: 0, Sis: "Exclusiva de Felicia. Alterna entre a forma de mulher-gato e a de uma gatinha branca com um teste de Raciocínio + Foco (dif. 5): com 3 sucessos a mudança é instantânea e completa, e cada sucesso a menos custa 1 turno; dura no máximo 5 minutos e falha crítica impede a mudança. Na forma de gata mantém as manobras de Híbrido, mas tem -2 em Atributos Físicos, +1 em Sociais e +1 em Mentais e -1 em Esportes" },
@@ -459,7 +460,7 @@ const armas = {
 	"Garra": { Tec: "Garra", Passiva: true, Vel: 1, Dano: 1, Mov: 0, Estr: 5, Durab: 6, Sis: "Pode usar Apresamentos pois não restringe as mãos. Modificadores somam ao Tumbling Attack e outras manobras que aceitam garras." },
 	"Katana": { Tec: "Espada", Vel: 1, Dano: 3, Mov: 0, Estr: 4, Durab: 8, Sis: "Empunhadura: Variável" },
 	"Katar": { Tec: "Faca", Vel: 2, Dano: 3, Mov: 0, Estr: 5, Durab: 6, Sis: "+1 ABS contra armas com lâmina ao bloquear." },
-	"Krayfish Klaw": { Tec: "Soco", Passiva: true, ItemComManobras: true, Post: "neinhalt-sieger", Vel: -1, Dano: 2, Mov: 1, BloqueioAbs: 2, Sis: "Manopla mecânica exclusiva de Neinhalt Sieger. Deve ser usada com manobras de Soco. +2 ABS em Bloqueios." },
+	"Krayfish Klaw": { Tec: "Soco", Passiva: true, Post: "neinhalt-sieger", Vel: -1, Dano: 2, Mov: 1, BloqueioAbs: 2, Sis: "Manopla mecânica exclusiva de Neinhalt Sieger. Deve ser usada com manobras de Soco. +2 ABS em Bloqueios." },
 	"Kris": { Tec: "Faca", Vel: 2, Dano: 2, Mov: 0, Estr: 4, Durab: 8, Sis: "" },
 	"Kunai Arremessada": { Tec: "Arremesso", Vel: 1, Dano: -1, Mov: -1, Alc: "Força+Arremesso", Sis: "1 Hit para cada 2 pontos em Arremesso (arredondado para baixo). Carrega cerca de 9, gastas após o arremesso. Nas manobras especiais, só uma kunai (manobra de um hit) ou o número de kunais que a manobra permite (2 hits, 3 hits etc.)." },
 	"Kunai": { Tec: "Faca", Vel: 1, Dano: -1, Mov: -1, Estr: 4, Durab: 6 },
@@ -650,27 +651,27 @@ function focoEfetivo(npc) {
 	return Math.max(parseInt(npc.Foco) || 0, npc["Cibernético"] || 0, npc["Criatura Sobrenatural"] || 0);
 }
 
-//Itens de Poder (post item-de-poder): cada item é um antecedente "Item de Poder (<nome do item>)" e as manobras que ele dá
-//ficam no campo ItensDePoder da ficha, { "<nome do item>": "Manobra, Manobra" }. Manobra só do item (fora de ManobrasEspeciais)
+//Artefatos (post artefato): cada item é um antecedente "Artefato (<nome do item>)" e as manobras que ele dá
+//ficam no campo Artefatos da ficha, { "<nome do item>": "Manobra, Manobra" }. Manobra só do item (fora de ManobrasEspeciais)
 //usa no lugar do Foco (ou da técnica da manobra, nos ataques de Chi de outra técnica) o maior entre o custo pago por ela no item
-//e a técnica do lutador (npcComItem), e não conta no PC nem no XP;
+//e a técnica do lutador (npcComArtefato), e não conta no PC nem no XP;
 //manobra que o lutador também aprendeu (está em ManobrasEspeciais) usa os valores dele, com +1 de dano enquanto porta o item.
-function itensDePoder(npc) {
+function artefatosDoNpc(npc) {
 	const itens = [];
 	(npc.Antecedentes || []).forEach(an => {
-		const m = /^Item de Poder(?:\s*\((.*)\))?$/.exec((an.Nome || "").trim());
+		const m = /^Artefato(?:\s*\((.*)\))?$/.exec((an.Nome || "").trim());
 		if (!m) return;
 		const nome = (m[1] || "").trim();
-		const lista = (npc.ItensDePoder && npc.ItensDePoder[nome]) || "";
+		const lista = (npc.Artefatos && npc.Artefatos[nome]) || "";
 		itens.push({ Nome: nome, Nivel: Number(an.Valor) || 0, Manobras: (lista + "").split(/[,;]/).map(normalizarNomeManobra).filter(Boolean) });
 	});
 	return itens;
 }
 
-//item de poder que dá a manobra (ou undefined)
-function itemDaManobra(npc, nome) {
+//artefato que dá a manobra (ou undefined)
+function artefatoDaManobra(npc, nome) {
 	nome = normalizarNomeManobra(nome);
-	return itensDePoder(npc).find(i => i.Manobras.includes(nome));
+	return artefatosDoNpc(npc).find(i => i.Manobras.includes(nome));
 }
 
 //manobras aprendidas (ManobrasEspeciais)
@@ -678,20 +679,20 @@ function manobrasAprendidas(npc) {
 	return (npc.ManobrasEspeciais || "").split(/[,;]/).map(m => m.trim()).filter(Boolean);
 }
 
-//manobras que só o Item de Poder dá (não estão em ManobrasEspeciais)
-function manobrasSoDoItem(npc) {
+//manobras que só o Artefato dá (não estão em ManobrasEspeciais)
+function manobrasSoDoArtefato(npc) {
 	const aprendidas = manobrasAprendidas(npc).map(normalizarNomeManobra);
 	const lista = [];
-	itensDePoder(npc).forEach(i => i.Manobras.forEach(m => { if (!aprendidas.includes(m) && !lista.includes(m)) lista.push(m); }));
+	artefatosDoNpc(npc).forEach(i => i.Manobras.forEach(m => { if (!aprendidas.includes(m) && !lista.includes(m)) lista.push(m); }));
 	return lista;
 }
 
-//soma dos níveis de Item de Poder (cada ponto vale 1 PC, independente do efeito)
-function nivelTotalItensDePoder(npc) {
-	return itensDePoder(npc).reduce((total, i) => total + i.Nivel, 0);
+//soma dos níveis de Artefato (cada ponto vale 1 PC, independente do efeito)
+function nivelTotalArtefatos(npc) {
+	return artefatosDoNpc(npc).reduce((total, i) => total + i.Nivel, 0);
 }
 
-//menor custo em Pontos de Poder de uma manobra (campo PP), o que o Item Mágico paga por ela; undefined se não tiver PP
+//menor custo em Pontos de Poder de uma manobra (campo PP), o que a vantagem Manobra Especial paga por ela; undefined se não tiver PP
 function menorCustoPP(nome) {
 	const m = manobras[nome];
 	const custos = ((m && m.PP) || []).flatMap(pp => Object.values(pp)).filter(c => typeof c === "number");
@@ -700,34 +701,26 @@ function menorCustoPP(nome) {
 
 //Pontos de Poder que o item pagou pela manobra: o menor custo dela; sem PP (ex.: Dark Spark), o que sobra do nível do item
 //depois das outras manobras dele
-function custoManobraNoItem(item, nome) {
+function custoManobraNoArtefato(item, nome) {
 	const custo = menorCustoPP(nome);
 	if (custo !== undefined) return custo;
 	const outras = item.Manobras.filter(m => m !== nome).reduce((t, m) => t + (menorCustoPP(m) || 0), 0);
 	return Math.max(0, item.Nivel - outras);
 }
 
-//cópia do lutador para calcular uma manobra só do item (post item-de-poder): no lugar do Foco (ou da técnica da manobra, se
-//não for de Foco nem de arma) entra o MAIOR entre o custo pago pela manobra no item (custoManobraNoItem) e a técnica do próprio
+//cópia do lutador para calcular uma manobra só do item (post artefato): no lugar do Foco (ou da técnica da manobra, se
+//não for de Foco nem de arma) entra o MAIOR entre o custo pago pela manobra no item (custoManobraNoArtefato) e a técnica do próprio
 //lutador (no Foco, o focoEfetivo, com Cibernético e Criatura Sobrenatural). Não é o nível total do item: item com várias
 //manobras teria cada uma calculada com a soma dos custos de todas.
-function npcComItem(npc, manobra, item) {
-	const custo = custoManobraNoItem(item, normalizarNomeManobra(manobra.Nome || ""));
+function npcComArtefato(npc, manobra, item) {
+	const custo = custoManobraNoArtefato(item, normalizarNomeManobra(manobra.Nome || ""));
 	const foco = Math.max(custo, focoEfetivo(npc));
 	const copia = Object.assign({}, npc, { Foco: foco, "Cibernético": 0, "Criatura Sobrenatural": 0, Elemental: 0 });
 	const tecnica = manobra.Tec;
 	//Dark Spark tem fórmula própria: o 2º dano usa o custo no item (ou o Cibernético do lutador, se maior) e mantém Força + Apresamento no 1º
-	if (manobra.Nome === "Dark Spark") copia.NivelItemDePoder = Math.max(custo, npc["Cibernético"] || 0);
+	if (manobra.Nome === "Dark Spark") copia.NivelArtefato = Math.max(custo, npc["Cibernético"] || 0);
 	else if (tecnica && tecnica !== "Foco" && tecnica.indexOf("/") === -1 && typeof npc[tecnica] === "number") copia[tecnica] = Math.max(custo, npc[tecnica]);
 	return copia;
-}
-
-//Arma Mágica com modificadores reforçados (entrada própria em armas, com o nome do item, como Fuenken e Furaiken) não pode ter
-//manobras, e Item Mágico com manobras não reforça a arma (post item-de-poder). ItemComManobras marca a arma exclusiva cujos modificadores
-//são os da própria fonte, e não um reforço (Krayfish Klaw). Devolve a mensagem de erro ou "".
-function erroItemArmaComManobras(npc) {
-	const ruins = itensDePoder(npc).filter(i => i.Manobras.length && armas[i.Nome] && !armas[i.Nome].ItemComManobras && (npc.Armas || []).includes(i.Nome));
-	return ruins.map(i => `Item de Poder ${i.Nome}: arma reforçada não pode ter manobras`).join("; ");
 }
 
 //soma +1 a cada valor numérico do dano (ex.: "8/9" vira "9/10"); "-" e "Esp." ficam como estão
@@ -1108,7 +1101,7 @@ function calculaDanoBase(npc, manobra) {
 		return (npc.Forca + npc.Esportes - 1) + "/" + (npc.Inteligencia + npc.Foco - 1);
 
 	if (manobra.Nome === "Dark Spark")
-		return (npc.Forca + npc.Apresamento + modGarrote(npc, "Dano")) + "/" + (npc.Inteligencia + (npc.NivelItemDePoder || npc["Cibernético"] || 0) + 3);
+		return (npc.Forca + npc.Apresamento + modGarrote(npc, "Dano")) + "/" + (npc.Inteligencia + (npc.NivelArtefato || npc["Cibernético"] || 0) + 3);
 
 	if (manobra.Nome === "Elemental Rage")
 		return npc.Inteligencia + npc.Apresamento + 3;
@@ -1267,7 +1260,7 @@ function normalizarNomeManobra(nome) {
 //Valor original já fora desses limites fica como limite (o buff nunca o leva na direção contrária). Totais mínimos: técnicas 8
 //(inclusive Novas Técnicas); Atributos Físicos 10, ou 8 nos estilos mentais (Kabaddi, Soul Power), que têm Mentais no mínimo 10.
 //Manobra que tinha os pré-requisitos (campo PR) e deixou de ter sai da ficha e da tabela, assim como as que dependem dela
-//e os combos que usam qualquer uma delas. Manobras do Item de Poder não saem (o item as dá).
+//e os combos que usam qualquer uma delas. Manobras do Artefato não saem (o item as dá).
 //Posto, Glória e Honra também recebem o modificador: Posto, Glória e Honra entre 1 e 10, com Glória + Honra no mínimo 3.
 //Buff positivo ganha combos "Bloqueio para <manobra que causa dano>", um por ponto (adicionaCombosBuff).
 const BUFF_ATRIBUTOS = ["Forca", "Destreza", "Vigor", "Carisma", "Manipulacao", "Aparencia", "Percepcao", "Inteligencia", "Raciocinio"];
@@ -1406,8 +1399,8 @@ function aplicarBuff(npc, parametro) {
 	if (mental) restauraTotalBuff(campos(npc, mentais), mentais.map(k => Number(original[k]) || 0), 10);
 
 	//manobras perdidas: tinha o pré-requisito na ficha original e não tem mais (repete até estabilizar, pelas dependências)
-	const doItem = manobrasSoDoItem(npc).map(m => m.toLowerCase());
-	const antes = manobrasAprendidas(original).map(m => m.toLowerCase()).concat(doItem);
+	const doArtefato = manobrasSoDoArtefato(npc).map(m => m.toLowerCase());
+	const antes = manobrasAprendidas(original).map(m => m.toLowerCase()).concat(doArtefato);
 	let atuais = antes.slice();
 	const perdidas = [];
 	let mudou = true;
@@ -1419,7 +1412,7 @@ function aplicarBuff(npc, parametro) {
 			if (!pr || perdidas.includes(m.toLowerCase())) return;
 			if (cumprePreRequisito(original, antes, pr) && !cumprePreRequisito(npc, atuais, pr)) {
 				perdidas.push(m.toLowerCase());
-				atuais = atuais.filter(a => a !== m.toLowerCase() || doItem.includes(a));
+				atuais = atuais.filter(a => a !== m.toLowerCase() || doArtefato.includes(a));
 				mudou = true;
 			}
 		});
@@ -1472,10 +1465,10 @@ function prepareNpc(npc) {
 	if (npc["Irmãos das Sombras"] > npc["Irmão das Sombras"]) npc["Irmão das Sombras"] = npc["Irmãos das Sombras"];
 	if (npc["Herança do Clã"] > npc["Herança de Clã"]) npc["Herança de Clã"] = npc["Herança do Clã"];
 	if (npc["Centaurean"] > npc["Centaurian"]) npc["Centaurian"] = npc["Centaurean"];
-	//Item de Elemento (post item-de-poder): campo ItensDeElemento { "<nome do item>": "<elemento>" } da ficha; cada nível do
-	//Item de Poder vale um nível de Elemental nas manobras (no PC o item continua valendo só 1 por ponto)
-	Object.keys(npc.ItensDeElemento || {}).forEach(nome => {
-		const item = npc.Antecedentes.find(a => a.Nome === `Item de Poder (${nome})`);
+	//Vantagem Elemental (post artefato): campo ArtefatosElementais { "<nome do item>": "<elemento>" } da ficha; cada nível do
+	//Artefato vale um nível de Elemental nas manobras (no PC o item continua valendo só 1 por ponto)
+	Object.keys(npc.ArtefatosElementais || {}).forEach(nome => {
+		const item = npc.Antecedentes.find(a => a.Nome === `Artefato (${nome})`);
 		if (item) npc["Elemental"] = Math.max(Number(npc["Elemental"]) || 0, Number(item.Valor) || 0);
 	});
 	if (npc["Sub-Elemental"] > npc["Elemental"]) npc["Elemental"] = npc["Sub-Elemental"];
@@ -1537,7 +1530,7 @@ if (typeof document !== "undefined" && document.addEventListener) {
 function linhasTelekinesisArmas(npc) {
 	const telekinesis = manobras["Telekinesis"];
 	if (!telekinesis || !npc.ManobrasEspeciais || !npc.Armas) return "";
-	const temTelekinesis = npc.ManobrasEspeciais.split(/[,;]/).concat(manobrasSoDoItem(npc)).some(m => normalizarNomeManobra(m) === "Telekinesis");
+	const temTelekinesis = npc.ManobrasEspeciais.split(/[,;]/).concat(manobrasSoDoArtefato(npc)).some(m => normalizarNomeManobra(m) === "Telekinesis");
 	if (!temTelekinesis) return "";
 
 	telekinesis.Nome = "Telekinesis";
@@ -1825,7 +1818,7 @@ const AVISOS_BONUS_APLICADO = {
 };
 
 function temManobra(npc, nome) {
-	return (npc.ManobrasEspeciais || "").split(/[,;]/).concat(manobrasSoDoItem(npc)).some(m => normalizarNomeManobra(m) === nome);
+	return (npc.ManobrasEspeciais || "").split(/[,;]/).concat(manobrasSoDoArtefato(npc)).some(m => normalizarNomeManobra(m) === nome);
 }
 
 function aplicaBalance(mov, manobra) {
@@ -1935,24 +1928,24 @@ function carregarTabela(npc) {
 	}
 
 	let htmlBuffs = "";
-	const soDoItem = manobrasSoDoItem(npc);
+	const soDoArtefato = manobrasSoDoArtefato(npc);
 	const balance = temManobra(npc, "Balance");
-	if (npc.ManobrasEspeciais || soDoItem.length) {
+	if (npc.ManobrasEspeciais || soDoArtefato.length) {
 		npc.ManobrasEspeciais = npc.ManobrasEspeciais || "";
 		//especiais em ordem alfabética (depois das básicas e das armas, que mantêm a ordem fixa)
-		const especiais = npc.ManobrasEspeciais.split(/[,;]/).filter(v => v.trim()).concat(soDoItem)
+		const especiais = npc.ManobrasEspeciais.split(/[,;]/).filter(v => v.trim()).concat(soDoArtefato)
 			.map(v => ({ texto: v.trim(), nome: normalizarNomeManobra(v) }))
 			.sort((a, b) => a.nome.localeCompare(b.nome, "pt-BR", { sensitivity: "base" }));
 
 		let manobrasNormalizadas = "";
 		especiais.forEach(({ texto, nome }) => {
-			const aprendida = !soDoItem.includes(nome);
+			const aprendida = !soDoArtefato.includes(nome);
 			if (aprendida) manobrasNormalizadas += nome + ";";
 			const manobra = manobras[nome];
-			const item = itemDaManobra(npc, nome);
+			const item = artefatoDaManobra(npc, nome);
 			//manobra mista usada com arma branca: técnica da arma entre parênteses (ex.: "Power Uppercut (Faca)")
 			const usoArmado = manobra && !item ? usoArmadoManobra(npc, manobra) : undefined;
-			const celulaNome = `<td>${GeraHtmlLink(texto)}${usoArmado ? " (" + usoArmado.tecnica + ")" : ""}${item ? " <small>(" + GeraHtmlLink("Item de Poder") + (item.Nome ? ": " + item.Nome : "") + ")</small>" : ""}</td>`;
+			const celulaNome = `<td>${GeraHtmlLink(texto)}${usoArmado ? " (" + usoArmado.tecnica + ")" : ""}${item ? " <small>(" + GeraHtmlLink("Artefato") + (item.Nome ? ": " + item.Nome : "") + ")</small>" : ""}</td>`;
 
 			if (manobra == null || manobra == undefined) {
 				html += `<tr>${celulaNome}<td></td><td></td><td></td><td></td><td></td><td>${erroTabela("Manobra " + nome + " não encontrada!")}</td></tr>\r\n`;
@@ -1966,7 +1959,7 @@ function carregarTabela(npc) {
 			}
 
 			//manobra só do item: nível do item no lugar do Foco; aprendida e também do item: +1 de dano com o item
-			const calc = item && !aprendida ? npcComItem(npc, manobra, item) : npc;
+			const calc = item && !aprendida ? npcComArtefato(npc, manobra, item) : npc;
 			let dano = calculaDano(calc, manobra);
 			if (item && aprendida) dano = somaDano(dano, 1);
 			if (manobra.Tec === "Bloqueio") dano = somaAbs(dano, bonusBloqueioEscudo);
@@ -1995,8 +1988,6 @@ function carregarTabela(npc) {
 	html = aplicaPenalidadesTabela(html, penalidadesEquipamento(npc));
 	htmlBuffs = linhasEquipamentoPassivas(npc) + linhasArmasPassivas(npc) + htmlBuffs;
 
-	const erroItem = erroItemArmaComManobras(npc);
-	if (erroItem) html += `<tr><td colspan='7'>${erroTabela(erroItem)}</td></tr>\r\n`;
 	const erroDuasMaos = erroEscudoDuasMaos(npc);
 	if (erroDuasMaos) html += `<tr><td colspan='7'>${erroTabela(erroDuasMaos)}</td></tr>\r\n`;
 

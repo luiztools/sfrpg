@@ -3,7 +3,7 @@ function KyKiskeGG() {
     antecedentes[0] = newCaracteristica("Recursos", 4);
     antecedentes[1] = newCaracteristica("Fama", 5);
     antecedentes[2] = newCaracteristica("Contatos", 4);
-    antecedentes[3] = newCaracteristica("Item de Poder (Furaiken)", 6);
+    antecedentes[3] = newCaracteristica("Artefato (Furaiken)", 7);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 5);

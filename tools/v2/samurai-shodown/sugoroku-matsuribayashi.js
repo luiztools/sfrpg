@@ -5,7 +5,7 @@ function SugorokuMatsuribayashi() {
     antecedentes[2] = newCaracteristica("Arena", 3);
     antecedentes[3] = newCaracteristica("Contatos", 2);
     antecedentes[4] = newCaracteristica("Fama", 1);
-    antecedentes[5] = newCaracteristica("Item de Poder (Canhão de Fogos de Artifício)", 2);
+    antecedentes[5] = newCaracteristica("Artefato (Canhão de Fogos de Artifício)", 2);
     antecedentes[6] = newCaracteristica("Recursos", 3);
     
     const tecnicas = [];
@@ -63,7 +63,7 @@ function SugorokuMatsuribayashi() {
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Toughskin, San He, Hyper Tackle, Throw, Spinning Clothesline, Face Slam, Back Breaker, Bear Hug, Air Smash, Foot Sweep, Buffalo Punch",
-        ItensDePoder: { "Canhão de Fogos de Artifício": "Flying Head Butt" },
+        Artefatos: { "Canhão de Fogos de Artifício": "Flying Head Butt" },
         Combos: "Flying Head Butt para Spinning Clothesline para Back Breaker, San He para Buffalo Punch para Throw (Dizzy), Movimento para Hyper Tackle para Air Smash, Bloqueio para Throw para Flying Head Butt, Aparar para Back Breaker para Throw (Dizzy)",
         Gloria: 8,
         Honra: 5,

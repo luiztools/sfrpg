@@ -2,7 +2,7 @@ function HanmaYagyu() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Apoio", 4);
     antecedentes[1] = newCaracteristica("Herança de Clã", 4);
-    antecedentes[2] = newCaracteristica("Item de Poder (Canhão de Braço)", 3);
+    antecedentes[2] = newCaracteristica("Artefato (Canhão de Braço)", 3);
     antecedentes[3] = newCaracteristica("Recursos", 2);
     const armas = [];
     armas[0] = "Cestus";
@@ -57,7 +57,7 @@ function HanmaYagyu() {
         Foco: 3,
         Armas: armas,
         ManobrasEspeciais: "Jump, Kippup, Fist Sweep, Throw, Improved Fireball, Punch Defense, Deflecting Punch, Power Uppercut, Head Butt, Back Breaker, Stomach Pump, Hundred Hand Slap, Air Throw, Jumping Shoulder Butt",
-        ItensDePoder: { "Canhão de Braço": "Fireball" },
+        Artefatos: { "Canhão de Braço": "Fireball" },
         Combos: "Bloqueio para Head Butt para Stomach Pump, Jumping Shoulder Butt para Back Breaker para Cestus Fierce (Dizzy), Improved Fireball para Cestus Jab para Hundred Hand Slap, Jumping Jab para Head Butt para Fierce (Dizzy), Bloqueio para Fist Sweep para Stomach Pump",
         Gloria: 8,
         Honra: 5,

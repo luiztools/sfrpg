@@ -1,7 +1,7 @@
 function DoctrineDarkEX() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Arena", 1);
-    antecedentes.push(newCaracteristica("Item de Poder (Garrote Elétrico)", 3));
+    antecedentes.push(newCaracteristica("Artefato (Garrote Elétrico)", 3));
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Arremesso", 3);
@@ -58,7 +58,7 @@ function DoctrineDarkEX() {
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Power Uppercut, Foot Sweep, Throw, Back Roll Throw, Dragon Punch, Jump",
-        ItensDePoder: { "Garrote Elétrico": "Dark Spark" },
+        Artefatos: { "Garrote Elétrico": "Dark Spark" },
         Combos: "Fierce para Garrote (Dizzy); Foot Sweep para Back Roll Throw; Dragon Punch para Dark Spark (Dizzy)",
         Gloria: 7,
         Honra: 3,
@@ -74,7 +74,7 @@ function DoctrineDarkFEX() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Arena", 1);
     antecedentes[1] = newCaracteristica("Fúria Assassina (SnH)", 5);
-    antecedentes.push(newCaracteristica("Item de Poder (Garrote Elétrico)", 4));
+    antecedentes.push(newCaracteristica("Artefato (Garrote Elétrico)", 4));
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Armas Pesadas", 3);
@@ -132,7 +132,7 @@ function DoctrineDarkFEX() {
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Power Uppercut, Foot Sweep, Throw, Back Roll Throw, Dragon Punch, Jump, Ansatsuken",
-        ItensDePoder: { "Garrote Elétrico": "Dark Spark" },
+        Artefatos: { "Garrote Elétrico": "Dark Spark" },
         Combos: "Fierce para Garrote (Dizzy); Foot Sweep para Back Roll Throw; Dragon Punch para Dark Spark (Dizzy)",
         Gloria: 9,
         Honra: 1,

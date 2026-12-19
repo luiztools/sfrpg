@@ -4,7 +4,7 @@ function DonovanDS() {
     antecedentes[1] = newCaracteristica("Fama", 1);
     antecedentes[2] = newCaracteristica("Contatos", 4);
     antecedentes[3] = newCaracteristica("Aliados", 3);
-    antecedentes.push(newCaracteristica("Item de Poder (Dhylec)", 6));
+    antecedentes.push(newCaracteristica("Artefato (Dhylec)", 6));
 
     const talentos = [];
     
@@ -60,7 +60,7 @@ function DonovanDS() {
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Throw, Kippup, Telepathy, Mind Reading, Regeneration, Chi Kun Healing, Dragon Punch, Slide Kick, Foot Sweep, Power Uppercut, San He, Dive Kick, Chi Push, Telekinesis",
-        ItensDePoder: { "Dhylec": "Ice Blast, Shock Treatment" },
+        Artefatos: { "Dhylec": "Ice Blast, Shock Treatment" },
         Combos: "Bloqueio para Espada Strong para Dragon Punch; Espada Jumping Jab para Ice Blast para Espada Berserk; Foot Sweep para San He para Shock Treatment (Dizzy); Espada Jumping Jab para Slide Kick para Espada Berserk",
         Gloria: 5,
         Honra: 8,

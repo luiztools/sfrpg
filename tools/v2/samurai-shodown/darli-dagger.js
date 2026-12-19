@@ -2,7 +2,7 @@ function DarliDagger() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Apoio", 5);
     antecedentes[1] = newCaracteristica("Contatos", 5);
-    antecedentes[2] = newCaracteristica("Item de Poder (Libertália)", 1);
+    antecedentes[2] = newCaracteristica("Artefato (Libertália)", 2);
     antecedentes[3] = newCaracteristica("Recursos", 3);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 5);

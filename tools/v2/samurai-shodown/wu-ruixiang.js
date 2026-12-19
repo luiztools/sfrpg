@@ -2,7 +2,7 @@ function WuRuixiang() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Apoio", 5);
     antecedentes[1] = newCaracteristica("Contatos", 3);
-    antecedentes[2] = newCaracteristica("Item de Poder (Escudo Feng Shui)", 5);
+    antecedentes[2] = newCaracteristica("Artefato (Escudo Feng Shui)", 5);
     antecedentes[3] = newCaracteristica("Recursos", 4);
     const armas = [];
     armas[0] = "Escudo";
@@ -54,7 +54,7 @@ function WuRuixiang() {
         Foco: 6,
         Armas: armas,
         ManobrasEspeciais: "Jump, Kippup, Slide Kick, Throw, Zen No Mind, Fireball, Improved Fireball, Fire Strike, Wall, Heal, Sense Element, Flying Fireball, Missile Reflection, Energy Reflection, San He, Drunken Monkey Roll, Shock Treatment",
-        ItensDePoder: { "Escudo Feng Shui": "Air Blast, Drench" },
+        Artefatos: { "Escudo Feng Shui": "Air Blast, Drench" },
         Combos: "Bloqueio para Fire Strike para Drench (Dizzy), Escudo Strike para Escudo Jumping Strike para Flying Fireball (Dizzy), Wall para Escudo Strike para Shock Treatment (Dizzy), Escudo Strike para San He para Improved Fireball (Dizzy), Escudo Jumping Strike para Energy Reflection para Improved Fireball (Dizzy), Air Blast para Drunken Monkey Roll para Flying Fireball (Dizzy)",
         Gloria: 5,
         Honra: 8,

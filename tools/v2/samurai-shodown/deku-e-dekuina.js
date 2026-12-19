@@ -2,7 +2,7 @@ function DekuEDekuina() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Apoio", 5);
     antecedentes[1] = newCaracteristica("Criatura Sobrenatural", 4);
-    antecedentes[2] = newCaracteristica("Item de Poder (Cimitarra de Yuga)", 4);
+    antecedentes[2] = newCaracteristica("Artefato (Cimitarra de Yuga)", 5);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 4);
     const armas = [];
@@ -52,7 +52,7 @@ function DekuEDekuina() {
         Foco: 3,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ItensDePoder: { "Cimitarra de Yuga": "Extendible Limbs" },
+        Artefatos: { "Cimitarra de Yuga": "Extendible Limbs" },
         ManobrasEspeciais: "Jump, Kippup, Throw, Back Roll Throw, Dragon Punch, Power Uppercut, Lunging Punch, Psychokinetic Channeling, Ground Fireball, Levitation",
         Combos: "Espada Strong para Espada Fierce para Ground Fireball (Dizzy), Lunging Punch para Dragon Punch (Dizzy)",
         Gloria: 5,
@@ -69,7 +69,7 @@ function Dekuina() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Apoio", 5);
     antecedentes[1] = newCaracteristica("Criatura Sobrenatural", 4);
-    antecedentes[2] = newCaracteristica("Item de Poder (Lâminas de Yuga)", 4);
+    antecedentes[2] = newCaracteristica("Artefato (Lâminas de Yuga)", 5);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 4);
     const armas = [];
@@ -121,7 +121,7 @@ function Dekuina() {
         NovasTecnicas: tecnicas,
         Armas: armas,
         DuasArmas: true,
-        ItensDePoder: { "Lâminas de Yuga": "Extendible Limbs" },
+        Artefatos: { "Lâminas de Yuga": "Extendible Limbs" },
         ManobrasEspeciais: "Jump, Kippup, Throw, Back Roll Throw, Flying Heel Stomp, Double Hit Punch, Triple Strike, Shoot Upper, Psychokinetic Channeling, Flying Body Spear, Ground Fireball, Levitation",
         Combos: "Espada Jumping Jab para Espada Strong para Shoot Upper (Dizzy), Flying Heel Stomp para Double Hit Punch para Flying Body Spear (Dizzy)",
         Gloria: 5,

@@ -5,9 +5,9 @@ function VictorTk8() {
     antecedentes[2] = newCaracteristica("Contatos", 5);
     antecedentes[3] = newCaracteristica("Recursos", 5);
     antecedentes[4] = newCaracteristica("Fama", 3);
-    antecedentes.push(newCaracteristica("Item de Poder (Visor Tático)", 2));
-    antecedentes.push(newCaracteristica("Item de Poder (Camuflagem Óptica)", 4));
-    antecedentes.push(newCaracteristica("Item de Poder (Takemikazuchi)", 3));
+    antecedentes.push(newCaracteristica("Artefato (Visor Tático)", 2));
+    antecedentes.push(newCaracteristica("Artefato (Camuflagem Óptica)", 4));
+    antecedentes.push(newCaracteristica("Artefato (Takemikazuchi)", 4));
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 5);
@@ -72,7 +72,7 @@ function VictorTk8() {
         NovosConhecimentos: conhecimentos,
         Armas: armas,
         ManobrasEspeciais: "Jump, Kippup, Breakfall, Throw, Deflecting Punch, Knife Hand Strike, Lunging Punch, Spinning Back Fist, Double Hit Punch, Stepping Front Kick, Double Hit Kick, Spin Kick, Foot Sweep, Deflecting Weapon, Power Uppercut, Battojutsu, Light Feet, Empty Step, Speed Of The Mongoose",
-        ItensDePoder: { "Camuflagem Óptica": "Ashura Senku, Shrouded Moon", "Takemikazuchi": "Psychokinetic Channeling" },
+        Artefatos: { "Camuflagem Óptica": "Ashura Senku, Shrouded Moon", "Takemikazuchi": "Psychokinetic Channeling" },
         Combos: "Ashura Senku para Espada Fierce, Deflecting Weapon para Power Uppercut (Dizzy), Knife Hand Strike para Spin Kick, Double Hit Punch para Double Hit Kick",
         Gloria: 7,
         Honra: 7,

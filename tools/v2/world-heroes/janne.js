@@ -4,7 +4,7 @@ function Janne() {
     antecedentes[1] = newCaracteristica("Recursos", 4);
     antecedentes[2] = newCaracteristica("Sensei", 3);
     antecedentes[3] = newCaracteristica("Staff", 5);
-    antecedentes[4] = newCaracteristica("Item de Poder (Espada Chicote)", 1);
+    antecedentes[4] = newCaracteristica("Artefato (Espada Chicote)", 2);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 4);
     tecnicas[1] = newCaracteristica("Chicote", 4);

@@ -5,7 +5,7 @@ function MinaMajikina() {
     antecedentes[2] = newCaracteristica("Fama", 1);
     antecedentes[3] = newCaracteristica("Paranormal", 3);
     antecedentes[4] = newCaracteristica("Mascote", 5);
-    antecedentes[5] = newCaracteristica("Item de Poder (Chinsei Hachijō)", 4);
+    antecedentes[5] = newCaracteristica("Artefato (Chinsei Hachijō)", 5);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Arco", 6);
     tecnicas[1] = newCaracteristica("Faca", 4);
@@ -61,7 +61,7 @@ function MinaMajikina() {
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Kippup, Zen No Mind, Slide Kick, Throw, Fireball, Improved Fireball, Flying Fireball, Ice Blast, Repeating Fireball, Esquives, Drunken Monkey Roll, Breakfall, Wall Spring",
-        ItensDePoder: { "Chinsei Hachijō": "Psychokinetic Channeling" },
+        Artefatos: { "Chinsei Hachijō": "Psychokinetic Channeling" },
         Combos: "Arco Shot para Ice Blast para Arco Shot, Improved Fireball para Repeating Fireball (Dizzy), Flying Fireball para Esquives para Improved Fireball, Drunken Monkey Roll para Slide Kick para Flying Fireball, Esquives para Movimento para Repeating Fireball (Dizzy)",
         Gloria: 6,
         Honra: 8,

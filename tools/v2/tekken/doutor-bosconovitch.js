@@ -73,7 +73,7 @@ function BosconovitchTk4() {
     antecedentes[0] = newCaracteristica("Aliados", 4);
     antecedentes[1] = newCaracteristica("Contatos", 3);
     antecedentes[2] = newCaracteristica("Recursos", 2);
-    antecedentes.push(newCaracteristica("Item de Poder (Invenções)", 3));
+    antecedentes.push(newCaracteristica("Artefato (Invenções)", 3));
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Arremesso", 3);
@@ -135,7 +135,7 @@ function BosconovitchTk4() {
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Kippup, Breakfall, Ground Fighting, Esquives, Drunken Monkey Roll, Kick Roll, Backflip, Tumbling Attack, Rolling Attack, Foot Sweep, Slide Kick, Head Butt, Throw, Back Roll Throw",
-        ItensDePoder: { "Invenções": "Shock Treatment" },
+        Artefatos: { "Invenções": "Shock Treatment" },
         Combos: "Drunken Monkey Roll para Kick Roll, Kick Roll para Tumbling Attack, Foot Sweep para Shock Treatment (Dizzy)",
         Gloria: 3,
         Honra: 6,

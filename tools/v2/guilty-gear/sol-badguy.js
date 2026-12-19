@@ -3,7 +3,7 @@ function SolBadguyGG() {
     antecedentes[0] = newCaracteristica("Recursos", 4);
     antecedentes[1] = newCaracteristica("Contatos", 5);
     antecedentes[2] = newCaracteristica("Fama", 2);
-    antecedentes[3] = newCaracteristica("Item de Poder (Fuenken)", 6);
+    antecedentes[3] = newCaracteristica("Artefato (Fuenken)", 7);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 5);

@@ -3,7 +3,7 @@ function TaizanMorozumi() {
     antecedentes[0] = newCaracteristica("Aliados", 3);
     antecedentes[1] = newCaracteristica("Contatos", 3);
     antecedentes[2] = newCaracteristica("Fúria Assassina (SS)", 5);
-    antecedentes[3] = newCaracteristica("Item de Poder (Lança-Pincel)", 2);
+    antecedentes[3] = newCaracteristica("Artefato (Lança-Pincel)", 2);
     antecedentes[4] = newCaracteristica("Recursos", 3);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Lança", 5);
@@ -58,7 +58,7 @@ function TaizanMorozumi() {
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Throw, Fireball, Improved Fireball, Slide Kick, Chi Push, Chi Kun Healing, Dim Mak, Back Roll Throw, Zen No Mind, Double Hit Punch, Breakfall, Yoga Flame, Spinning Clothesline",
-        ItensDePoder: { "Lança-Pincel": "Cobra Charm" },
+        Artefatos: { "Lança-Pincel": "Cobra Charm" },
         Combos: "Bloqueio para Dim Mak para Yoga Flame, Lança Jab para Dim Mak para Lança Strong (Dizzy), Improved Fireball para Foot Sweep para Lança Fierce, Slide Kick para Cobra Charm para Chi Push, Lança Strong para Spinning Clothesline para Lança Fierce",
         Gloria: 5,
         Honra: 8,

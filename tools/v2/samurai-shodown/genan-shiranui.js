@@ -5,7 +5,7 @@ function GenanShiranui() {
     antecedentes[2] = newCaracteristica("Contatos", 4);
     antecedentes[3] = newCaracteristica("Criatura Sobrenatural", 3);
     antecedentes[4] = newCaracteristica("Herança de Clã", 4);
-    antecedentes[5] = newCaracteristica("Item de Poder (Azami)", 4);
+    antecedentes[5] = newCaracteristica("Artefato (Azami)", 4);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Garra", 5);
     const armas = [];
@@ -55,7 +55,7 @@ function GenanShiranui() {
         Foco: 4,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ItensDePoder: { "Azami": "Extendible Limbs" },
+        Artefatos: { "Azami": "Extendible Limbs" },
         ManobrasEspeciais: "Jump, Kippup, Claw, Slide Kick, Knee Basher, Double Hit Knee, Stomach Pump, Rolling Attack, Vertical Rolling Attack, Tumbling Attack, Deaths Visage, Power Uppercut, Wall Spring, Acid Breath",
         Combos: "Bloqueio para Deaths Visage para Tumbling Attack (Dizzy), Slide Kick para Slide Kick para Roundhouse (Dizzy), Jumping Fierce para Power Uppercut para Tumbling Attack, Jumping Forward para Power Uppercut para Knee Basher",
         Gloria: 6,

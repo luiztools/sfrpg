@@ -4,7 +4,7 @@ function Asura() {
     antecedentes[1] = newCaracteristica("Apoio", 5);
     antecedentes[2] = newCaracteristica("Contatos", 1);
     antecedentes[3] = newCaracteristica("Criatura Sobrenatural", 5);
-    antecedentes[4] = newCaracteristica("Item de Poder (Arma Mutante)", 6);
+    antecedentes[4] = newCaracteristica("Artefato (Arma Mutante)", 7);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 5);
     tecnicas[1] = newCaracteristica("Lança", 5);
@@ -83,7 +83,7 @@ function ShadowAsura() {
     antecedentes[1] = newCaracteristica("Apoio", 5);
     antecedentes[2] = newCaracteristica("Contatos", 1);
     antecedentes[3] = newCaracteristica("Criatura Sobrenatural", 5);
-    antecedentes[4] = newCaracteristica("Item de Poder (Espada Sombra)", 4);
+    antecedentes[4] = newCaracteristica("Artefato (Espada Sombra)", 4);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 5);
     const armas = [];
@@ -134,7 +134,7 @@ function ShadowAsura() {
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Throw, Psychokinetic Channeling, Fireball, Improved Fireball, Shock Treatment, Entrancing Cobra, Flight, Levitation, Shrouded Moon, Blind, Toughskin, Balance, Yoga Teleport, Missile Reflection, Energy Reflection",
-        ItensDePoder: { "Espada Sombra": "Extendible Limbs" },
+        Artefatos: { "Espada Sombra": "Extendible Limbs" },
         Combos: "Shrouded Moon para Espada Fierce para Entrancing Cobra, Blind para Improved Fireball para Espada Fierce (Dizzy), Improved Fireball para Aparar para Shock Treatment (Dizzy), Improved Fireball para Shrouded Moon para Improved Fireball",
         Gloria: 8,
         Honra: 3,

@@ -4,8 +4,8 @@ function Shiki() {
     antecedentes[1] = newCaracteristica("Apoio", 5);
     antecedentes[2] = newCaracteristica("Contatos", 1);
     antecedentes[3] = newCaracteristica("Fúria Assassina (SS)", 4);
-    antecedentes[4] = newCaracteristica("Item de Poder (Lâmina da Luz)", 1);
-    antecedentes[5] = newCaracteristica("Item de Poder (Lâmina das Trevas)", 3);
+    antecedentes[4] = newCaracteristica("Artefato (Lâmina da Luz)", 1);
+    antecedentes[5] = newCaracteristica("Artefato (Lâmina das Trevas)", 3);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Faca", 5);
     const armas = [];
@@ -57,7 +57,7 @@ function Shiki() {
         Armas: armas,
         DuasArmas: true,
         ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Throw, Flying Body Spear, Flying Thrust Kick, Shockwave, Alacer Wrist, Wounded Knee, Balance, Triple Strike, Double Hit Punch, Shoot Upper, Levitation",
-        ItensDePoder: { "Lâmina da Luz": "Regeneration", "Lâmina das Trevas": "Leech" },
+        Artefatos: { "Lâmina da Luz": "Regeneration", "Lâmina das Trevas": "Leech" },
         Combos: "Shockwave para Alacer Wrist para Flying Thrust Kick (Dizzy), Shoot Upper para Faca Jab para Flying Body Spear, Faca Jumping Strong para Faca Fierce (Dizzy), Flying Body Spear para Double Hit Punch para Faca Fierce",
         Gloria: 8,
         Honra: 5,

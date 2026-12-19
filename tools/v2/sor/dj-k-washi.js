@@ -1,7 +1,7 @@
 function KWashi() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Item de Poder (Equipamento de Som)", 5);
-    antecedentes[1] = newCaracteristica("Item de Poder (Escudo de Energia)", 4);
+    antecedentes[0] = newCaracteristica("Artefato (Equipamento de Som)", 5);
+    antecedentes[1] = newCaracteristica("Artefato (Escudo de Energia)", 4);
     antecedentes[2] = newCaracteristica("Fama", 4);
     antecedentes[3] = newCaracteristica("Recursos", 3);
 
@@ -53,7 +53,7 @@ function KWashi() {
         Apresamento: 1,
         Esportes: 4,
         Foco: 3,
-        ItensDePoder: { "Equipamento de Som": "Energy Ball, Musical Accompaniment", "Escudo de Energia": "Toughskin" },
+        Artefatos: { "Equipamento de Som": "Energy Ball, Musical Accompaniment", "Escudo de Energia": "Toughskin" },
         ManobrasEspeciais: "Jump",
         Combos: "",
         Gloria: 4,

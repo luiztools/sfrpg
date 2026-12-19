@@ -1,6 +1,6 @@
 function Jet() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Item de Poder (Jetpack)", 3);
+    antecedentes[0] = newCaracteristica("Artefato (Jetpack)", 3);
     antecedentes[1] = newCaracteristica("Apoio", 3);
     antecedentes[2] = newCaracteristica("Aliados", 3);
 
@@ -52,7 +52,7 @@ function Jet() {
         Apresamento: 4,
         Esportes: 4,
         Foco: 0,
-        ItensDePoder: {"Jetpack": "Flight"},
+        Artefatos: {"Jetpack": "Flight"},
         ManobrasEspeciais: "Air Throw, Pile Driver, Flying Tackle, Jump",
         Combos: "Jump para Pile Driver",
         Gloria: 1,

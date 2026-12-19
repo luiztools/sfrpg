@@ -2839,6 +2839,14 @@ const manobrasMeta = {
 		Sis: "Linha de visão, Rola PER + CIBER dificuldade 5 + 1 por ponto de poder para copiar a manobra assistida",
 		Img: null,
 	},
+	"Record": {
+		ID: null,
+		Ofc: false,
+		Tec: "Foco",
+		Desc: "",
+		Sis: "Rola Inteligência + Foco (ou Inteligência + Cibernético, se a manobra foi aprendida pelo antecedente) e precisa de 3 sucessos para gravar um golpe logo após vê-lo executado por inteiro (a vítima pode ser o próprio lutador). O golpe gravado dura só uma cena e só pode ser executado por quem cumpre os pré-requisitos dele. Pode ser jogada sozinha ou junto de uma manobra de Bloqueio. Exclusiva de Shinnok.",
+		Img: null,
+	},
 	"Confuse": {
 		ID: null,
 		Ofc: false,

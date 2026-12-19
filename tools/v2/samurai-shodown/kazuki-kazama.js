@@ -1,7 +1,7 @@
 function KazukiKazama() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 3);
-    antecedentes[1] = newCaracteristica("Item de Poder (Suzaku)", 5);
+    antecedentes[1] = newCaracteristica("Artefato (Suzaku)", 5);
     antecedentes[2] = newCaracteristica("Fúria Assassina (SS)", 2);
     antecedentes[3] = newCaracteristica("Herança de Clã", 4);
     const tecnicas = [];
@@ -56,7 +56,7 @@ function KazukiKazama() {
         Foco: 4,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ItensDeElemento: { "Suzaku": "Fogo" },
+        ArtefatosElementais: { "Suzaku": "Fogo" },
         ManobrasEspeciais: "Psychokinetic Channeling, Spontaneous Combustion, Fireball, Jump, Kippup, Shrouded Moon, Double Hit Punch, Dashing Blade, Disengage, Heel Stamp, Deaths Visage, Throw, Elbow Smash, Spinning Back Fist, Final Wave",
         Combos: "Shrouded Moon para Cartwheel Kick para Elbow Smash, Spinning Back Fist para Elbow Smash para Fierce, Fireball para Shrouded Moon para Spontaneous Combustion, Bloqueio para Heel Stamp",
         Gloria: 7,
