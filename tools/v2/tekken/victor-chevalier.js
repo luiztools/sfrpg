@@ -5,7 +5,7 @@ function VictorTk8() {
     antecedentes[2] = newCaracteristica("Contatos", 5);
     antecedentes[3] = newCaracteristica("Recursos", 5);
     antecedentes[4] = newCaracteristica("Fama", 3);
-    antecedentes.push(newCaracteristica("Artefato (Visor Tático)", 2));
+    antecedentes.push(newCaracteristica("Artefato (Visor Tático)", 3));
     antecedentes.push(newCaracteristica("Artefato (Camuflagem Óptica)", 4));
     antecedentes.push(newCaracteristica("Artefato (Takemikazuchi)", 4));
 
