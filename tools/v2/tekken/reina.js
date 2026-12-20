@@ -1,9 +1,9 @@
 function ReinaTk8() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 2);
-    antecedentes[1] = newCaracteristica("Contatos", 3);
+    antecedentes[1] = newCaracteristica("Contatos", 2);
     antecedentes[2] = newCaracteristica("Fúria Assassina (Devil)", 4);
-    antecedentes[3] = newCaracteristica("Recursos", 3);
+    antecedentes[3] = newCaracteristica("Recursos", 2);
     antecedentes[4] = newCaracteristica("Sensei", 5);
 
     return {
@@ -32,8 +32,8 @@ function ReinaTk8() {
         Labia: 4,
         LutaCega: 3,
         Conducao: 2,
-        Lideranca: 3,
-        Seguranca: 3,
+        Lideranca: 2,
+        Seguranca: 2,
         Furtividade: 4,
         Sobrevivencia: 2,
         Arena: 3,
@@ -44,20 +44,20 @@ function ReinaTk8() {
         Estilos: 3,
         Antecedentes: antecedentes,
         Soco: 5,
-        Chute: 5,
-        Bloqueio: 5,
-        Apresamento: 4,
+        Chute: 4,
+        Bloqueio: 3,
+        Apresamento: 3,
         Esportes: 4,
         Foco: 3,
         ManobrasEspeciais: "Jump, Kippup, Throw, Light Feet, Empty Step, Esquives, Displacement, Double Hit Punch, Lunging Punch, Knife Hand Strike, Spinning Back Fist, Power Uppercut, Dragon Punch, Double Hit Kick, Cartwheel Kick, Backflip Kick, Ax Kick, Hurricane Kick, Foot Sweep, Punch Defense, Kick Defense, Deflecting Punch, Block And Grab, Psychokinetic Channeling",
         Combos: "Light Feet para Power Uppercut, Double Hit Punch para Double Hit Kick para Foot Sweep, Displacement para Cartwheel Kick, Punch Defense para Block And Grab, Foot Sweep para Dragon Punch (Dizzy)",
         Gloria: 6,
         Honra: 4,
-        Chi: 8,
-        ForcaVontade: 8,
-        Saude: 16,
+        Chi: 7,
+        ForcaVontade: 7,
+        Saude: 15,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 

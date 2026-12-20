@@ -27,7 +27,7 @@ function JosieTk4() {
         Raciocinio: 4,
         Prontidao: 3,
         Interrogacao: 1,
-        Intimidacao: 1,
+        Intimidacao: 0,
         Perspicacia: 3,
         Manha: 2,
         Labia: 2,
@@ -37,7 +37,7 @@ function JosieTk4() {
         Seguranca: 1,
         Furtividade: 1,
         Sobrevivencia: 3,
-        Arena: 3,
+        Arena: 2,
         Computador: 1,
         Investigacao: 1,
         Medicina: 1,
@@ -57,9 +57,9 @@ function JosieTk4() {
         Honra: 5,
         Chi: 3,
         ForcaVontade: 6,
-        Saude: 18,
+        Saude: 16,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 

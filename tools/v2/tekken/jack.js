@@ -11,8 +11,10 @@ function Jack1() {
     personagem.ManobrasEspeciais = "Turn Punch, Tameshiwari, Power Uppercut, Machine Gun Blow, Haymaker, Ducking Fierce, Fist Sweep, Spinning Clothesline, Air Smash, Head Butt, Throw, Bear Hug, Back Breaker, Jump";
     personagem.Combos = "Machine Gun Blow para Power Uppercut, Ducking Fierce para Fist Sweep, Bloqueio para Turn Punch";
     personagem.Gloria = 4;
-    personagem.Saude = 12;
-    personagem.Posto = 7;
+    personagem.Saude = 11;
+    personagem.Posto = 6;
+    personagem.Bloqueio = 5;
+    personagem.ForcaVontade = 7;
     return personagem;
 }
 
@@ -29,8 +31,10 @@ function PJack() {
     personagem.ManobrasEspeciais = "Turn Punch, Tameshiwari, Power Uppercut, Machine Gun Blow, Haymaker, Ducking Fierce, Fist Sweep, Spinning Clothesline, Air Smash, Head Butt, Throw, Bear Hug, Back Breaker, Jump, Flight, Shockwave";
     personagem.Combos = "Machine Gun Blow para Power Uppercut, Bloqueio para Turn Punch, Jump para Air Smash";
     personagem.Honra = 2;
-    personagem.Saude = 12;
-    personagem.Posto = 7;
+    personagem.Saude = 11;
+    personagem.Posto = 6;
+    personagem.Bloqueio = 5;
+    personagem.ForcaVontade = 7;
     return personagem;
 }
 
@@ -79,7 +83,7 @@ function JackTk1() {
         Antecedentes: antecedentes,
         Soco: 5,
         Chute: 2,
-        Bloqueio: 5,
+        Bloqueio: 4,
         Apresamento: 4,
         Esportes: 3,
         Foco: 0,
@@ -88,10 +92,10 @@ function JackTk1() {
         Gloria: 5,
         Honra: 4,
         Chi: 2,
-        ForcaVontade: 7,
-        Saude: 13,
+        ForcaVontade: 6,
+        Saude: 12,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 6
     };
 }
 
@@ -139,7 +143,7 @@ function GunJackTk3() {
         Antecedentes: antecedentes,
         Soco: 5,
         Chute: 2,
-        Bloqueio: 5,
+        Bloqueio: 4,
         Apresamento: 4,
         Esportes: 3,
         Foco: 0,
@@ -148,10 +152,10 @@ function GunJackTk3() {
         Gloria: 5,
         Honra: 4,
         Chi: 3,
-        ForcaVontade: 7,
-        Saude: 14,
+        ForcaVontade: 6,
+        Saude: 13,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 6
     };
 }
 
@@ -186,11 +190,10 @@ function Jack4() {
     personagem.Sobrevivencia = 3;
     personagem.Arena = 1;
     personagem.Computador = 2;
-    personagem.Investigacao = 0;
     personagem.Estilos = 2;
     personagem.Soco = 4;
     personagem.Chute = 1;
-    personagem.Bloqueio = 4;
+    personagem.Bloqueio = 3;
     personagem.Apresamento = 3;
     personagem.Esportes = 2;
     personagem.ManobrasEspeciais = "Turn Punch, Tameshiwari, Power Uppercut, Machine Gun Blow, Haymaker, Ducking Fierce, Fist Sweep, Head Butt, Throw, Bear Hug, Jump";
@@ -199,8 +202,9 @@ function Jack4() {
     personagem.Honra = 1;
     personagem.Chi = 1;
     personagem.ForcaVontade = 3;
-    personagem.Saude = 10;
-    personagem.Posto = 4;
+    personagem.Saude = 9;
+    personagem.Posto = 3;
+    personagem.Investigacao = 0;
     return personagem;
 }
 
@@ -250,7 +254,7 @@ function Jack5() {
         Antecedentes: antecedentes,
         Soco: 5,
         Chute: 2,
-        Bloqueio: 5,
+        Bloqueio: 4,
         Apresamento: 4,
         Esportes: 3,
         Foco: 0,
@@ -259,10 +263,10 @@ function Jack5() {
         Gloria: 6,
         Honra: 5,
         Chi: 3,
-        ForcaVontade: 8,
-        Saude: 15,
+        ForcaVontade: 6,
+        Saude: 14,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 6
     };
 }
 
@@ -273,9 +277,12 @@ function Jack6() {
     personagem.Conceito = "Robô investigador";
     personagem.Cronica = "Tekken 6";
     personagem.Forca = 8;
-    personagem.Saude = 16;
-    personagem.Posto = 8;
+    personagem.Saude = 15;
+    personagem.Posto = 7;
     personagem.ManobrasEspeciais = "Turn Punch, Tameshiwari, Power Uppercut, Machine Gun Blow, Haymaker, Buffalo Punch, Ducking Fierce, Fist Sweep, Turbo Spinning Clothesline, Air Smash, Head Butt, Throw, Bear Hug, Back Breaker, Grappling Defense, Jump, Extendible Limbs, Shockwave, Toughskin";
+    personagem.ForcaVontade = 8;
+    personagem.NovasPericias = [newCaracteristica("Reparos", 2)];
+    personagem.Investigacao = 3;
     return personagem;
 }
 
@@ -287,9 +294,12 @@ function Jack7() {
     personagem.Cronica = "Tekken 7";
     personagem.Prontidao = 5;
     personagem.Soco = 6;
-    personagem.Saude = 17;
-    personagem.Posto = 8;
+    personagem.Saude = 16;
+    personagem.Posto = 7;
     personagem.Combos += ", Extendible Limbs para Turbo Spinning Clothesline";
+    personagem.ForcaVontade = 6;
+    delete personagem.NovasPericias;
+    personagem.Investigacao = 1;
     return personagem;
 }
 
@@ -340,7 +350,7 @@ function JackTk8() {
         Soco: 6,
         Chute: 2,
         Bloqueio: 5,
-        Apresamento: 5,
+        Apresamento: 4,
         Esportes: 4,
         Foco: 0,
         ManobrasEspeciais: "Turn Punch, Tameshiwari, Power Uppercut, Machine Gun Blow, Haymaker, Buffalo Punch, Ducking Fierce, Fist Sweep, Turbo Spinning Clothesline, Air Smash, Head Butt, Throw, Bear Hug, Back Breaker, Grappling Defense, Jump, Flight, Extendible Limbs, Shockwave, Toughskin, Fireball, Shock Treatment",
@@ -349,9 +359,9 @@ function JackTk8() {
         Honra: 5,
         Chi: 4,
         ForcaVontade: 9,
-        Saude: 18,
+        Saude: 17,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
 }
 

@@ -50,11 +50,11 @@ function ShaheenTk4() {
         Misterios: 0,
         Estilos: 3,
         Antecedentes: antecedentes,
-        Soco: 4,
+        Soco: 3,
         Chute: 5,
-        Bloqueio: 4,
+        Bloqueio: 3,
         Apresamento: 4,
-        Esportes: 5,
+        Esportes: 4,
         Foco: 0,
         NovosConhecimentos: conhecimentos,
         NovasTecnicas: tecnicas,
@@ -65,9 +65,9 @@ function ShaheenTk4() {
         Honra: 6,
         Chi: 4,
         ForcaVontade: 8,
-        Saude: 18,
+        Saude: 16,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
 }
 
@@ -80,6 +80,10 @@ function ShaheenTk8() {
     personagem.Gloria = 4;
     personagem.Honra = 7;
     personagem.Posto = 8;
+    personagem.Soco = 4;
+    personagem.Bloqueio = 4;
+    personagem.Esportes = 5;
+    personagem.Saude = 18;
     return personagem;
 }
 

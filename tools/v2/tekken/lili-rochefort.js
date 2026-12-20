@@ -46,31 +46,32 @@ function LiliTk4() {
         Antecedentes: antecedentes,
         Soco: 2,
         Chute: 5,
-        Bloqueio: 3,
+        Bloqueio: 2,
         Apresamento: 2,
-        Esportes: 5,
+        Esportes: 4,
         Foco: 0,
         ManobrasEspeciais: "Jump, Kippup, Throw, Light Feet, Esquives, Backflip, Foot Sweep, Double Hit Kick, Handstand Kick, Cartwheel Kick, Backflip Kick, Stepping Front Kick, Ax Kick, Soccer Kick, Flying Heel Stomp, Forward Backflip Kick, Somersault Kick",
         Combos: "Esquives para Handstand Kick, Double Hit Kick para Foot Sweep, Foot Sweep para Flying Heel Stomp, Stepping Front Kick para Soccer Kick, Double Hit Kick para Cartwheel Kick (Dizzy)",
-        Gloria: 3,
+        Gloria: 2,
         Honra: 4,
         Chi: 4,
         ForcaVontade: 8,
-        Saude: 18,
+        Saude: 14,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 
 function LiliTk8() {
     const personagem = LiliTk4();
     personagem.Cronica = "Tekken 8";
-    personagem.Chute = 6;
-    personagem.Gloria = 4;
-    personagem.Chi = 5;
-    personagem.ForcaVontade = 9;
-    personagem.Saude = 20;
-    personagem.Posto = 8;
+    personagem.Antecedentes[0] = newCaracteristica("Aliados", 2);
+    personagem.Antecedentes[3] = newCaracteristica("Fama", 3);
+    personagem.Bloqueio = 3;
+    personagem.Esportes = 5;
+    personagem.Gloria = 3;
+    personagem.Saude = 18;
+    personagem.Posto = 7;
     return personagem;
 }
 

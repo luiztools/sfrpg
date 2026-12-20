@@ -52,11 +52,11 @@ function FengTk4() {
         Combos: "Jab para Elbow Smash para Buffalo Punch (Dizzy), Elbow Smash para Reaping Palm (Dizzy), Esquives para Hyper Tackle, Deflecting Punch para Cross Counter, Wounded Knee para Spinning Back Fist",
         Gloria: 6,
         Honra: 2,
-        Chi: 6,
+        Chi: 5,
         ForcaVontade: 9,
-        Saude: 18,
+        Saude: 16,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 
@@ -69,6 +69,7 @@ function FengTk8() {
     personagem.ForcaVontade = 10;
     personagem.Saude = 20;
     personagem.Posto = 8;
+    personagem.Antecedentes = [newCaracteristica("Contatos", 2), newCaracteristica("Fama", 2), newCaracteristica("Recursos", 1), newCaracteristica("Apoio", 2)];
     return personagem;
 }
 

@@ -4,6 +4,9 @@ function MonteiroTekken4() {
     antecedentes[1] = newCaracteristica("Contatos", 2);
     antecedentes[2] = newCaracteristica("Fama", 4);
 
+    const talentos = [];
+    talentos[0] = newCaracteristica("Instrução", 4);
+
     const personagem = {
         Nome: "Mestre Monteiro",
         Estilo: "Capoeira",
@@ -40,6 +43,7 @@ function MonteiroTekken4() {
         Misterios: 2,
         Estilos: 3,
         Antecedentes: antecedentes,
+        NovosTalentos: talentos,
         Soco: 1,
         Chute: 3,
         Bloqueio: 2,

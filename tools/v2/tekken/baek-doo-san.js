@@ -1,11 +1,11 @@
-function BaekTk4() {
+function BaekTk1() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Contatos", 3);
     antecedentes[1] = newCaracteristica("Fama", 2);
     antecedentes[2] = newCaracteristica("Recursos", 2);
 
     const talentos = [];
-    talentos[0] = newCaracteristica("Instrução", 3);
+    talentos[0] = newCaracteristica("Instrução", 2);
 
     return {
         Nome: "Baek Doo San",
@@ -14,7 +14,7 @@ function BaekTk4() {
         Jogador: "NPC",
         Assinatura: "Postura Flamingo",
         Conceito: "Mestre Atormentado",
-        Cronica: "Tekken 5",
+        Cronica: "Tekken 2",
         Forca: 4,
         Destreza: 5,
         Vigor: 3,
@@ -28,11 +28,11 @@ function BaekTk4() {
         Interrogacao: 2,
         Intimidacao: 4,
         Perspicacia: 4,
-        Manha: 3,
+        Manha: 4,
         Labia: 1,
         LutaCega: 4,
         Conducao: 1,
-        Lideranca: 3,
+        Lideranca: 2,
         Seguranca: 2,
         Furtividade: 2,
         Sobrevivencia: 2,
@@ -46,28 +46,31 @@ function BaekTk4() {
         NovosTalentos: talentos,
         Soco: 2,
         Chute: 6,
-        Bloqueio: 4,
+        Bloqueio: 2,
         Apresamento: 3,
         Esportes: 4,
         Foco: 3,
         ManobrasEspeciais: "Jump, Kippup, Flamingo Stance, Kick Defense, Double Hit Punch, Ax Kick, Double Hit Kick, Lightning Leg, Flying Twin Kick, Stepping Front Kick, Flying Kick, Foot Sweep, Spinning Foot Sweep, Slide Kick, Wounded Knee, Throw, Take Down, Psychokinetic Channeling",
         Combos: "Double Hit Kick para Ax Kick, Jump para Flying Twin Kick, Stepping Front Kick para Lightning Leg, Movimento para Slide Kick para Foot Sweep, Bloqueio para Wounded Knee",
-        Gloria: 6,
-        Honra: 6,
-        Chi: 4,
-        ForcaVontade: 9,
-        Saude: 20,
+        Gloria: 4,
+        Honra: 5,
+        Chi: 2,
+        ForcaVontade: 7,
+        Saude: 15,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 
-function BaekTk1() {
-    const personagem = BaekTk4();
-    personagem.Cronica = "Tekken 2";
+function BaekTk4() {
+    const personagem = BaekTk1();
+    personagem.Cronica = "Tekken 5";
+    personagem.Manha = 3;
+    personagem.Lideranca = 3;
+    personagem.Antecedentes[3] = newCaracteristica("Apoio", 2);
+    personagem.NovosTalentos[0] = newCaracteristica("Instrução", 3);
     personagem.Bloqueio = 3;
     personagem.Gloria = 5;
-    personagem.Honra = 5;
     personagem.Chi = 3;
     personagem.ForcaVontade = 8;
     personagem.Saude = 18;

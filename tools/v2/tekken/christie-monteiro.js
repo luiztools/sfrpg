@@ -1,11 +1,13 @@
 function ChristieTk4() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 2);
-    antecedentes[1] = newCaracteristica("Contatos", 4);
-    antecedentes[2] = newCaracteristica("Fama", 3);
-    antecedentes[3] = newCaracteristica("Recursos", 4);
-    antecedentes[4] = newCaracteristica("Staff", 3);
-    antecedentes[5] = newCaracteristica("Sensei", 3);
+    antecedentes[1] = newCaracteristica("Contatos", 2);
+    antecedentes[2] = newCaracteristica("Fama", 2);
+    antecedentes[3] = newCaracteristica("Recursos", 2);
+    antecedentes[4] = newCaracteristica("Sensei", 3);
+
+    const talentos = [];
+    talentos[0] = newCaracteristica("Dança", 3);
 
     return {
         Nome: "Christie Monteiro",
@@ -25,10 +27,10 @@ function ChristieTk4() {
         Inteligencia: 4,
         Raciocinio: 3,
         Prontidao: 3,
-        Interrogacao: 3,
+        Interrogacao: 1,
         Intimidacao: 2,
         Perspicacia: 1,
-        Manha: 3,
+        Manha: 2,
         Labia: 3,
         LutaCega: 2,
         Conducao: 2,
@@ -36,28 +38,29 @@ function ChristieTk4() {
         Seguranca: 2,
         Furtividade: 3,
         Sobrevivencia: 2,
-        Arena: 1,
+        Arena: 2,
         Computador: 2,
         Investigacao: 2,
         Medicina: 2,
         Misterios: 0,
-        Estilos: 1,
+        Estilos: 2,
         Antecedentes: antecedentes,
+        NovosTalentos: talentos,
         Soco: 3,
         Chute: 5,
-        Bloqueio: 4,
+        Bloqueio: 2,
         Apresamento: 3,
-        Esportes: 5,
+        Esportes: 4,
         Foco: 3,
         ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Spinning Foot Sweep, Double Hit Kick, Handstand Kick, Backflip Kick, Throw, Cartwheel Kick, Rhino Horn, Take Down, Psychokinetic Channeling, Tumbling Attack, Backflip",
         Combos: "Double Hit Kick para Spinning Foot Sweep para Cartwheel Kick, Cartwheel Kick para Tumbling Attack, Double Hit Kick para Handstand Kick para Rhino Horn, Bloqueio para Take Down para Backflip Kick",
         Gloria: 2,
         Honra: 2,
-        Chi: 6,
-        ForcaVontade: 8,
-        Saude: 18,
+        Chi: 5,
+        ForcaVontade: 7,
+        Saude: 15,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 

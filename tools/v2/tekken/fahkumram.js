@@ -45,11 +45,11 @@ function FahkumramTk4() {
         Estilos: 3,
         Antecedentes: antecedentes,
         NovosTalentos: talentos,
-        Soco: 4,
+        Soco: 3,
         Chute: 5,
-        Bloqueio: 5,
+        Bloqueio: 4,
         Apresamento: 4,
-        Esportes: 4,
+        Esportes: 3,
         Foco: 0,
         ManobrasEspeciais: "Jump, Kippup, Throw, Elbow Smash, Power Uppercut, Jumping Shoulder Butt, Foot Sweep, Wounded Knee, Stepping Front Kick, Wheel Kick, Ax Kick, Power Kick, Tiger Knee, Double Hit Knee, Flying Knee Thrust, Clinch, Neck Choke, Knee Basher, Kick Defense, Maka Wara",
         Combos: "Wounded Knee para Power Kick, Elbow Smash 2x para Tiger Knee (Dizzy), Clinch para Knee Basher (Dizzy), Stepping Front Kick para Jumping Shoulder Butt",
@@ -59,7 +59,7 @@ function FahkumramTk4() {
         ForcaVontade: 8,
         Saude: 16,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 
@@ -79,6 +79,8 @@ function FahkumramTk8() {
     personagem.ForcaVontade = 8;
     personagem.Posto = 8;
     personagem.Foco = 1;
+    personagem.Soco = 4;
+    personagem.Esportes = 4;
     return personagem;
 }
 

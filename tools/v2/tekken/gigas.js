@@ -32,7 +32,7 @@ function GigasTk4() {
         Conducao: 0,
         Lideranca: 0,
         Seguranca: 0,
-        Furtividade: 1,
+        Furtividade: 0,
         Sobrevivencia: 3,
         Arena: 1,
         Computador: 0,
@@ -42,10 +42,10 @@ function GigasTk4() {
         Estilos: 3,
         Antecedentes: antecedentes,
         Soco: 6,
-        Chute: 4,
-        Bloqueio: 5,
+        Chute: 2,
+        Bloqueio: 2,
         Apresamento: 4,
-        Esportes: 4,
+        Esportes: 3,
         Foco: 0,
         ManobrasEspeciais: "Jump, Kippup, Throw, Face Slam, Power Bomb, Buffalo Punch, Haymaker, Power Uppercut, Jumping Shoulder Butt, Dashing Punch, Bull Head, Spinning Back Fist, Head Butt, Fist Sweep, Knee Basher, Hyper Tackle, Air Smash, Toughskin, Stunning Shout",
         Combos: "Spinning Back Fist para Buffalo Punch (Dizzy), Head Butt para Power Uppercut, Hyper Tackle para Air Smash, Stunning Shout para Bull Head, Fist Sweep para Jumping Shoulder Butt",
@@ -53,9 +53,9 @@ function GigasTk4() {
         Honra: 1,
         Chi: 2,
         ForcaVontade: 8,
-        Saude: 18,
+        Saude: 16,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
 }
 

@@ -2,10 +2,12 @@ function TigerTk3() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Contatos", 3);
     antecedentes[1] = newCaracteristica("Fama", 2);
-    antecedentes[2] = newCaracteristica("Recursos", 1);
 
     const talentos = [];
     talentos[0] = newCaracteristica("Dança", 5);
+
+    const pericias = [];
+    pericias[0] = newCaracteristica("Música", 2);
 
     return {
         Nome: "Tiger Jackson",
@@ -31,12 +33,12 @@ function TigerTk3() {
         Manha: 4,
         Labia: 4,
         LutaCega: 0,
-        Conducao: 2,
+        Conducao: 1,
         Lideranca: 1,
         Seguranca: 0,
         Furtividade: 2,
         Sobrevivencia: 1,
-        Arena: 3,
+        Arena: 2,
         Computador: 0,
         Investigacao: 1,
         Medicina: 1,
@@ -44,10 +46,11 @@ function TigerTk3() {
         Estilos: 2,
         Antecedentes: antecedentes,
         NovosTalentos: talentos,
-        Soco: 4,
+        NovasPericias: pericias,
+        Soco: 3,
         Chute: 6,
-        Bloqueio: 5,
-        Apresamento: 4,
+        Bloqueio: 2,
+        Apresamento: 3,
         Esportes: 5,
         Foco: 2,
         ManobrasEspeciais: "Jump, Foot Sweep, Spinning Foot Sweep, Power Uppercut, Thigh Press, Throw, Back Roll Throw, Backflip Kick, Forward Backflip Kick, Cartwheel Kick, Tumbling Attack, Spinning Back Fist, Handstand Kick, Backflip, Triple Strike, Head Butt, Musical Accompaniment, Flying Tackle, Flying Body Spear",
@@ -56,9 +59,9 @@ function TigerTk3() {
         Honra: 5,
         Chi: 4,
         ForcaVontade: 7,
-        Saude: 18,
+        Saude: 16,
         Divisao: "Tradicional",
-        Posto: 8
+        Posto: 7
     };
 }
 

@@ -4,6 +4,7 @@ function MasterRavenTk4() {
     antecedentes[1] = newCaracteristica("Contatos", 5);
     antecedentes[2] = newCaracteristica("Herança de Clã", 4);
     antecedentes[3] = newCaracteristica("Recursos", 3);
+    antecedentes[4] = newCaracteristica("Apoio", 4);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 4);
@@ -13,6 +14,9 @@ function MasterRavenTk4() {
 
     const talentos = [];
     talentos[0] = newCaracteristica("Instrução", 3);
+
+    const pericias = [];
+    pericias[0] = newCaracteristica("Disfarce", 3);
 
     return {
         Nome: "Master Raven",
@@ -36,13 +40,13 @@ function MasterRavenTk4() {
         Intimidacao: 4,
         Perspicacia: 4,
         Manha: 3,
-        Labia: 0,
+        Labia: 2,
         LutaCega: 3,
         Conducao: 2,
         Lideranca: 3,
         Seguranca: 4,
         Furtividade: 5,
-        Sobrevivencia: 1,
+        Sobrevivencia: 3,
         Arena: 1,
         Computador: 3,
         Investigacao: 4,
@@ -50,6 +54,7 @@ function MasterRavenTk4() {
         Misterios: 3,
         Estilos: 2,
         Antecedentes: antecedentes,
+        NovasPericias: pericias,
         Soco: 3,
         Chute: 4,
         Bloqueio: 4,
@@ -63,11 +68,11 @@ function MasterRavenTk4() {
         Combos: "Shrouded Moon para Espada Fierce, Soul Illusion para Slide Kick, Deflecting Weapon para Backflip Kick, Tumbling Attack para Handstand Kick (Dizzy)",
         Gloria: 5,
         Honra: 6,
-        Chi: 8,
+        Chi: 7,
         ForcaVontade: 8,
         Saude: 16,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
 }
 

@@ -1,4 +1,4 @@
-function PandaTk4() {
+function PandaTk3() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Apoio", 3);
     antecedentes[1] = newCaracteristica("Empresário", 3);
@@ -12,7 +12,7 @@ function PandaTk4() {
         Jogador: "NPC",
         Assinatura: "Levanta os braços",
         Conceito: "Guarda-costas",
-        Cronica: "Tekken 4",
+        Cronica: "Tekken 3",
         Forca: 5,
         Destreza: 3,
         Vigor: 5,
@@ -35,58 +35,51 @@ function PandaTk4() {
         Furtividade: 3,
         Sobrevivencia: 3,
         Arena: 3,
-        Computador: 1,
-        Investigacao: 3,
-        Medicina: 2,
-        Misterios: 3,
+        Computador: 0,
+        Investigacao: 2,
+        Medicina: 0,
+        Misterios: 1,
         Estilos: 4,
         Antecedentes: antecedentes,
-        Soco: 4,
-        Chute: 4,
-        Bloqueio: 4,
+        Soco: 2,
+        Chute: 3,
+        Bloqueio: 3,
         Apresamento: 4,
         Esportes: 4,
         Foco: 0,
         ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Throw, Bear Hug, Double Hit Punch, Buffalo Punch, Head Bite, Head Butt, Claw, Bite",
         Combos: "Double Hit Punch para Double Hit Punch para Buffalo Punch, Bloqueio para Bear Hug para Head Bite",
-        Gloria: 5,
-        Honra: 5,
+        Gloria: 3,
+        Honra: 4,
         Chi: 3,
         ForcaVontade: 4,
-        Saude: 20,
+        Saude: 13,
         Divisao: "Livre",
-        Posto: 6
+        Posto: 4
     };
+}
+
+function PandaTk4() {
+    const personagem = PandaTk3();
+    personagem.Cronica = "Tekken 4";
+    personagem.Soco = 3;
+    personagem.Bloqueio = 4;
+    personagem.Gloria = 4;
+    personagem.Saude = 18;
+    personagem.Posto = 5;
+    return personagem;
 }
 
 function PandaTk8() {
     const personagem = PandaTk4();
     personagem.Cronica = "Tekken 8";
-    personagem.Soco = 5;
-    personagem.Gloria = 6;
-    personagem.Chi = 4;
+    personagem.Soco = 4;
+    personagem.Chute = 4;
+    personagem.Gloria = 5;
+    personagem.Honra = 5;
     personagem.ForcaVontade = 5;
     personagem.Saude = 20;
-    personagem.Posto = 7;
-    return personagem;
-}
-
-// Tekken 3 (gerada): parte da Tekken 4, com Chi, Força de Vontade, Honra, Glória e Posto 1 a menos e PC na faixa do Posto.
-function PandaTk3() {
-    const personagem = PandaTk4();
-    personagem.Cronica = "Tekken 3";
-    personagem.Soco = 3;
-    personagem.Chute = 3;
-    personagem.Bloqueio = 4;
-    personagem.Apresamento = 4;
-    personagem.Esportes = 4;
-    personagem.Foco = 0;
-    personagem.Chi = 3;
-    personagem.ForcaVontade = 4;
-    personagem.Honra = 4;
-    personagem.Gloria = 4;
-    personagem.Saude = 18;
-    personagem.Posto = 5;
+    personagem.Posto = 6;
     return personagem;
 }
 

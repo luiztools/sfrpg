@@ -42,8 +42,8 @@ function MichelleChangTk1() {
         Estilos: 3,
         Antecedentes: antecedentes,
         Soco: 4,
-        Chute: 4,
-        Bloqueio: 4,
+        Chute: 3,
+        Bloqueio: 3,
         Apresamento: 4,
         Esportes: 4,
         Foco: 0,
@@ -53,9 +53,9 @@ function MichelleChangTk1() {
         Honra: 5,
         Chi: 4,
         ForcaVontade: 6,
-        Saude: 16,
+        Saude: 15,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 

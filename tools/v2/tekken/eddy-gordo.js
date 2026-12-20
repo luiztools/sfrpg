@@ -1,6 +1,6 @@
-function EddyTk4() {
+function EddyTk3() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Contatos", 3);
+    antecedentes[0] = newCaracteristica("Contatos", 2);
     antecedentes[1] = newCaracteristica("Recursos", 5);
     antecedentes[2] = newCaracteristica("Sensei", 3);
 
@@ -8,12 +8,10 @@ function EddyTk4() {
         Nome: "Eduardo \"Eddy\" Gordo",
         Estilo: "Capoeira",
         Escola: "Professor Particular",
-        Equipe: "Tekken Force",
-        Time: "Tekken Force",
         Jogador: "NPC",
         Assinatura: "Ginga de batalha",
         Conceito: "Vingador",
-        Cronica: "Tekken 6",
+        Cronica: "Tekken 3",
         Forca: 4,
         Destreza: 5,
         Vigor: 5,
@@ -42,35 +40,41 @@ function EddyTk4() {
         Misterios: 0,
         Estilos: 3,
         Antecedentes: antecedentes,
-        Soco: 4,
+        Soco: 3,
         Chute: 6,
-        Bloqueio: 5,
-        Apresamento: 4,
-        Esportes: 5,
+        Bloqueio: 3,
+        Apresamento: 3,
+        Esportes: 4,
         Foco: 2,
         ManobrasEspeciais: "Jump, Foot Sweep, Spinning Foot Sweep, Power Uppercut, Thigh Press, Throw, Back Roll Throw, Backflip Kick, Forward Backflip Kick, Cartwheel Kick, Tumbling Attack, Spinning Back Fist, Handstand Kick, Backflip, Triple Strike, Head Butt, Musical Accompaniment, Flying Tackle, Flying Body Spear",
         Combos: "Roundhouse para Tumbling Attack para Handstand Kick (Dizzy), Roundhouse para Handstand Kick para Forward Backflip Kick (Dizzy), Handstand Kick para Tumbling Attack, Handstand Kick para Foot Sweep, Movimento para Triple Strike (Dizzy)",
-        Gloria: 7,
-        Honra: 6,
-        Chi: 4,
-        ForcaVontade: 9,
-        Saude: 18,
+        Gloria: 6,
+        Honra: 5,
+        Chi: 3,
+        ForcaVontade: 7,
+        Saude: 16,
         Divisao: "Tradicional",
-        Posto: 9
+        Posto: 7
     };
 }
 
-function EddyTk3() {
-    const personagem = EddyTk4();
-    delete personagem.Equipe;
-    delete personagem.Time;
-    personagem.Cronica = "Tekken 3";
-    personagem.Gloria = 6;
-    personagem.Honra = 5;
-    personagem.Chi = 3;
-    personagem.ForcaVontade = 8;
+function EddyTk4() {
+    const personagem = EddyTk3();
+    personagem.Cronica = "Tekken 6";
+    personagem.Soco = 4;
+    personagem.Bloqueio = 5;
+    personagem.Apresamento = 4;
+    personagem.Esportes = 5;
+    personagem.Gloria = 7;
+    personagem.Honra = 6;
+    personagem.Chi = 4;
+    personagem.ForcaVontade = 9;
     personagem.Saude = 17;
     personagem.Posto = 8;
+    personagem.Equipe = "Tekken Force";
+    personagem.Time = "Tekken Force";
+    personagem.Antecedentes = [newCaracteristica("Contatos", 3), newCaracteristica("Recursos", 5), newCaracteristica("Sensei", 3), newCaracteristica("Apoio", 3), newCaracteristica("Aliados", 2)];
+    personagem.NovosTalentos = [newCaracteristica("Instrução", 2)];
     return personagem;
 }
 
@@ -85,6 +89,9 @@ function EddyTk8() {
     personagem.ForcaVontade = 10;
     personagem.Saude = 20;
     personagem.Posto = 9;
+    personagem.Antecedentes = [newCaracteristica("Contatos", 3), newCaracteristica("Recursos", 5), newCaracteristica("Sensei", 3), newCaracteristica("Aliados", 3)];
+    delete personagem.NovosTalentos;
+    personagem.Lideranca = 2;
     return personagem;
 }
 

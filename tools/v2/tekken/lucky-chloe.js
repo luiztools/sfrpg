@@ -5,10 +5,14 @@ function LuckyChloeTk4() {
     antecedentes[2] = newCaracteristica("Fama", 4);
     antecedentes[3] = newCaracteristica("Recursos", 3);
     antecedentes[4] = newCaracteristica("Staff", 2);
+    antecedentes.push(newCaracteristica("Apoio", 2));
 
     const pericias = [];
     pericias[0] = newCaracteristica("Publicidade", 3);
     pericias[1] = newCaracteristica("Música", 2);
+
+    const talentos = [];
+    talentos[0] = newCaracteristica("Dança", 4);
 
     return {
         Nome: "Lucky Chloe",
@@ -41,13 +45,14 @@ function LuckyChloeTk4() {
         Seguranca: 0,
         Furtividade: 3,
         Sobrevivencia: 1,
-        Arena: 2,
+        Arena: 1,
         Computador: 3,
         Investigacao: 1,
         Medicina: 0,
         Misterios: 0,
         Estilos: 2,
         Antecedentes: antecedentes,
+        NovosTalentos: talentos,
         NovasPericias: pericias,
         Soco: 3,
         Chute: 5,
@@ -61,9 +66,9 @@ function LuckyChloeTk4() {
         Honra: 3,
         Chi: 5,
         ForcaVontade: 7,
-        Saude: 18,
+        Saude: 16,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 

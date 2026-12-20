@@ -1,21 +1,20 @@
-function JinTk4() {
+function JinTk3() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Aliados", 4);
-    antecedentes[1] = newCaracteristica("Contatos", 4);
+    antecedentes[0] = newCaracteristica("Aliados", 2);
+    antecedentes[1] = newCaracteristica("Contatos", 2);
     antecedentes[2] = newCaracteristica("Fúria Assassina (Devil)", 5);
     antecedentes[3] = newCaracteristica("Recursos", 3);
-    antecedentes[4] = newCaracteristica("Sensei", 4);
+    antecedentes[4] = newCaracteristica("Sensei", 5);
+    antecedentes[5] = newCaracteristica("Apoio", 3);
 
     return {
         Nome: "Jin Kazama",
         Estilo: "Karatê Shotokan",
         Escola: "Dojô Mishima",
-        Equipe: "Tekken Force",
-        Time: "Tekken Force",
         Jogador: "NPC",
         Assinatura: "Faz um kata",
         Conceito: "Lutador em busca de vingança",
-        Cronica: "Tekken 4",
+        Cronica: "Tekken 3",
         Forca: 5,
         Destreza: 5,
         Vigor: 5,
@@ -44,87 +43,39 @@ function JinTk4() {
         Misterios: 3,
         Estilos: 5,
         Antecedentes: antecedentes,
-        Soco: 6,
+        Soco: 4,
         Chute: 6,
-        Bloqueio: 4,
-        Apresamento: 4,
-        Esportes: 4,
+        Bloqueio: 3,
+        Apresamento: 3,
+        Esportes: 3,
         Foco: 3,
         ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Double Hit Kick, Slide Kick, Wounded Knee, Power Uppercut, Double Hit Punch, Throw, Pin, Improved Pin, Kick Defense, Punch Defense, Deflecting Punch, Psychokinetic Channeling",
         Combos: "Double Hit Kick para Wounded Knee para Double Hit Kick, Double Hit Kick para Wounded Knee para Roundhouse, Punch Defense para Throw para Slide Kick, Kick Defense para Throw para Slide Kick, Throw para Slide Kick para Pin",
-        Gloria: 7,
-        Honra: 9,
-        Chi: 8,
-        ForcaVontade: 10,
-        Saude: 20,
+        Gloria: 6,
+        Honra: 8,
+        Chi: 7,
+        ForcaVontade: 7,
+        Saude: 16,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 7
     };
 }
 
-function DevilJin() {
-    const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Aliados", 4);
-    antecedentes[1] = newCaracteristica("Contatos", 4);
-    antecedentes[2] = newCaracteristica("Recursos", 3);
-    antecedentes[3] = newCaracteristica("Sensei", 4);
-    antecedentes[4] = newCaracteristica("Criatura Sobrenatural", 5);
-
-    return {
-        Nome: "Devil Jin",
-        Estilo: "Karatê Shotokan",
-        Escola: "Dojô Mishima",
-        Equipe: "Tekken Force",
-        Time: "Tekken Force",
-        Jogador: "NPC",
-        Assinatura: "Faz um kata",
-        Conceito: "Lutador em busca de vingança",
-        Cronica: "Tekken 4",
-        Forca: 5,
-        Destreza: 5,
-        Vigor: 5,
-        Carisma: 5,
-        Manipulacao: 3,
-        Aparencia: 4,
-        Percepcao: 5,
-        Inteligencia: 5,
-        Raciocinio: 5,
-        Prontidao: 4,
-        Interrogacao: 4,
-        Intimidacao: 4,
-        Perspicacia: 5,
-        Manha: 3,
-        Labia: 3,
-        LutaCega: 4,
-        Conducao: 3,
-        Lideranca: 2,
-        Seguranca: 3,
-        Furtividade: 3,
-        Sobrevivencia: 3,
-        Arena: 4,
-        Computador: 0,
-        Investigacao: 3,
-        Medicina: 3,
-        Misterios: 3,
-        Estilos: 5,
-        Antecedentes: antecedentes,
-        Soco: 6,
-        Chute: 6,
-        Bloqueio: 4,
-        Apresamento: 4,
-        Esportes: 4,
-        Foco: 3,
-        ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Double Hit Kick, Slide Kick, Wounded Knee, Power Uppercut, Double Hit Punch, Throw, Pin, Improved Pin, Kick Defense, Punch Defense, Deflecting Punch, Psychokinetic Channeling, Flight, Claw, Bite",
-        Armas: ["Laser"],
-        Combos: "Double Hit Kick para Wounded Knee para Double Hit Kick, Double Hit Kick para Wounded Knee para Roundhouse, Punch Defense para Throw para Slide Kick, Kick Defense para Throw para Slide Kick, Throw para Slide Kick para Pin",
-        Gloria: 7,
-        Honra: 9,
-        Chi: 8,
-        ForcaVontade: 10,
-        Saude: 20,
-        Divisao: "Duelistas",
-        Posto: 9
-    };
+function JinTk4() {
+    const personagem = JinTk3();
+    personagem.Cronica = "Tekken 4";
+    personagem.Soco = 6;
+    personagem.Bloqueio = 4;
+    personagem.Apresamento = 4;
+    personagem.Esportes = 4;
+    personagem.Gloria = 7;
+    personagem.Honra = 9;
+    personagem.Chi = 8;
+    personagem.ForcaVontade = 8;
+    personagem.Saude = 17;
+    personagem.Posto = 8;
+    personagem.Antecedentes = [newCaracteristica("Aliados", 1), newCaracteristica("Contatos", 2), newCaracteristica("Fúria Assassina (Devil)", 5), newCaracteristica("Recursos", 2), newCaracteristica("Sensei", 5)];
+    return personagem;
 }
 
 function JinTk8() {
@@ -136,25 +87,21 @@ function JinTk8() {
     personagem.ForcaVontade = 10;
     personagem.Saude = 20;
     personagem.Posto = 9;
+    personagem.Antecedentes = [newCaracteristica("Aliados", 4), newCaracteristica("Contatos", 4), newCaracteristica("Fúria Assassina (Devil)", 5), newCaracteristica("Recursos", 3), newCaracteristica("Sensei", 5), newCaracteristica("Apoio", 3), newCaracteristica("Fama", 4)];
+    personagem.Lideranca = 4;
     return personagem;
 }
 
-// Tekken 3 (gerada): parte da Tekken 4, com Chi, Força de Vontade, Honra, Glória e Posto 1 a menos e PC na faixa do Posto.
-function JinTk3() {
+function DevilJin() {
     const personagem = JinTk4();
-    personagem.Cronica = "Tekken 3";
-    personagem.Soco = 5;
-    personagem.Chute = 6;
-    personagem.Bloqueio = 4;
-    personagem.Apresamento = 4;
-    personagem.Esportes = 4;
-    personagem.Foco = 3;
-    personagem.Chi = 7;
-    personagem.ForcaVontade = 9;
-    personagem.Honra = 8;
-    personagem.Gloria = 6;
-    personagem.Saude = 18;
-    personagem.Posto = 8;
+    personagem.Nome = "Devil Jin";
+    personagem.ManobrasEspeciais += ", Flight, Claw, Bite";
+    personagem.ForcaVontade = 10;
+    personagem.Saude = 20;
+    personagem.Divisao = "Duelistas";
+    personagem.Posto = 9;
+    personagem.Armas = ["Laser"];
+    personagem.Antecedentes = [newCaracteristica("Aliados", 1), newCaracteristica("Contatos", 2), newCaracteristica("Recursos", 2), newCaracteristica("Sensei", 5), newCaracteristica("Criatura Sobrenatural", 5)];
     return personagem;
 }
 

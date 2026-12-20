@@ -1,18 +1,18 @@
-function HwoarangTk4() {
+function HwoarangTk3() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Apoio", 3);
-    antecedentes[1] = newCaracteristica("Contatos", 3);
-    antecedentes[2] = newCaracteristica("Recursos", 3);
-    antecedentes[3] = newCaracteristica("Sensei", 3);
+    antecedentes[0] = newCaracteristica("Contatos", 2);
+    antecedentes[1] = newCaracteristica("Recursos", 3);
+    antecedentes[2] = newCaracteristica("Sensei", 3);
+    antecedentes[3] = newCaracteristica("Aliados", 2);
 
-    const personagem = {
+    return {
         Nome: "Hwoarang",
         Estilo: "Tae Kwon Dô",
         Escola: "Baek Doo San",
         Jogador: "NPC",
         Assinatura: "Chutes no Ar",
         Conceito: "Militar",
-        Cronica: "Tekken 4",
+        Cronica: "Tekken 3",
         Equipe: "Exército Coreano",
         Forca: 4,
         Destreza: 6,
@@ -27,10 +27,10 @@ function HwoarangTk4() {
         Interrogacao: 3,
         Intimidacao: 3,
         Perspicacia: 4,
-        Manha: 2,
-        Labia: 2,
+        Manha: 3,
+        Labia: 3,
         LutaCega: 4,
-        Conducao: 2,
+        Conducao: 3,
         Lideranca: 2,
         Seguranca: 2,
         Furtividade: 3,
@@ -43,21 +43,39 @@ function HwoarangTk4() {
         Estilos: 4,
         Antecedentes: antecedentes,
         Soco: 3,
-        Chute: 7,
-        Bloqueio: 4,
-        Apresamento: 4,
-        Esportes: 5,
+        Chute: 5,
+        Bloqueio: 2,
+        Apresamento: 3,
+        Esportes: 3,
         Foco: 3,
         ManobrasEspeciais: "Jump, Kippup, Double Hit Punch, Triple Strike, Foot Sweep, Ax Kick, Double Dread Kick, Double Hit Kick, Hurricane Kick, Foot Sweep, Slide Kick, Stepping Front Kick, Wounded Knee, Rhino Horn, Throw, Take Down, Psychokinetic Channeling, Kick Defense, Flamingo Stance",
         Combos: "Stepping Front Kick para Double Hit Kick para Rhino Horn; Bloqueio para Hurricane Kick para Rhino Horn; Movimento para Slide Kick para Foot Sweep; Bloqueio para Take Down para Foot Sweep; Double Hit Punch para Triple Strike",
-        Gloria: 6,
-        Honra: 6,
-        Chi: 3,
-        ForcaVontade: 8,
-        Saude: 18,
+        Gloria: 5,
+        Honra: 5,
+        Chi: 2,
+        ForcaVontade: 6,
+        Saude: 15,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 6
     };
+}
+
+function HwoarangTk4() {
+    const personagem = HwoarangTk3();
+    personagem.Cronica = "Tekken 4";
+    personagem.Chute = 7;
+    personagem.Bloqueio = 4;
+    personagem.Esportes = 4;
+    personagem.Gloria = 6;
+    personagem.Honra = 6;
+    personagem.Chi = 3;
+    personagem.ForcaVontade = 8;
+    personagem.Saude = 16;
+    personagem.Posto = 7;
+    personagem.Antecedentes = [newCaracteristica("Apoio", 3), newCaracteristica("Contatos", 3), newCaracteristica("Recursos", 3), newCaracteristica("Sensei", 3)];
+    personagem.Manha = 2;
+    personagem.Labia = 2;
+    personagem.Conducao = 2;
     return personagem;
 }
 
@@ -65,31 +83,17 @@ function HwoarangTk8() {
     const personagem = HwoarangTk4();
     personagem.Cronica = "Tekken 8";
     personagem.Chute = 8;
+    personagem.Apresamento = 4;
+    personagem.Esportes = 5;
     personagem.Gloria = 7;
     personagem.Honra = 7;
     personagem.Chi = 4;
     personagem.ForcaVontade = 9;
     personagem.Saude = 20;
     personagem.Posto = 8;
-    return personagem;
-}
-
-// Tekken 3 (gerada): parte da Tekken 4, com Chi, Força de Vontade, Honra, Glória e Posto 1 a menos e PC na faixa do Posto.
-function HwoarangTk3() {
-    const personagem = HwoarangTk4();
-    personagem.Cronica = "Tekken 3";
-    personagem.Soco = 3;
-    personagem.Chute = 6;
-    personagem.Bloqueio = 4;
-    personagem.Apresamento = 4;
-    personagem.Esportes = 5;
-    personagem.Foco = 3;
-    personagem.Chi = 2;
-    personagem.ForcaVontade = 7;
-    personagem.Honra = 5;
-    personagem.Gloria = 5;
-    personagem.Saude = 16;
-    personagem.Posto = 7;
+    personagem.Antecedentes = [newCaracteristica("Apoio", 1), newCaracteristica("Contatos", 3), newCaracteristica("Recursos", 3), newCaracteristica("Sensei", 3), newCaracteristica("Aliados", 3), newCaracteristica("Fama", 2)];
+    delete personagem.Equipe;
+    personagem.Lideranca = 3;
     return personagem;
 }
 

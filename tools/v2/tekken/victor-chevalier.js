@@ -4,15 +4,15 @@ function VictorTk8() {
     antecedentes[1] = newCaracteristica("Apoio", 5);
     antecedentes[2] = newCaracteristica("Contatos", 5);
     antecedentes[3] = newCaracteristica("Recursos", 5);
-    antecedentes[4] = newCaracteristica("Fama", 3);
+    antecedentes[4] = newCaracteristica("Fama", 4);
     antecedentes.push(newCaracteristica("Artefato (Visor Tático)", 3));
     antecedentes.push(newCaracteristica("Artefato (Camuflagem Óptica)", 4));
     antecedentes.push(newCaracteristica("Artefato (Takemikazuchi)", 4));
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 5);
-    tecnicas[1] = newCaracteristica("Faca", 3);
-    tecnicas[2] = newCaracteristica("Armas de Fogo", 4);
+    tecnicas[1] = newCaracteristica("Faca", 2);
+    tecnicas[2] = newCaracteristica("Armas de Fogo", 3);
 
     const armas = [];
     armas[0] = "Katana";
@@ -47,13 +47,13 @@ function VictorTk8() {
         Intimidacao: 4,
         Perspicacia: 4,
         Manha: 2,
-        Labia: 1,
+        Labia: 4,
         LutaCega: 5,
-        Conducao: 2,
+        Conducao: 3,
         Lideranca: 5,
         Seguranca: 3,
         Furtividade: 3,
-        Sobrevivencia: 2,
+        Sobrevivencia: 4,
         Arena: 1,
         Computador: 3,
         Investigacao: 4,
@@ -61,10 +61,10 @@ function VictorTk8() {
         Misterios: 1,
         Estilos: 4,
         Antecedentes: antecedentes,
-        Soco: 4,
+        Soco: 3,
         Chute: 4,
-        Bloqueio: 4,
-        Apresamento: 4,
+        Bloqueio: 3,
+        Apresamento: 3,
         Esportes: 4,
         Foco: 3,
         NovasTecnicas: tecnicas,
@@ -76,11 +76,11 @@ function VictorTk8() {
         Combos: "Ashura Senku para Espada Fierce, Deflecting Weapon para Power Uppercut (Dizzy), Knife Hand Strike para Spin Kick, Double Hit Punch para Double Hit Kick",
         Gloria: 7,
         Honra: 7,
-        Chi: 7,
-        ForcaVontade: 8,
-        Saude: 16,
+        Chi: 3,
+        ForcaVontade: 6,
+        Saude: 14,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
 }
 

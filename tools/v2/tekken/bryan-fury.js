@@ -1,7 +1,7 @@
 function BryanTk3() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Cibernético", 3);
-    antecedentes[1] = newCaracteristica("Contatos", 3);
+    antecedentes[1] = newCaracteristica("Contatos", 2);
     antecedentes[2] = newCaracteristica("Fama", 1);
     antecedentes[3] = newCaracteristica("Recursos", 2);
 
@@ -42,163 +42,54 @@ function BryanTk3() {
         Estilos: 3,
         Antecedentes: antecedentes,
         Soco: 5,
-        Chute: 5,
-        Bloqueio: 4,
+        Chute: 4,
+        Bloqueio: 3,
         Apresamento: 3,
-        Esportes: 4,
+        Esportes: 3,
         Foco: 0,
         ManobrasEspeciais: "Jump, Kippup, Dashing Punch, Jet Uppercut, Elbow Smash, Foot Sweep, Stepping Front Kick, Double Hit Knee, Flying Knee Thrust, Knee Basher, Throw, Toughskin, San He",
         Combos: "Elbow Smash para Dashing Punch, Foot Sweep para Jet Uppercut (Dizzy), Double Hit Knee para Elbow Smash",
-        Gloria: 5,
+        Gloria: 4,
         Honra: 0,
         Chi: 2,
-        ForcaVontade: 7,
-        Saude: 18,
+        ForcaVontade: 6,
+        Saude: 14,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 6
     };
 }
 
 function BryanTk4() {
-    const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Cibernético", 4);
-    antecedentes[1] = newCaracteristica("Contatos", 3);
-    antecedentes[2] = newCaracteristica("Fama", 2);
-    antecedentes[3] = newCaracteristica("Recursos", 2);
-
-    const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Armas de Fogo", 3);
-
-    const armas = [];
-    armas[0] = "Escopeta";
-    armas[1] = "Submetralhadora";
-    armas[2] = "Bazuca";
-
-    return {
-        Nome: "Bryan Fury",
-        Estilo: "Kickboxe",
-        Escola: "Interpol",
-        Jogador: "NPC",
-        Assinatura: "Gargalha de forma insana sobre o oponente caído",
-        Conceito: "Ciborgue fora de controle",
-        Cronica: "Tekken 5",
-        Forca: 5,
-        Destreza: 4,
-        Vigor: 5,
-        Carisma: 2,
-        Manipulacao: 3,
-        Aparencia: 2,
-        Percepcao: 5,
-        Inteligencia: 3,
-        Raciocinio: 4,
-        Prontidao: 4,
-        Interrogacao: 4,
-        Intimidacao: 5,
-        Perspicacia: 2,
-        Manha: 4,
-        Labia: 1,
-        LutaCega: 5,
-        Conducao: 3,
-        Lideranca: 1,
-        Seguranca: 3,
-        Furtividade: 3,
-        Sobrevivencia: 3,
-        Arena: 3,
-        Computador: 1,
-        Investigacao: 3,
-        Medicina: 1,
-        Misterios: 0,
-        Estilos: 3,
-        Antecedentes: antecedentes,
-        Soco: 5,
-        Chute: 5,
-        Bloqueio: 3,
-        Apresamento: 3,
-        Esportes: 4,
-        Foco: 0,
-        NovasTecnicas: tecnicas,
-        Armas: armas,
-        ManobrasEspeciais: "Jump, Kippup, Dashing Punch, Jet Uppercut, Elbow Smash, Foot Sweep, Stepping Front Kick, Ax Kick, Double Hit Knee, Flying Knee Thrust, Clinch, Knee Basher, Throw, Toughskin, San He",
-        Combos: "Elbow Smash para Dashing Punch, Foot Sweep para Jet Uppercut (Dizzy), Clinch para Knee Basher (Dizzy), Double Hit Knee para Elbow Smash",
-        Gloria: 6,
-        Honra: 0,
-        Chi: 3,
-        ForcaVontade: 8,
-        Saude: 20,
-        Divisao: "Duelistas",
-        Posto: 8
-    };
+    const personagem = BryanTk3();
+    personagem.Conceito = "Ciborgue fora de controle";
+    personagem.Cronica = "Tekken 5";
+    personagem.Antecedentes[0] = newCaracteristica("Cibernético", 4);
+    personagem.Antecedentes[2] = newCaracteristica("Fama", 2);
+    personagem.ManobrasEspeciais = "Jump, Kippup, Dashing Punch, Jet Uppercut, Elbow Smash, Foot Sweep, Stepping Front Kick, Ax Kick, Double Hit Knee, Flying Knee Thrust, Clinch, Knee Basher, Throw, Toughskin, San He";
+    personagem.Combos = "Elbow Smash para Dashing Punch, Foot Sweep para Jet Uppercut (Dizzy), Clinch para Knee Basher (Dizzy), Double Hit Knee para Elbow Smash";
+    personagem.Gloria = 5;
+    personagem.ForcaVontade = 7;
+    personagem.Saude = 17;
+    personagem.Posto = 7;
+    return personagem;
 }
 
 function BryanTk8() {
-    const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Cibernético", 5);
-    antecedentes[1] = newCaracteristica("Contatos", 3);
-    antecedentes[2] = newCaracteristica("Fama", 3);
-    antecedentes[3] = newCaracteristica("Recursos", 2);
-
-    const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Armas de Fogo", 3);
-
-    const armas = [];
-    armas[0] = "Escopeta";
-    armas[1] = "Submetralhadora";
-    armas[2] = "Bazuca";
-
-    return {
-        Nome: "Bryan Fury",
-        Estilo: "Kickboxe",
-        Escola: "Interpol",
-        Jogador: "NPC",
-        Assinatura: "Gargalha de forma insana sobre o oponente caído",
-        Conceito: "Arauto do Caos",
-        Cronica: "Tekken 8",
-        Forca: 5,
-        Destreza: 4,
-        Vigor: 5,
-        Carisma: 2,
-        Manipulacao: 3,
-        Aparencia: 2,
-        Percepcao: 5,
-        Inteligencia: 3,
-        Raciocinio: 4,
-        Prontidao: 4,
-        Interrogacao: 4,
-        Intimidacao: 5,
-        Perspicacia: 2,
-        Manha: 4,
-        Labia: 1,
-        LutaCega: 5,
-        Conducao: 3,
-        Lideranca: 1,
-        Seguranca: 3,
-        Furtividade: 3,
-        Sobrevivencia: 3,
-        Arena: 3,
-        Computador: 1,
-        Investigacao: 3,
-        Medicina: 1,
-        Misterios: 0,
-        Estilos: 3,
-        Antecedentes: antecedentes,
-        Soco: 5,
-        Chute: 5,
-        Bloqueio: 5,
-        Apresamento: 4,
-        Esportes: 5,
-        Foco: 0,
-        NovasTecnicas: tecnicas,
-        Armas: armas,
-        ManobrasEspeciais: "Jump, Kippup, Dashing Punch, Jet Uppercut, Machine Gun Blow, Elbow Smash, Foot Sweep, Stepping Front Kick, Ax Kick, Double Hit Knee, Flying Knee Thrust, Clinch, Knee Basher, Throw, Toughskin, San He, Cross Counter",
-        Combos: "Elbow Smash para Dashing Punch, Foot Sweep para Jet Uppercut (Dizzy), Machine Gun Blow para Jet Uppercut (Dizzy), Clinch para Knee Basher (Dizzy), Double Hit Knee para Elbow Smash, Bloqueio para Cross Counter",
-        Gloria: 7,
-        Honra: 0,
-        Chi: 4,
-        ForcaVontade: 9,
-        Saude: 20,
-        Divisao: "Duelistas",
-        Posto: 9
-    };
+    const personagem = BryanTk4();
+    personagem.Conceito = "Arauto do Caos";
+    personagem.Cronica = "Tekken 8";
+    personagem.Sobrevivencia = 4;
+    personagem.Antecedentes[0] = newCaracteristica("Cibernético", 5);
+    personagem.Antecedentes[2] = newCaracteristica("Fama", 3);
+    personagem.Esportes = 2;
+    personagem.ManobrasEspeciais = "Jump, Kippup, Dashing Punch, Jet Uppercut, Machine Gun Blow, Elbow Smash, Foot Sweep, Stepping Front Kick, Ax Kick, Double Hit Knee, Flying Knee Thrust, Clinch, Knee Basher, Throw, Toughskin, San He, Cross Counter";
+    personagem.Combos = "Elbow Smash para Dashing Punch, Foot Sweep para Jet Uppercut (Dizzy), Machine Gun Blow para Jet Uppercut (Dizzy), Clinch para Knee Basher (Dizzy), Double Hit Knee para Elbow Smash, Bloqueio para Cross Counter";
+    personagem.Gloria = 6;
+    personagem.Saude = 18;
+    personagem.Posto = 8;
+    personagem.NovasTecnicas = [newCaracteristica("Armas de Fogo", 3)];
+    personagem.Armas = ["Escopeta","Submetralhadora","Bazuca"];
+    return personagem;
 }
 
 let npc;

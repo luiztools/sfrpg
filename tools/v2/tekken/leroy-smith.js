@@ -2,7 +2,7 @@ function LeroyTk4() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Contatos", 3);
     antecedentes[1] = newCaracteristica("Mascote", 1);
-    antecedentes[2] = newCaracteristica("Recursos", 2);
+    antecedentes[2] = newCaracteristica("Recursos", 3);
 
     const conhecimentos = [];
     conhecimentos[0] = newCaracteristica("Finanças", 2);
@@ -45,10 +45,10 @@ function LeroyTk4() {
         Estilos: 4,
         Antecedentes: antecedentes,
         Soco: 6,
-        Chute: 3,
-        Bloqueio: 6,
+        Chute: 2,
+        Bloqueio: 5,
         Apresamento: 3,
-        Esportes: 4,
+        Esportes: 3,
         Foco: 0,
         NovosConhecimentos: conhecimentos,
         ManobrasEspeciais: "Jump, Kippup, Breakfall, Throw, Dislocate Limb, Punch Defense, Kick Defense, Deflecting Punch, Displacement, Cross Counter, Hundred Hand Slap, Rekka Ken, Lunging Punch, Knife Hand Strike, Elbow Smash, Shikan Ken, Foot Sweep, Stepping Front Kick",
@@ -59,14 +59,13 @@ function LeroyTk4() {
         ForcaVontade: 8,
         Saude: 16,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 
 function LeroyTk8() {
     const personagem = LeroyTk4();
     personagem.Cronica = "Tekken 8";
-    personagem.Antecedentes[3] = newCaracteristica("Fama", 2);
     personagem.Percepcao = 6;
     personagem.Bloqueio = 7;
     personagem.ManobrasEspeciais += ", Dashing Punch, Spinning Back Fist";
@@ -76,6 +75,9 @@ function LeroyTk8() {
     personagem.Chi = 6;
     personagem.Saude = 18;
     personagem.Posto = 8;
+    personagem.Chute = 3;
+    personagem.Esportes = 4;
+    personagem.Antecedentes = [newCaracteristica("Contatos", 3), newCaracteristica("Mascote", 1), newCaracteristica("Recursos", 3), newCaracteristica("Fama", 2)];
     return personagem;
 }
 

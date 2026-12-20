@@ -64,23 +64,26 @@ function JunBase(cronica, conceito) {
 }
 
 function JunTk1() {
-    return JunBase("Tekken 2", "Agente de proteção à vida selvagem");
+    const jun = JunBase("Tekken 2", "Agente de proteção à vida selvagem");
+    jun.Bloqueio = 4;
+    jun.Gloria = 4;
+    jun.Honra = 8;
+    jun.ForcaVontade = 5;
+    jun.Saude = 15;
+    jun.Posto = 6;
+    jun.Antecedentes.push(newCaracteristica("Apoio", 2));
+    return jun;
 }
 
 function JunTk8() {
     const jun = JunBase("Tekken 8", "Guardiã da linhagem Kazama");
-    jun.Raciocinio = 5;
-    jun.Misterios = 5;
     jun.Investigacao = 2;
+    jun.Misterios = 5;
+    jun.Antecedentes[1] = newCaracteristica("Contatos", 1);
+    jun.Antecedentes[2] = newCaracteristica("Recursos", 1);
     jun.Foco = 5;
     jun.ManobrasEspeciais += ", Empty Step, Regeneration, Mu No Hadou";
     jun.Combos += ", Deflecting Punch para Lightning Leg";
-    jun.Gloria = 6;
-    jun.Honra = 10;
-    jun.Chi = 8;
-    jun.ForcaVontade = 9;
-    jun.Saude = 19;
-    jun.Posto = 8;
     return jun;
 }
 
@@ -110,17 +113,18 @@ function Unknown() {
     jun.Computador = 0;
     jun.Medicina = 0;
     jun.Soco = 5;
-    jun.Esportes = 5;
-    jun.Foco = 6;
+    jun.Esportes = 4;
+    jun.Foco = 5;
     jun.ManobrasEspeciais = "Jump, Kippup, Throw, Knife Hand Strike, Double Hit Kick, Stepping Front Kick, Lightning Leg, Foot Sweep, Deflecting Punch, Punch Defense, Kick Defense, Block And Grab, Grappling Defense, Esquives, Zen No Mind, Empty Step, Regeneration, Fireball, Ground Fireball";
     jun.Combos += ", Foot Sweep para Ground Fireball (Dizzy), Lightning Leg para Fireball";
     jun.Gloria = 6;
     jun.Honra = 0;
-    jun.Chi = 10;
-    jun.ForcaVontade = 10;
-    jun.Saude = 20;
+    jun.Chi = 9;
+    jun.ForcaVontade = 9;
+    jun.Saude = 19;
     jun.Divisao = "Duelistas";
-    jun.Posto = 9;
+    jun.Bloqueio = 4;
+    jun.Posto = 8;
     return jun;
 }
 

@@ -3,6 +3,7 @@ function SebastianTk4() {
     antecedentes[0] = newCaracteristica("Aliados", 3);
     antecedentes[1] = newCaracteristica("Contatos", 2);
     antecedentes[2] = newCaracteristica("Recursos", 2);
+    antecedentes.push(newCaracteristica("Apoio", 2));
 
     const talentos = [];
     talentos[0] = newCaracteristica("Administrar", 4);
@@ -46,7 +47,7 @@ function SebastianTk4() {
         NovosTalentos: talentos,
         Soco: 2,
         Chute: 5,
-        Bloqueio: 3,
+        Bloqueio: 2,
         Apresamento: 2,
         Esportes: 4,
         Foco: 0,
@@ -56,9 +57,9 @@ function SebastianTk4() {
         Honra: 5,
         Chi: 3,
         ForcaVontade: 8,
-        Saude: 16,
+        Saude: 15,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 

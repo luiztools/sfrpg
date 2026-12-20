@@ -48,7 +48,7 @@ function MiaryZoTk8() {
         Antecedentes: antecedentes,
         Soco: 4,
         Chute: 5,
-        Bloqueio: 3,
+        Bloqueio: 2,
         Apresamento: 2,
         Esportes: 5,
         Foco: 2,
@@ -58,11 +58,11 @@ function MiaryZoTk8() {
         Combos: "Esquives para Handstand Kick, Monkey Grab Punch para Horn (Dizzy), Foot Sweep para Upper Tail Strike, Double Hit Kick para Cartwheel Kick (Dizzy), Jab para Strong para Power Uppercut (Dizzy)",
         Gloria: 3,
         Honra: 6,
-        Chi: 8,
+        Chi: 7,
         ForcaVontade: 7,
-        Saude: 18,
+        Saude: 16,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
 }
 

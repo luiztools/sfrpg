@@ -1,12 +1,12 @@
 function MardukTk4() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 2);
-    antecedentes[1] = newCaracteristica("Apoio", 2);
+    antecedentes[1] = newCaracteristica("Apoio", 1);
     antecedentes[2] = newCaracteristica("Contatos", 2);
     antecedentes[3] = newCaracteristica("Empresário", 3);
-    antecedentes[4] = newCaracteristica("Fama", 3);
-    antecedentes[5] = newCaracteristica("Recursos", 3);
-    antecedentes[6] = newCaracteristica("Staff", 3);
+    antecedentes[4] = newCaracteristica("Fama", 4);
+    antecedentes[5] = newCaracteristica("Recursos", 2);
+    antecedentes[6] = newCaracteristica("Staff", 1);
     antecedentes[7] = newCaracteristica("Sensei", 3);
 
     return {
@@ -28,14 +28,14 @@ function MardukTk4() {
         Raciocinio: 3,
         Prontidao: 3,
         Interrogacao: 2,
-        Intimidacao: 4,
+        Intimidacao: 5,
         Perspicacia: 2,
         Manha: 3,
-        Labia: 2,
+        Labia: 1,
         LutaCega: 3,
-        Conducao: 3,
-        Lideranca: 3,
-        Seguranca: 3,
+        Conducao: 2,
+        Lideranca: 1,
+        Seguranca: 1,
         Furtividade: 1,
         Sobrevivencia: 3,
         Arena: 3,
@@ -45,9 +45,9 @@ function MardukTk4() {
         Misterios: 1,
         Estilos: 3,
         Antecedentes: antecedentes,
-        Soco: 5,
+        Soco: 3,
         Chute: 4,
-        Bloqueio: 5,
+        Bloqueio: 4,
         Apresamento: 6,
         Esportes: 4,
         Foco: 3,
@@ -56,10 +56,10 @@ function MardukTk4() {
         Gloria: 8,
         Honra: 5,
         Chi: 6,
-        ForcaVontade: 10,
-        Saude: 18,
+        ForcaVontade: 9,
+        Saude: 17,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
 }
 

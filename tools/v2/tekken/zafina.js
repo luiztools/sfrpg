@@ -44,33 +44,34 @@ function ZafinaTk4() {
         Antecedentes: antecedentes,
         Soco: 4,
         Chute: 5,
-        Bloqueio: 4,
+        Bloqueio: 3,
         Apresamento: 4,
-        Esportes: 6,
+        Esportes: 5,
         Foco: 4,
         ManobrasEspeciais: "Jump, Kippup, Breakfall, Ground Fighting, Throw, Back Roll Throw, Sleeper, Dislocate Limb, Deflecting Punch, Esquives, Flamingo Stance, Spinning Back Fist, Spinning Knuckle, Alacer Wrist, Ducking Fierce, Drunken Monkey Roll, Foot Sweep, Spinning Foot Sweep, Wounded Knee, Kick Roll, Handstand Kick, Cartwheel Kick, Mind Reading, Psychokinetic Channeling",
         Combos: "Jab para Jab para Spinning Knuckle (Dizzy), Drunken Monkey Roll para Ducking Fierce, Spinning Foot Sweep para Kick Roll, Kick Roll para Handstand Kick, Deflecting Punch para Dislocate Limb",
-        Gloria: 3,
-        Honra: 7,
-        Chi: 7,
-        ForcaVontade: 7,
-        Saude: 18,
+        Gloria: 2,
+        Honra: 6,
+        Chi: 6,
+        ForcaVontade: 6,
+        Saude: 15,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 
 function ZafinaTk8() {
     const personagem = ZafinaTk4();
     personagem.Cronica = "Tekken 8";
-    personagem.Antecedentes = personagem.Antecedentes.filter(a => a.Nome !== "Fúria Assassina (Devil)");
-    personagem.Esportes = 7;
-    personagem.Gloria = 4;
-    personagem.Honra = 8;
-    personagem.Chi = 8;
-    personagem.ForcaVontade = 8;
-    personagem.Saude = 20;
-    personagem.Posto = 9;
+    personagem.Antecedentes = [newCaracteristica("Aliados", 3), newCaracteristica("Contatos", 1), newCaracteristica("Recursos", 1), newCaracteristica("Paranormal", 2)];
+    personagem.Bloqueio = 4;
+    personagem.Esportes = 6;
+    personagem.Gloria = 3;
+    personagem.Honra = 7;
+    personagem.Chi = 7;
+    personagem.ForcaVontade = 7;
+    personagem.Saude = 18;
+    personagem.Posto = 8;
     return personagem;
 }
 

@@ -55,9 +55,9 @@ function LarsTk4() {
         Honra: 8,
         Chi: 6,
         ForcaVontade: 9,
-        Saude: 18,
+        Saude: 17,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
 }
 
@@ -71,6 +71,7 @@ function LarsTk8() {
     personagem.ForcaVontade = 10;
     personagem.Saude = 20;
     personagem.Posto = 9;
+    personagem.Antecedentes = [newCaracteristica("Aliados", 4), newCaracteristica("Apoio", 4), newCaracteristica("Contatos", 4), newCaracteristica("Recursos", 2)];
     return personagem;
 }
 

@@ -42,17 +42,17 @@ function AngelTk1() {
         Chute: 6,
         Bloqueio: 5,
         Apresamento: 3,
-        Esportes: 4,
+        Esportes: 3,
         Foco: 4,
         ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Double Hit Kick, Double Hit Punch, Power Uppercut, Dragon Punch, Spinning Back Fist, Throw, Take Down, Deflecting Punch, Sonic Boom, Flight, Mu no Hadou, Zen no Mind, Heal",
         Combos: "Double Hit Punch para Double Hit Punch para Power Uppercut, Double Hit Punch para Double Hit Kick para Dragon Punch (Dizzy), Double Hit Kick para Take Down, Spinning Back Fist para Sonic Boom (Dizzy), Foot Sweep para Sonic Boom, Double Hit Punch para Take Down, Deflecting Punch para Throw para Foot Sweep (Dizzy)",
         Gloria: 6,
         Honra: 10,
-        Chi: 10,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 8,
+        ForcaVontade: 8,
+        Saude: 17,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
 }
 

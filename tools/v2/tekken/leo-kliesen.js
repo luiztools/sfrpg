@@ -43,32 +43,33 @@ function LeoTk4() {
         Antecedentes: antecedentes,
         Soco: 5,
         Chute: 3,
-        Bloqueio: 4,
-        Apresamento: 3,
-        Esportes: 4,
+        Bloqueio: 3,
+        Apresamento: 2,
+        Esportes: 3,
         Foco: 1,
         ManobrasEspeciais: "Jump, Kippup, Breakfall, Throw, Punch Defense, Deflecting Punch, Esquives, Flamingo Stance, Elbow Smash, Houzantou, Senkju Tai, Shikan Ken, Power Uppercut, Reaping Palm, Hyper Tackle, Rekka Ken, Knee Basher, Foot Sweep",
         Combos: "Jab para Elbow Smash para Houzantou (Dizzy), Shikan Ken para Power Uppercut, Elbow Smash para Senkju Tai (Dizzy), Deflecting Punch para Reaping Palm, Esquives para Hyper Tackle",
-        Gloria: 3,
-        Honra: 6,
+        Gloria: 2,
+        Honra: 5,
         Chi: 4,
         ForcaVontade: 7,
-        Saude: 18,
+        Saude: 15,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 
 function LeoTk8() {
     const personagem = LeoTk4();
     personagem.Cronica = "Tekken 8";
-    personagem.Bloqueio = 5;
-    personagem.Gloria = 4;
-    personagem.Honra = 7;
-    personagem.Chi = 5;
-    personagem.ForcaVontade = 8;
-    personagem.Saude = 20;
-    personagem.Posto = 8;
+    personagem.Antecedentes[4] = newCaracteristica("Aliados", 1);
+    personagem.Bloqueio = 4;
+    personagem.Apresamento = 3;
+    personagem.Esportes = 4;
+    personagem.Gloria = 3;
+    personagem.Honra = 6;
+    personagem.Saude = 18;
+    personagem.Posto = 7;
     return personagem;
 }
 

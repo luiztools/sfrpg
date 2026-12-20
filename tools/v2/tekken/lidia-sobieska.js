@@ -1,10 +1,11 @@
 function LidiaTk4() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 4);
-    antecedentes[1] = newCaracteristica("Apoio", 3);
+    antecedentes[1] = newCaracteristica("Apoio", 5);
     antecedentes[2] = newCaracteristica("Contatos", 5);
     antecedentes[3] = newCaracteristica("Fama", 4);
     antecedentes[4] = newCaracteristica("Recursos", 4);
+    antecedentes[5] = newCaracteristica("Staff", 3);
 
     const conhecimentos = [];
     conhecimentos[0] = newCaracteristica("Direito", 3);
@@ -48,9 +49,9 @@ function LidiaTk4() {
         Antecedentes: antecedentes,
         Soco: 5,
         Chute: 5,
-        Bloqueio: 5,
-        Apresamento: 3,
-        Esportes: 4,
+        Bloqueio: 4,
+        Apresamento: 2,
+        Esportes: 3,
         Foco: 0,
         NovosConhecimentos: conhecimentos,
         ManobrasEspeciais: "Jump, Kippup, Throw, Stepping Front Kick, Lunging Punch, Dashing Punch, Shikan Ken, Elbow Smash, Knife Hand Strike, Shuto, Power Uppercut, Turn Punch, Ax Kick, Reverse Frontal Kick, Double Hit Kick, Power Kick, Foot Sweep, Punch Defense, Kick Defense, Displacement, Maka Wara",
@@ -61,14 +62,13 @@ function LidiaTk4() {
         ForcaVontade: 8,
         Saude: 16,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 
 function LidiaTk8() {
     const personagem = LidiaTk4();
     personagem.Cronica = "Tekken 8";
-    personagem.Antecedentes[3] = newCaracteristica("Fama", 5);
     personagem.Chute = 6;
     personagem.ManobrasEspeciais += ", Lightning Leg";
     personagem.Combos += ", Knife Hand Strike para Shuto para Power Kick";
@@ -76,6 +76,10 @@ function LidiaTk8() {
     personagem.Honra = 9;
     personagem.Saude = 18;
     personagem.Posto = 8;
+    personagem.Apresamento = 3;
+    personagem.Bloqueio = 5;
+    personagem.Esportes = 4;
+    personagem.Antecedentes = [newCaracteristica("Aliados", 4), newCaracteristica("Apoio", 5), newCaracteristica("Contatos", 5), newCaracteristica("Fama", 5), newCaracteristica("Recursos", 4), newCaracteristica("Staff", 3)];
     return personagem;
 }
 

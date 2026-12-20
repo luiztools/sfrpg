@@ -1,9 +1,9 @@
 function ClaudioTk4() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 3);
-    antecedentes[1] = newCaracteristica("Apoio", 3);
-    antecedentes[2] = newCaracteristica("Contatos", 3);
-    antecedentes[3] = newCaracteristica("Recursos", 2);
+    antecedentes[1] = newCaracteristica("Apoio", 4);
+    antecedentes[2] = newCaracteristica("Contatos", 4);
+    antecedentes[3] = newCaracteristica("Recursos", 3);
     antecedentes[4] = newCaracteristica("Elemental (Luz)", 4);
     antecedentes[5] = newCaracteristica("Arena", 3);
 
@@ -48,21 +48,21 @@ function ClaudioTk4() {
         Estilos: 3,
         Antecedentes: antecedentes,
         Soco: 4,
-        Chute: 5,
-        Bloqueio: 5,
+        Chute: 4,
+        Bloqueio: 3,
         Apresamento: 3,
-        Esportes: 4,
+        Esportes: 3,
         Foco: 4,
         NovosConhecimentos: conhecimentos,
         ManobrasEspeciais: "Jump, Kippup, Breakfall, Throw, Deflecting Punch, Displacement, Knife Hand Strike, Spinning Back Fist, Lunging Punch, Elbow Smash, Power Uppercut, Stepping Front Kick, Double Hit Kick, Reverse Frontal Kick, Ax Kick, Flash Kick, Foot Sweep, Power Up, Flaming Fist, Banishing Flat, Chi Push",
         Combos: "Lunging Punch para Stepping Front Kick, Deflecting Punch para Power Uppercut (Dizzy), Double Hit Kick para Flash Kick (Dizzy), Elbow Smash para Ax Kick, Displacement para Reverse Frontal Kick",
         Gloria: 4,
         Honra: 6,
-        Chi: 7,
+        Chi: 6,
         ForcaVontade: 8,
         Saude: 16,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 

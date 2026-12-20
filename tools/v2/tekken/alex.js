@@ -52,7 +52,7 @@ function AlexTk4() {
         Honra: 4,
         Chi: 2,
         ForcaVontade: 4,
-        Saude: 18,
+        Saude: 15,
         Divisao: "Duelistas",
         Posto: 6
     };
@@ -65,7 +65,8 @@ function AlexTk1() {
     alex.Honra = 3;
     alex.Chi = 1;
     alex.ForcaVontade = 3;
-    alex.Posto = 6;
+    alex.Saude = 14;
+    alex.Posto = 5;
     return alex;
 }
 

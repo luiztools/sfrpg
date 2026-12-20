@@ -5,6 +5,7 @@ function AsukaTk4() {
     antecedentes[2] = newCaracteristica("Contatos", 2);
     antecedentes[3] = newCaracteristica("Recursos", 2);
     antecedentes[4] = newCaracteristica("Paranormal", 1);
+    antecedentes[5] = newCaracteristica("Sensei", 3);
 
     return {
         Nome: "Asuka Kazama",
@@ -44,32 +45,34 @@ function AsukaTk4() {
         Antecedentes: antecedentes,
         Soco: 4,
         Chute: 4,
-        Bloqueio: 5,
-        Apresamento: 4,
-        Esportes: 4,
+        Bloqueio: 4,
+        Apresamento: 3,
+        Esportes: 3,
         Foco: 0,
         ManobrasEspeciais: "Jump, Kippup, Throw, Punch Defense, Kick Defense, Deflecting Punch, Block And Grab, Arm Wrist Lock, Cross Counter, Esquives, Knife Hand Strike, Double Hit Punch, Foot Sweep, Double Hit Kick, Stepping Front Kick, Lightning Leg",
         Combos: "Punch Defense para Arm Wrist Lock, Kick Defense para Block And Grab, Esquives para Cross Counter, Double Hit Punch para Knife Hand Strike para Foot Sweep, Double Hit Kick para Lightning Leg (Dizzy)",
-        Gloria: 4,
-        Honra: 7,
+        Gloria: 3,
+        Honra: 6,
         Chi: 5,
-        ForcaVontade: 8,
-        Saude: 18,
+        ForcaVontade: 6,
+        Saude: 14,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 
 function AsukaTk8() {
     const personagem = AsukaTk4();
     personagem.Cronica = "Tekken 8";
-    personagem.Bloqueio = 6;
-    personagem.Gloria = 5;
-    personagem.Honra = 8;
-    personagem.Chi = 6;
-    personagem.ForcaVontade = 9;
-    personagem.Saude = 20;
-    personagem.Posto = 8;
+    personagem.Estilos = 4;
+    personagem.Bloqueio = 5;
+    personagem.Apresamento = 4;
+    personagem.Esportes = 4;
+    personagem.Gloria = 4;
+    personagem.Honra = 7;
+    personagem.ForcaVontade = 8;
+    personagem.Saude = 18;
+    personagem.Posto = 7;
     return personagem;
 }
 

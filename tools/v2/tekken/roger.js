@@ -1,17 +1,17 @@
-function RogerJrTk4() {
+function RogerTk1() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 2);
     antecedentes[1] = newCaracteristica("Híbrido Animal", 5);
 
     return {
-        Nome: "Roger Jr.",
+        Nome: "Roger",
         Estilo: "Wrestling",
         Escola: "Doutor Bosconovitch",
         Equipe: "Mishima Zaibatsu",
         Jogador: "NPC",
         Assinatura: "Pula de um lado para o outro e bate as luvas",
-        Conceito: "Mãe canguru com o filhote na bolsa",
-        Cronica: "Tekken Tag Tournament 2",
+        Conceito: "Canguru boxeador",
+        Cronica: "Tekken 2",
         Forca: 4,
         Destreza: 5,
         Vigor: 4,
@@ -48,27 +48,22 @@ function RogerJrTk4() {
         Foco: 0,
         ManobrasEspeciais: "Jump, Kippup, Throw, Suplex, Pile Driver, Dislocate Limb, Grappling Defense, Boxing Punches, Double Hit Punch, Power Uppercut, Haymaker, Flying Thrust Kick, Air Smash, Wall Spring, Claw, Tail Slash, Tail Sweep",
         Combos: "Double Hit Punch para Power Uppercut para Haymaker (Dizzy), Bloqueio para Flying Thrust Kick, Air Smash para Pile Driver",
-        Gloria: 3,
-        Honra: 4,
-        Chi: 2,
-        ForcaVontade: 4,
+        Gloria: 2,
+        Honra: 3,
+        Chi: 1,
+        ForcaVontade: 3,
         Saude: 18,
         Divisao: "Duelistas",
         Posto: 6
     };
 }
 
-function RogerTk1() {
-    const roger = RogerJrTk4();
-    roger.Nome = "Roger";
-    roger.Conceito = "Canguru boxeador";
-    roger.Cronica = "Tekken 2";
-    roger.Gloria = 2;
-    roger.Honra = 3;
-    roger.Chi = 1;
-    roger.ForcaVontade = 3;
-    roger.Posto = 6;
-    return roger;
+function RogerJrTk4() {
+    const personagem = RogerTk1();
+    personagem.Nome = "Roger Jr.";
+    personagem.Conceito = "Mãe canguru com o filhote na bolsa";
+    personagem.Cronica = "Tekken Tag Tournament 2";
+    return personagem;
 }
 
 function RogerJrTk8() {
@@ -76,6 +71,7 @@ function RogerJrTk8() {
     personagem.Cronica = "Tekken 8";
     personagem.Chute = 5;
     personagem.Gloria = 4;
+    personagem.Honra = 4;
     personagem.Chi = 3;
     personagem.ForcaVontade = 5;
     personagem.Saude = 20;

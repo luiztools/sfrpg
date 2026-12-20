@@ -1,10 +1,10 @@
 function SteveTk4() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Aliados", 4);
-    antecedentes[1] = newCaracteristica("Contatos", 4);
-    antecedentes[2] = newCaracteristica("Fama", 1);
-    antecedentes[3] = newCaracteristica("Recursos", 3);
-    antecedentes[4] = newCaracteristica("Staff", 5);
+    antecedentes[0] = newCaracteristica("Aliados", 2);
+    antecedentes[1] = newCaracteristica("Contatos", 2);
+    antecedentes[2] = newCaracteristica("Fama", 3);
+    antecedentes[3] = newCaracteristica("Recursos", 2);
+    antecedentes[4] = newCaracteristica("Staff", 1);
 
     return {
         Nome: "Steve Fox",
@@ -44,32 +44,35 @@ function SteveTk4() {
         Antecedentes: antecedentes,
         Soco: 6,
         Chute: 2,
-        Bloqueio: 4,
-        Apresamento: 4,
-        Esportes: 4,
+        Bloqueio: 3,
+        Apresamento: 3,
+        Esportes: 3,
         Foco: 3,
         ManobrasEspeciais: "Jump, Kippup, Power Uppercut, Double Hit Punch, Spinning Back Fist, Dashing Punch, Turn Punch, Ducking Fierce, Buffalo Punch, Head Butt, Elbow Smash, Foot Sweep, Throw, Brain Cracker, Head Butt Grab Attack, Psychokinetic Channeling, Hyper Tackle",
         Combos: "Double Hit Punch para Double Hit Punch para Dashing Punch, Bloqueio para Head Butt Grab Attack para Foot Sweep, Ducking Fierce para Double Hit Punch para Buffalo Punch, Movimento para Hyper Tackle para Turn Punch",
-        Gloria: 2,
-        Honra: 6,
+        Gloria: 1,
+        Honra: 5,
         Chi: 3,
         ForcaVontade: 7,
-        Saude: 18,
+        Saude: 14,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 
 function SteveTk8() {
     const personagem = SteveTk4();
     personagem.Cronica = "Tekken 8";
-    personagem.Soco = 7;
-    personagem.Gloria = 3;
-    personagem.Honra = 7;
-    personagem.Chi = 4;
-    personagem.ForcaVontade = 8;
-    personagem.Saude = 20;
-    personagem.Posto = 8;
+    personagem.Antecedentes[0] = newCaracteristica("Aliados", 3);
+    personagem.Antecedentes[1] = newCaracteristica("Contatos", 3);
+    personagem.Antecedentes[3] = newCaracteristica("Recursos", 3);
+    personagem.Bloqueio = 4;
+    personagem.Apresamento = 4;
+    personagem.Esportes = 4;
+    personagem.Gloria = 2;
+    personagem.Honra = 6;
+    personagem.Saude = 18;
+    personagem.Posto = 7;
     return personagem;
 }
 

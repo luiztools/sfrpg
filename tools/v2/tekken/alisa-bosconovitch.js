@@ -1,4 +1,8 @@
 function AlisaTk4() {
+    const conhecimentos = [];
+    conhecimentos[0] = newCaracteristica("Ciências", 2);
+    conhecimentos[1] = newCaracteristica("Linguística", 3);
+
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Cibernético", 5);
     antecedentes[1] = newCaracteristica("Aliados", 3);
@@ -6,12 +10,9 @@ function AlisaTk4() {
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Serra Elétrica", 3);
+
     const armas = [];
     armas[0] = "Serra Elétrica";
-
-    const conhecimentos = [];
-    conhecimentos[0] = newCaracteristica("Ciências", 2);
-    conhecimentos[1] = newCaracteristica("Linguística", 3);
 
     return {
         Nome: "Alisa Bosconovitch",
@@ -35,7 +36,7 @@ function AlisaTk4() {
         Interrogacao: 1,
         Intimidacao: 1,
         Perspicacia: 2,
-        Manha: 1,
+        Manha: 0,
         Labia: 1,
         LutaCega: 2,
         Conducao: 1,
@@ -53,7 +54,7 @@ function AlisaTk4() {
         Antecedentes: antecedentes,
         Soco: 3,
         Chute: 4,
-        Bloqueio: 3,
+        Bloqueio: 2,
         Apresamento: 2,
         Esportes: 5,
         Foco: 0,
@@ -62,11 +63,11 @@ function AlisaTk4() {
         DuasArmas: true,
         ManobrasEspeciais: "Jump, Kippup, Breakfall, Throw, Flight, Cannon Drill, Extendible Limbs, Fireball, Psychokinetic Channeling, Double Hit Kick, Cartwheel Kick, Handstand Kick, Backflip Kick, Stepping Front Kick, Foot Sweep, Dive Kick",
         Combos: "Cannon Drill para Serra Elétrica Fierce, Double Hit Kick para Cartwheel Kick (Dizzy), Foot Sweep para Dive Kick, Serra Elétrica Jab para Serra Elétrica Strong, Backflip Kick para Fireball",
-        Gloria: 2,
+        Gloria: 1,
         Honra: 5,
-        Chi: 3,
+        Chi: 2,
         ForcaVontade: 6,
-        Saude: 18,
+        Saude: 15,
         Divisao: "Duelistas",
         Posto: 7
     };
@@ -75,12 +76,14 @@ function AlisaTk4() {
 function AlisaTk8() {
     const personagem = AlisaTk4();
     personagem.Cronica = "Tekken 8";
-    personagem.Soco = 4;
-    personagem.Gloria = 3;
-    personagem.Chi = 4;
-    personagem.ForcaVontade = 7;
-    personagem.Saude = 20;
-    personagem.Posto = 8;
+    personagem.Manha = 1;
+    personagem.Furtividade = 3;
+    personagem.Investigacao = 3;
+    personagem.Bloqueio = 3;
+    personagem.Gloria = 2;
+    personagem.Chi = 3;
+    personagem.Saude = 18;
+    personagem.Posto = 7;
     return personagem;
 }
 

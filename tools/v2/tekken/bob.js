@@ -52,27 +52,10 @@ function BobTk4() {
         Honra: 6,
         Chi: 3,
         ForcaVontade: 8,
-        Saude: 18,
+        Saude: 16,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
-}
-
-function SlimBob() {
-    const npc = BobTk4();
-    npc.Nome = "Slim Bob";
-    npc.Conceito = "Prodígio do karatê, leve e veloz";
-    npc.Assinatura = "Gira no lugar, ajeita o cabelo e sorri: \"Rápido demais pra você?\"";
-    npc.Cronica = "Tekken Tag Tournament 2";
-    npc.Forca = 4;
-    npc.Destreza = 6;
-    npc.Vigor = 4;
-    npc.Aparencia = 4;
-    npc.Esportes = 6;
-    npc.Saude = 18;
-    npc.ManobrasEspeciais = "Jump, Kippup, Breakfall, Throw, Punch Defense, Esquives, Light Feet, Double Hit Punch, Spinning Back Fist, Power Uppercut, Dashing Uppercut, Rolling Attack, Whirlwind Kick, Spinning Foot Sweep, Foot Sweep, Cartwheel Kick, Backflip Kick";
-    npc.Combos = "Double Hit Punch para Spinning Back Fist (Dizzy), Esquives para Dashing Uppercut, Spinning Foot Sweep para Rolling Attack, Cartwheel Kick para Backflip Kick";
-    return npc;
 }
 
 function BobTk8() {
@@ -85,6 +68,23 @@ function BobTk8() {
     personagem.ForcaVontade = 9;
     personagem.Saude = 20;
     personagem.Posto = 8;
+    personagem.Antecedentes = [newCaracteristica("Contatos", 3), newCaracteristica("Fama", 4), newCaracteristica("Recursos", 4), newCaracteristica("Apoio", 2)];
+    return personagem;
+}
+
+function SlimBob() {
+    const personagem = BobTk4();
+    personagem.Nome = "Slim Bob";
+    personagem.Assinatura = "Gira no lugar, ajeita o cabelo e sorri: \"Rápido demais pra você?\"";
+    personagem.Conceito = "Prodígio do karatê, leve e veloz";
+    personagem.Cronica = "Tekken Tag Tournament 2";
+    personagem.Forca = 4;
+    personagem.Destreza = 6;
+    personagem.Vigor = 4;
+    personagem.Aparencia = 4;
+    personagem.Esportes = 6;
+    personagem.ManobrasEspeciais = "Jump, Kippup, Breakfall, Throw, Punch Defense, Esquives, Light Feet, Double Hit Punch, Spinning Back Fist, Power Uppercut, Dashing Uppercut, Rolling Attack, Whirlwind Kick, Spinning Foot Sweep, Foot Sweep, Cartwheel Kick, Backflip Kick";
+    personagem.Combos = "Double Hit Punch para Spinning Back Fist (Dizzy), Esquives para Dashing Uppercut, Spinning Foot Sweep para Rolling Attack, Cartwheel Kick para Backflip Kick";
     return personagem;
 }
 

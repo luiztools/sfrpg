@@ -4,6 +4,10 @@ function RavenTk4() {
     antecedentes[1] = newCaracteristica("Contatos", 4);
     antecedentes[2] = newCaracteristica("Herança de Clã", 4);
     antecedentes[3] = newCaracteristica("Recursos", 3);
+    antecedentes[4] = newCaracteristica("Apoio", 3);
+
+    const pericias = [];
+    pericias[0] = newCaracteristica("Disfarce", 2);
 
     return {
         Nome: "Raven",
@@ -41,9 +45,10 @@ function RavenTk4() {
         Misterios: 2,
         Estilos: 2,
         Antecedentes: antecedentes,
+        NovasPericias: pericias,
         Soco: 4,
         Chute: 5,
-        Bloqueio: 5,
+        Bloqueio: 4,
         Apresamento: 3,
         Esportes: 6,
         Foco: 5,
@@ -53,9 +58,9 @@ function RavenTk4() {
         Honra: 6,
         Chi: 7,
         ForcaVontade: 8,
-        Saude: 18,
+        Saude: 17,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
 }
 
@@ -72,6 +77,7 @@ function RavenTk8() {
     personagem.ForcaVontade = 9;
     personagem.Saude = 20;
     personagem.Posto = 9;
+    personagem.Bloqueio = 5;
     return personagem;
 }
 
