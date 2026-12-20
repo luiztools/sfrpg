@@ -1,9 +1,9 @@
 function Janne() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 2);
-    antecedentes[1] = newCaracteristica("Recursos", 4);
+    antecedentes[1] = newCaracteristica("Recursos", 2);
     antecedentes[2] = newCaracteristica("Sensei", 3);
-    antecedentes[3] = newCaracteristica("Staff", 5);
+    antecedentes[3] = newCaracteristica("Staff", 2);
     antecedentes[4] = newCaracteristica("Artefato (Espada Chicote)", 2);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 4);
@@ -36,15 +36,15 @@ function Janne() {
         Manha: 2,
         Labia: 2,
         LutaCega: 4,
-        Conducao: 3,
-        Lideranca: 1,
+        Conducao: 1,
+        Lideranca: 3,
         Seguranca: 1,
         Furtividade: 3,
         Sobrevivencia: 2,
         Arena: 2,
-        Computador: 3,
-        Investigacao: 3,
-        Medicina: 3,
+        Computador: 0,
+        Investigacao: 1,
+        Medicina: 1,
         Misterios: 3,
         Estilos: 4,
         Antecedentes: antecedentes,
@@ -53,18 +53,18 @@ function Janne() {
         Bloqueio: 4,
         Apresamento: 3,
         Esportes: 4,
-        Foco: 4,
+        Foco: 3,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Buffalo Punch, Double Hit Kick, Fireball, Jump, Power Uppercut, Psychokinetic Channeling, Slide Kick, Throw, Triple Strike",
         Combos: "Jumping Forward para Buffalo Punch para Power Uppercut, Espada Fierce para Slide Kick para Espada Fierce (Dizzy), Fireball para Power Uppercut para Fireball (Dizzy)",
         Gloria: 6,
         Honra: 6,
-        Chi: 6,
+        Chi: 5,
         ForcaVontade: 6,
-        Saude: 16,
+        Saude: 14,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 6
     };
 }
 

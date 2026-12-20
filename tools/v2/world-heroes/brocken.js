@@ -1,9 +1,9 @@
 function Brocken() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Apoio", 4);
+    antecedentes[0] = newCaracteristica("Apoio", 2);
     antecedentes[1] = newCaracteristica("Cibernético", 5);
     antecedentes[2] = newCaracteristica("Contatos", 2);
-    antecedentes[3] = newCaracteristica("Staff", 5);
+    antecedentes[3] = newCaracteristica("Staff", 2);
 
     return {
         Nome: "Brocken",
@@ -24,9 +24,9 @@ function Brocken() {
         Prontidao: 4,
         Interrogacao: 3,
         Intimidacao: 3,
-        Perspicacia: 3,
-        Manha: 2,
-        Labia: 2,
+        Perspicacia: 1,
+        Manha: 1,
+        Labia: 0,
         LutaCega: 5,
         Conducao: 3,
         Lideranca: 3,
@@ -36,25 +36,25 @@ function Brocken() {
         Arena: 5,
         Computador: 5,
         Investigacao: 3,
-        Medicina: 2,
+        Medicina: 1,
         Misterios: 0,
         Estilos: 1,
         Antecedentes: antecedentes,
         Soco: 4,
         Chute: 3,
-        Bloqueio: 4,
+        Bloqueio: 3,
         Apresamento: 4,
         Esportes: 4,
         Foco: 2,
         ManobrasEspeciais: "Double Hit Kick, Extendible Limbs, Fireball, Flying Body Spear, Foot Sweep, Head Butt, Jump, Kippup, Shock Treatment, Throw",
         Combos: "Jumping Fierce para Flying Body Spear para Shock Treatment, Short para Forward para Foot Sweep (Dizzy), Jab para Jab para Shock Treatment (Dizzy)",
         Gloria: 6,
-        Honra: 6,
-        Chi: 6,
+        Honra: 3,
+        Chi: 4,
         ForcaVontade: 6,
-        Saude: 16,
+        Saude: 14,
         Divisao: "Duelistas",
-        Posto: 6
+        Posto: 5
     };
 }
 

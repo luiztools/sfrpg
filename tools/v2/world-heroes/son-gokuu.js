@@ -4,6 +4,7 @@ function SonGokuu() {
     antecedentes[1] = newCaracteristica("Fama", 3);
     antecedentes[2] = newCaracteristica("Aliados", 2);
     antecedentes[3] = newCaracteristica("Artefato (Bastão Mágico)", 4);
+    antecedentes[4] = newCaracteristica("Sensei", 5);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Bastão", 5);
     const armas = [];
@@ -41,14 +42,14 @@ function SonGokuu() {
         Computador: 0,
         Investigacao: 0,
         Medicina: 1,
-        Misterios: 3,
+        Misterios: 4,
         Estilos: 3,
         Antecedentes: antecedentes,
         Soco: 3,
         Chute: 4,
-        Bloqueio: 3,
+        Bloqueio: 2,
         Apresamento: 3,
-        Esportes: 5,
+        Esportes: 4,
         Foco: 2,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -57,11 +58,11 @@ function SonGokuu() {
         Combos: "Jump para Bastão Fierce para Hundred Hand Slap (Dizzy), Flying Kick para Bastão Fierce, Flight para Air Smash",
         Gloria: 5,
         Honra: 4,
-        Chi: 5,
-        ForcaVontade: 5,
-        Saude: 16,
+        Chi: 4,
+        ForcaVontade: 4,
+        Saude: 14,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 6
     };
 }
 

@@ -1,8 +1,9 @@
 function JohnnyMaximum() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Fama", 4);
-    antecedentes[1] = newCaracteristica("Recursos", 3);
-    antecedentes[2] = newCaracteristica("Contatos", 1);
+    antecedentes[1] = newCaracteristica("Recursos", 4);
+    antecedentes[2] = newCaracteristica("Contatos", 2);
+    antecedentes[3] = newCaracteristica("Aliados", 2);
 
     return {
         Nome: "Johnny Maximum",
@@ -51,9 +52,9 @@ function JohnnyMaximum() {
         Honra: 4,
         Chi: 2,
         ForcaVontade: 8,
-        Saude: 18,
+        Saude: 15,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 

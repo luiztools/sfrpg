@@ -25,7 +25,7 @@ function Zeus() {
         Intimidacao: 5,
         Perspicacia: 4,
         Manha: 2,
-        Labia: 2,
+        Labia: 4,
         LutaCega: 2,
         Conducao: 2,
         Lideranca: 5,
@@ -33,7 +33,7 @@ function Zeus() {
         Furtividade: 1,
         Sobrevivencia: 1,
         Arena: 4,
-        Computador: 2,
+        Computador: 4,
         Investigacao: 2,
         Medicina: 1,
         Misterios: 2,
@@ -41,19 +41,19 @@ function Zeus() {
         Antecedentes: antecedentes,
         Soco: 5,
         Chute: 5,
-        Bloqueio: 5,
+        Bloqueio: 4,
         Apresamento: 4,
         Esportes: 4,
-        Foco: 5,
+        Foco: 3,
         ManobrasEspeciais: "Dashing Punch, Back Breaker, Dashing Uppercut, Haymaker, Jump, Power Bomb, Suplex, Throw, Thunderclap, Toughskin",
         Combos: "Dashing Uppercut para Haymaker (Dizzy), Dashing Punch para Haymaker, Fierce para Thunderclap, Jump para Fierce para Power Bomb (Dizzy)",
         Gloria: 7,
         Honra: 0,
         Chi: 5,
         ForcaVontade: 9,
-        Saude: 19,
+        Saude: 16,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 

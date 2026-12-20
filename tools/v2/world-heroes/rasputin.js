@@ -1,8 +1,8 @@
 function Rasputin() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Aliados", 3);
+    antecedentes[0] = newCaracteristica("Aliados", 4);
     antecedentes[1] = newCaracteristica("Contatos", 2);
-    antecedentes[2] = newCaracteristica("Recursos", 5);
+    antecedentes[2] = newCaracteristica("Recursos", 4);
 
     return {
         Nome: "Rasputin",
@@ -25,35 +25,35 @@ function Rasputin() {
         Intimidacao: 3,
         Perspicacia: 2,
         Manha: 4,
-        Labia: 2,
+        Labia: 4,
         LutaCega: 2,
-        Conducao: 1,
+        Conducao: 0,
         Lideranca: 4,
         Seguranca: 2,
         Furtividade: 1,
         Sobrevivencia: 2,
         Arena: 2,
-        Computador: 2,
-        Investigacao: 4,
+        Computador: 0,
+        Investigacao: 3,
         Medicina: 3,
         Misterios: 5,
         Estilos: 5,
         Antecedentes: antecedentes,
         Soco: 4,
         Chute: 4,
-        Bloqueio: 4,
+        Bloqueio: 2,
         Apresamento: 3,
         Esportes: 3,
         Foco: 4,
-        ManobrasEspeciais: "Buffalo Punch, Dankukyaku, Fireball, Ice Blast, Foot Sweep, Jump, Neck Choke, Spinning Clothesline, Extendible Limbs, Psychokinetic Channeling, Toughskin, Maka Wara, Lightning, Ashura Senku, Flying Fireball, Pin, Improved Pin",
+        ManobrasEspeciais: "Buffalo Punch, Ice Blast, Jump, Spinning Clothesline, Extendible Limbs, Toughskin, Ashura Senku, Fireball, Lightning, Flying Fireball,  Dankukyaku,  Neck Choke, Pin, Improved Pin",
         Combos: "Bloqueio para Neck Choke para Neck Choke (Dizzy), Fierce para Dankukyaku para Spinning Clothesline (Dizzy), Fireball para Buffalo Punch para Fireball (Dizzy)",
-        Gloria: 5,
+        Gloria: 4,
         Honra: 6,
-        Chi: 6,
-        ForcaVontade: 4,
-        Saude: 15,
+        Chi: 5,
+        ForcaVontade: 3,
+        Saude: 14,
         Divisao: "Livre",
-        Posto: 6
+        Posto: 5
     };
 }
 

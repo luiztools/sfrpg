@@ -1,8 +1,8 @@
 function Geegus() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Aliados", 2);
+    antecedentes[0] = newCaracteristica("Aliados", 1);
     antecedentes[1] = newCaracteristica("Cibernético", 5);
-    antecedentes[2] = newCaracteristica("Fama", 3);
+    antecedentes[2] = newCaracteristica("Fama", 1);
 
     return {
         Nome: "Geegus",
@@ -30,10 +30,10 @@ function Geegus() {
         Conducao: 0,
         Lideranca: 1,
         Seguranca: 2,
-        Furtividade: 4,
+        Furtividade: 5,
         Sobrevivencia: 4,
         Arena: 4,
-        Computador: 0,
+        Computador: 2,
         Investigacao: 2,
         Medicina: 0,
         Misterios: 3,
@@ -41,7 +41,7 @@ function Geegus() {
         Antecedentes: antecedentes,
         Soco: 5,
         Chute: 5,
-        Bloqueio: 4,
+        Bloqueio: 3,
         Apresamento: 3,
         Esportes: 4,
         Foco: 0,
@@ -49,19 +49,19 @@ function Geegus() {
         Combos: "Jumping Fierce para Fierce para Dragon Punch (Dizzy), Fireball para Hurricane Kick, Jumping Roundhouse para Dragon Kick (Dizzy)",
         Gloria: 5,
         Honra: 0,
-        Chi: 7,
+        Chi: 6,
         ForcaVontade: 6,
-        Saude: 18,
+        Saude: 15,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 6
     };
 }
 
 function NeoGeegus() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Aliados", 2);
+    antecedentes[0] = newCaracteristica("Aliados", 1);
     antecedentes[1] = newCaracteristica("Cibernético", 5);
-    antecedentes[2] = newCaracteristica("Fama", 3);
+    antecedentes[2] = newCaracteristica("Fama", 1);
 
     return {
         Nome: "Neo Geegus",
@@ -89,10 +89,10 @@ function NeoGeegus() {
         Conducao: 0,
         Lideranca: 1,
         Seguranca: 2,
-        Furtividade: 4,
+        Furtividade: 5,
         Sobrevivencia: 4,
         Arena: 4,
-        Computador: 0,
+        Computador: 2,
         Investigacao: 2,
         Medicina: 0,
         Misterios: 3,
@@ -109,10 +109,10 @@ function NeoGeegus() {
         Gloria: 6,
         Honra: 0,
         Chi: 7,
-        ForcaVontade: 8,
-        Saude: 19,
+        ForcaVontade: 7,
+        Saude: 16,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
 }
 

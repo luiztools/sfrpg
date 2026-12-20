@@ -1,14 +1,14 @@
 function Fuuma() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Aliados", 2);
+    antecedentes[0] = newCaracteristica("Aliados", 3);
     antecedentes[1] = newCaracteristica("Contatos", 3);
     antecedentes[2] = newCaracteristica("Herança de Clã", 4);
     antecedentes[3] = newCaracteristica("Recursos", 3);
     antecedentes[4] = newCaracteristica("Sensei", 4);
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Arremesso", 4);
+    tecnicas[0] = newCaracteristica("Arremesso", 3);
     tecnicas[1] = newCaracteristica("Espada", 4);
-    tecnicas[2] = newCaracteristica("Faca", 4);
+    tecnicas[2] = newCaracteristica("Faca", 3);
     
     const armas = [];
     armas[0] = "Ninjato";
@@ -36,37 +36,37 @@ function Fuuma() {
         Intimidacao: 3,
         Perspicacia: 5,
         Manha: 3,
-        Labia: 2,
+        Labia: 4,
         LutaCega: 4,
-        Conducao: 3,
+        Conducao: 1,
         Lideranca: 3,
         Seguranca: 4,
         Furtividade: 4,
         Sobrevivencia: 2,
         Arena: 3,
-        Computador: 1,
+        Computador: 2,
         Investigacao: 2,
         Medicina: 2,
         Misterios: 2,
         Estilos: 4,
         Antecedentes: antecedentes,
-        Soco: 5,
-        Chute: 4,
-        Bloqueio: 4,
+        Soco: 4,
+        Chute: 3,
+        Bloqueio: 2,
         Apresamento: 3,
-        Esportes: 4,
+        Esportes: 3,
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Dashing Blade, Double Hit Kick, Dragon Punch, Foot Sweep, Jump, Kippup, Power Uppercut, Throw, Triple Strike, Wall Spring, Double Jump, Inferno Strike, Hurricane Kick, Power Up, Fireball, Improved Fireball, Criminal Upper",
         Combos: "Faca Arremessada para Dashing Blade (Dizzy), Jumping Fierce para Strong para Dragon Punch (Dizzy)",
         Gloria: 7,
-        Honra: 6,
+        Honra: 5,
         Chi: 5,
-        ForcaVontade: 5,
-        Saude: 16,
+        ForcaVontade: 3,
+        Saude: 13,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 6
     };
 }
 

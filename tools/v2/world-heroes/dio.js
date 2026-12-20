@@ -1,8 +1,8 @@
 function Dio() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Aliados", 3);
+    antecedentes[0] = newCaracteristica("Aliados", 1);
     antecedentes[1] = newCaracteristica("Cibernético", 4);
-    antecedentes[2] = newCaracteristica("Recursos", 2);
+    antecedentes[2] = newCaracteristica("Recursos", 1);
 
     return {
         Nome: "Dio",
@@ -23,12 +23,12 @@ function Dio() {
         Prontidao: 5,
         Interrogacao: 1,
         Intimidacao: 5,
-        Perspicacia: 2,
+        Perspicacia: 1,
         Manha: 0,
         Labia: 0,
         LutaCega: 4,
         Conducao: 0,
-        Lideranca: 1,
+        Lideranca: 0,
         Seguranca: 2,
         Furtividade: 3,
         Sobrevivencia: 4,
@@ -49,19 +49,19 @@ function Dio() {
         Combos: "Dashing Punch para Dashing Uppercut (Dizzy), Fireball para Dashing Punch, Vertical Rolling Attack para Iron Claw (Dizzy)",
         Gloria: 6,
         Honra: 0,
-        Chi: 6,
-        ForcaVontade: 9,
-        Saude: 19,
+        Chi: 5,
+        ForcaVontade: 7,
+        Saude: 16,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
 }
 
 function NeoDio() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Aliados", 3);
+    antecedentes[0] = newCaracteristica("Aliados", 1);
     antecedentes[1] = newCaracteristica("Cibernético", 5);
-    antecedentes[2] = newCaracteristica("Recursos", 2);
+    antecedentes[2] = newCaracteristica("Recursos", 1);
 
     return {
         Nome: "Neo Dio",
@@ -82,12 +82,12 @@ function NeoDio() {
         Prontidao: 5,
         Interrogacao: 1,
         Intimidacao: 5,
-        Perspicacia: 2,
+        Perspicacia: 1,
         Manha: 0,
         Labia: 0,
         LutaCega: 4,
         Conducao: 0,
-        Lideranca: 1,
+        Lideranca: 0,
         Seguranca: 2,
         Furtividade: 3,
         Sobrevivencia: 4,
@@ -108,11 +108,11 @@ function NeoDio() {
         Combos: "Dashing Punch para Dashing Uppercut (Dizzy), Fireball para Dashing Punch, Vertical Rolling Attack para Iron Claw (Dizzy), Beast Roll para Shock Treatment",
         Gloria: 7,
         Honra: 0,
-        Chi: 7,
-        ForcaVontade: 8,
-        Saude: 19,
+        Chi: 5,
+        ForcaVontade: 7,
+        Saude: 16,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
 }
 

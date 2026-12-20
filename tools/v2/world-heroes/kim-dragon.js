@@ -1,9 +1,10 @@
 function KimDragon() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Contatos", 3);
-    antecedentes[1] = newCaracteristica("Recursos", 2);
+    antecedentes[1] = newCaracteristica("Recursos", 3);
     antecedentes[2] = newCaracteristica("Staff", 2);
     antecedentes[3] = newCaracteristica("Sensei", 3);
+    antecedentes[4] = newCaracteristica("Fama", 4);
 
     return {
         Nome: "Kim Dragon",
@@ -18,23 +19,23 @@ function KimDragon() {
         Carisma: 3,
         Manipulacao: 3,
         Aparencia: 3,
-        Percepcao: 4,
-        Inteligencia: 3,
+        Percepcao: 3,
+        Inteligencia: 2,
         Raciocinio: 3,
         Prontidao: 4,
         Interrogacao: 2,
         Intimidacao: 2,
         Perspicacia: 3,
         Manha: 1,
-        Labia: 2,
+        Labia: 3,
         LutaCega: 3,
         Conducao: 1,
         Lideranca: 2,
         Seguranca: 2,
         Furtividade: 4,
         Sobrevivencia: 3,
-        Arena: 5,
-        Computador: 2,
+        Arena: 4,
+        Computador: 0,
         Investigacao: 2,
         Medicina: 2,
         Misterios: 3,
@@ -42,19 +43,19 @@ function KimDragon() {
         Antecedentes: antecedentes,
         Soco: 4,
         Chute: 5,
-        Bloqueio: 4,
+        Bloqueio: 2,
         Apresamento: 3,
-        Esportes: 4,
+        Esportes: 3,
         Foco: 4,
-        ManobrasEspeciais: "Double Hit Kick, Double Hit Punch, Dragon Kick, Foot Sweep, Hundred Hand Slap, Jump, Kick Defense, Power Uppercut, Punch Defense, Throw, Triple Strike",
-        Combos: "Jumping Fierce para Double Hit Punch para Hundred Hand Slap, Jumping Forward para Foot Sweep para Dragon Kick (Dizzy)",
+        ManobrasEspeciais: "Power Uppercut, Double Hit Kick, Triple Strike, Dragon Kick, Foot Sweep, Hyper Fist, Jump, Gekiro, Lightning Leg, Split Punch",
+        Combos: "Jumping Fierce para Triple Strike para Hyper Fist, Jumping Forward para Foot Sweep para Dragon Kick (Dizzy)",
         Gloria: 6,
-        Honra: 6,
-        Chi: 7,
-        ForcaVontade: 7,
-        Saude: 15,
+        Honra: 4,
+        Chi: 4,
+        ForcaVontade: 4,
+        Saude: 13,
         Divisao: "Livre",
-        Posto: 6
+        Posto: 5
     };
 }
 

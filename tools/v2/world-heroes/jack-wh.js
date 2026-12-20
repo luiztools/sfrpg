@@ -1,8 +1,8 @@
 function JackWH() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Aliados", 2);
-    antecedentes[1] = newCaracteristica("Contatos", 2);
-    antecedentes[2] = newCaracteristica("Fama", 1);
+    antecedentes[0] = newCaracteristica("Aliados", 1);
+    antecedentes[1] = newCaracteristica("Contatos", 1);
+    antecedentes[2] = newCaracteristica("Fama", 3);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Garra", 5);
     const armas = [];
@@ -57,10 +57,10 @@ function JackWH() {
         Gloria: 4,
         Honra: 0,
         Chi: 3,
-        ForcaVontade: 7,
-        Saude: 16,
+        ForcaVontade: 6,
+        Saude: 14,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 6
     };
 }
 

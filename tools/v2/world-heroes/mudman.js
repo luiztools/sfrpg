@@ -1,8 +1,7 @@
 function Mudman() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 3);
-    antecedentes[1] = newCaracteristica("Contatos", 1);
-    antecedentes[2] = newCaracteristica("Fama", 1);
+    antecedentes[1] = newCaracteristica("Fama", 1);
 
     return {
         Nome: "Mudman",
@@ -28,14 +27,14 @@ function Mudman() {
         Labia: 0,
         LutaCega: 3,
         Conducao: 0,
-        Lideranca: 1,
+        Lideranca: 3,
         Seguranca: 0,
         Furtividade: 3,
         Sobrevivencia: 5,
         Arena: 2,
         Computador: 0,
         Investigacao: 0,
-        Medicina: 3,
+        Medicina: 4,
         Misterios: 5,
         Estilos: 2,
         Antecedentes: antecedentes,
@@ -49,11 +48,11 @@ function Mudman() {
         Combos: "Fireball para Ground Fireball, Jumping Roundhouse para Air Hurricane Kick (Dizzy), Hurricane Kick para Fireball",
         Gloria: 3,
         Honra: 7,
-        Chi: 8,
-        ForcaVontade: 6,
-        Saude: 17,
+        Chi: 5,
+        ForcaVontade: 5,
+        Saude: 14,
         Divisao: "Livre",
-        Posto: 6
+        Posto: 5
     };
 }
 

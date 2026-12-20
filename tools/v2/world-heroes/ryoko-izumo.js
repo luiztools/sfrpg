@@ -4,6 +4,7 @@ function RyokoIzumo() {
     antecedentes[1] = newCaracteristica("Contatos", 1);
     antecedentes[2] = newCaracteristica("Fama", 2);
     antecedentes[3] = newCaracteristica("Recursos", 1);
+    antecedentes[4] = newCaracteristica("Sensei", 4);
 
     return {
         Nome: "Ryoko Izumo",
@@ -40,9 +41,9 @@ function RyokoIzumo() {
         Misterios: 0,
         Estilos: 3,
         Antecedentes: antecedentes,
-        Soco: 4,
+        Soco: 3,
         Chute: 4,
-        Bloqueio: 5,
+        Bloqueio: 4,
         Apresamento: 5,
         Esportes: 4,
         Foco: 3,
@@ -50,11 +51,11 @@ function RyokoIzumo() {
         Combos: "Energy Ball para Choke Throw, Choke Throw para Stepping Front Kick (Dizzy), Bloqueio para Choke Throw (Dizzy)",
         Gloria: 3,
         Honra: 6,
-        Chi: 5,
-        ForcaVontade: 6,
-        Saude: 17,
+        Chi: 4,
+        ForcaVontade: 5,
+        Saude: 14,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 

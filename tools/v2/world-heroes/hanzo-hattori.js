@@ -6,7 +6,7 @@ function Hanzo() {
     antecedentes[3] = newCaracteristica("Recursos", 2);
     antecedentes[4] = newCaracteristica("Sensei", 5);
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Arremesso", 4);
+    tecnicas[0] = newCaracteristica("Arremesso", 3);
     tecnicas[1] = newCaracteristica("Espada", 5);
     const armas = [];
     armas[0] = "Ninjato";
@@ -32,38 +32,38 @@ function Hanzo() {
         Interrogacao: 2,
         Intimidacao: 3,
         Perspicacia: 3,
-        Manha: 2,
-        Labia: 2,
+        Manha: 1,
+        Labia: 1,
         LutaCega: 5,
-        Conducao: 2,
+        Conducao: 0,
         Lideranca: 3,
         Seguranca: 3,
         Furtividade: 4,
-        Sobrevivencia: 2,
+        Sobrevivencia: 3,
         Arena: 3,
-        Computador: 1,
+        Computador: 0,
         Investigacao: 3,
         Medicina: 3,
         Misterios: 2,
         Estilos: 4,
         Antecedentes: antecedentes,
-        Soco: 5,
-        Chute: 4,
-        Bloqueio: 3,
+        Soco: 4,
+        Chute: 3,
+        Bloqueio: 2,
         Apresamento: 3,
-        Esportes: 4,
-        Foco: 4,
+        Esportes: 3,
+        Foco: 2,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Double Hit Kick, Foot Sweep, Jump, Kippup, Power Uppercut, Throw, Triple Strike, Wall Spring, Shrouded Moon, Face Slam, Dragon Punch, Flaming Dragon Punch, Hurricane Kick",
         Combos: "Jumping Strong para Power Uppercut para Dragon Punch, Shuriken para Hurricane Kick (Dizzy), Bloqueio para Strong para Throw (Dizzy)",
-        Gloria: 6,
+        Gloria: 5,
         Honra: 7,
         Chi: 5,
-        ForcaVontade: 5,
-        Saude: 16,
+        ForcaVontade: 3,
+        Saude: 13,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 6
     };
 }
 

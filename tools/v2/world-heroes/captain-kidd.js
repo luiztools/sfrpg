@@ -1,8 +1,8 @@
 function CaptainKidd() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 3);
-    antecedentes[1] = newCaracteristica("Fama", 2);
-    antecedentes[2] = newCaracteristica("Recursos", 3);
+    antecedentes[1] = newCaracteristica("Fama", 3);
+    antecedentes[2] = newCaracteristica("Recursos", 4);
     antecedentes[3] = newCaracteristica("Mascote", 1);
     
     const armas = [];
@@ -29,36 +29,36 @@ function CaptainKidd() {
         Intimidacao: 3,
         Perspicacia: 2,
         Manha: 4,
-        Labia: 3,
+        Labia: 4,
         LutaCega: 2,
         Conducao: 4,
         Lideranca: 4,
-        Seguranca: 1,
+        Seguranca: 2,
         Furtividade: 2,
         Sobrevivencia: 4,
         Arena: 3,
         Computador: 0,
         Investigacao: 1,
-        Medicina: 2,
+        Medicina: 1,
         Misterios: 2,
         Estilos: 3,
         Antecedentes: antecedentes,
-        Soco: 4,
+        Soco: 3,
         Chute: 5,
-        Bloqueio: 4,
+        Bloqueio: 3,
         Apresamento: 3,
-        Esportes: 5,
+        Esportes: 3,
         Foco: 5,
         Armas: armas,
         ManobrasEspeciais: "Dive Kick, Improved Fireball, Energy Ball, Jump, Kippup, Double Hit Kick, Stepping Front Kick, Throw, Wheel Kick, Fireball, Brain Cracker",
         Combos: "Jumping Fierce para Strong para Improved Fireball (Dizzy), Dive Kick para Stepping Front Kick (Dizzy), Fireball para Wheel Kick",
         Gloria: 6,
         Honra: 4,
-        Chi: 5,
-        ForcaVontade: 7,
-        Saude: 16,
+        Chi: 4,
+        ForcaVontade: 5,
+        Saude: 14,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 6
     };
 }
 

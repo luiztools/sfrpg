@@ -1,8 +1,9 @@
 function Shura() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 1);
-    antecedentes[1] = newCaracteristica("Contatos", 2);
-    antecedentes[2] = newCaracteristica("Fama", 2);
+    antecedentes[1] = newCaracteristica("Contatos", 1);
+    antecedentes[2] = newCaracteristica("Fama", 3);
+    antecedentes[3] = newCaracteristica("Sensei", 3);
 
     return {
         Nome: "Shura",
@@ -27,7 +28,7 @@ function Shura() {
         Manha: 2,
         Labia: 1,
         LutaCega: 2,
-        Conducao: 1,
+        Conducao: 0,
         Lideranca: 1,
         Seguranca: 1,
         Furtividade: 1,
@@ -41,19 +42,19 @@ function Shura() {
         Antecedentes: antecedentes,
         Soco: 5,
         Chute: 5,
-        Bloqueio: 4,
+        Bloqueio: 3,
         Apresamento: 3,
-        Esportes: 4,
-        Foco: 2,
+        Esportes: 3,
+        Foco: 0,
         ManobrasEspeciais: "Dashing Punch, Dashing Uppercut, Double Hit Kick, Elbow Smash, Flying Twin Kick, Jump, Kippup, Knee Basher, Throw, Tiger Knee",
         Combos: "Elbow Smash para Dashing Punch para Dashing Uppercut (Dizzy), Tiger Knee para Double Hit Knee (Dizzy), Flying Twin Kick para Knee Basher",
         Gloria: 4,
         Honra: 6,
         Chi: 3,
         ForcaVontade: 7,
-        Saude: 17,
+        Saude: 14,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 

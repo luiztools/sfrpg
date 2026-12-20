@@ -1,7 +1,7 @@
 function Ryofu() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Aliados", 2);
-    antecedentes[1] = newCaracteristica("Fama", 3);
+    antecedentes[0] = newCaracteristica("Aliados", 1);
+    antecedentes[1] = newCaracteristica("Fama", 4);
     antecedentes[2] = newCaracteristica("Recursos", 2);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Lança", 5);
@@ -43,11 +43,11 @@ function Ryofu() {
         Misterios: 1,
         Estilos: 3,
         Antecedentes: antecedentes,
-        Soco: 5,
+        Soco: 4,
         Chute: 3,
-        Bloqueio: 3,
+        Bloqueio: 2,
         Apresamento: 4,
-        Esportes: 3,
+        Esportes: 2,
         Foco: 4,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -56,10 +56,10 @@ function Ryofu() {
         Gloria: 6,
         Honra: 2,
         Chi: 4,
-        ForcaVontade: 6,
-        Saude: 18,
+        ForcaVontade: 5,
+        Saude: 14,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 6
     };
 }
 
