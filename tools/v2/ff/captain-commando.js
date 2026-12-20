@@ -6,7 +6,7 @@
     antecedentes.push(newCaracteristica("Artefato (Luva de Choque)", 3));
 
     return {
-        Nome: "Captain Commando",
+        Nome: "Capitão Comando",
         Estilo: "Forças Especiais",
         Escola: "Commando Team",
         Jogador: "NPC",
@@ -44,21 +44,21 @@
         Estilos: 0,
         Antecedentes: antecedentes,
         Soco: 5,
-        Chute: 4,
-        Bloqueio: 4,
-        Apresamento: 3,
-        Esportes: 4,
+        Chute: 5,
+        Bloqueio: 5,
+        Apresamento: 4,
+        Esportes: 5,
         Foco: 0,
-        ManobrasEspeciais: "Jump, Throw",
+        ManobrasEspeciais: "Jump, Throw, Suplex, Flying Knee Thrust, Flying Kick, Air Throw",
         Artefatos: { "Luva de Fogo": "Fireball, Yoga Flame", "Luva de Choque": "Shock Treatment" },
-        Combos: "Jab para Strong para Forward (Dizzy)",
+        Combos: "Jab para Strong para Forward (Dizzy), Jab para Strong para Flying Knee Thrust (Dizzy), Short para Suplex",
         Gloria: 6,
         Honra: 7,
         Chi: 10,
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 5
+        Posto: 8
     };
 }
 

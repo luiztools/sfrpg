@@ -14,7 +14,7 @@
         Equipe: "Commando Team",
         Time: "Commando Team",
         Forca: 6,
-        Destreza: 3,
+        Destreza: 4,
         Vigor: 6,
         Carisma: 4,
         Manipulacao: 2,
@@ -41,21 +41,21 @@
         Misterios: 0,
         Estilos: 0,
         Antecedentes: antecedentes,
-        Soco: 4,
+        Soco: 5,
         Chute: 3,
-        Bloqueio: 4,
+        Bloqueio: 5,
         Apresamento: 5,
-        Esportes: 3,
+        Esportes: 4,
         Foco: 0,
-        ManobrasEspeciais: "Jump, Throw, Pile Driver, Buffalo Punch",
-        Combos: "Bloqueio para Pile Driver, Jab para Strong para Buffalo Punch (Dizzy)",
+        ManobrasEspeciais: "Jump, Throw, Pile Driver, Buffalo Punch, Back Breaker, Iron Claw, Power Bomb, Hyper Tackle, Spinning Pile Driver",
+        Combos: "Bloqueio para Pile Driver, Jab para Strong para Buffalo Punch (Dizzy), Jab para Iron Claw (Dizzy)",
         Gloria: 4,
         Honra: 6,
         Chi: 2,
-        ForcaVontade: 7,
+        ForcaVontade: 8,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 4
+        Posto: 8
     };
 }
 

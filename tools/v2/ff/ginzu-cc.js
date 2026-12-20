@@ -14,7 +14,7 @@
     armas[1] = "Shuriken";
 
     return {
-        Nome: "Ginzu the Ninja (Shô)",
+        Nome: "Ginzu (Shô)",
         Estilo: "Ninjitsu (Kenjutsu)",
         Escola: "Bushin-ryu",
         Jogador: "NPC",

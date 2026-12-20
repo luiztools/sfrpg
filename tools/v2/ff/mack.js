@@ -47,7 +47,7 @@
         Estilos: 0,
         Antecedentes: antecedentes,
         Soco: 3,
-        Chute: 4,
+        Chute: 5,
         Bloqueio: 5,
         Apresamento: 3,
         Esportes: 5,
@@ -55,15 +55,15 @@
         NovasTecnicas: tecnicas,
         Armas: armas,
         DuasArmas: true,
-        ManobrasEspeciais: "Jump, Throw, Spinning Clothesline, Turbo Spinning Clothesline",
-        Combos: "Jumping Faca Strong para Strong para Faca Fierce (Dizzy)",
+        ManobrasEspeciais: "Jump, Throw, Spinning Clothesline, Turbo Spinning Clothesline, Slide Kick, Dashing Blade",
+        Combos: "Jumping Faca Strong para Strong para Faca Fierce (Dizzy), Slide Kick para Faca Fierce (Dizzy)",
         Gloria: 4,
         Honra: 6,
         Chi: 2,
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 8
     };
 }
 
