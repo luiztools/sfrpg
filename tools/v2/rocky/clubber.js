@@ -2,8 +2,8 @@ function ClubberLang() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Contatos", 2);
     antecedentes[1] = newCaracteristica("Aliados", 1);
-    antecedentes[2] = newCaracteristica("Staff", 3);
-    antecedentes[3] = newCaracteristica("Recursos", 4);
+    antecedentes[2] = newCaracteristica("Staff", 2);
+    antecedentes[3] = newCaracteristica("Recursos", 3);
     antecedentes[4] = newCaracteristica("Arena", 2);
     antecedentes[5] = newCaracteristica("Fama", 3);
     antecedentes[6] = newCaracteristica("Empresário", 3);
@@ -37,8 +37,8 @@ function ClubberLang() {
         Conducao: 1,
         Seguranca: 3,
         Sobrevivencia: 2,
-        Furtividade: 4,
-        Investigacao: 3,
+        Furtividade: 2,
+        Investigacao: 1,
         Medicina: 1,
         Arena: 2,
         Estilos: 2,
@@ -52,12 +52,12 @@ function ClubberLang() {
         ManobrasEspeciais: "Jump, Power Uppercut, Haymaker, Punch Defense, Turn Punch, Head Butt, Head Butt Hold, Elbow Smash",
         Combos: "Bloqueio para Haymaker para Turn Punch; Jab para Strong para Haymaker; Punch Defense para Fierce; Strong para Fierce; Head Butt para Elbow Smash; Bloqueio para Head Butt Hold",
         Gloria: 6,
-        Honra: 3,
+        Honra: 2,
         Chi: 1,
-        ForcaVontade: 9,
-        Saude: 20,
+        ForcaVontade: 7,
+        Saude: 13,
         Divisao: "Tradicional",
-        Posto: 5
+        Posto: 4
     };
     return lutador;
 }

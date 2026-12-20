@@ -38,7 +38,7 @@ function RockyBalboa() {
         Seguranca: 1,
         Sobrevivencia: 1,
         Furtividade: 1,
-        Investigacao: 3,
+        Investigacao: 1,
         Medicina: 1,
         Arena: 2,
         Estilos: 2,
@@ -51,13 +51,13 @@ function RockyBalboa() {
         Foco: 2,
         ManobrasEspeciais: "Power Uppercut, Lunging Punch, Deflecting Punch, Punch Defense, Toughskin, Brain Cracker, Haymaker",
         Combos: "Bloqueio para Haymaker; Jab para Brain Cracker para Fierce; Deflecting Punch para Deflecting Punch para Haymaker; Punch Defense para Fierce; Punch Defense para Lunging Punch",
-        Gloria: 7,
-        Honra: 6,
-        Chi: 4,
-        ForcaVontade: 10,
-        Saude: 20,
+        Gloria: 4,
+        Honra: 4,
+        Chi: 1,
+        ForcaVontade: 7,
+        Saude: 13,
         Divisao: "Tradicional",
-        Posto: 5
+        Posto: 4
     };
     return lutador;
 }

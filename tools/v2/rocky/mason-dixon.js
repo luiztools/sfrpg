@@ -50,12 +50,12 @@ function MasonDixon() {
         ManobrasEspeciais: "Power Uppercut, Deflecting Punch, Punch Defense, Dashing Punch, Hyper Fist, Toughskin, Kippup",
         Combos: "Jab para Dashing Punch para Hyper Fist; Jab para Deflecting Punch para Fierce; Bloqueio para Hyper Fist; Punch Defense para Strong",
         Gloria: 5,
-        Honra: 5,
-        Chi: 4,
-        ForcaVontade: 10,
-        Saude: 20,
+        Honra: 3,
+        Chi: 1,
+        ForcaVontade: 7,
+        Saude: 13,
         Divisao: "Tradicional",
-        Posto: 5
+        Posto: 4
     };
     return lutador;
 }

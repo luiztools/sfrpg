@@ -40,7 +40,7 @@ function RickyConlan() {
         Seguranca: 1,
         Sobrevivencia: 1,
         Furtividade: 2,
-        Investigacao: 3,
+        Investigacao: 1,
         Computador: 2,
         Arena: 2,
         Estilos: 3,
@@ -51,16 +51,16 @@ function RickyConlan() {
         Bloqueio: 4,
         Apresamento: 3,
         Esportes: 3,
-        Foco: 1,
+        Foco: 0,
         ManobrasEspeciais: "Power Uppercut, Head Butt, Deflecting Punch, Punch Defense, Brain Cracker, Turn Punch, Haymaker",
         Combos: "Jab para Strong para Turn Punch; Jab para Deflecting Punch para Haymaker; Brain Cracker para Turn Punch; Jab para Fierce para Haymaker",
         Gloria: 6,
-        Honra: 5,
+        Honra: 2,
         Chi: 1,
-        ForcaVontade: 10,
-        Saude: 20,
+        ForcaVontade: 7,
+        Saude: 13,
         Divisao: "Tradicional",
-        Posto: 5
+        Posto: 4
     };
     return lutador;
 }

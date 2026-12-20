@@ -39,7 +39,7 @@ function IvanDrago() {
         Sobrevivencia: 4,
         Furtividade: 1,
         Investigacao: 1,
-        Medicina: 2,
+        Medicina: 1,
         Arena: 1,
         Estilos: 2,
         Antecedentes: antecedentes,
@@ -51,13 +51,13 @@ function IvanDrago() {
         Foco: 1,
         ManobrasEspeciais: "Power Uppercut, Lunging Punch, Dashing Punch, Dashing Uppercut, Punch Defense, Buffalo Punch, Heart Punch",
         Combos: "Dashing Punch para Lunging Punch para Fierce; Dashing Uppercut para Punch Defense para Fierce; Lunging Punch para Heart Punch; Jab para Dashing Punch; Bloqueio para Buffalo Punch",
-        Gloria: 7,
-        Honra: 3,
+        Gloria: 6,
+        Honra: 2,
         Chi: 1,
-        ForcaVontade: 9,
-        Saude: 20,
+        ForcaVontade: 7,
+        Saude: 13,
         Divisao: "Tradicional",
-        Posto: 5
+        Posto: 4
     };
     return lutador;
 }

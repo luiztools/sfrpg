@@ -40,7 +40,7 @@ function ViktorDrago() {
         Sobrevivencia: 3,
         Furtividade: 1,
         Investigacao: 1,
-        Computador: 2,
+        Computador: 1,
         Arena: 2,
         Estilos: 1,
         NovosConhecimentos: conhecimentos,
@@ -57,9 +57,9 @@ function ViktorDrago() {
         Honra: 3,
         Chi: 1,
         ForcaVontade: 9,
-        Saude: 18,
+        Saude: 14,
         Divisao: "Tradicional",
-        Posto: 6
+        Posto: 5
     };
     return lutador;
 }

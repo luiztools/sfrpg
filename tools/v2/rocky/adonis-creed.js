@@ -52,16 +52,16 @@ function AdonisCreed() {
         Bloqueio: 5,
         Apresamento: 2,
         Esportes: 3,
-        Foco: 1,
+        Foco: 0,
         ManobrasEspeciais: "Power Uppercut, Deflecting Punch, Punch Defense, Brain Cracker, Lunging Punch, Haymaker, Dashing Punch, Kippup",
         Combos: "Bloqueio para Lunging Punch para Brain Cracker; Brain Cracker para Haymaker para Deflecting Punch; Dashing Punch para Punch Defense para Haymaker; Jab para Strong para Fierce; Punch Defense para Lunging Punch para Dashing Punch",
-        Gloria: 6,
-        Honra: 5,
+        Gloria: 4,
+        Honra: 4,
         Chi: 1,
-        ForcaVontade: 10,
-        Saude: 20,
+        ForcaVontade: 7,
+        Saude: 13,
         Divisao: "Tradicional",
-        Posto: 5
+        Posto: 4
     };
     return lutador;
 }

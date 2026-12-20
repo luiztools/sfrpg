@@ -54,16 +54,16 @@ function ApolloCreed() {
         Bloqueio: 4,
         Apresamento: 2,
         Esportes: 4,
-        Foco: 1,
+        Foco: 0,
         ManobrasEspeciais: "Jump, Power Uppercut, Lunging Punch, Punch Defense, Deflecting Punch, Hyper Fist, Light Feet, Rekka Ken",
         Combos: "Rekka Ken para Hyper Fist para Rekka Ken; Jab para Lunging Punch para Deflecting Punch; Bloqueio para Strong; Jab para Strong para Rekka Ken; Bloqueio para Jab",
-        Gloria: 7,
-        Honra: 5,
+        Gloria: 5,
+        Honra: 3,
         Chi: 1,
-        ForcaVontade: 10,
-        Saude: 20,
+        ForcaVontade: 7,
+        Saude: 13,
         Divisao: "Tradicional",
-        Posto: 5
+        Posto: 4
     };
     return lutador;
 }

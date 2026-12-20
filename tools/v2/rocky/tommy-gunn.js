@@ -45,16 +45,16 @@ function TommyGunn() {
         Bloqueio: 5,
         Apresamento: 2,
         Esportes: 3,
-        Foco: 1,
+        Foco: 0,
         ManobrasEspeciais: "Jump, Power Uppercut, Lunging Punch, Deflecting Punch, Punch Defense, Brain Cracker, Haymaker, Widowmaker",
         Combos: "Bloqueio para Haymaker; Jab para Brain Cracker para Fierce; Deflecting Punch para Deflecting Punch para Haymaker; Punch Defense para Fierce; Punch Defense para Brain Cracker",
         Gloria: 5,
-        Honra: 4,
+        Honra: 3,
         Chi: 1,
-        ForcaVontade: 9,
-        Saude: 20,
+        ForcaVontade: 7,
+        Saude: 13,
         Divisao: "Tradicional",
-        Posto: 5
+        Posto: 4
     };
     return lutador;
 }
