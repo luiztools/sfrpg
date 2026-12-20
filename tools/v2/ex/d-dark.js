@@ -35,10 +35,10 @@ function DoctrineDarkEX() {
         Intimidacao: 4,
         Perspicacia: 0,
         Manha: 4,
-        Labia: 5,
+        Labia: 1,
         LutaCega: 0,
         Conducao: 5,
-        Lideranca: 4,
+        Lideranca: 2,
         Seguranca: 4,
         Furtividade: 3,
         Sobrevivencia: 4,
@@ -64,9 +64,9 @@ function DoctrineDarkEX() {
         Honra: 3,
         Chi: 7,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
 }
 
@@ -109,10 +109,10 @@ function DoctrineDarkFEX() {
         Intimidacao: 4,
         Perspicacia: 0,
         Manha: 4,
-        Labia: 5,
+        Labia: 1,
         LutaCega: 0,
         Conducao: 5,
-        Lideranca: 4,
+        Lideranca: 2,
         Seguranca: 4,
         Furtividade: 3,
         Sobrevivencia: 4,

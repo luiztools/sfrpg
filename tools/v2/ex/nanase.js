@@ -62,8 +62,8 @@ function NanaseEX() {
         Gloria: 4,
         Honra: 6,
         Chi: 5,
-        ForcaVontade: 7,
-        Saude: 18,
+        ForcaVontade: 8,
+        Saude: 17,
         Divisao: "Duelistas",
         Posto: 8
     };

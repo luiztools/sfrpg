@@ -1,7 +1,7 @@
 function VulcanoRossoEX() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Arena", 1);
-    antecedentes[1] = newCaracteristica("Recursos", 2);
+    antecedentes[1] = newCaracteristica("Recursos", 3);
     antecedentes[2] = newCaracteristica("Elemental (Magma)", 5);
 
     return {
@@ -40,9 +40,9 @@ function VulcanoRossoEX() {
         Misterios: 0,
         Estilos: 3,
         Antecedentes: antecedentes,
-        Soco: 6,
+        Soco: 5,
         Chute: 5,
-        Bloqueio: 4,
+        Bloqueio: 2,
         Apresamento: 4,
         Esportes: 4,
         Foco: 5,
@@ -50,11 +50,11 @@ function VulcanoRossoEX() {
         Combos: "Dashing Punch para Final Wave (Dizzy); Sonic Boom para Slide Kick (Dizzy); Punch Defense para Slide Kick; Stomach Pump para Final Wave (dizzy)",
         Gloria: 7,
         Honra: 2,
-        Chi: 8,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 6,
+        ForcaVontade: 7,
+        Saude: 14,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
 }
 

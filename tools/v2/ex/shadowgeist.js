@@ -53,7 +53,7 @@ function ShadowgeistEX() {
         Honra: 0,
         Chi: 7,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Duelistas",
         Posto: 8
     };

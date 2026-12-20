@@ -55,7 +55,7 @@ function DarunEX() {
         Honra: 6,
         Chi: 2,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 16,
         Divisao: "Livre",
         Posto: 7
     };

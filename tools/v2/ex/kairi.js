@@ -49,9 +49,9 @@ function KairiEX() {
         Combos: "Flying Knee Thrust para Dragon Punch; Flying Knee Thrust para Hurricane Kick (Dizzy); Back Roll Throw para Instant Hell Murder",
         Gloria: 7,
         Honra: 4,
-        Chi: 8,
+        Chi: 7,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 8
     };
@@ -108,11 +108,11 @@ function KairiFEX() {
         Combos: "Flying Knee Thrust para Dragon Punch; Flying Knee Thrust para Hurricane Kick (Dizzy); Back Roll Throw para Instant Hell Murder; Hurricane Kick para Dragon Punch (Dizzy); Bloqueio para Instant Hell Murder",
         Gloria: 9,
         Honra: 1,
-        Chi: 9,
+        Chi: 8,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 10
+        Posto: 9
     };
 }
 

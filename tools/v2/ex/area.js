@@ -59,7 +59,7 @@ function AreaEX() {
         Honra: 3,
         Chi: 2,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 16,
         Divisao: "Duelistas",
         Posto: 7
     };

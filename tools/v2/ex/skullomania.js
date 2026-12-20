@@ -3,7 +3,7 @@ function SkullomaniaEX() {
     antecedentes[0] = newCaracteristica("Aliados", 5);
     antecedentes[1] = newCaracteristica("Arena", 3);
     antecedentes[2] = newCaracteristica("Fama", 2);
-    antecedentes[3] = newCaracteristica("Recursos", 4);
+    antecedentes[3] = newCaracteristica("Recursos", 2);
     antecedentes[4] = newCaracteristica("Staff", 1);
 
     return {
@@ -54,9 +54,9 @@ function SkullomaniaEX() {
         Honra: 5,
         Chi: 8,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
 }
 

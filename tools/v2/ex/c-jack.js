@@ -4,7 +4,7 @@ function CrackerJackEX() {
     antecedentes[1] = newCaracteristica("Recursos", 2);
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Bastão", 5);
+    tecnicas[0] = newCaracteristica("Bastão", 6);
 
     const armas = [];
     armas[0] = "Bastão Curto";
@@ -53,13 +53,13 @@ function CrackerJackEX() {
         Foco: 2,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Power Uppercut, Foot Sweep, Brain Cracker, Throw, Dashing Punch, Dashing Uppercut, Turn Punch, Soccer Kick, Jump",
+        ManobrasEspeciais: "Power Uppercut, Foot Sweep, Brain Cracker, Throw, Dashing Punch, Dashing Uppercut, Turn Punch, Soccer Kick, Missile Reflection, Hundred Hand Slap, Jump",
         Combos: "Power Uppercut para Dashing Punch (Dizzy); Soccer Kick para Turn Punch (Dizzy); Short para Soccer Kick",
         Gloria: 7,
         Honra: 2,
         Chi: 5,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Duelistas",
         Posto: 8
     };

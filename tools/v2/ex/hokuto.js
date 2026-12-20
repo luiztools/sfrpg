@@ -55,20 +55,20 @@ function HokutoEX() {
         Soco: 5,
         Chute: 5,
         Bloqueio: 4,
-        Apresamento: 4,
+        Apresamento: 3,
         Esportes: 5,
-        Foco: 5,
+        Foco: 4,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Wounded Knee, Foot Sweep, Slide Kick, Punch Defense, Deflecting Punch, Cross Counter, Throw, Flying Tackle, Backflip, Lunging Punch, Jump, Fireball, Condensed Energy",
         Combos: "Wounded Knee para Slide Kick (Dizzy); Punch Defense para Lunging Punch (Dizzy)",
         Gloria: 5,
         Honra: 8,
-        Chi: 7,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 5,
+        ForcaVontade: 8,
+        Saude: 15,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
 }
 
@@ -138,8 +138,8 @@ function ShiraseFEX() {
         Combos: "Wounded Knee para Slide Kick (Dizzy); Punch Defense para Lunging Punch (Dizzy)",
         Gloria: 7,
         Honra: 1,
-        Chi: 10,
-        ForcaVontade: 10,
+        Chi: 9,
+        ForcaVontade: 9,
         Saude: 20,
         Divisao: "Duelistas",
         Posto: 9

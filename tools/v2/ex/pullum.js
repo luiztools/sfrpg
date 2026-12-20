@@ -56,7 +56,7 @@ function PullumEX() {
         Honra: 6,
         Chi: 2,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 8
     };
@@ -117,7 +117,7 @@ function PullumFEX() {
         Combos: "Bloqueio para Knee Basher (Dizzy); Cannon Drill para Flying Thrust Kick (Dizzy); Flying Body Spear para Flying Thrust Kick (Dizzy)",
         Gloria: 6,
         Honra: 7,
-        Chi: 3,
+        Chi: 4,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",

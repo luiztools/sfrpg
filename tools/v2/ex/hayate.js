@@ -61,7 +61,7 @@ function HayateEX() {
         Honra: 6,
         Chi: 5,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Duelistas",
         Posto: 8
     };
@@ -129,7 +129,7 @@ function HayateKamiteFEX() {
         Honra: 5,
         Chi: 5,
         ForcaVontade: 7,
-        Saude: 18,
+        Saude: 17,
         Divisao: "Duelistas",
         Posto: 8
     };

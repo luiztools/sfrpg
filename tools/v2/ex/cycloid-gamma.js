@@ -1,7 +1,6 @@
 function CycloidGammaEX() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Cibernético", 5);
-    antecedentes[1] = newCaracteristica("Mascote", 2);
 
     const conhecimentos = [];
     conhecimentos[0] = newCaracteristica("Cibernética", 3);
@@ -31,22 +30,22 @@ function CycloidGammaEX() {
         Labia: 0,
         LutaCega: 4,
         Conducao: 0,
-        Lideranca: 2,
+        Lideranca: 0,
         Seguranca: 4,
         Furtividade: 0,
         Sobrevivencia: 5,
         Arena: 0,
         Computador: 5,
         Investigacao: 0,
-        Medicina: 5,
+        Medicina: 1,
         Misterios: 4,
         Estilos: 5,
         Antecedentes: antecedentes,
         Soco: 5,
-        Chute: 5,
-        Bloqueio: 5,
-        Apresamento: 5,
-        Esportes: 5,
+        Chute: 3,
+        Bloqueio: 2,
+        Apresamento: 3,
+        Esportes: 3,
         Foco: 0,
         NovosConhecimentos: conhecimentos,
         ManobrasEspeciais: "Jump, Throw, Air Throw, Suplex, Air Suplex, Ax Kick, Head Butt, Flying Body Spear, Forward Slide Kick, Turn Punch, Flying Heel Stomp, Scissor Kick, Dive Kick",
@@ -55,9 +54,9 @@ function CycloidGammaEX() {
         Honra: 0,
         Chi: 10,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 12,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
 }
 
