@@ -1,8 +1,8 @@
 function Trident() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Staff", 3);
-    antecedentes[1] = newCaracteristica("Sensei", 3);
-    antecedentes[2] = newCaracteristica("Apoio", 4);
+    antecedentes[0] = newCaracteristica("Sensei", 3);
+    antecedentes[1] = newCaracteristica("Apoio", 4);
+    antecedentes[2] = newCaracteristica("Fama", 2);
     antecedentes[3] = newCaracteristica("Híbrido Animal (Peixe)", 3);
 
     const tecnicas = [];
@@ -31,20 +31,20 @@ function Trident() {
         Prontidao: 4,
         Interrogacao: 0,
         Intimidacao: 4,
-        Perspicacia: 4,
-        Manha: 3,
+        Perspicacia: 2,
+        Manha: 1,
         Labia: 0,
         LutaCega: 0,
         Conducao: 0,
-        Lideranca: 3,
+        Lideranca: 1,
         Seguranca: 0,
         Furtividade: 0,
-        Sobrevivencia: 3,
-        Arena: 4,
+        Sobrevivencia: 4,
+        Arena: 3,
         Computador: 0,
         Investigacao: 0,
         Medicina: 0,
-        Misterios: 4,
+        Misterios: 2,
         Estilos: 4,
         Antecedentes: antecedentes,
         Soco: 2,
@@ -61,9 +61,9 @@ function Trident() {
         Honra: 4,
         Chi: 2,
         ForcaVontade: 5,
-        Saude: 20,
+        Saude: 14,
         Divisao: "Duelistas",
-        Posto: 6,
+        Posto: 5,
         Vitorias: 22,
         Derrotas: 4,
         Empates: 5,

@@ -4,6 +4,13 @@ function JettaMaxx() {
     antecedentes[1] = newCaracteristica("Apoio", 3);
     antecedentes[2] = newCaracteristica("Sensei", 4);
     antecedentes[3] = newCaracteristica("Recursos", 2);
+    antecedentes[4] = newCaracteristica("Fama", 2);
+
+    const tecnicas = [];
+    tecnicas[0] = newCaracteristica("Arremesso", 3);
+
+    const armas = [];
+    armas[0] = "Bumerangue Arremessado";
 
     return {
         Nome: "Jetta Maxx",
@@ -30,32 +37,34 @@ function JettaMaxx() {
         Labia: 3,
         LutaCega: 2,
         Conducao: 0,
-        Lideranca: 0,
-        Seguranca: 3,
+        Lideranca: 2,
+        Seguranca: 1,
         Furtividade: 4,
         Sobrevivencia: 3,
         Arena: 3,
         Computador: 0,
         Investigacao: 0,
         Medicina: 0,
-        Misterios: 3,
-        Estilos: 4,
+        Misterios: 1,
+        Estilos: 3,
         Antecedentes: antecedentes,
         Soco: 5,
-        Chute: 4,
-        Bloqueio: 3,
+        Chute: 3,
+        Bloqueio: 2,
         Apresamento: 2,
-        Esportes: 5,
+        Esportes: 4,
         Foco: 3,
+        NovasTecnicas: tecnicas,
+        Armas: armas,
         ManobrasEspeciais: "Jump, Backflip Kick, Throw, Double Hit Kick, Flying Body Spear, Hundred Hand Slap, Wall Spring, Shock Treatment",
         Combos: "Bloqueio para Shock Treatment, Wall Spring para Fierce para Flying Body Spear (Dizzy)",
-        Gloria: 5,
+        Gloria: 4,
         Honra: 4,
         Chi: 4,
         ForcaVontade: 3,
-        Saude: 20,
-        Divisao: "Livre",
-        Posto: 5,
+        Saude: 13,
+        Divisao: "Duelistas",
+        Posto: 4,
         Vitorias: 19,
         Derrotas: 5,
         Empates: 6,

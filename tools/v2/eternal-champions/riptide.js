@@ -2,7 +2,8 @@ function Riptide() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Elemental (Ar)", 5);
     antecedentes[1] = newCaracteristica("Recursos", 4);
-    antecedentes[2] = newCaracteristica("Fama", 1);
+    antecedentes[2] = newCaracteristica("Fama", 3);
+    antecedentes[3] = newCaracteristica("Staff", 3);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Faca", 2);
@@ -30,15 +31,15 @@ function Riptide() {
         Prontidao: 4,
         Interrogacao: 2,
         Intimidacao: 3,
-        Perspicacia: 0,
+        Perspicacia: 2,
         Manha: 3,
-        Labia: 0,
+        Labia: 2,
         LutaCega: 0,
-        Conducao: 0,
+        Conducao: 4,
         Lideranca: 5,
         Seguranca: 3,
         Furtividade: 4,
-        Sobrevivencia: 3,
+        Sobrevivencia: 5,
         Arena: 0,
         Computador: 0,
         Investigacao: 2,
@@ -60,9 +61,9 @@ function Riptide() {
         Honra: 3,
         Chi: 3,
         ForcaVontade: 4,
-        Saude: 20,
+        Saude: 14,
         Divisao: "Duelistas",
-        Posto: 6,
+        Posto: 5,
         Vitorias: 23,
         Derrotas: 2,
         Empates: 5,

@@ -1,9 +1,9 @@
 function XavierPendragon() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Aliados", 3);
+    antecedentes[0] = newCaracteristica("Aliados", 1);
     antecedentes[1] = newCaracteristica("Arena", 2);
     antecedentes[2] = newCaracteristica("Recursos", 2);
-    antecedentes[3] = newCaracteristica("Contatos", 3);
+    antecedentes[3] = newCaracteristica("Contatos", 2);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Bastão", 3);
@@ -33,18 +33,18 @@ function XavierPendragon() {
         Intimidacao: 3,
         Perspicacia: 2,
         Manha: 0,
-        Labia: 4,
-        LutaCega: 3,
+        Labia: 2,
+        LutaCega: 1,
         Conducao: 0,
         Lideranca: 0,
         Seguranca: 0,
-        Furtividade: 3,
+        Furtividade: 1,
         Sobrevivencia: 3,
-        Arena: 3,
+        Arena: 1,
         Computador: 0,
-        Investigacao: 0,
-        Medicina: 5,
-        Misterios: 3,
+        Investigacao: 4,
+        Medicina: 3,
+        Misterios: 5,
         Estilos: 2,
         Antecedentes: antecedentes,
         Soco: 2,
@@ -61,9 +61,9 @@ function XavierPendragon() {
         Honra: 3,
         Chi: 5,
         ForcaVontade: 2,
-        Saude: 20,
+        Saude: 13,
         Divisao: "Duelistas",
-        Posto: 5,
+        Posto: 4,
         Vitorias: 23,
         Derrotas: 3,
         Empates: 4,

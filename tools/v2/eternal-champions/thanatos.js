@@ -3,7 +3,7 @@ function Thanatos() {
     antecedentes[0] = newCaracteristica("Aliados", 1);
     antecedentes[1] = newCaracteristica("Arena", 2);
     antecedentes[2] = newCaracteristica("Contatos", 3);
-    antecedentes[3] = newCaracteristica("Fama", 4);
+    antecedentes[3] = newCaracteristica("Fama", 2);
     antecedentes[4] = newCaracteristica("Criatura Sobrenatural", 3);
 
     const tecnicas = [];
@@ -41,11 +41,11 @@ function Thanatos() {
         Seguranca: 0,
         Furtividade: 2,
         Sobrevivencia: 1,
-        Arena: 5,
+        Arena: 1,
         Computador: 0,
         Investigacao: 0,
-        Medicina: 3,
-        Misterios: 4,
+        Medicina: 2,
+        Misterios: 5,
         Estilos: 3,
         Antecedentes: antecedentes,
         Soco: 2,
@@ -62,9 +62,9 @@ function Thanatos() {
         Honra: 4,
         Chi: 6,
         ForcaVontade: 5,
-        Saude: 20,
+        Saude: 15,
         Divisao: "Duelistas",
-        Posto: 7,
+        Posto: 6,
         Vitorias: 23,
         Derrotas: 2,
         Empates: 5,

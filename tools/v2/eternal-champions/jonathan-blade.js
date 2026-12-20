@@ -3,9 +3,9 @@ function JonathanBlade() {
     antecedentes[0] = newCaracteristica("Aliados", 2);
     antecedentes[1] = newCaracteristica("Recursos", 2);
     antecedentes[2] = newCaracteristica("Fama", 1);
-    antecedentes[3] = newCaracteristica("Contatos", 2);
-    antecedentes.push(newCaracteristica("Artefato (Bracelete Congelante)", 3));
-    antecedentes.push(newCaracteristica("Artefato (Bracelete de Choque)", 3));
+    antecedentes[3] = newCaracteristica("Contatos", 3);
+    antecedentes[4] = newCaracteristica("Artefato (Bracelete Congelante)", 3);
+    antecedentes[5] = newCaracteristica("Artefato (Bracelete de Choque)", 3);
 
     return {
         Nome: "Jonathan Blade",
@@ -27,20 +27,20 @@ function JonathanBlade() {
         Prontidao: 3,
         Interrogacao: 3,
         Intimidacao: 4,
-        Perspicacia: 0,
-        Manha: 0,
+        Perspicacia: 2,
+        Manha: 3,
         Labia: 0,
         LutaCega: 0,
-        Conducao: 0,
+        Conducao: 3,
         Lideranca: 3,
         Seguranca: 4,
-        Furtividade: 0,
+        Furtividade: 2,
         Sobrevivencia: 3,
         Arena: 0,
         Computador: 5,
         Investigacao: 4,
         Medicina: 0,
-        Misterios: 3,
+        Misterios: 1,
         Estilos: 1,
         Antecedentes: antecedentes,
         Soco: 3,
@@ -48,17 +48,17 @@ function JonathanBlade() {
         Bloqueio: 4,
         Apresamento: 3,
         Esportes: 3,
-        Foco: 0,
+        Foco: 3,
         ManobrasEspeciais: "Jump, Throw, Back Roll Throw, Maka Wara, Flying Body Spear, Disarming",
         Artefatos: { "Bracelete Congelante": "Ice Blast", "Bracelete de Choque": "Shock Treatment" },
         Combos: "Strong para Strong para Fierce (Dizzy), Bloqueio para Throw",
-        Gloria: 4,
-        Honra: 5,
+        Gloria: 3,
+        Honra: 3,
         Chi: 4,
         ForcaVontade: 3,
-        Saude: 18,
+        Saude: 12,
         Divisao: "Duelistas",
-        Posto: 4,
+        Posto: 3,
         Vitorias: 25,
         Derrotas: 2,
         Empates: 3,

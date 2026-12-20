@@ -1,8 +1,10 @@
 function RamsesIII() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Recursos", 4);
+    antecedentes[0] = newCaracteristica("Recursos", 5);
     antecedentes[1] = newCaracteristica("Arena", 5);
     antecedentes[2] = newCaracteristica("Aliados", 1);
+    antecedentes[3] = newCaracteristica("Fama", 4);
+    antecedentes[4] = newCaracteristica("Staff", 4);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Mangual", 3);
@@ -27,7 +29,7 @@ function RamsesIII() {
         Percepcao: 2,
         Inteligencia: 3,
         Raciocinio: 4,
-        Prontidao: 0,
+        Prontidao: 2,
         Interrogacao: 3,
         Intimidacao: 4,
         Perspicacia: 2,
@@ -43,14 +45,14 @@ function RamsesIII() {
         Computador: 0,
         Investigacao: 1,
         Medicina: 0,
-        Misterios: 1,
+        Misterios: 2,
         Estilos: 2,
         Antecedentes: antecedentes,
         Soco: 5,
         Chute: 2,
         Bloqueio: 4,
         Apresamento: 1,
-        Esportes: 2,
+        Esportes: 3,
         Foco: 3,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -58,11 +60,11 @@ function RamsesIII() {
         Combos: "Cartwheel Kick para Hundred Hand Slap (Dizzy), Bloqueio para Throw para Fireball (Dizzy)",
         Gloria: 4,
         Honra: 5,
-        Chi: 4,
-        ForcaVontade: 3,
-        Saude: 20,
+        Chi: 5,
+        ForcaVontade: 5,
+        Saude: 14,
         Divisao: "Duelistas",
-        Posto: 6,
+        Posto: 5,
         Vitorias: 21,
         Derrotas: 4,
         Empates: 5,

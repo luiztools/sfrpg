@@ -2,11 +2,11 @@ function SlashEC() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Híbrido Animal", 4);
     antecedentes[1] = newCaracteristica("Mascote", 4);
-    antecedentes[2] = newCaracteristica("Aliados", 2);
+    antecedentes[2] = newCaracteristica("Aliados", 1);
     antecedentes[3] = newCaracteristica("Arena", 2);
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Bastão", 3);
+    tecnicas[0] = newCaracteristica("Bastão", 4);
 
     const armas = [];
     armas[0] = "Clava";
@@ -34,11 +34,11 @@ function SlashEC() {
         Perspicacia: 4,
         Manha: 0,
         Labia: 0,
-        LutaCega: 5,
+        LutaCega: 3,
         Conducao: 0,
         Lideranca: 2,
-        Seguranca: 3,
-        Furtividade: 5,
+        Seguranca: 0,
+        Furtividade: 4,
         Sobrevivencia: 5,
         Arena: 0,
         Computador: 0,
@@ -47,12 +47,12 @@ function SlashEC() {
         Misterios: 0,
         Estilos: 0,
         Antecedentes: antecedentes,
-        Soco: 3,
-        Chute: 3,
+        Soco: 2,
+        Chute: 2,
         Bloqueio: 4,
         Apresamento: 3,
         Esportes: 3,
-        Foco: 1,
+        Foco: 2,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Drunken Monkey Roll, Buffalo Punch, Maka Wara, Bear Hug, Head Butt, Air Smash, Pile Driver, Claw, Shockwave, Bite",
@@ -61,9 +61,9 @@ function SlashEC() {
         Honra: 3,
         Chi: 3,
         ForcaVontade: 4,
-        Saude: 20,
+        Saude: 13,
         Divisao: "Duelistas",
-        Posto: 5,
+        Posto: 4,
         Vitorias: 19,
         Derrotas: 5,
         Empates: 6,

@@ -5,10 +5,12 @@ function DawsonMcShane() {
     antecedentes[2] = newCaracteristica("Contatos", 4);
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Armas de Fogo", 3);
+    tecnicas[0] = newCaracteristica("Armas de Fogo", 2);
+    tecnicas[1] = newCaracteristica("Arremesso", 2);
 
     const armas = [];
     armas[0] = "Escopeta";
+    armas[1] = "Faca Arremessada";
 
     return {
         Nome: "Dawson McShane",
@@ -27,18 +29,18 @@ function DawsonMcShane() {
         Percepcao: 3,
         Inteligencia: 3,
         Raciocinio: 3,
-        Prontidao: 0,
+        Prontidao: 3,
         Interrogacao: 2,
-        Intimidacao: 4,
-        Perspicacia: 0,
-        Manha: 2,
+        Intimidacao: 3,
+        Perspicacia: 4,
+        Manha: 4,
         Labia: 4,
         LutaCega: 0,
-        Conducao: 0,
-        Lideranca: 4,
-        Seguranca: 3,
-        Furtividade: 4,
-        Sobrevivencia: 4,
+        Conducao: 2,
+        Lideranca: 3,
+        Seguranca: 2,
+        Furtividade: 2,
+        Sobrevivencia: 3,
         Arena: 0,
         Computador: 0,
         Investigacao: 2,
@@ -48,21 +50,21 @@ function DawsonMcShane() {
         Antecedentes: antecedentes,
         Soco: 3,
         Chute: 2,
-        Bloqueio: 3,
+        Bloqueio: 1,
         Apresamento: 2,
-        Esportes: 4,
+        Esportes: 3,
         Foco: 3,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Back Roll Throw, Throw, Foot Sweep, Rolling Attack, Triple Strike, Fireball, Kippup, Pin",
         Combos: "Bloqueio para Triple Strike para Rolling Attack (Dizzy)",
-        Gloria: 4,
-        Honra: 5,
+        Gloria: 3,
+        Honra: 3,
         Chi: 3,
         ForcaVontade: 4,
-        Saude: 20,
-        Divisao: "Livre",
-        Posto: 4,
+        Saude: 12,
+        Divisao: "Duelistas",
+        Posto: 3,
         Vitorias: 26,
         Derrotas: 2,
         Empates: 2,

@@ -1,10 +1,11 @@
 function Senador() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Apoio", 5);
-    antecedentes[1] = newCaracteristica("Aliados", 2);
+    antecedentes[0] = newCaracteristica("Apoio", 3);
+    antecedentes[1] = newCaracteristica("Aliados", 1);
     antecedentes[2] = newCaracteristica("Contatos", 4);
-    antecedentes[3] = newCaracteristica("Recursos", 3);
-    antecedentes[4] = newCaracteristica("Staff", 2);
+    antecedentes[3] = newCaracteristica("Recursos", 1);
+    antecedentes[4] = newCaracteristica("Staff", 1);
+    antecedentes[5] = newCaracteristica("Fama", 3);
 
     return {
         Nome: "Senador",
@@ -23,11 +24,11 @@ function Senador() {
         Percepcao: 4,
         Inteligencia: 2,
         Raciocinio: 3,
-        Prontidao: 0,
-        Interrogacao: 0,
+        Prontidao: 1,
+        Interrogacao: 2,
         Intimidacao: 2,
-        Perspicacia: 5,
-        Manha: 0,
+        Perspicacia: 4,
+        Manha: 4,
         Labia: 5,
         LutaCega: 0,
         Conducao: 2,
@@ -35,12 +36,12 @@ function Senador() {
         Seguranca: 0,
         Furtividade: 0,
         Sobrevivencia: 0,
-        Arena: 3,
+        Arena: 0,
         Computador: 2,
-        Investigacao: 0,
+        Investigacao: 2,
         Medicina: 0,
-        Misterios: 3,
-        Estilos: 2,
+        Misterios: 1,
+        Estilos: 1,
         Antecedentes: antecedentes,
         Soco: 2,
         Chute: 5,
@@ -54,9 +55,9 @@ function Senador() {
         Honra: 3,
         Chi: 2,
         ForcaVontade: 5,
-        Saude: 20,
+        Saude: 13,
         Divisao: "Livre",
-        Posto: 5,
+        Posto: 4,
         Vitorias: 19,
         Derrotas: 5,
         Empates: 6,
