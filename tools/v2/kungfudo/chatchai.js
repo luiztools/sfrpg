@@ -20,10 +20,10 @@ function ChatchaiKungFuDoFighting() {
         Percepcao: 2,
         Inteligencia: 3,
         Raciocinio: 3,
-        Prontidao: 0,
+        Prontidao: 2,
         Interrogacao: 0,
-        Intimidacao: 0,
-        Perspicacia: 0,
+        Intimidacao: 2,
+        Perspicacia: 2,
         Manha: 0,
         Labia: 3,
         LutaCega: 3,
@@ -41,7 +41,7 @@ function ChatchaiKungFuDoFighting() {
         Antecedentes: antecedentes,
         Soco: 1,
         Chute: 3,
-        Bloqueio: 0,
+        Bloqueio: 2,
         Apresamento: 0,
         Esportes: 2,
         Foco: 0,
@@ -51,9 +51,9 @@ function ChatchaiKungFuDoFighting() {
         Honra: 1,
         Chi: 2,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 10,
         Divisao: "Livre",
-        Posto: 1
+        Posto: 2
     };
     return chatchai;
 }

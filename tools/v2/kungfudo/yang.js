@@ -12,9 +12,9 @@ function YangKungFuDoFighting() {
         Assinatura: "Pose de Luta",
         Conceito: "",
         Cronica: "Kung Fu Do Fighting",
-        Forca: 1,
+        Forca: 2,
         Destreza: 5,
-        Vigor: 1,
+        Vigor: 3,
         Carisma: 1,
         Manipulacao: 1,
         Aparencia: 4,
@@ -25,14 +25,14 @@ function YangKungFuDoFighting() {
         Interrogacao: 0,
         Intimidacao: 0,
         Perspicacia: 3,
-        Manha: 0,
+        Manha: 2,
         Labia: 3,
         LutaCega: 2,
         Conducao: 0,
         Lideranca: 0,
-        Seguranca: 0,
+        Seguranca: 1,
         Furtividade: 2,
-        Sobrevivencia: 0,
+        Sobrevivencia: 2,
         Arena: 2,
         Computador: 0,
         Investigacao: 0,
@@ -44,7 +44,7 @@ function YangKungFuDoFighting() {
         Chute: 2,
         Bloqueio: 0,
         Apresamento: 0,
-        Esportes: 0,
+        Esportes: 1,
         Foco: 5,
         ManobrasEspeciais: "Jump, Fireball, Repeating Fireball",
         Combos: "",
@@ -54,7 +54,7 @@ function YangKungFuDoFighting() {
         ForcaVontade: 5,
         Saude: 10,
         Divisao: "",
-        Posto: 1
+        Posto: 2
     };
 
     return yang;

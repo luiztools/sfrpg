@@ -13,13 +13,13 @@ function LauraKungFuDoFighting() {
         Cronica: "Kung Fu Do Fighting",
         Forca: 2,
         Destreza: 5,
-        Vigor: 2,
+        Vigor: 3,
         Carisma: 5,
         Manipulacao: 1,
         Aparencia: 4,
-        Percepcao: 2,
+        Percepcao: 3,
         Inteligencia: 2,
-        Raciocinio: 2,
+        Raciocinio: 3,
         Prontidao: 3,
         Interrogacao: 0,
         Intimidacao: 0,
@@ -27,11 +27,11 @@ function LauraKungFuDoFighting() {
         Manha: 0,
         Labia: 3,
         LutaCega: 3,
-        Conducao: 0,
+        Conducao: 1,
         Lideranca: 1,
         Seguranca: 0,
         Furtividade: 0,
-        Sobrevivencia: 0,
+        Sobrevivencia: 2,
         Arena: 3,
         Computador: 0,
         Investigacao: 0,
@@ -51,9 +51,9 @@ function LauraKungFuDoFighting() {
         Honra: 1,
         Chi: 2,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 10,
         Divisao: "",
-        Posto: 1
+        Posto: 2
     };
     return laura;
 }

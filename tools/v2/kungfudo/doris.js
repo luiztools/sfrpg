@@ -28,9 +28,9 @@ function DorisKungFuDoFighting() {
         LutaCega: 2,
         Conducao: 0,
         Lideranca: 0,
-        Seguranca: 0,
+        Seguranca: 1,
         Furtividade: 2,
-        Sobrevivencia: 0,
+        Sobrevivencia: 2,
         Arena: 0,
         Computador: 0,
         Investigacao: 0,
@@ -42,7 +42,7 @@ function DorisKungFuDoFighting() {
         Chute: 1,
         Bloqueio: 1,
         Apresamento: 0,
-        Esportes: 0,
+        Esportes: 1,
         Foco: 5,
         ManobrasEspeciais: "Jump, Fireball, Improved Fireball",
         Combos: "",
@@ -52,7 +52,7 @@ function DorisKungFuDoFighting() {
         ForcaVontade: 4,
         Saude: 10,
         Divisao: "",
-        Posto: 1
+        Posto: 2
     };
     return doris;
 }
