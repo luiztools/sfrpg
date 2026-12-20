@@ -19,9 +19,9 @@ function CycloidGammaEX() {
         Carisma: 3,
         Manipulacao: 1,
         Aparencia: 0,
-        Percepcao: 5,
-        Inteligencia: 5,
-        Raciocinio: 5,
+        Percepcao: 2,
+        Inteligencia: 1,
+        Raciocinio: 3,
         Prontidao: 5,
         Interrogacao: 0,
         Intimidacao: 5,
@@ -54,7 +54,7 @@ function CycloidGammaEX() {
         Honra: 0,
         Chi: 10,
         ForcaVontade: 10,
-        Saude: 12,
+        Saude: 20,
         Divisao: "Duelistas",
         Posto: 8
     };

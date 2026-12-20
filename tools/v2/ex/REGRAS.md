@@ -10,4 +10,4 @@ Complementa a skill `personagem-sfrpg`: o que estiver lá vale aqui, e estas reg
 - **História:** os posts seguem o cânone dos jogos (Street Fighter EX, EX2, EX3, Fighting Layer e Fighting EX Layer), não o "Tempos de Glória" onde ele diverge: Sharon não é irmã de Blair (é filha de Shadowgeist), o guarda-costas de Blair é Cracker Jack, Kairi não matou Akuma, Shadowgeist não caça M. Bison e Sanane não é Nanase.
 - Não usar invenções do suplemento sem base nos jogos (ex.: o "cybercão" de Cycloid Gamma e histórias de arena, removidos em dez/2026).
 - **Crédito dos posts** (todo post com a tag `street fighter ex`, decisão do usuário em 2026-12-20): só este, em itálico, no fim do texto: "Adaptação não-oficial feita pelo site SF RPG Brasil baseada nos jogos da franquia Street Fighter EX. Os personagens e marcas pertencem aos seus autores. Ajude o site: não copie sem linkar a página."
-- **Cycloids** (decisão do usuário em 2026-12-20): Chi e FdV 10, Saúde até 20, atributos e técnicas no máximo 5.
+- **Cycloids** (decisão do usuário em 2026-12-20): Chi e FdV 10, Saúde 20 (para caber no Posto, podem baixar atributos mentais que não usam), atributos e técnicas no máximo 5.
