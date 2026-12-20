@@ -1,8 +1,10 @@
 function MayaKI() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Aliados", 3);
+    antecedentes[0] = newCaracteristica("Aliados", 4);
     antecedentes[1] = newCaracteristica("Fama", 2);
     antecedentes[2] = newCaracteristica("Contatos", 2);
+    antecedentes[3] = newCaracteristica("Artefato (Temperança)", 1);
+    antecedentes[4] = newCaracteristica("Artefato (Vingança)", 1);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Faca", 5);
@@ -20,6 +22,8 @@ function MayaKI() {
         Assinatura: "Cruza as adagas diante do rosto",
         Conceito: "Caçadora de monstros",
         Cronica: "Killer Instinct",
+        Equipe: "A Aliança",
+        Time: "Guarda Noturna",
         Forca: 4,
         Destreza: 6,
         Vigor: 5,
@@ -37,7 +41,7 @@ function MayaKI() {
         Labia: 1,
         LutaCega: 3,
         Conducao: 1,
-        Lideranca: 3,
+        Lideranca: 4,
         Seguranca: 2,
         Furtividade: 4,
         Sobrevivencia: 5,
@@ -50,9 +54,9 @@ function MayaKI() {
         Antecedentes: antecedentes,
         Soco: 4,
         Chute: 5,
-        Bloqueio: 4,
+        Bloqueio: 3,
         Apresamento: 3,
-        Esportes: 6,
+        Esportes: 4,
         Foco: 3,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -63,9 +67,9 @@ function MayaKI() {
         Honra: 7,
         Chi: 5,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
     return ficha;
 }

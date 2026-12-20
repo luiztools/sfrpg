@@ -21,7 +21,7 @@ function GlaciusKI() {
         Inteligencia: 4,
         Raciocinio: 4,
         Prontidao: 4,
-        Interrogacao: 0,
+        Interrogacao: 3,
         Intimidacao: 5,
         Perspicacia: 4,
         Manha: 0,
@@ -39,11 +39,11 @@ function GlaciusKI() {
         Misterios: 3,
         Estilos: 1,
         Antecedentes: antecedentes,
-        Soco: 4,
-        Chute: 4,
+        Soco: 5,
+        Chute: 5,
         Bloqueio: 5,
         Apresamento: 4,
-        Esportes: 4,
+        Esportes: 5,
         Foco: 6,
         ManobrasEspeciais: "Jump, Power Uppercut, Drench, Pool, Elemental Stride, Elemental Skin, Double Hit Kick, Foot Sweep, Toughskin",
         Combos: "Pool para Power Uppercut para Double Hit Kick (Dizzy); Drench para Pool para Double Hit Kick (Dizzy); Pool para Double Hit Kick para Power Uppercut (Dizzy)",
@@ -53,7 +53,7 @@ function GlaciusKI() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 8
     };
     return glacius;
 }

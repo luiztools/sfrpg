@@ -2,6 +2,7 @@ function SpinalKI() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Arena", 2);
     antecedentes[1] = newCaracteristica("Criatura Sobrenatural", 4);
+    antecedentes[2] = newCaracteristica("Apoio", 2);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 6);
@@ -12,7 +13,7 @@ function SpinalKI() {
 
     const spinal = {
         Nome: "Spinal",
-        Estilo: "Kenjutsu",
+        Estilo: "Medieval Europeu",
         Escola: "Desconhecida",
         Jogador: "NPC",
         Assinatura: "Gargalhada",
@@ -36,11 +37,11 @@ function SpinalKI() {
         Manha: 1,
         Labia: 3,
         LutaCega: 3,
-        Conducao: 0,
+        Conducao: 3,
         Lideranca: 1,
         Seguranca: 0,
         Furtividade: 4,
-        Sobrevivencia: 3,
+        Sobrevivencia: 4,
         Arena: 1,
         Computador: 0,
         Investigacao: 1,

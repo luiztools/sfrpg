@@ -1,6 +1,6 @@
 function CinderKI() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Apoio", 2);
+    antecedentes[0] = newCaracteristica("Apoio", 4);
     antecedentes[1] = newCaracteristica("Arena", 2);
     antecedentes[2] = newCaracteristica("Elemental (Fogo)", 6);
 
@@ -34,9 +34,9 @@ function CinderKI() {
         Lideranca: 4,
         Seguranca: 5,
         Furtividade: 4,
-        Sobrevivencia: 1,
+        Sobrevivencia: 3,
         Arena: 1,
-        Computador: 2,
+        Computador: 4,
         Investigacao: 3,
         Medicina: 1,
         Misterios: 1,
@@ -44,9 +44,9 @@ function CinderKI() {
         Antecedentes: antecedentes,
         Soco: 4,
         Chute: 4,
-        Bloqueio: 5,
+        Bloqueio: 4,
         Apresamento: 4,
-        Esportes: 5,
+        Esportes: 4,
         Foco: 5,
         ManobrasEspeciais: "Jump, Power Uppercut, Head Butt, Flying Head Butt, Flaming Fist, Fire Strike, Elemental Skin, Heat Wave, Double Hit Kick, Backflip Kick, Forward Backflip Kick, Foot Sweep, Missile Reflection, Energy Reflection",
         Combos: "Flying Head Butt para Double Hit Kick para Forward Backflip Kick (Dizzy); Fire Strike para Flying Head Butt para Double Hit Kick (Dizzy); Flying Head Butt para Double Hit Kick para Flying Head Butt (Dizzy)",
@@ -54,9 +54,9 @@ function CinderKI() {
         Honra: 3,
         Chi: 8,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
     return cinder;
 }

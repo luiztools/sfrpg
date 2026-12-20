@@ -1,7 +1,7 @@
 function KimWuKI() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 3);
-    antecedentes[1] = newCaracteristica("Recursos", 2);
+    antecedentes[1] = newCaracteristica("Recursos", 1);
     antecedentes[2] = newCaracteristica("Sensei", 3);
 
     const tecnicas = [];
@@ -14,12 +14,13 @@ function KimWuKI() {
 
     const ficha = {
         Nome: "Kim Wu",
-        Estilo: "Jeet Kune Dô (Bojutsu)",
+        Estilo: "Kung Fu (Bojutsu)",
         Escola: "Academia do Dragão (São Francisco)",
         Jogador: "NPC",
         Assinatura: "Gira os nunchakus e faz pose de dragão",
         Conceito: "Guardiã do dragão",
         Cronica: "Killer Instinct",
+        Equipe: "A Aliança",
         Forca: 3,
         Destreza: 6,
         Vigor: 4,

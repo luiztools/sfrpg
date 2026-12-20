@@ -51,9 +51,9 @@ function AganosKI() {
         Honra: 6,
         Chi: 6,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
     return ficha;
 }

@@ -13,6 +13,8 @@ function KanRaKI() {
         Assinatura: "Envolve-se num redemoinho de areia",
         Conceito: "Feiticeiro amaldiçoado",
         Cronica: "Killer Instinct",
+        Equipe: "Servos de Gargos",
+        Time: "Servos de Gargos",
         Forca: 3,
         Destreza: 5,
         Vigor: 5,
@@ -46,16 +48,16 @@ function KanRaKI() {
         Bloqueio: 6,
         Apresamento: 5,
         Esportes: 5,
-        Foco: 7,
+        Foco: 5,
         ManobrasEspeciais: "Jump, Throw, Tentacle Squeeze, Fireball, Improved Fireball, Repeating Fireball, Shockwave, Yoga Teleport, Telekinesis, Leech, Regeneration, Cobra Charm, Extendible Limbs, Levitation, Mind Control",
         Combos: "Cobra Charm para Leech; Fireball para Extendible Limbs (Dizzy); Yoga Teleport para Fierce para Fireball",
         Gloria: 3,
         Honra: 0,
-        Chi: 10,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 8,
+        ForcaVontade: 8,
+        Saude: 17,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
     return ficha;
 }

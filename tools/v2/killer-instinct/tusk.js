@@ -2,6 +2,7 @@ function TuskKI() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Fama", 3);
     antecedentes[1] = newCaracteristica("Aliados", 3);
+    antecedentes[2] = newCaracteristica("Artefato (Warg-gram)", 1);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 6);
@@ -17,6 +18,7 @@ function TuskKI() {
         Assinatura: "Ergue a espada e solta um grito de guerra",
         Conceito: "Bárbaro imortal",
         Cronica: "Killer Instinct",
+        Equipe: "A Aliança",
         Forca: 7,
         Destreza: 4,
         Vigor: 7,
@@ -47,9 +49,9 @@ function TuskKI() {
         Antecedentes: antecedentes,
         Soco: 5,
         Chute: 4,
-        Bloqueio: 6,
+        Bloqueio: 5,
         Apresamento: 4,
-        Esportes: 5,
+        Esportes: 3,
         Foco: 2,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -59,9 +61,9 @@ function TuskKI() {
         Honra: 7,
         Chi: 4,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
     return ficha;
 }

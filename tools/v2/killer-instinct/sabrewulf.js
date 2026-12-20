@@ -6,7 +6,7 @@ function SabrewulfKI() {
 
     const sabrewulf = {
         Nome: "Sabrewulf",
-        Estilo: "Sanbo",
+        Estilo: "Wrestling",
         Escola: "Autodidata",
         Jogador: "NPC",
         Assinatura: "Uiva para o alto",
@@ -36,8 +36,8 @@ function SabrewulfKI() {
         Arena: 1,
         Computador: 1,
         Investigacao: 2,
-        Medicina: 2,
-        Misterios: 4,
+        Medicina: 3,
+        Misterios: 5,
         Estilos: 2,
         Antecedentes: antecedentes,
         Soco: 6,
@@ -52,9 +52,9 @@ function SabrewulfKI() {
         Honra: 5,
         Chi: 6,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
     return sabrewulf;
 }

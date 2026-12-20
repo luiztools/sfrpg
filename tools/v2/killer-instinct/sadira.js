@@ -40,19 +40,19 @@ function SadiraKI() {
         Lideranca: 2,
         Seguranca: 4,
         Furtividade: 5,
-        Sobrevivencia: 3,
+        Sobrevivencia: 4,
         Arena: 3,
         Computador: 2,
         Investigacao: 3,
-        Medicina: 2,
+        Medicina: 3,
         Misterios: 2,
         Estilos: 3,
         Antecedentes: antecedentes,
         Soco: 4,
-        Chute: 6,
+        Chute: 5,
         Bloqueio: 4,
         Apresamento: 4,
-        Esportes: 6,
+        Esportes: 4,
         Foco: 3,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -63,9 +63,9 @@ function SadiraKI() {
         Honra: 1,
         Chi: 5,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
     return ficha;
 }

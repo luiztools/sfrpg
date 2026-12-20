@@ -1,6 +1,7 @@
 function HisakoKI() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Espectro", 5);
+    antecedentes[1] = newCaracteristica("Sensei", 3);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Lança", 5);
@@ -45,10 +46,10 @@ function HisakoKI() {
         Estilos: 3,
         Antecedentes: antecedentes,
         Soco: 3,
-        Chute: 4,
-        Bloqueio: 5,
-        Apresamento: 5,
-        Esportes: 5,
+        Chute: 3,
+        Bloqueio: 3,
+        Apresamento: 3,
+        Esportes: 3,
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -56,11 +57,11 @@ function HisakoKI() {
         Combos: "Deflecting Weapon para Power Uppercut (Dizzy); Slide Kick para Neck Choke; Yoga Teleport para Lança Fierce para Hundred Hand Slap (Dizzy)",
         Gloria: 3,
         Honra: 5,
-        Chi: 6,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 5,
+        ForcaVontade: 8,
+        Saude: 17,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
     return ficha;
 }
@@ -68,9 +69,10 @@ function HisakoKI() {
 function ShinHisakoKI() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Espectro", 5);
+    antecedentes[1] = newCaracteristica("Sensei", 3);
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Espada", 6);
+    tecnicas[0] = newCaracteristica("Espada", 5);
 
     const armas = [];
     armas[0] = "Katana";
@@ -112,10 +114,10 @@ function ShinHisakoKI() {
         Estilos: 3,
         Antecedentes: antecedentes,
         Soco: 3,
-        Chute: 4,
-        Bloqueio: 5,
-        Apresamento: 5,
-        Esportes: 5,
+        Chute: 3,
+        Bloqueio: 3,
+        Apresamento: 3,
+        Esportes: 3,
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -123,11 +125,11 @@ function ShinHisakoKI() {
         Combos: "Deflecting Weapon para Power Uppercut (Dizzy); Fireball para Yoga Teleport para Espada Fierce; Flying Body Spear para Hundred Hand Slap (Dizzy)",
         Gloria: 5,
         Honra: 8,
-        Chi: 10,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 5,
+        ForcaVontade: 8,
+        Saude: 17,
         Divisao: "Duelistas",
-        Posto: 10
+        Posto: 8
     };
     return ficha;
 }

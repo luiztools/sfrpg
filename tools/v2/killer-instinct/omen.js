@@ -11,6 +11,8 @@ function OmenKI() {
         Assinatura: "Ri e abre as asas sombrias",
         Conceito: "Arauto demônio",
         Cronica: "Killer Instinct",
+        Equipe: "Servos de Gargos",
+        Time: "Servos de Gargos",
         Forca: 5,
         Destreza: 6,
         Vigor: 5,
@@ -39,21 +41,21 @@ function OmenKI() {
         Misterios: 6,
         Estilos: 4,
         Antecedentes: antecedentes,
-        Soco: 6,
+        Soco: 5,
         Chute: 6,
         Bloqueio: 4,
         Apresamento: 4,
-        Esportes: 6,
-        Foco: 6,
+        Esportes: 4,
+        Foco: 5,
         ManobrasEspeciais: "Jump, Throw, Claw, Horn, Fireball, Flying Fireball, Dragon Punch, Hurricane Kick, Flying Body Spear, Flight, Deaths Visage, Leech, Yoga Teleport, Mind Control",
         Combos: "Fireball para Dragon Punch (Dizzy); Flying Body Spear para Hurricane Kick (Dizzy); Deaths Visage para Leech",
         Gloria: 3,
         Honra: 0,
-        Chi: 10,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 8,
+        ForcaVontade: 8,
+        Saude: 17,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
     return ficha;
 }

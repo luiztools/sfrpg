@@ -17,6 +17,7 @@ function KilgoreKI() {
         Assinatura: "Gira as metralhadoras dos braços",
         Conceito: "Androide de combate",
         Cronica: "Killer Instinct",
+        Equipe: "A Aliança",
         Forca: 6,
         Destreza: 5,
         Vigor: 6,
@@ -45,11 +46,11 @@ function KilgoreKI() {
         Misterios: 2,
         Estilos: 5,
         Antecedentes: antecedentes,
-        Soco: 5,
+        Soco: 4,
         Chute: 4,
-        Bloqueio: 5,
+        Bloqueio: 4,
         Apresamento: 4,
-        Esportes: 4,
+        Esportes: 3,
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -57,11 +58,11 @@ function KilgoreKI() {
         Combos: "Dashing Punch para Power Uppercut (Dizzy); Repeating Fireball para Dashing Punch; Slide Kick para Power Uppercut (Dizzy)",
         Gloria: 4,
         Honra: 3,
-        Chi: 8,
-        ForcaVontade: 10,
-        Saude: 18,
+        Chi: 5,
+        ForcaVontade: 5,
+        Saude: 17,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
     return ficha;
 }

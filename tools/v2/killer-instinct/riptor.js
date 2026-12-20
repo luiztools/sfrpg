@@ -4,6 +4,7 @@ function RiptorKI() {
     antecedentes[1] = newCaracteristica("Arena", 1);
     antecedentes[2] = newCaracteristica("Híbrido Animal (Lagarto)", 5);
     antecedentes[3] = newCaracteristica("Cibernético", 4);
+    antecedentes[4] = newCaracteristica("Aliados", 3);
 
     const riptor = {
         Nome: "Riptor",

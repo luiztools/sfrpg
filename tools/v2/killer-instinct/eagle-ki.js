@@ -12,12 +12,14 @@ function EagleKI() {
 
     const ficha = {
         Nome: "Eagle",
-        Estilo: "Luta-Livre Nativo Americana",
+        Estilo: "Luta-Livre Nativo Americana (Kyujutsu)",
         Escola: "Reserva Nez Perce (Idaho)",
         Jogador: "NPC",
         Assinatura: "Ergue o arco e sua águia pousa no seu braço",
         Conceito: "Guerreiro nativo",
         Cronica: "Killer Instinct",
+        Equipe: "Disavowed",
+        Time: "Disavowed",
         Forca: 4,
         Destreza: 6,
         Vigor: 4,

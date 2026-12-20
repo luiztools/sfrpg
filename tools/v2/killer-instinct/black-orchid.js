@@ -1,7 +1,7 @@
 function BlackOrchidKI() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 4);
-    antecedentes[1] = newCaracteristica("Apoio", 5);
+    antecedentes[1] = newCaracteristica("Apoio", 2);
     antecedentes[2] = newCaracteristica("Arena", 2);
     antecedentes[3] = newCaracteristica("Contatos", 5);
     antecedentes[4] = newCaracteristica("Staff", 4);
@@ -19,6 +19,8 @@ function BlackOrchidKI() {
         Assinatura: "Estilo sedutor",
         Conceito: "Agente Especial",
         Cronica: "Killer Instinct",
+        Equipe: "A Aliança",
+        Time: "Disavowed",
         Forca: 4,
         Destreza: 6,
         Vigor: 4,
@@ -44,26 +46,26 @@ function BlackOrchidKI() {
         Computador: 4,
         Investigacao: 5,
         Medicina: 2,
-        Misterios: 1,
+        Misterios: 3,
         Estilos: 3,
         Antecedentes: antecedentes,
-        Soco: 4,
-        Chute: 6,
-        Bloqueio: 5,
-        Apresamento: 4,
-        Esportes: 5,
-        Foco: 5,
+        Soco: 3,
+        Chute: 4,
+        Bloqueio: 3,
+        Apresamento: 3,
+        Esportes: 4,
+        Foco: 3,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Handstand Kick, Backflip Kick, Wheel Kick, Tiger Attack, Sonic Boom, Spinning Clothesline, Double Hit Kick, Foot Sweep",
-        Combos: "Tiger Attack para Double Hit Kick para Spinning Clothesline (Dizzy); Handstand Kick para Wheel Kick para Spinning Clothesline (Dizzy); Sonic Boom para Tiger Attack",
+        ManobrasEspeciais: "Jump, Handstand Kick, Backflip Kick, Wheel Kick, Hyper Tackle, Sonic Boom, Energy Ball, Spinning Clothesline, Double Hit Kick, Foot Sweep, Slide Kick, Air Throw",
+        Combos: "Hyper Tackle para Double Hit Kick para Spinning Clothesline (Dizzy); Handstand Kick para Wheel Kick para Spinning Clothesline (Dizzy); Sonic Boom para Hyper Tackle",
         Gloria: 8,
         Honra: 7,
-        Chi: 10,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 7,
+        ForcaVontade: 8,
+        Saude: 17,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
     return blackorchid;
 }

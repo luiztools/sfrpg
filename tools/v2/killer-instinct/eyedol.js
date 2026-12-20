@@ -1,7 +1,6 @@
 function EyedolKI() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Apoio", 5);
-    antecedentes[1] = newCaracteristica("Criatura Sobrenatural", 5);
+    antecedentes[0] = newCaracteristica("Criatura Sobrenatural", 5);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Bastão", 6);
@@ -11,14 +10,13 @@ function EyedolKI() {
 
     const eyedol = {
         Nome: "Eyedol",
-        Estilo: "Bojutsu",
+        Estilo: "Medieval Europeu",
         Escola: "Desconhecida",
         Jogador: "NPC",
         Assinatura: "Duas cabeças",
         Conceito: "Lorde da Guerra",
         Cronica: "Killer Instinct",
-        Equipe: "Ultratech",
-        Time: "Ultratech",
+        Equipe: "A Aliança",
         Forca: 7,
         Destreza: 5,
         Vigor: 7,

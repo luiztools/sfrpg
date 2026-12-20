@@ -4,6 +4,7 @@ function TJComboKI() {
     antecedentes[1] = newCaracteristica("Cibernético", 2);
     antecedentes[2] = newCaracteristica("Fama", 4);
     antecedentes[3] = newCaracteristica("Recursos", 3);
+    antecedentes[4] = newCaracteristica("Aliados", 2);
 
     const tjcombo = {
         Nome: "T.J. Combo",
@@ -13,6 +14,8 @@ function TJComboKI() {
         Assinatura: "Grito de vitória",
         Conceito: "Ex-pugilista",
         Cronica: "Killer Instinct",
+        Equipe: "A Aliança",
+        Time: "Disavowed",
         Forca: 6,
         Destreza: 4,
         Vigor: 7,
@@ -53,9 +56,9 @@ function TJComboKI() {
         Honra: 5,
         Chi: 5,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
     return tjcombo;
 }

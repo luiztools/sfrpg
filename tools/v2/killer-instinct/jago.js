@@ -1,7 +1,9 @@
 function JagoKI() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Arena", 5);
-    antecedentes[1] = newCaracteristica("Recursos", 2);
+    antecedentes[1] = newCaracteristica("Recursos", 1);
+    antecedentes[2] = newCaracteristica("Aliados", 3);
+    antecedentes[3] = newCaracteristica("Sensei", 3);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 5);
@@ -17,6 +19,7 @@ function JagoKI() {
         Assinatura: "Rugido de Tigre",
         Conceito: "Monge",
         Cronica: "Killer Instinct",
+        Equipe: "A Aliança",
         Forca: 5,
         Destreza: 6,
         Vigor: 4,
@@ -47,21 +50,21 @@ function JagoKI() {
         Antecedentes: antecedentes,
         Soco: 5,
         Chute: 5,
-        Bloqueio: 5,
+        Bloqueio: 4,
         Apresamento: 4,
-        Esportes: 6,
-        Foco: 5,
+        Esportes: 5,
+        Foco: 4,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Power Uppercut, Dragon Punch, Wheel Kick, Double Hit Kick, Stepping Front Kick, Fireball, Battojutsu, Foot Sweep",
         Combos: "Wheel Kick para Stepping Front Kick para Dragon Punch (Dizzy); Wheel Kick para Espada Strong para Espada Fierce (Dizzy); Fireball para Wheel Kick (Dizzy)",
         Gloria: 7,
         Honra: 10,
-        Chi: 10,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 9,
+        ForcaVontade: 9,
+        Saude: 18,
         Divisao: "Duelistas",
-        Posto: 10
+        Posto: 9
     };
     return jago;
 }
@@ -69,9 +72,11 @@ function JagoKI() {
 function ShadowJagoKI() {
     const jago = JagoKI();
     jago.Nome = "Shadow Jago";
+    jago.Equipe = "Servos de Gargos";
+    jago.Time = "Servos de Gargos";
     jago.Assinatura = "Gargalhada demoníaca, envolto em chamas sombrias";
     jago.Conceito = "Monge possuído";
-    jago.Foco = 6;
+    jago.Foco = 5;
     jago.Honra = 0;
     jago.ManobrasEspeciais += ", Flying Fireball, Deaths Visage, Yoga Teleport";
     jago.Combos += "; Deaths Visage para Dragon Punch (Dizzy); Yoga Teleport para Wind Kick para Flying Fireball";

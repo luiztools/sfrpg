@@ -18,6 +18,8 @@ function MiraKI() {
         Assinatura: "Lambe o sangue das garras",
         Conceito: "Vampira",
         Cronica: "Killer Instinct",
+        Equipe: "Guarda Noturna",
+        Time: "Guarda Noturna",
         Forca: 5,
         Destreza: 6,
         Vigor: 5,
@@ -46,11 +48,11 @@ function MiraKI() {
         Misterios: 5,
         Estilos: 3,
         Antecedentes: antecedentes,
-        Soco: 5,
-        Chute: 5,
-        Bloqueio: 4,
+        Soco: 4,
+        Chute: 4,
+        Bloqueio: 3,
         Apresamento: 4,
-        Esportes: 5,
+        Esportes: 3,
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -61,9 +63,9 @@ function MiraKI() {
         Honra: 2,
         Chi: 6,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
     return ficha;
 }

@@ -20,6 +20,7 @@ function ChiefThunderKI() {
         Assinatura: "Grito de guerra",
         Conceito: "Cacique em busca de vingança",
         Cronica: "Killer Instinct",
+        Equipe: "A Aliança",
         Forca: 5,
         Destreza: 5,
         Vigor: 5,
@@ -50,9 +51,9 @@ function ChiefThunderKI() {
         Antecedentes: antecedentes,
         Soco: 5,
         Chute: 4,
-        Bloqueio: 5,
+        Bloqueio: 4,
         Apresamento: 4,
-        Esportes: 5,
+        Esportes: 3,
         Foco: 4,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -62,10 +63,10 @@ function ChiefThunderKI() {
         Gloria: 6,
         Honra: 9,
         Chi: 5,
-        ForcaVontade: 10,
-        Saude: 20,
+        ForcaVontade: 9,
+        Saude: 17,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
     return chiefthunder;
 }

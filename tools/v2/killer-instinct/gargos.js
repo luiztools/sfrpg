@@ -13,6 +13,8 @@ function GargosKI() {
         Assinatura: "Abre as asas e ruge, cuspindo fogo",
         Conceito: "Lorde demônio",
         Cronica: "Killer Instinct",
+        Equipe: "Servos de Gargos",
+        Time: "Servos de Gargos",
         Forca: 8,
         Destreza: 5,
         Vigor: 8,
