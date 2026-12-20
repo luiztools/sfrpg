@@ -3,7 +3,7 @@ function QBeeDS() {
     antecedentes[0] = newCaracteristica("Híbrido Animal (Abelha)", 5);
     antecedentes[1] = newCaracteristica("Fama", 1);
     antecedentes[2] = newCaracteristica("Arena", 4);
-    antecedentes[3] = newCaracteristica("Lacaios", 5);
+    antecedentes[3] = newCaracteristica("Staff", 5);
 
     const talentos = [];
     
@@ -11,7 +11,7 @@ function QBeeDS() {
     pericias[0] = newCaracteristica("Disfarce", 6);
     
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Garra", 5);
+    tecnicas[0] = newCaracteristica("Garra", 4);
 
     return {
         Nome: "Q-Bee",
@@ -27,9 +27,9 @@ function QBeeDS() {
         Carisma: 6,
         Manipulacao: 4,
         Aparencia: 5,
-        Percepcao: 6,
-        Inteligencia: 5,
-        Raciocinio: 6,
+        Percepcao: 4,
+        Inteligencia: 4,
+        Raciocinio: 4,
         Prontidao: 4,
         Interrogacao: 0,
         Intimidacao: 4,
@@ -52,21 +52,21 @@ function QBeeDS() {
         NovosTalentos: talentos,
         NovasPericias: pericias,
         Soco: 3,
-        Chute: 5,
-        Bloqueio: 4,
+        Chute: 4,
+        Bloqueio: 2,
         Apresamento: 5,
-        Esportes: 6,
-        Foco: 5,
+        Esportes: 5,
+        Foco: 4,
         NovasTecnicas: tecnicas,
         ManobrasEspeciais: "Sting, Jump, Throw, Esquives, Thunderstrike, Knee Basher, Wall Spring, Flight, Cobra Charm, Balance, Leech, Venom, Slime, Flying Thrust Kick, Diving Hawk, Air Throw",
         Combos: "Diving Hawk para Thunderstrike (Dizzy); Cobra Charm para Leech; Slime para Venom para Flying Thrust Kick",
         Gloria: 7,
         Honra: 2,
-        Chi: 10,
+        Chi: 8,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Duelistas",
-        Posto: 10
+        Posto: 8
     };
 }
 
@@ -134,7 +134,7 @@ function SoulBeeDS() {
         ForcaVontade: 3,
         Saude: 8,
         Divisao: "Livre",
-        Posto: 1
+        Posto: 2
     };
 }
 

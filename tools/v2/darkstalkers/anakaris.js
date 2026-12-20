@@ -2,10 +2,9 @@ function AnakarisDS() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Recursos", 5);
     antecedentes[1] = newCaracteristica("Criatura Sobrenatural", 5);
-    antecedentes[2] = newCaracteristica("Lacaios", 5);
+    antecedentes[2] = newCaracteristica("Staff", 5);
     antecedentes[3] = newCaracteristica("Fama", 4);
     antecedentes[4] = newCaracteristica("Arena", 4);
-    antecedentes[5] = newCaracteristica("Staff", 2);
     
     const talentos = [];
 
@@ -53,21 +52,21 @@ function AnakarisDS() {
         Antecedentes: antecedentes,
         NovosTalentos: talentos,
         NovosConhecimentos: conhecimentos,
-        Soco: 4,
+        Soco: 3,
         Chute: 3,
-        Bloqueio: 5,
-        Apresamento: 5,
+        Bloqueio: 4,
+        Apresamento: 3,
         Esportes: 3,
-        Foco: 7,
+        Foco: 3,
         ManobrasEspeciais: "Jump, Throw, Claw, Tentacle Squeeze, Thunderclap, Toughskin, Fireball, Flying Fireball, Repeating Fireball, Extendible Limbs, Balance, Maka Wara, Yoga Teleport, Energy Reflection, Final Wave, Constriction Snake",
         Combos: "Jab para Fireball para Fierce; Bloqueio para Throw para Constriction Snake; Yoga Teleport para Flying Fireball; Jumping Jab para Final Wave para Fierce; Bloqueio para Constriction Snake para Fireball; Fireball para Fireball (Dizzy)",
         Gloria: 5,
         Honra: 10,
-        Chi: 10,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 8,
+        ForcaVontade: 8,
+        Saude: 17,
         Divisao: "Duelistas",
-        Posto: 10
+        Posto: 8
     };
 }
 

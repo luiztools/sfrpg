@@ -1,12 +1,10 @@
 function DemitriDS() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Lacaios (Darkstalkers)", 4);
-    antecedentes[1] = newCaracteristica("Lacaios (Humanos)", 4);
-    antecedentes[2] = newCaracteristica("Arena", 4);
-    antecedentes[3] = newCaracteristica("Contatos", 5);
-    antecedentes[4] = newCaracteristica("Recursos", 5);
-    antecedentes[5] = newCaracteristica("Staff", 1);
-    antecedentes[6] = newCaracteristica("Criatura Sobrenatural", 5);
+    antecedentes[0] = newCaracteristica("Staff", 5);
+    antecedentes[1] = newCaracteristica("Arena", 4);
+    antecedentes[2] = newCaracteristica("Contatos", 3);
+    antecedentes[3] = newCaracteristica("Recursos", 5);
+    antecedentes[4] = newCaracteristica("Criatura Sobrenatural", 5);
     
     const talentos = [];
     
@@ -27,9 +25,9 @@ function DemitriDS() {
         Carisma: 6,
         Manipulacao: 5,
         Aparencia: 5,
-        Percepcao: 5,
+        Percepcao: 3,
         Inteligencia: 6,
-        Raciocinio: 5,
+        Raciocinio: 3,
         Prontidao: 6,
         Interrogacao: 5,
         Intimidacao: 6,
@@ -51,21 +49,21 @@ function DemitriDS() {
         Antecedentes: antecedentes,
         NovosTalentos: talentos,
         NovosConhecimentos: conhecimentos,
-        Soco: 6,
+        Soco: 5,
         Chute: 5,
-        Bloqueio: 5,
-        Apresamento: 6,
+        Bloqueio: 2,
+        Apresamento: 5,
         Esportes: 5,
-        Foco: 6,
+        Foco: 5,
         ManobrasEspeciais: "Jump, Throw, Kippup, Bite, Wing Slash, Flying Fireball, Power Uppercut, Dragon Punch, Air Throw, Fireball, Diving Hawk, Head Bite, Flying Thrust Kick, Telepathy, Mind Reading, Mind Control, Repeating Fireball, Deaths Visage, Flight, Leech",
         Combos: "Diving Hawk para Head Bite; Flying Fireball para Dragon Punch (Dizzy); Deaths Visage para Flying Thrust Kick para Throw (Dizzy); Deaths Visage para Flying Fireball para Leech",
         Gloria: 10,
         Honra: 1,
-        Chi: 10,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 9,
+        ForcaVontade: 9,
+        Saude: 17,
         Divisao: "Duelistas",
-        Posto: 10
+        Posto: 9
     };
 }
 

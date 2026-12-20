@@ -2,11 +2,14 @@ function LordRaptorDS() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Recursos", 4);
     antecedentes[1] = newCaracteristica("Criatura Sobrenatural", 4);
-    antecedentes[2] = newCaracteristica("Fama", 3);
+    antecedentes[2] = newCaracteristica("Fama", 4);
     antecedentes[3] = newCaracteristica("Arena", 3);
     antecedentes[4] = newCaracteristica("Mascote", 5);
     
     const talentos = [];
+
+    const pericias = [];
+    pericias[0] = newCaracteristica("Performance", 5);
     
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Serra Elétrica", 3);
@@ -28,9 +31,9 @@ function LordRaptorDS() {
         Carisma: 5,
         Manipulacao: 4,
         Aparencia: 5,
-        Percepcao: 5,
+        Percepcao: 4,
         Inteligencia: 4,
-        Raciocinio: 5,
+        Raciocinio: 4,
         Prontidao: 4,
         Interrogacao: 5,
         Intimidacao: 5,
@@ -50,12 +53,13 @@ function LordRaptorDS() {
         Misterios: 4,
         Estilos: 2,
         Antecedentes: antecedentes,
+        NovasPericias: pericias,
         NovosTalentos: talentos,
-        Soco: 5,
-        Chute: 5,
-        Bloqueio: 5,
+        Soco: 4,
+        Chute: 4,
+        Bloqueio: 2,
         Apresamento: 3,
-        Esportes: 5,
+        Esportes: 4,
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -63,11 +67,11 @@ function LordRaptorDS() {
         Combos: "Jumping Short para Strong para Hurricane Kick (Dizzy); Bloqueio para Flying Thrust Kick para Lightning Leg; Stunning Shout para Flying Thrust Kick; Esquives para Hurricane Kick (Dizzy)",
         Gloria: 10,
         Honra: 1,
-        Chi: 10,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 8,
+        ForcaVontade: 8,
+        Saude: 17,
         Divisao: "Duelistas",
-        Posto: 10
+        Posto: 8
     };
 }
 

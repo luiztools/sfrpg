@@ -4,8 +4,8 @@ function RikuoDS() {
     antecedentes[1] = newCaracteristica("Aliados", 3);
     antecedentes[2] = newCaracteristica("Contatos", 1);
     antecedentes[3] = newCaracteristica("Híbrido Animal (Peixe)", 5);
-    antecedentes[4] = newCaracteristica("Fama", 3);
-    antecedentes[5] = newCaracteristica("Recursos", 3);
+    antecedentes[4] = newCaracteristica("Fama", 1);
+    antecedentes[5] = newCaracteristica("Recursos", 2);
     
     const talentos = [];
     
@@ -25,9 +25,9 @@ function RikuoDS() {
         Carisma: 5,
         Manipulacao: 2,
         Aparencia: 5,
-        Percepcao: 6,
+        Percepcao: 3,
         Inteligencia: 3,
-        Raciocinio: 5,
+        Raciocinio: 3,
         Prontidao: 5,
         Interrogacao: 2,
         Intimidacao: 5,
@@ -48,22 +48,22 @@ function RikuoDS() {
         Estilos: 3,
         Antecedentes: antecedentes,
         NovosTalentos: talentos,
-        Soco: 5,
-        Chute: 5,
-        Bloqueio: 4,
+        Soco: 4,
+        Chute: 4,
+        Bloqueio: 2,
         Apresamento: 5,
         Esportes: 5,
-        Foco: 6,
+        Foco: 4,
         NovasTecnicas: tecnicas,
         ManobrasEspeciais: "Jump, Throw, Kippup, Claw, Fin Slash, Tongue Hold, Cobra Charm, Power Uppercut, Head Bite, Sonic Boom, Acid Breath, Stunning Shout, Chi Kun Healing, Regeneration, Rolling Attack, Flying Head Butt, Flying Body Spear, Tearing Bite, Envelop",
         Combos: "Sonic Boom para Sonic Boom (Dizzy); Cobra Charm para Acid Breath; Stunning Shout para Sonic Boom para Tearing Bite; Acid Breath para Acid Breath (Dizzy)",
         Gloria: 4,
         Honra: 5,
-        Chi: 10,
-        ForcaVontade: 9,
-        Saude: 20,
+        Chi: 8,
+        ForcaVontade: 8,
+        Saude: 17,
         Divisao: "Duelistas",
-        Posto: 10
+        Posto: 8
     };
 }
 

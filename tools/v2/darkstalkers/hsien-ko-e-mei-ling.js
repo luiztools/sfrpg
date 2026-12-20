@@ -1,6 +1,6 @@
 function HsienKoDS() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Recursos", 3);
+    antecedentes[0] = newCaracteristica("Recursos", 1);
     antecedentes[1] = newCaracteristica("Criatura Sobrenatural", 5);
     antecedentes[2] = newCaracteristica("Arena", 3);
     antecedentes[3] = newCaracteristica("Aliados", 3);
@@ -8,7 +8,7 @@ function HsienKoDS() {
     const talentos = [];
     
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Arremesso", 6);
+    tecnicas[0] = newCaracteristica("Arremesso", 5);
     
     const armas = [];
     armas[0] = "Shuriken";
@@ -29,9 +29,9 @@ function HsienKoDS() {
         Carisma: 4,
         Manipulacao: 2,
         Aparencia: 4,
-        Percepcao: 5,
-        Inteligencia: 5,
-        Raciocinio: 5,
+        Percepcao: 4,
+        Inteligencia: 4,
+        Raciocinio: 4,
         Prontidao: 4,
         Interrogacao: 0,
         Intimidacao: 4,
@@ -57,18 +57,18 @@ function HsienKoDS() {
         Bloqueio: 4,
         Apresamento: 5,
         Esportes: 5,
-        Foco: 6,
+        Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Throw, Kippup, Claw, Regeneration, Extendible Limbs, Balance, Double Jump, Fireball, Improved Fireball, Final Wave, Shockwave, Argentine Back Breaker, Energy Reflection",
         Combos: "Jab para Jumping Fierce para Final Wave; Improved Fireball para Shockwave para Strong (Dizzy); Shuriken para Jumping Forward para Shuriken; Jumping Jab para Hair Throw para Improved Fireball (Dizzy)",
         Gloria: 5,
         Honra: 10,
-        Chi: 10,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 8,
+        ForcaVontade: 8,
+        Saude: 17,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
 }
 
@@ -137,7 +137,7 @@ function MeiLingDS() {
         ForcaVontade: 8,
         Saude: 15,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 5
     };
 }
 

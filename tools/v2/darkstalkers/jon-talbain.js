@@ -1,8 +1,8 @@
 function TalbainDS() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Arena", 3);
-    antecedentes[1] = newCaracteristica("Aliados", 4);
-    antecedentes[2] = newCaracteristica("Contatos", 3);
+    antecedentes[1] = newCaracteristica("Aliados", 2);
+    antecedentes[2] = newCaracteristica("Contatos", 1);
     antecedentes[3] = newCaracteristica("Híbrido Animal (Lobo)", 5);
     antecedentes[4] = newCaracteristica("Recursos", 1);
     
@@ -26,9 +26,9 @@ function TalbainDS() {
         Carisma: 4,
         Manipulacao: 3,
         Aparencia: 4,
-        Percepcao: 5,
-        Inteligencia: 5,
-        Raciocinio: 5,
+        Percepcao: 3,
+        Inteligencia: 3,
+        Raciocinio: 3,
         Prontidao: 5,
         Interrogacao: 1,
         Intimidacao: 5,
@@ -50,29 +50,29 @@ function TalbainDS() {
         Antecedentes: antecedentes,
         Soco: 5,
         Chute: 5,
-        Bloqueio: 5,
+        Bloqueio: 2,
         Apresamento: 4,
-        Esportes: 6,
+        Esportes: 4,
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Throw, Kippup, Pounce, Power Uppercut, Air Throw, Back Roll Throw, Head Bite, Fireball, Flash Kick, Tearing Bite, Head Butt, Flying Head Butt, Thunderstrike, Improved Fireball, Diving Hawk, Wolfshift",
-        Combos: "Flying Head Butt para Jumping Roundhouse para Flash Kick; Tearing Bite para Thunderstrike para Mangual Strong (Dizzy); Pounce para Head Bite (Dizzy); Fireball para Flying Head Butt para Flash Kick",
+        ManobrasEspeciais: "Jump, Throw, Kippup, Pounce, Power Uppercut, Air Throw, Back Roll Throw, Head Bite, Fireball, Flash Kick, Tearing Bite, Head Butt, Improved Fireball, Wolfshift",
+        Combos: "Pounce para Head Bite (Dizzy); Fireball para Flash Kick",
         Gloria: 3,
         Honra: 10,
-        Chi: 8,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 7,
+        ForcaVontade: 8,
+        Saude: 17,
         Divisao: "Duelistas",
-        Posto: 10
+        Posto: 8
     };
 }
 
 function TalbainHumano() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Arena", 3);
-    antecedentes[1] = newCaracteristica("Aliados", 4);
-    antecedentes[2] = newCaracteristica("Contatos", 3);
+    antecedentes[1] = newCaracteristica("Aliados", 2);
+    antecedentes[2] = newCaracteristica("Contatos", 1);
     antecedentes[3] = newCaracteristica("Recursos", 1);
     
     const tecnicas = [];
@@ -95,7 +95,7 @@ function TalbainHumano() {
         Carisma: 4,
         Manipulacao: 3,
         Aparencia: 5,
-        Percepcao: 5,
+        Percepcao: 3,
         Inteligencia: 5,
         Raciocinio: 5,
         Prontidao: 4,
@@ -117,23 +117,23 @@ function TalbainHumano() {
         Misterios: 3,
         Estilos: 3,
         Antecedentes: antecedentes,
-        Soco: 5,
-        Chute: 5,
-        Bloqueio: 5,
+        Soco: 4,
+        Chute: 4,
+        Bloqueio: 2,
         Apresamento: 4,
-        Esportes: 5,
+        Esportes: 3,
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Throw, Kippup, Power Uppercut, Air Throw, Back Roll Throw, Fireball, Flash Kick, Head Butt, Flying Head Butt, Thunderstrike, Improved Fireball, Diving Hawk, Wolfshift",
-        Combos: "Flying Head Butt para Jumping Roundhouse para Flash Kick; Thunderstrike para Mangual Strong (Dizzy); Fireball para Flying Head Butt para Flash Kick",
+        ManobrasEspeciais: "Jump, Throw, Kippup, Power Uppercut, Air Throw, Back Roll Throw, Fireball, Flash Kick, Head Butt, Improved Fireball, Wolfshift",
+        Combos: "Fireball para Flash Kick",
         Gloria: 3,
         Honra: 10,
-        Chi: 8,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 7,
+        ForcaVontade: 7,
+        Saude: 16,
         Divisao: "Duelistas",
-        Posto: 10
+        Posto: 7
     };
 }
 

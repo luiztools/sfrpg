@@ -15,9 +15,9 @@ function BBHoodDS() {
     conhecimentos[0] = newCaracteristica("Ciências", 4);
     
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Armas de Fogo", 5);
+    tecnicas[0] = newCaracteristica("Armas de Fogo", 4);
     tecnicas[1] = newCaracteristica("Arremesso", 4);
-    tecnicas[2] = newCaracteristica("Bastão", 5);
+    tecnicas[2] = newCaracteristica("Bastão", 4);
     
     const armas = [];
     armas[0] = "Submetralhadora";
@@ -56,7 +56,7 @@ function BBHoodDS() {
         Furtividade: 4,
         Sobrevivencia: 4,
         Arena: 2,
-        Computador: 5,
+        Computador: 3,
         Investigacao: 3,
         Medicina: 0,
         Misterios: 5,
@@ -66,9 +66,9 @@ function BBHoodDS() {
         NovosConhecimentos: conhecimentos,
         Soco: 3,
         Chute: 3,
-        Bloqueio: 4,
+        Bloqueio: 2,
         Apresamento: 4,
-        Esportes: 5,
+        Esportes: 3,
         Foco: 2,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -76,11 +76,11 @@ function BBHoodDS() {
         Combos: "Bazuca para Flying Knee Thrust para Suplex (Dizzy); Spinning Back Fist para Tornado Throw (Dizzy); Spinning Knuckle para Handstand Kick; Esquives para Suplex para Tornado Throw",
         Gloria: 5,
         Honra: 10,
-        Chi: 10,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 8,
+        ForcaVontade: 8,
+        Saude: 17,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
 }
 

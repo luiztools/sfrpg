@@ -9,6 +9,9 @@ function FeliciaDS() {
 
     const talentos = [];
 
+    const pericias = [];
+    pericias[0] = newCaracteristica("Performance", 5);
+
     return {
         Nome: "Felicia",
         Estilo: "Capoeira",
@@ -34,7 +37,7 @@ function FeliciaDS() {
         Labia: 3,
         LutaCega: 4,
         Conducao: 2,
-        Lideranca: 5,
+        Lideranca: 3,
         Seguranca: 0,
         Furtividade: 6,
         Sobrevivencia: 2,
@@ -45,22 +48,23 @@ function FeliciaDS() {
         Misterios: 2,
         Estilos: 2,
         Antecedentes: antecedentes,
+        NovasPericias: pericias,
         NovosTalentos: talentos,
         Soco: 4,
-        Chute: 6,
+        Chute: 4,
         Bloqueio: 5,
-        Apresamento: 5,
-        Esportes: 6,
-        Foco: 4,
+        Apresamento: 4,
+        Esportes: 5,
+        Foco: 2,
         ManobrasEspeciais: "Jump, Throw, Kippup, Beast Roll, Rolling Attack, Musical Accompaniment, Power Uppercut, Foot Sweep, Flying Body Spear, Claw, Pounce, Esquives, Catshift, Brain Cracker, Wall Spring, Power Up, Back Roll Throw",
         Combos: "Jumping Short para Fierce para Foot Sweep (Dizzy); Rolling Attack para Pounce (Dizzy); Esquives para Flying Body Spear para Rolling Attack; Pounce para Brain Cracker (Dizzy)",
         Gloria: 10,
-        Honra: 8,
+        Honra: 6,
         Chi: 7,
-        ForcaVontade: 10,
-        Saude: 20,
+        ForcaVontade: 9,
+        Saude: 17,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
 }
 

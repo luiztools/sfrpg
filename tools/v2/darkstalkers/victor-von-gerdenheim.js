@@ -4,7 +4,7 @@ function VictorDS() {
     antecedentes[1] = newCaracteristica("Aliados", 1);
     antecedentes[2] = newCaracteristica("Arena", 3);
     antecedentes[3] = newCaracteristica("Recursos", 1);
-    antecedentes[4] = newCaracteristica("Contatos", 4);
+    antecedentes[4] = newCaracteristica("Contatos", 1);
     
     const conhecimentos = [];
     conhecimentos[0] = newCaracteristica("Ciências", 2);
@@ -39,28 +39,28 @@ function VictorDS() {
         Furtividade: 1,
         Sobrevivencia: 5,
         Arena: 2,
-        Computador: 2,
+        Computador: 0,
         Investigacao: 1,
         Medicina: 0,
         Misterios: 2,
         Estilos: 0,
         Antecedentes: antecedentes,
         NovosConhecimentos: conhecimentos,
-        Soco: 5,
+        Soco: 4,
         Chute: 4,
-        Bloqueio: 5,
+        Bloqueio: 3,
         Apresamento: 5,
-        Esportes: 4,
+        Esportes: 3,
         Foco: 0,
         ManobrasEspeciais: "Jump, Throw, Shock Treatment, Double Hit Kick, Dashing Punch, Air Throw, Power Uppercut, Spinning Back Fist, Wounded Knee, Foot Sweep, Psychokinetic Channeling, Power Up, Power Bomb, Spinning Clothesline, Flying Knee Thrust, Head Butt, Elemental Rage, Storm Hammer, Shockwave",
         Combos: "Forward para Fierce para Power Uppercut (Dizzy); Wounded Knee para Dashing Punch para Elemental Rage; Spinning Back Fist para Shock Treatment; Jab para Forward para Elemental Rage",
         Gloria: 4,
         Honra: 8,
-        Chi: 10,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 8,
+        ForcaVontade: 8,
+        Saude: 17,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
 }
 

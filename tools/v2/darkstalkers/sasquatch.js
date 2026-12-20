@@ -29,7 +29,7 @@ function SasquatchDS() {
         Raciocinio: 4,
         Prontidao: 5,
         Interrogacao: 0,
-        Intimidacao: 6,
+        Intimidacao: 4,
         Perspicacia: 3,
         Manha: 1,
         Labia: 0,
@@ -49,8 +49,8 @@ function SasquatchDS() {
         NovosTalentos: talentos,
         Soco: 5,
         Chute: 4,
-        Bloqueio: 5,
-        Apresamento: 6,
+        Bloqueio: 4,
+        Apresamento: 4,
         Esportes: 4,
         Foco: 5,
         ManobrasEspeciais: "Drunken Monkey Roll, Ice Blast, Dankukyaku, Lightning Leg, Wall, Elemental Rage, Turn Punch, Improved Ice Blast, Ice Ground, Hyper Tackle, Jump, Throw, Back Breaker, Bite, Power Uppercut, Pile Driver, Toughskin, Stone, Aurora Execution",
@@ -58,10 +58,10 @@ function SasquatchDS() {
         Gloria: 4,
         Honra: 7,
         Chi: 8,
-        ForcaVontade: 10,
-        Saude: 20,
+        ForcaVontade: 8,
+        Saude: 17,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
 }
 
