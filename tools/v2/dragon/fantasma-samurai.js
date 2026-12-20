@@ -1,4 +1,4 @@
-function DemonioSamurai() {
+function FantasmaSamurai() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Espectro", 3);
     const tecnicas = [];
@@ -7,7 +7,7 @@ function DemonioSamurai() {
     armas[0] = "Naginata";
 
     return {
-        Nome: "Demônio Samurai",
+        Nome: "Fantasma Samurai",
         Estilo: "Sojutsu",
         Jogador: "NPC",
         Cronica: "Dragon",
@@ -59,4 +59,4 @@ function DemonioSamurai() {
     };
 }
 
-const npc = calcPC(DemonioSamurai());
+const npc = calcPC(FantasmaSamurai());

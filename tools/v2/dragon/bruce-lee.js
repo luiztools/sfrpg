@@ -1,64 +1,3 @@
-function BruceLeeDragon() {
-    const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Aliados", 3);
-    antecedentes[1] = newCaracteristica("Fama", 1);
-    antecedentes[2] = newCaracteristica("Recursos", 1);
-    antecedentes[3] = newCaracteristica("Sensei", 3);
-
-    return {
-        Nome: "Bruce Lee",
-        Estilo: "Jeet Kune Dô",
-        Escola: "Autodidata",
-        Jogador: "NPC",
-        Conceito: "Estudioso de artes marciais",
-        Assinatura: "Grito agudo de vitória",
-        Cronica: "Dragon",
-        Forca: 3,
-        Destreza: 4,
-        Vigor: 3,
-        Carisma: 3,
-        Manipulacao: 1,
-        Aparencia: 2,
-        Percepcao: 3,
-        Inteligencia: 2,
-        Raciocinio: 4,
-        Prontidao: 2,
-        Interrogacao: 0,
-        Intimidacao: 2,
-        Perspicacia: 2,
-        Manha: 1,
-        Labia: 2,
-        LutaCega: 2,
-        Conducao: 2,
-        Lideranca: 0,
-        Seguranca: 0,
-        Furtividade: 0,
-        Sobrevivencia: 0,
-        Arena: 1,
-        Computador: 0,
-        Investigacao: 1,
-        Medicina: 1,
-        Misterios: 1,
-        Estilos: 3,
-        Antecedentes: antecedentes,
-        Soco: 3,
-        Chute: 2,
-        Bloqueio: 1,
-        Apresamento: 1,
-        Esportes: 2,
-        Foco: 0,
-        ManobrasEspeciais: "Jump, Monkey Grab Punch, Slide Kick",
-        Combos: "Slide Kick para Monkey Grab Punch (Dizzy)",
-        Gloria: 2,
-        Honra: 1,
-        Chi: 1,
-        ForcaVontade: 8,
-        Saude: 10,
-        Divisao: "Livre",
-        Posto: 1
-    };
-}
-
 function BruceLeeSensei() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 4);
@@ -123,12 +62,10 @@ function BruceLeeSensei() {
         Chi: 4,
         ForcaVontade: 10,
         Saude: 18,
-        Divisao: "Duelistas",
+        Divisao: "Livre",
         Posto: 8
     };
 }
 
-let npc;
-if (getParameterByName('age') === 'sensei') npc = BruceLeeSensei();
-else npc = BruceLeeDragon();
+let npc = BruceLeeSensei();
 npc = calcPC(npc);
