@@ -4,7 +4,7 @@ Complementa a skill `personagem-sfrpg`: o que estiver lá vale aqui, e estas reg
 
 ## Origem e crédito
 
-- Fonte: suplemento **Pit-Fighter** (`~/Downloads/PitFighter.pdf`, 3 páginas), escrito por **Ingo Müller**, baseado no jogo homônimo da Atari Games (arcade, 1990). Página 1: o jogo, a campanha e os oponentes (post principal); 2: fichas de Buzz, Ty e Kato (Posto 1); 3: mapa da arena em hexágonos (`pit-fighter-arena.jpg`, anexo 15969).
+- Fonte: suplemento **Pit-Fighter** (`~/Downloads/PitFighter.pdf`, 3 páginas), escrito por **Ingo Müller**, baseado no jogo homônimo da Atari Games (arcade, 1990). Página 1: o jogo, a campanha e os oponentes (post principal); 2: fichas de Buzz, Ty e Kato; 3: mapa da arena em hexágonos (`pit-fighter-arena.jpg`, anexo 15969).
 - **Crédito obrigatório em todo post desta franquia**, em itálico, antes dos banners finais:
   - Post principal, Buzz, Ty e Kato (fichas do PDF):
     ```html
@@ -15,7 +15,7 @@ Complementa a skill `personagem-sfrpg`: o que estiver lá vale aqui, e estas reg
 ## Post da franquia
 
 - **Pit Fighter RPG** (slug `pit-fighter-rpg`, ID 15949, categoria Adaptação, tags `adaptacao` e `pit fighter`): logo (`pit-fighter-logo.png`, anexo 15967), texto da página 1, "Os Oponentes" (texto do suplemento), tabela de bustos "Os Lutadores" com os 11 (Buzz, Ty, Kato e os oponentes na ordem do jogo; nome, busto, estilo e bandeira só para Buzz e Ty, EUA), "As lutas" (Grudge Match, Championship Match, Power Pills), mapa da arena e crédito. Destacada: `pit-fighter.jpg` (anexo 15976, 1280x700, capa do jogo enviada pelo usuário), também no bloco do post `adaptacoes` (versão 1024x560 exibida em 450x246). A tela dos três protagonistas (`pit-fighter-rpg-banner.jpg`, anexo 15968, do PDF) fica só dentro do texto do post principal.
-- Os 11 personagens estão na página `personagens` (Posto 1 a 3), sem o banner da franquia.
+- Os 11 personagens estão na página `personagens`, sem o banner da franquia.
 
 ## Ficha
 

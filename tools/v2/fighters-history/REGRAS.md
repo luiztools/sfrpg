@@ -24,7 +24,7 @@ Complementa a skill `personagem-sfrpg`: o que estiver lá vale aqui, e estas reg
 - **Deathoriano** não faz parte dos Terroristas da Shadaloo (sem `Equipe`/`Time`, sem as tags `shadaloo` e `terroristas da shadaloo`, fora do post do time): ficha em `v2/rpg/deathoriano.js`, com `Cronica: "Great Grapple"`; o post usa `name=rpg/deathoriano`.
 - Assinaturas "Aqui" do PDF (Marstorius, Samchay) foram inventadas pela história.
 - Senseis citados (Gentoku, pai do Mizoguchi, Gengorō) não terão post próprio.
-- **Posto** sem teto: Posto pela média de PC (skill `posto-sfrpg`), subindo ou descendo, inclusive 9; **Posto 10 só para bosses ou personagens explicitamente super poderosos** (decisão do usuário em 2026-11-30). O suplemento não define o de Deathoriano (7 pelo PC na revisão de 2026-12-03).
+- **Posto** sem teto: Posto pela média de PC (skill `posto-sfrpg`), subindo ou descendo, inclusive 9; **Posto 10 só para bosses ou personagens explicitamente super poderosos** (decisão do usuário em 2026-11-30).
 - Leão Branco e Urso Polar ficam em `v2/rpg/` (`Cronica: "Animais"`), **genéricos**: não associar a Fighter's History (sem tag, banner ou link da franquia), como os mascotes canídeos e símios. Entram na "Lista de Mascotes" do post `mascote`.
 
 ## Post do personagem

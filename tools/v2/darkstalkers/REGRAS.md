@@ -4,8 +4,8 @@ Complementa a skill `personagem-sfrpg`: o que estiver lá vale aqui, e estas reg
 
 ## Origem e crédito
 
-- Fonte: os cenários alternativos **Darkstalkers: The Chaos Tower** e **Darkstalkers: Resurrection** para SF RPG (PDF `DarkStalkers.pdf`), sem fins lucrativos. Autor: **Milton César** (contato `miltoncesar@uol.com.br`, citado no crédito); revisão de Eric "Musashi" Souza, Odmir Fortes e Felipe Vasconcellos (SF RPG Brasil e Shotokan RPG).
-- **Crédito obrigatório no fim de todo post e de toda seção criados a partir desse material** (posts de personagem, `darkstalkers-rpg`, `criatura-sobrenatural`), em itálico, antes das imagens e banners finais (texto completo em `CREDITO` de qualquer post da franquia; seções inseridas em outros posts, como "Manobras com Mascotes" no post `mascote` e as armas novas em `armas-de-fogo` e `armas-brancas`, usam a versão curta que termina com "Veja mais em Darkstalkers RPG").
+- **A adaptação foi refeita pelo site** (decisão do usuário em dez/2026): a autoria é do SF RPG Brasil, e o material antigo (cenários alternativos **Darkstalkers: The Chaos Tower** e **Darkstalkers: Resurrection**, de Milton César, com revisão de Eric "Musashi" Souza, Odmir Fortes e Felipe Vasconcellos) **não é mais creditado**. Não cite esses nomes nos posts nem nas fichas.
+- **Crédito obrigatório no fim de todo post e de toda seção da franquia** (posts de personagem, `darkstalkers-rpg`, `criatura-sobrenatural`, habilidades), em itálico, antes das imagens e banners finais, sempre com este texto (um só por post, sem "Fontes"): `<em>Adaptação não-oficial feita pelo site SF RPG Brasil baseada nos jogos da franquia Darkstalkers. Os personagens e marcas pertencem aos seus autores. Ajude o site: não copie sem linkar a página.</em>`. Seções inseridas em outros posts (como "Manobras com Mascotes" no post `mascote` e as armas novas em `armas-de-fogo` e `armas-brancas`) hoje têm a versão curta antiga ("Veja mais em Darkstalkers RPG"); confira-as ao mexer nelas.
 
 ## Posts da franquia
 

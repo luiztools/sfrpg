@@ -2431,14 +2431,6 @@ const manobrasMeta = {
 		Sis: "Manobras físicas não irão afetar o personagem, que poderá se mover, embora manobras da Técnica Foco como Ice Blast e Fireball ainda lhe ferirão.",
 		Img: "2009/03/glacius-pool.gif",
 	},
-	"Tiger Attack": {
-		ID: null,
-		Ofc: false,
-		Tec: "Foco",
-		Desc: "",
-		Sis: "O lutador se converte em um projétil de chi e se lança contra o oponente; Agachamento; esquiva de projétil como o Jump",
-		Img: null,
-	},
 	"Push": {
 		ID: "push-elemental",
 		Ofc: true,

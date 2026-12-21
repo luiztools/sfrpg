@@ -12,7 +12,7 @@ Scripts de apoio nesta pasta (`scripts/`):
 
 Para gerar, extrair, converter e publicar imagens, use a skill `imagem-sfrpg`.
 
-**Regras por franquia:** esta skill só tem regras gerais. As específicas de cada franquia (eras e Saúde, botões de planilha, cronologia, crédito, banners de times/clãs, tags e listas próprias, slugs) ficam em `v2/<franquia>/REGRAS.md`. **Antes de criar ou alterar um personagem, leia o `REGRAS.md` da pasta dele**, se existir; ele complementa (e, onde for mais específico, prevalece sobre) o que está aqui. Regra nova que só vale para uma franquia vai para o `REGRAS.md` dela, não para esta skill.
+**Regras por franquia:** esta skill só tem regras gerais. As específicas de cada franquia (eras e Saúde, botões de planilha, cronologia, crédito, banners de times/clãs, tags e listas próprias, slugs) ficam em `v2/<franquia>/REGRAS.md`. **Antes de criar ou alterar um personagem, leia o `v2/REGRAS.md` (regras gerais, como as abreviações de estilo em tabelas) e o `REGRAS.md` da pasta dele**, se existirem; ele complementa (e, onde for mais específico, prevalece sobre) o que está aqui. Regra nova que só vale para uma franquia vai para o `REGRAS.md` dela, não para esta skill.
 
 ## Fluxo
 

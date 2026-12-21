@@ -29,6 +29,7 @@ Complementa a skill `personagem-sfrpg`: o que estiver lá vale aqui, e estas reg
 
 ## Post
 
+- **Crédito (decisão do usuário em 2026-12-20):** todo post com a tag `tekken` (personagens, equipes, sagas e cenário) termina o texto, antes das imagens e banners finais, com este crédito em itálico, exatamente assim e no lugar de qualquer outro (sem "* Fontes:", sem comparações usadas na planilha e sem citar suplementos ou autores, mesmo que outra regra ou skill peça): `<em>Adaptação não-oficial feita pelo site SF RPG Brasil baseada nos jogos da franquia Tekken (1-8 e Tags). Os personagens e marcas pertencem aos seus autores. Ajude o site: não copie sem linkar a página.</em>`
 - **Cronologia:** os parágrafos de crônica usam o ano da história, não o de lançamento do jogo: Tekken (1994), Tekken 2 (1996), Tekken 3 (2015), Tekken 4 e Tekken 5 (2016; o 5 acontece meses depois do 4), Tekken 6 e Tekken 7 (2017; o 6 acontece meses depois do 5), Tekken 8 (2018). Ex.: "<strong>Azazel em Tekken 6 (2017):</strong>".
 - **Tag da franquia (obrigatória em todo personagem desta pasta):** `tekken` (`term_taxonomy_id` 217), inclusive personagens secundários, convidados e capangas (ex.: Tiger Jackson).
 - **Banner da franquia:** sempre a versão 1024x576: `<a href="https://www.sfrpg.com.br/post/tekken"><img class="aligncenter wp-image-8018 size-large" src="https://www.sfrpg.com.br/wp-content/uploads/2025/08/tekken-banner-1024x576.jpg" alt="" width="474" height="267" /></a>` (nunca a `tekken-banner.jpg` de 1200x675).

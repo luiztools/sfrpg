@@ -18,7 +18,7 @@ Complementa a skill `personagem-sfrpg`: o que estiver lá vale aqui, e estas reg
 - Amakusa (decisão do usuário em dez/2026): sem Fúria Assassina; tem `Criatura Sobrenatural` (4, básica Claw).
 - Enja (decisão do usuário em dez/2026): sem Fúria Assassina; tem `Criatura Sobrenatural` (5, básicas Claw e Bite).
 - Asura (decisão do usuário em dez/2026): sem Fúria Assassina nas duas formas; têm `Criatura Sobrenatural` (5, sem básicas de Híbrido: as asas são sombras e não há garras). A Arma Mutante de Asura é Artefato 7 (exceção ao máximo 5), com as 7 formas como armas separadas na ficha.
-- Kazuki (decisão do usuário em dez/2026): a Suzaku é Artefato 5 com a vantagem Elemental (Fogo), sem antecedente Elemental; Fúria 2. Transformado pela fúria (Enja Kazuki), usa a ficha de Enja: não há versão própria em `kazuki-kazama.js`. Kazuki deve ser mais fraco que Enja (Posto 8 contra 9), para a transformação valer a pena.
+- Kazuki (decisão do usuário em dez/2026): a Suzaku é Artefato 5 com a vantagem Elemental (Fogo), sem antecedente Elemental; Fúria 2. Transformado pela fúria (Enja Kazuki), usa a ficha de Enja: não há versão própria em `kazuki-kazama.js`. Kazuki deve ser mais fraco que Enja, para a transformação valer a pena.
 - Mina Majikina (decisão do usuário em dez/2026): `Soul Power (Kyujutsu)`, sem Fúria Assassina (tem `Paranormal` 3); o arco Chinsei Hachijō é Artefato 5 (Mutante, Yumi e Faca; Manobra Especial, Psychokinetic Channeling; Indestrutível).
 - Genan Shiranui (decisão do usuário em dez/2026): sem Fúria Assassina; tem `Criatura Sobrenatural` e a luva Azami é um Artefato com Extendible Limbs (não usa corrente).
 - Rasetsumaru (decisão do usuário em dez/2026): sem Fúria Assassina e sem Elemental; tem `Criatura Sobrenatural`.
