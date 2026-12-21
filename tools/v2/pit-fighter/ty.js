@@ -15,7 +15,7 @@ function Ty() {
         Forca: 4,
         Destreza: 4,
         Vigor: 4,
-        Carisma: 2,
+        Carisma: 3,
         Manipulacao: 2,
         Aparencia: 2,
         Percepcao: 2,
