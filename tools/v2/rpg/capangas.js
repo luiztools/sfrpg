@@ -426,6 +426,147 @@ function HomemRa() {
     return personagem;
 }
 
+function Motoqueiro() {
+    const antecedentes = [];
+
+    const tecnicas = [];
+    tecnicas[0] = newCaracteristica("Arremesso", 2);
+
+    const pericias = [];
+    pericias[0] = newCaracteristica("Reparos", 2);
+
+    const armas = [];
+    armas[0] = "Granada";
+
+    const personagem = {
+        Nome: "Motoqueiro",
+        Estilo: "Briga",
+        Escola: "",
+        Jogador: "NPC",
+        Assinatura: "Acelera a moto",
+        Conceito: "Membro de Gangue",
+        Cronica: "",
+        Equipe: "",
+        Time: "",
+        Forca: 3,
+        Destreza: 4,
+        Vigor: 3,
+        Carisma: 2,
+        Manipulacao: 2,
+        Aparencia: 2,
+        Percepcao: 2,
+        Inteligencia: 2,
+        Raciocinio: 2,
+        Prontidao: 0,
+        Interrogacao: 0,
+        Intimidacao: 2,
+        Perspicacia: 0,
+        Manha: 2,
+        Labia: 0,
+        NovosTalentos: [],
+        LutaCega: 0,
+        Conducao: 4,
+        Lideranca: 0,
+        Seguranca: 1,
+        Furtividade: 1,
+        Sobrevivencia: 0,
+        NovasPericias: pericias,
+        Arena: 0,
+        Computador: 0,
+        Investigacao: 0,
+        Medicina: 0,
+        Misterios: 0,
+        Estilos: 0,
+        NovosConhecimentos: [],
+        Antecedentes: antecedentes,
+        Soco: 3,
+        Chute: 0,
+        Bloqueio: 1,
+        Apresamento: 2,
+        Esportes: 3,
+        Foco: 0,
+        NovasTecnicas: tecnicas,
+        Armas: armas,
+        ManobrasEspeciais: "Power Uppercut, Double Hit Punch, Jump",
+        Combos: "Double Hit Punch para Power Uppercut",
+        Gloria: 1,
+        Honra: 0,
+        Chi: 1,
+        ForcaVontade: 3,
+        Saude: 9,
+        Divisao: "Livre",
+        Posto: 1
+    };
+    return personagem;
+}
+
+function MartialArtist() {
+    const antecedentes = [];
+    antecedentes[0] = newCaracteristica("Apoio", 2);
+    antecedentes[1] = newCaracteristica("Aliados", 1);
+
+    const tecnicas = [];
+    tecnicas[0] = newCaracteristica("Faca", 1);
+
+    const armas = [];
+    armas[0] = "Sai";
+
+    return {
+        Nome: "Martial Artist",
+        Estilo: "Kung Fu",
+        Escola: "Guardião das Pedras",
+        Jogador: "NPC",
+        Assinatura: "Chutes saltados de longo alcance",
+        Conceito: "Guerreiro chinês das Pedras",
+        Cronica: "Double Dragon III (1990)",
+        Forca: 3,
+        Destreza: 3,
+        Vigor: 3,
+        Carisma: 2,
+        Manipulacao: 2,
+        Aparencia: 2,
+        Percepcao: 2,
+        Inteligencia: 2,
+        Raciocinio: 2,
+        Prontidao: 2,
+        Interrogacao: 0,
+        Intimidacao: 2,
+        Perspicacia: 1,
+        Manha: 1,
+        Labia: 0,
+        LutaCega: 2,
+        Conducao: 1,
+        Lideranca: 0,
+        Seguranca: 1,
+        Furtividade: 2,
+        Sobrevivencia: 2,
+        Arena: 2,
+        Computador: 0,
+        Investigacao: 0,
+        Medicina: 0,
+        Misterios: 0,
+        Estilos: 1,
+        Antecedentes: antecedentes,
+        Soco: 2,
+        Chute: 3,
+        Bloqueio: 2,
+        Apresamento: 1,
+        Esportes: 2,
+        Foco: 0,
+        NovasTecnicas: tecnicas,
+        Armas: armas,
+        ManobrasEspeciais: "Two Sided Jumping Kick, Jump",
+        Combos: "",
+        Gloria: 1,
+        Honra: 1,
+        Chi: 2,
+        ForcaVontade: 3,
+        Saude: 9,
+        Divisao: "Duelistas",
+        Posto: 2
+    };
+}
+
 let npc;
 if (getParameterByName('age') === 'capanga-armado')
     npc = CapangaArmado();
@@ -435,6 +576,10 @@ else if (getParameterByName('age') === 'homem-ra')
     npc = HomemRa();
 else if (getParameterByName('age') === 'guerreiro')
     npc = Guerreiro();
+else if (getParameterByName('age') === 'motoqueiro')
+    npc = Motoqueiro();
+else if (getParameterByName('age') === 'artista-marcial')
+    npc = MartialArtist();
 else if (getParameterByName('age') === 'gangster')
     npc = Gangster();
 else 

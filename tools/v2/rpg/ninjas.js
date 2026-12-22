@@ -217,11 +217,82 @@ function Chunin() {
     return personagem;
 }
 
+function NinjaShuriken() {
+    const antecedentes = [];
+    antecedentes[0] = newCaracteristica("Herança de Clã", 1);
+    antecedentes[1] = newCaracteristica("Aliados", 1);
+
+    const tecnicas = [];
+    tecnicas[0] = newCaracteristica("Arremesso", 2);
+    tecnicas[1] = newCaracteristica("Espada", 1);
+
+    const armas = [];
+    armas[0] = "Ninjato";
+    armas[1] = "Shuriken";
+
+    return {
+        Nome: "Ninja (Shuriken)",
+        Estilo: "Ninjitsu",
+        Escola: "Clã Yagyu",
+        Jogador: "NPC",
+        Assinatura: "Shurikens e clones",
+        Conceito: "Ninja de Double Dragon III",
+        Cronica: "Double Dragon III (1990)",
+        Forca: 3,
+        Destreza: 4,
+        Vigor: 3,
+        Carisma: 2,
+        Manipulacao: 2,
+        Aparencia: 2,
+        Percepcao: 3,
+        Inteligencia: 2,
+        Raciocinio: 2,
+        Prontidao: 2,
+        Interrogacao: 0,
+        Intimidacao: 1,
+        Perspicacia: 1,
+        Manha: 1,
+        Labia: 0,
+        LutaCega: 2,
+        Conducao: 1,
+        Lideranca: 0,
+        Seguranca: 1,
+        Furtividade: 3,
+        Sobrevivencia: 2,
+        Arena: 2,
+        Computador: 0,
+        Investigacao: 0,
+        Medicina: 0,
+        Misterios: 0,
+        Estilos: 1,
+        Antecedentes: antecedentes,
+        Soco: 3,
+        Chute: 3,
+        Bloqueio: 2,
+        Apresamento: 1,
+        Esportes: 2,
+        Foco: 0,
+        NovasTecnicas: tecnicas,
+        Armas: armas,
+        ManobrasEspeciais: "Two Sided Jumping Kick, Jump",
+        Combos: "",
+        Gloria: 1,
+        Honra: 0,
+        Chi: 2,
+        ForcaVontade: 3,
+        Saude: 8,
+        Divisao: "Duelistas",
+        Posto: 2
+    };
+}
+
 let npc;
 if (getParameterByName('age') === 'jonin')
     npc = Jonin();
 else if (getParameterByName('age') === 'chunin')
     npc = Chunin();
+else if (getParameterByName('age') === 'shuriken')
+    npc = NinjaShuriken();
 else
     npc = Genin();
 
