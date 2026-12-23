@@ -2,7 +2,7 @@ function DaoLongBreakers() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Sensei", 4);
     antecedentes[1] = newCaracteristica("Arena", 3);
-    antecedentes[2] = newCaracteristica("Recursos", 2);
+    antecedentes[2] = newCaracteristica("Recursos", 1);
 
     return {
         Nome: "Lee Dao Long",
@@ -23,37 +23,37 @@ function DaoLongBreakers() {
         Prontidao: 4,
         Interrogacao: 2,
         Intimidacao: 3,
-        Perspicacia: 4,
-        Manha: 1,
-        Labia: 2,
-        LutaCega: 5,
+        Perspicacia: 3,
+        Manha: 2,
+        Labia: 1,
+        LutaCega: 4,
         Conducao: 1,
-        Lideranca: 2,
-        Seguranca: 2,
-        Furtividade: 3,
-        Sobrevivencia: 3,
-        Arena: 3,
-        Computador: 2,
+        Lideranca: 1,
+        Seguranca: 1,
+        Furtividade: 2,
+        Sobrevivencia: 2,
+        Arena: 2,
+        Computador: 1,
         Investigacao: 3,
         Medicina: 2,
         Misterios: 2,
         Estilos: 4,
         Antecedentes: antecedentes,
-        Soco: 6,
+        Soco: 5,
         Chute: 6,
-        Bloqueio: 5,
+        Bloqueio: 4,
         Apresamento: 4,
         Esportes: 5,
         Foco: 5,
         ManobrasEspeciais: "Haymaker, Double Hit Kick, Flying Thrust Kick, Fireball, Throw, Jump, Kippup, Backflip, Improved Fireball, Forward Backflip Kick",
         Combos: "Jumping Roundhouse para Jab para Flying Thrust Kick (Dizzy); Jumping Fierce para Jab para Double Hit Kick (Dizzy); Fireball para Flying Thrust Kick; Jab para Jab para Haymaker (Dizzy); Jab para Haymaker para Improved Fireball; Jumping Fierce para Double Hit Kick para Flying Thrust Kick (Dizzy)",
-        Gloria: 8,
-        Honra: 10,
-        Chi: 10,
-        ForcaVontade: 8,
-        Saude: 20,
+        Gloria: 7,
+        Honra: 9,
+        Chi: 9,
+        ForcaVontade: 7,
+        Saude: 17,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
 }
 

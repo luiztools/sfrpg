@@ -32,7 +32,7 @@ Complementa a skill `personagem-sfrpg`: o que estiver lá vale aqui, e estas reg
 - **Fontes do cânone:** manual americano do Super NES (`~/Downloads/manual.pdf`, 1994): nacionalidade, status, altura, peso, idade, tipo sanguíneo, ponto fraco e golpes dos 11 lutadores do primeiro jogo (é a história oficial: prevalece sobre o Wikipedia, sobre o suplemento e sobre dados passados antes; ex.: Marstorius húngaro, Samchay com 48 anos, Ray com 25). Complementos do Wikipedia para Dynamite e Mizoguchi Kiki Ippatsu!!.
 - **Cronologia:** o jogo se passa em 1993; nascimento no formato `21/03/1967 (26 anos em Fighter's History)`.
 
-- Modelo: posts de Eternal Champions (`blast`). Topo com imagem, botão `planilha` (13516) com `name=fighters-history/<slug>`, Altura/Peso/País/Nascimento, história, "X em Fighter's History", "Golpes de X em Fighter's History" (equivalências), Aparência, Interpretando, "Usando X na crônica" (gancho da página 12), seções (Arena, Elemental, Armas), crédito e banner da adaptação.
+- Modelo: posts de Eternal Champions (`blast`). Topo com imagem, botão `planilha-fighters-history` (18805, `uploads/2026/12/planilha-fighters-history.jpg`) com `name=fighters-history/<slug>`, Altura/Peso/País/Nascimento, história, "X em Fighter's History", "Golpes de X em Fighter's History" (equivalências), Aparência, Interpretando, "Usando X na crônica" (gancho da página 12), seções (Arena, Elemental, Armas), crédito e banner da adaptação.
 - **Tag da franquia (obrigatória):** `fighters history` (`term_taxonomy_id` 347); Terroristas também com `shadaloo`.
 - **Banner da adaptação** ao final de todo post da franquia, exceto o principal:
   ```html

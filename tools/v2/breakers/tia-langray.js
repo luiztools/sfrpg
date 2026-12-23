@@ -4,7 +4,11 @@ function TiaBreakers() {
     antecedentes[1] = newCaracteristica("Contatos", 3);
     antecedentes[2] = newCaracteristica("Aliados", 2);
     antecedentes[3] = newCaracteristica("Recursos", 2);
-    antecedentes[4] = newCaracteristica("Sensei", 3);
+    antecedentes[4] = newCaracteristica("Sensei", 4);
+    antecedentes[5] = newCaracteristica("Fama", 4);
+
+    const novasPericias = [];
+    novasPericias[0] = newCaracteristica("Publicidade", 3);
 
     return {
         Nome: "Tia Langray",
@@ -24,38 +28,39 @@ function TiaBreakers() {
         Raciocinio: 3,
         Prontidao: 3,
         Interrogacao: 2,
-        Intimidacao: 2,
-        Perspicacia: 4,
-        Manha: 3,
+        Intimidacao: 1,
+        Perspicacia: 2,
+        Manha: 2,
         Labia: 3,
-        LutaCega: 2,
-        Conducao: 2,
-        Lideranca: 3,
-        Seguranca: 1,
-        Furtividade: 3,
-        Sobrevivencia: 3,
-        Arena: 3,
-        Computador: 3,
-        Investigacao: 2,
+        LutaCega: 1,
+        Conducao: 1,
+        Lideranca: 2,
+        Seguranca: 0,
+        Furtividade: 1,
+        Sobrevivencia: 2,
+        Arena: 4,
+        Computador: 2,
+        Investigacao: 3,
         Medicina: 2,
-        Misterios: 3,
-        Estilos: 4,
+        Misterios: 0,
+        Estilos: 3,
+        NovasPericias: novasPericias,
         Antecedentes: antecedentes,
         Soco: 4,
         Chute: 6,
-        Bloqueio: 5,
-        Apresamento: 5,
-        Esportes: 5,
-        Foco: 4,
+        Bloqueio: 3,
+        Apresamento: 3,
+        Esportes: 3,
+        Foco: 3,
         ManobrasEspeciais: "Power Uppercut, Dragon Punch, Double Hit Kick, Foot Sweep, Ax Kick, Sonic Boom, Lightning Leg, Suplex, Throw, Air Throw, Flaming Dragon Punch, Psycho Crusher",
         Combos: "Jab para Fierce; Jab para Suplex para Ax Kick; Short para Lightning Leg (Dizzy); Jumping Fierce para Short para Foot Sweep (Dizzy); Jumping Fierce para Dragon Punch para Fierce (Dizzy); Ax Kick para Lightning Leg para Air Throw (Dizzy)",
         Gloria: 7,
         Honra: 7,
-        Chi: 7,
-        ForcaVontade: 7,
-        Saude: 20,
+        Chi: 6,
+        ForcaVontade: 6,
+        Saude: 16,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
 }
 
