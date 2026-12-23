@@ -2,7 +2,7 @@ function Monk() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Arena", 3);
     antecedentes[1] = newCaracteristica("Fama", 1);
-    antecedentes[2] = newCaracteristica("Recursos", 2);
+    antecedentes[2] = newCaracteristica("Recursos", 1);
     antecedentes[3] = newCaracteristica("Contatos", 3);
 
     return {
@@ -51,11 +51,11 @@ function Monk() {
         Combos: "Air Smash para Haymaker para Shockwave (Dizzy), San He para Repeating Fireball (Dizzy)",
         Gloria: 8,
         Honra: 7,
-        Chi: 10,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 8,
+        ForcaVontade: 8,
+        Saude: 17,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
 }
 

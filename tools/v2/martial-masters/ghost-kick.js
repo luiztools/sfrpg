@@ -31,7 +31,7 @@ function GhostKick() {
         LutaCega: 3,
         Conducao: 2,
         Lideranca: 0,
-        Seguranca: 3,
+        Seguranca: 1,
         Furtividade: 4,
         Sobrevivencia: 3,
         Arena: 3,
@@ -53,7 +53,7 @@ function GhostKick() {
         Honra: 7,
         Chi: 3,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 16,
         Divisao: "Livre",
         Posto: 7
     };

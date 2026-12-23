@@ -46,19 +46,19 @@ function HuangFeihong() {
         Antecedentes: antecedentes,
         Soco: 4,
         Chute: 5,
-        Bloqueio: 4,
+        Bloqueio: 3,
         Apresamento: 4,
         Esportes: 6,
-        Foco: 5,
+        Foco: 3,
         ManobrasEspeciais: "Air Smash, Ax Kick, Buffalo Punch, Double Hit Kick, Drunken Monkey Roll, Flying Knee Thrust, Flying Thrust Kick, Foot Sweep, Jump, Kippup, Regeneration, Shock Treatment, Throw",
         Combos: "Jumping Forward para Double Hit Kick para Roundhouse (Dizzy), Flying Thrust Kick para Ax Kick para Air Smash (Dizzy), Buffalo Punch para Fierce para Shock Treatment (Dizzy)",
-        Gloria: 10,
-        Honra: 10,
-        Chi: 8,
-        ForcaVontade: 10,
-        Saude: 20,
+        Gloria: 8,
+        Honra: 8,
+        Chi: 7,
+        ForcaVontade: 9,
+        Saude: 17,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
 }
 

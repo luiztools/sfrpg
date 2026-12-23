@@ -58,7 +58,7 @@ function MonkeyBoy() {
         Honra: 6,
         Chi: 4,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 16,
         Divisao: "Livre",
         Posto: 7
     };

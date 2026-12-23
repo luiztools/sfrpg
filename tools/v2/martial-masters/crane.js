@@ -32,7 +32,7 @@ function Crane() {
         Interrogacao: 0,
         Intimidacao: 0,
         Perspicacia: 4,
-        Manha: 0,
+        Manha: 1,
         Labia: 4,
         LutaCega: 4,
         Conducao: 0,
@@ -43,7 +43,7 @@ function Crane() {
         Arena: 4,
         Computador: 0,
         Investigacao: 2,
-        Medicina: 3,
+        Medicina: 1,
         Misterios: 3,
         Estilos: 5,
         Antecedentes: antecedentes,
@@ -52,18 +52,18 @@ function Crane() {
         Bloqueio: 5,
         Apresamento: 4,
         Esportes: 5,
-        Foco: 3,
+        Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Dragon Punch, Hair Throw, Haymaker, Jump, Kippup, Monkey Grab Punch, Power Uppercut, Rekka Ken, Throw, Whirlwind Kick",
         Combos: "Haymaker para Whirlwind Kick para Dragon Punch (Dizzy)",
-        Gloria: 8,
-        Honra: 9,
+        Gloria: 7,
+        Honra: 7,
         Chi: 6,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 16,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
 }
 

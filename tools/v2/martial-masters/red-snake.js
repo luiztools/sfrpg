@@ -23,7 +23,7 @@ function RedSnake() {
         Carisma: 5,
         Manipulacao: 4,
         Aparencia: 5,
-        Percepcao: 4,
+        Percepcao: 5,
         Inteligencia: 4,
         Raciocinio: 5,
         Prontidao: 3,
@@ -57,7 +57,7 @@ function RedSnake() {
         Honra: 4,
         Chi: 4,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 16,
         Divisao: "Livre",
         Posto: 7
     };

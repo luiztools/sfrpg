@@ -31,9 +31,9 @@ function DrunkMaster() {
         LutaCega: 5,
         Conducao: 0,
         Lideranca: 0,
-        Seguranca: 3,
+        Seguranca: 1,
         Furtividade: 3,
-        Sobrevivencia: 2,
+        Sobrevivencia: 4,
         Arena: 4,
         Computador: 0,
         Investigacao: 0,
@@ -46,16 +46,16 @@ function DrunkMaster() {
         Bloqueio: 4,
         Apresamento: 3,
         Esportes: 5,
-        Foco: 4,
+        Foco: 3,
         ManobrasEspeciais: "Buffalo Punch, Deflecting Punch, Drunken Monkey Roll, Ducking Fierce, Haymaker, Jump, Lunging Punch, Monkey Grab Punch, Punch Defense, Regeneration, Spinning Back Fist, Wall Spring",
         Combos: "Spinning Back Fist para Haymaker para Buffalo Punch (Dizzy), Drunken Monkey Roll para Lunging Punch para Buffalo Punch (Dizzy), Wall Spring para Ducking Fierce para Lunging Punch (Dizzy)",
-        Gloria: 8,
+        Gloria: 7,
         Honra: 7,
-        Chi: 8,
-        ForcaVontade: 8,
-        Saude: 20,
+        Chi: 7,
+        ForcaVontade: 7,
+        Saude: 16,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 

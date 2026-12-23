@@ -3,7 +3,7 @@ function Reika() {
     antecedentes[0] = newCaracteristica("Arena", 2);
     antecedentes[1] = newCaracteristica("Fama", 1);
     antecedentes[2] = newCaracteristica("Recursos", 1);
-    antecedentes[3] = newCaracteristica("Contatos", 3);
+    antecedentes[3] = newCaracteristica("Contatos", 1);
 
     return {
         Nome: "Reika",
@@ -31,7 +31,7 @@ function Reika() {
         LutaCega: 2,
         Conducao: 0,
         Lideranca: 0,
-        Seguranca: 4,
+        Seguranca: 1,
         Furtividade: 3,
         Sobrevivencia: 3,
         Arena: 4,
@@ -46,16 +46,16 @@ function Reika() {
         Bloqueio: 5,
         Apresamento: 4,
         Esportes: 5,
-        Foco: 5,
+        Foco: 3,
         ManobrasEspeciais: "Air Smash, Double Dread Kick, Double Hit Kick, Fireball, Jump, Kippup, Monkey Grab Punch, Rekka Ken, Scissor Kick, Throw",
         Combos: "Double Dread Kick para Scissor Kick (Dizzy), Rekka Ken para Throw para Air Smash (Dizzy)",
         Gloria: 6,
         Honra: 8,
-        Chi: 9,
-        ForcaVontade: 8,
-        Saude: 20,
+        Chi: 7,
+        ForcaVontade: 7,
+        Saude: 16,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 
