@@ -1,7 +1,7 @@
 function LordKungFuDoFighting() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Recursos", 3);
-    antecedentes[1] = newCaracteristica("Staff", 2);
+    antecedentes[0] = newCaracteristica("Recursos", 4);
+    antecedentes[1] = newCaracteristica("Staff", 1);
 
     const lord = {
         Nome: "Lord",
@@ -16,9 +16,9 @@ function LordKungFuDoFighting() {
         Vigor: 3,
         Carisma: 2,
         Manipulacao: 2,
-        Aparencia: 3,
-        Percepcao: 1,
-        Inteligencia: 4,
+        Aparencia: 2,
+        Percepcao: 2,
+        Inteligencia: 3,
         Raciocinio: 4,
         Prontidao: 0,
         Interrogacao: 3,
@@ -27,30 +27,30 @@ function LordKungFuDoFighting() {
         Manha: 0,
         Labia: 0,
         LutaCega: 1,
-        Conducao: 2,
+        Conducao: 0,
         Lideranca: 3,
         Seguranca: 1,
-        Furtividade: 0,
-        Sobrevivencia: 0,
+        Furtividade: 1,
+        Sobrevivencia: 1,
         Arena: 0,
         Computador: 0,
         Investigacao: 1,
         Medicina: 0,
-        Misterios: 1,
-        Estilos: 2,
+        Misterios: 2,
+        Estilos: 1,
         Antecedentes: antecedentes,
         Soco: 1,
-        Chute: 1,
-        Bloqueio: 1,
+        Chute: 2,
+        Bloqueio: 0,
         Apresamento: 0,
         Esportes: 2,
         Foco: 3,
         ManobrasEspeciais: "Jump, Haymaker, Fireball",
-        Combos: "",
+        Combos: "Fireball para Fireball",
         Gloria: 3,
         Honra: 0,
         Chi: 10,
-        ForcaVontade: 2,
+        ForcaVontade: 3,
         Saude: 10,
         Divisao: "",
         Posto: 1

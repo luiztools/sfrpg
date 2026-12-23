@@ -257,7 +257,7 @@ function maiorSomaAte(valores, limite) {
 //XP gasto em Manobras Especiais (Pontos de Poder x 4XP, ver getPontosPoder) e Combos; chamado na renderização da ficha
 //(v2/_framework.html), depois do calcPC feito pela ficha. Manobras fora de manobras.js não somam e ficam em XPManobrasSemDados
 function calcXP(char) {
-    //pontos bônus da criação que sobram depois do Chi e da FdV: a cada 5, 1 ponto de atributo; do resto,
+    //pontos bônus da criação que sobram depois do Chi e da FdV: a cada 5, 1 ponto de atributo ou de técnica; do resto,
     //4 viram 1 ponto de poder e 3 viram 1 ponto de Saúde; o que ainda sobrar vira ponto de Antecedente
     let bonus = usaPontosBonusChiFdV(char.Estilo, char.Chi, char.ForcaVontade);
     char.BonusAtributo = Math.floor(Math.max(0, bonus) / 5);
@@ -304,27 +304,34 @@ function calcXP(char) {
     char.XPCombos = (char.Combos || "").split(/[,;]/).map(calcXPCombo).filter(Boolean).sort((a, b) => b - a)
         .slice(sobra).reduce((t, xp) => t + xp, 0);
 
-    //bônus de atributo vale para físicos, mentais ou sociais: usa a divisão que dá o menor XP total;
+    //cada bloco de 5 pontos bônus vale 1 ponto de atributo (físico, mental ou social) ou de técnica (até 5): usa a
+    //divisão que dá o menor XP total (no empate, fica no atributo);
     //Cibernético ganha também 1 ponto extra para um atributo físico ou mental (o que der menor XP)
     let melhor = null;
     const extras = ehCibernetico(char) ? [[1, 0], [0, 1]] : [[0, 0]];
-    for (const [extraFis, extraMen] of extras)
-        for (let fis = 0; fis <= char.BonusAtributo; fis++) {
-            for (let men = 0; fis + men <= char.BonusAtributo; men++) {
-                const xp = {
-                    XPFisicos: calcXPFisicos(char, fis + extraFis),
-                    XPMentais: calcXPMentais(char, men + extraMen),
-                    XPSociais: calcXPSociais(char, char.BonusAtributo - fis - men)
-                };
-                const total = xp.XPFisicos + xp.XPMentais + xp.XPSociais;
-                if (!melhor || total < melhor.total) melhor = { ...xp, total };
+    for (let tec = 0; tec <= char.BonusAtributo; tec++) {
+        const XPTecnicas = calcXPTecnicas(char, tec), atr = char.BonusAtributo - tec;
+        for (const [extraFis, extraMen] of extras)
+            for (let fis = 0; fis <= atr; fis++) {
+                for (let men = 0; fis + men <= atr; men++) {
+                    const xp = {
+                        XPTecnicas,
+                        XPFisicos: calcXPFisicos(char, fis + extraFis),
+                        XPMentais: calcXPMentais(char, men + extraMen),
+                        XPSociais: calcXPSociais(char, atr - fis - men)
+                    };
+                    const total = xp.XPTecnicas + xp.XPFisicos + xp.XPMentais + xp.XPSociais;
+                    if (!melhor || total < melhor.total) melhor = { ...xp, total, tec };
+                }
             }
-        }
+    }
+    char.XPTecnicas = melhor.XPTecnicas;
     char.XPFisicos = melhor.XPFisicos;
     char.XPMentais = melhor.XPMentais;
     char.XPSociais = melhor.XPSociais;
+    char.BonusTecnica = melhor.tec;
+    char.BonusAtributo -= melhor.tec;//o que sobrou para atributos
 
-    char.XPTecnicas = calcXPTecnicas(char);
     char.XPTalentos = calcXPTalentos(char);
     char.XPPericias = calcXPPericias(char);
     char.XPConhecimentos = calcXPConhecimentos(char);
@@ -457,9 +464,16 @@ function calcXPHabilidadesGrupo(valores, pontosCriacao) {
 //[5 pontos da criação, pontos bônus que sobraram]); o XP só compra o que as fases não cobriram
 function calcXPGrupo(valores, minimo, pontosCriacao, custo, umEmCada = false, limite = 5) {
     const min = i => Array.isArray(minimo) ? minimo[i] : minimo;
-    const lim = i => Array.isArray(limite) ? limite[i] : limite;
     const cus = i => Array.isArray(custo) ? custo[i] : custo;
     const ficha = valores.map((v, i) => Math.max(min(i), Number(v) || 0));
+    const criacao = distribuiCriacao(ficha, minimo, pontosCriacao, umEmCada, limite);
+    return ficha.reduce((total, v, i) => total + cus(i)(criacao[i], v), 0);
+}
+
+//valor de cada característica de <ficha> ao fim da criação (distribuição descrita em calcXPGrupo)
+function distribuiCriacao(ficha, minimo, pontosCriacao, umEmCada = false, limite = 5) {
+    const min = i => Array.isArray(minimo) ? minimo[i] : minimo;
+    const lim = i => Array.isArray(limite) ? limite[i] : limite;
     const criacao = ficha.map((_, i) => min(i));
     const ordem = ficha.map((_, i) => i).sort((a, b) => ficha[b] - ficha[a]);//da maior para a menor
     for (let pontos of [].concat(pontosCriacao)) {
@@ -475,7 +489,7 @@ function calcXPGrupo(valores, minimo, pontosCriacao, custo, umEmCada = false, li
             pontos -= gasto;
         }
     }
-    return ficha.reduce((total, v, i) => total + cus(i)(criacao[i], v), 0);
+    return criacao;
 }
 
 //valores de habilidades da ficha: os campos fixos + as habilidades novas (array de newCaracteristica)
@@ -483,18 +497,35 @@ function valoresHabilidades(char, campos, novas) {
     return campos.map(c => char[c]).concat((novas || []).map(n => n.Valor));
 }
 
-//XP gasto em Técnicas: começam em 0 e a criação dá 8 pontos, com no máximo 3 em cada técnica (acima disso, só com XP);
-//inclui as NovasTecnicas (Espada, Bastão...).
+//XP gasto em Técnicas: começam em 0 e a criação dá 8 pontos, com no máximo 3 em cada técnica; acima disso (ou dos 8),
+//cada ponto custa 5 pontos bônus (<bonusTecnicas> = quantos pontos foram comprados assim), até 5; o resto é XP. Inclui as NovasTecnicas (Espada, Bastão...).
 //antecedentesAnimais ganham 1 ponto grátis em Esportes, e Tarkatan também 1 em Garra (a lâmina retrátil)
 const tetoTecnicasCriacao = 3;
-function calcXPTecnicas(char) {
+const tetoTecnicasBonus = 5;//com pontos bônus
+function calcXPTecnicas(char, bonusTecnicas = 0) {
     const campos = ["Soco", "Chute", "Bloqueio", "Apresamento", "Esportes", "Foco"];
     const nomes = campos.concat((char.NovasTecnicas || []).map(t => t.Nome));
     const valores = valoresHabilidades(char, campos, char.NovasTecnicas);
     const animal = temNaturezaAnimal(char), tarkatan = temUnicoInicial(char, "Tarkatan");
     const minimos = nomes.map((nome, i) =>
         (animal && nome === "Esportes") || (tarkatan && nome === "Garra") ? Math.min(1, Number(valores[i]) || 0) : 0);
-    return calcXPGrupo(valores, minimos, 8, calcXPTecnica, false, tetoTecnicasCriacao);
+    //parte dos 8 pontos da criação (teto 3) e coloca os pontos bônus onde economizam mais XP
+    const ficha = valores.map((v, i) => Math.max(minimos[i], Number(v) || 0));
+    const criacao = distribuiCriacao(ficha, minimos, 8, false, tetoTecnicasCriacao);
+    const memo = new Map();
+    const menorXP = (i, pontos) => {
+        if (i === ficha.length) return 0;
+        const chave = i + ":" + pontos;
+        if (!memo.has(chave)) {
+            let menor = Infinity;
+            const maximo = Math.max(0, Math.min(pontos, Math.min(ficha[i], tetoTecnicasBonus) - criacao[i]));
+            for (let n = 0; n <= maximo; n++)
+                menor = Math.min(menor, calcXPTecnica(criacao[i] + n, ficha[i]) + menorXP(i + 1, pontos - n));
+            memo.set(chave, menor);
+        }
+        return memo.get(chave);
+    };
+    return menorXP(0, bonusTecnicas);
 }
 
 //o personagem começou com o antecedente único <nome>? (regras de criação só valem para o inicial)
@@ -629,11 +660,18 @@ function calcPC(char) {
     const basicas = typeof getManobrasBasicas === "function" ? getManobrasBasicas(char).filter(m => !especiais.includes(m)) : [];
     const manobrasComArmas = typeof getManobrasComArmas === "function" ? getManobrasComArmas(char) : [];
 
-    //buffs e passivas não consomem o turno: somam sempre, fora do limite de 10
-    const ehBuff = nome => typeof isBuffPassiva === "function" && !!manobras[nome] && isBuffPassiva(manobras[nome]);
+    //buffs e passivas não consomem o turno: somam sempre, fora do limite de 10; nas de PCPassiva numérico, só essa parcela
+    //(parcelaPassivaPC), e o resto disputa as 10 vagas
     const nomes = especiais.concat(basicas);
-    const buffPC = nomes.filter(ehBuff).reduce((total, m) => total + getPCManobra(m, char), 0);
-    const pcManobras = nomes.filter(m => !ehBuff(m)).map(m => getPCManobra(m, char))
+    let buffPC = 0;
+    const disputam = [];
+    nomes.forEach(nome => {
+        const pc = getPCManobra(nome, char);
+        const passiva = typeof parcelaPassivaPC === "function" && manobras[nome] ? parcelaPassivaPC(manobras[nome], pc) : 0;
+        buffPC += passiva;
+        if (pc > passiva) disputam.push(pc - passiva);
+    });
+    const pcManobras = disputam
         .concat(manobrasComArmas.map(m => calculaPCManobra(m, char)))
         .sort((a, b) => b - a);
     const manPC = buffPC + pcManobras.reduce((total, pc, i) => total + (i < 10 ? pc : 0), 0);

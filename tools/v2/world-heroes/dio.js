@@ -104,7 +104,7 @@ function NeoDio() {
         Apresamento: 5,
         Esportes: 5,
         Foco: 0,
-        ManobrasEspeciais: "Beast Roll, Rolling Attack, Ice Blast, Dashing Punch, Dashing Uppercut, Fireball, Freeze Strike, Iron Claw, Jump, Kippup, Shock Treatment, Throw, Vertical Rolling Attack",
+        ManobrasEspeciais: "Beast Roll, Rolling Attack, Ice Blast, Dashing Punch, Dashing Uppercut, Fireball, Chill Touch, Iron Claw, Jump, Kippup, Shock Treatment, Throw, Vertical Rolling Attack",
         Combos: "Dashing Punch para Dashing Uppercut (Dizzy), Fireball para Dashing Punch, Vertical Rolling Attack para Iron Claw (Dizzy), Beast Roll para Shock Treatment",
         Gloria: 7,
         Honra: 0,

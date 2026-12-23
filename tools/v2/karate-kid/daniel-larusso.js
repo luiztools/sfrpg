@@ -111,7 +111,7 @@ function DanielLaRussoGame() {
         Apresamento: 0,
         Esportes: 2,
         Foco: 0,
-        ManobrasEspeciais: "Punch Defense, Kick Defense, Deflecting Punch, Jump, Flamingo Stance, Hundred Hand Slap, Chi Kun Healing, Wall, Ice Blast, Freeze Strike, Shockwave, San He, Shock Treatment",
+        ManobrasEspeciais: "Punch Defense, Kick Defense, Deflecting Punch, Jump, Flamingo Stance, Hundred Hand Slap, Chi Kun Healing, Wall, Ice Blast, Chill Touch, Shockwave, San He, Shock Treatment",
         Combos: "Bloqueio para Flamingo Roundhouse, Deflecting Punch para Hundred Hand Slap (Dizzy), Ice Blast para Flamingo Roundhouse (Dizzy)",
         Gloria: 1,
         Honra: 2,

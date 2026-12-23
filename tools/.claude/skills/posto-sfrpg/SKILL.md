@@ -9,20 +9,20 @@ O Posto mede o status do lutador no circuito. Quando a fonte não define o Posto
 
 ## Tabela de referência (fixa)
 
-Calibrada em 2026-12-23 **só com personagens oficiais dos livros** (decisão do usuário): as versões protegidas de `scripts/protegidas.js`, sem capangas. As médias saíram crescentes, sem precisar de ajuste. Os números ficam fixos: não recalcule a cada uso.
+Calibrada em 2026-12-23 **só com personagens oficiais dos livros** (decisão do usuário): as versões protegidas de `scripts/protegidas.js`, sem capangas. Recalibrada no mesmo dia depois da mudança na fórmula do PC das manobras. As médias saíram crescentes, sem precisar de ajuste (5 e 6 quase iguais). Os números ficam fixos: não recalcule a cada uso.
 
 | Posto | PC médio | Faixa de PC que dá esse Posto |
 |---|---|---|
-| 1 | 141,3 | até 162 |
-| 2 | 183,7 | 163 a 197 |
-| 3 | 211,5 | 198 a 217 |
-| 4 | 223,8 | 218 a 230 |
-| 5 | 236,4 | 231 a 237 |
-| 6 | 237,7 | 238 a 249 |
-| 7 | 261,6 | 250 a 280 |
-| 8 | 299,0 | 281 a 301 |
-| 9 | 304,3 | 302 a 315 |
-| 10 | 327,0 | 316 ou mais |
+| 1 | 168,4 | até 192 |
+| 2 | 216,5 | 193 a 231 |
+| 3 | 246,6 | 232 a 251 |
+| 4 | 255,8 | 252 a 263 |
+| 5 | 271,1 | 264 a 271 |
+| 6 | 271,2 | 272 a 282 |
+| 7 | 293,6 | 283 a 313 |
+| 8 | 333,6 | 314 a 334 |
+| 9 | 334,8 | 335 a 348 |
+| 10 | 362,0 | 349 ou mais |
 
 Os mesmos números estão em `MEDIAS`, no script `calcular.js`. **Recalibrar** só quando o usuário pedir (ou quando as regras de PC mudarem): rode `node .claude/skills/posto-sfrpg/scripts/calibrar.js` (só oficiais, nunca fichas não oficiais nem capangas), mostre as médias ao usuário, corrija com ele as inversões (um Posto com média menor que a do Posto anterior) e atualize esta tabela e o `MEDIAS` juntos.
 

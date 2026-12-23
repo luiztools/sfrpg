@@ -88,7 +88,7 @@ function verificar(n, api, temTag) {
     // XP e PC
     if (temTag && (posto !== 1 || n.PC > teto.PC || n.XPTotal > teto.XPTotal)) erros.push(`capanga é Posto 1, com PC até ${teto.PC} e XP até ${teto.XPTotal}(Genin Matador e Guerreiro; está com Posto ${posto}, PC ${n.PC} e XP ${n.XPTotal})`);
     if (n.XPTotal < 0) erros.push(`XP total negativo (${n.XPTotal})`);
-    if (!capanga && posto === 1 && n.XPTotal > 0 && n.PC > 162) avisos.push(`Posto 1, mas PC ${n.PC} passa da faixa (até 162)`);
+    if (!capanga && posto === 1 && n.XPTotal > 0 && n.PC > 192) avisos.push(`Posto 1, mas PC ${n.PC} passa da faixa (até 192)`);
     if (posto > 1) avisos.push(`Posto ${posto}: não é uma ficha de Posto 1`);
     return { erros, avisos };
 }

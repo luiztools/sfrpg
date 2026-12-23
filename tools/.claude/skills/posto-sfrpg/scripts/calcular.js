@@ -9,7 +9,7 @@ const vm = require("vm"), fs = require("fs"), path = require("path");
 const { agesProtegidas, lerCapangas, chaveFicha, ehPatente } = require("./protegidas");
 
 // Tabela calibrada em 2026-12-23 (médias de PC por Posto das fichas de v2/rpg e v2/sf). Só recalibre quando o usuário pedir (ver SKILL.md).
-const MEDIAS = { 1: 141.3, 2: 183.7, 3: 211.5, 4: 223.8, 5: 236.4, 6: 237.7, 7: 261.6, 8: 299.0, 9: 304.3, 10: 327.0 };
+const MEDIAS = { 1: 168.4, 2: 216.5, 3: 246.6, 4: 255.8, 5: 271.1, 6: 271.2, 7: 293.6, 8: 333.6, 9: 334.8, 10: 362.0 };
 
 const base = fs.readFileSync("manobras.js", "utf8") + ";" + fs.readFileSync("scripts.js", "utf8");
 function carregar(arquivo, age) {

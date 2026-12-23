@@ -53,7 +53,7 @@ function Rimururu() {
         Foco: 4,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Throw, Back Roll Throw, Disengage, Slide Kick, Chi Kun Healing, Balance, Wall Spring, Ice Blast, Wall, Freeze Strike, Stone, Missile Reflection, Stomach Pump",
+        ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Throw, Back Roll Throw, Disengage, Slide Kick, Chi Kun Healing, Balance, Wall Spring, Ice Blast, Wall, Chill Touch, Stone, Missile Reflection, Stomach Pump",
         Combos: "Faca Jumping Fierce para Faca Fierce para Throw (Dizzy), Faca Jumping Fierce para Wall para Slide Kick (Dizzy), Jumping Fierce para Stomach Pump (Dizzy)",
         Gloria: 6,
         Honra: 7,
