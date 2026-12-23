@@ -57,7 +57,7 @@ function AlsionBreakers() {
         Honra: 6,
         Chi: 9,
         ForcaVontade: 6,
-        Saude: 16,
+        Saude: 17,
         Divisao: "Duelistas",
         Posto: 8
     };

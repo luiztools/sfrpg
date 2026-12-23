@@ -52,7 +52,7 @@ function RilaBreakers() {
         Honra: 5,
         Chi: 2,
         ForcaVontade: 7,
-        Saude: 16,
+        Saude: 17,
         Divisao: "Duelistas",
         Posto: 8
     };

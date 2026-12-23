@@ -58,7 +58,7 @@ function TiaBreakers() {
         Honra: 7,
         Chi: 6,
         ForcaVontade: 6,
-        Saude: 16,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 8
     };
