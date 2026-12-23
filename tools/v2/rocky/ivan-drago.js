@@ -31,7 +31,7 @@ function IvanDrago() {
         Intimidacao: 5,
         Perspicacia: 2,
         Manha: 1,
-        Labia: 1,
+        Labia: 0,
         LutaCega: 2,
         Lideranca: 2,
         Conducao: 3,

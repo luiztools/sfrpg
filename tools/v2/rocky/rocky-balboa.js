@@ -8,6 +8,9 @@ function RockyBalboa() {
     antecedentes[5] = newCaracteristica("Staff", 3);
     antecedentes[6] = newCaracteristica("Recursos", 3);
 
+    const talentos = [];
+    talentos[0] = newCaracteristica("Instrução", 3);
+
     const lutador = {
         Nome: "Rocky Balboa",
         Estilo: "Boxe",
@@ -27,22 +30,23 @@ function RockyBalboa() {
         Percepcao: 4,
         Inteligencia: 2,
         Raciocinio: 4,
-        Prontidao: 2,
+        Prontidao: 3,
         Interrogacao: 2,
         Intimidacao: 2,
         Perspicacia: 3,
-        Manha: 1,
+        Manha: 3,
         Labia: 1,
         LutaCega: 3,
-        Lideranca: 2,
+        Lideranca: 3,
         Seguranca: 1,
-        Sobrevivencia: 1,
+        Sobrevivencia: 2,
         Furtividade: 1,
         Investigacao: 1,
         Medicina: 1,
         Arena: 2,
-        Estilos: 2,
+        Estilos: 3,
         Antecedentes: antecedentes,
+        NovosTalentos: talentos,
         Soco: 5,
         Chute: 0,
         Bloqueio: 5,

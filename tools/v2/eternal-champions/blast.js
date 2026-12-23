@@ -25,7 +25,7 @@ function Blast() {
         Percepcao: 4,
         Inteligencia: 3,
         Raciocinio: 4,
-        Prontidao: 2,
+        Prontidao: 4,
         Interrogacao: 3,
         Intimidacao: 3,
         Perspicacia: 1,

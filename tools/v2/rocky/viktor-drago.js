@@ -34,7 +34,7 @@ function ViktorDrago() {
         Perspicacia: 1,
         Manha: 2,
         LutaCega: 1,
-        Lideranca: 1,
+        Lideranca: 0,
         Conducao: 2,
         Seguranca: 1,
         Sobrevivencia: 3,

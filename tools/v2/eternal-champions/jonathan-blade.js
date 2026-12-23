@@ -7,6 +7,9 @@ function JonathanBlade() {
     antecedentes[4] = newCaracteristica("Artefato (Bracelete Congelante)", 3);
     antecedentes[5] = newCaracteristica("Artefato (Bracelete de Choque)", 3);
 
+    const conhecimentos = [];
+    conhecimentos[0] = newCaracteristica("Linguística", 2);
+
     return {
         Nome: "Jonathan Blade",
         Estilo: "Kung Fu (Kenpo)",
@@ -29,7 +32,7 @@ function JonathanBlade() {
         Intimidacao: 4,
         Perspicacia: 2,
         Manha: 3,
-        Labia: 0,
+        Labia: 1,
         LutaCega: 0,
         Conducao: 3,
         Lideranca: 3,
@@ -43,6 +46,7 @@ function JonathanBlade() {
         Misterios: 1,
         Estilos: 1,
         Antecedentes: antecedentes,
+        NovosConhecimentos: conhecimentos,
         Soco: 3,
         Chute: 3,
         Bloqueio: 4,

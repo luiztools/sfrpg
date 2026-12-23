@@ -12,6 +12,12 @@ function JettaMaxx() {
     const armas = [];
     armas[0] = "Bumerangue Arremessado";
 
+    const pericias = [];
+    pericias[0] = newCaracteristica("Disfarce", 2);
+
+    const conhecimentos = [];
+    conhecimentos[0] = newCaracteristica("Linguística", 3);
+
     return {
         Nome: "Jetta Maxx",
         Estilo: "Silat",
@@ -48,6 +54,8 @@ function JettaMaxx() {
         Misterios: 1,
         Estilos: 3,
         Antecedentes: antecedentes,
+        NovosConhecimentos: conhecimentos,
+        NovasPericias: pericias,
         Soco: 5,
         Chute: 3,
         Bloqueio: 2,

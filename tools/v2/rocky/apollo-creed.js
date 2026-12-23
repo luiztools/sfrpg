@@ -10,9 +10,13 @@ function ApolloCreed() {
 
     const talentos = [];
     talentos[0] = newCaracteristica("Administrar", 2);
+    talentos[1] = newCaracteristica("Instrução", 2);
 
     const conhecimentos = [];
     conhecimentos[0] = newCaracteristica("Linguística", 1);
+
+    const pericias = [];
+    pericias[0] = newCaracteristica("Publicidade", 4);
 
     const lutador = {
         Nome: "Apollo Creed",
@@ -35,7 +39,7 @@ function ApolloCreed() {
         Raciocinio: 5,
         Prontidao: 3,
         Intimidacao: 3,
-        Perspicacia: 3,
+        Perspicacia: 4,
         Manha: 3,
         Labia: 4,
         LutaCega: 2,
@@ -49,6 +53,7 @@ function ApolloCreed() {
         NovosTalentos: talentos,
         NovosConhecimentos: conhecimentos,
         Antecedentes: antecedentes,
+        NovasPericias: pericias,
         Soco: 5,
         Chute: 0,
         Bloqueio: 4,

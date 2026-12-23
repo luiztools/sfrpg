@@ -10,6 +10,7 @@ function AdonisCreed() {
 
     const conhecimentos = [];
     conhecimentos[0] = newCaracteristica("Linguística", 1);
+    conhecimentos[1] = newCaracteristica("Finanças", 2);
 
     const lutador = {
         Nome: "Adonis Creed",
@@ -32,7 +33,7 @@ function AdonisCreed() {
         Raciocinio: 4,
         Prontidao: 2,
         Intimidacao: 2,
-        Perspicacia: 4,
+        Perspicacia: 3,
         Manha: 3,
         Labia: 2,
         LutaCega: 2,

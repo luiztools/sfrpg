@@ -26,7 +26,7 @@ function RavenGindhar() {
         Prontidao: 3,
         Interrogacao: 0,
         Intimidacao: 0,
-        Perspicacia: 4,
+        Perspicacia: 2,
         Manha: 0,
         Labia: 2,
         LutaCega: 2,

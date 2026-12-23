@@ -7,6 +7,15 @@ function Senador() {
     antecedentes[4] = newCaracteristica("Staff", 1);
     antecedentes[5] = newCaracteristica("Fama", 3);
 
+    const talentos = [];
+    talentos[0] = newCaracteristica("Administrar", 4);
+
+    const pericias = [];
+    pericias[0] = newCaracteristica("Publicidade", 3);
+
+    const conhecimentos = [];
+    conhecimentos[0] = newCaracteristica("Direito", 3);
+
     return {
         Nome: "Senador",
         Estilo: "Savate",
@@ -40,9 +49,12 @@ function Senador() {
         Computador: 2,
         Investigacao: 2,
         Medicina: 0,
-        Misterios: 1,
+        Misterios: 0,
         Estilos: 1,
         Antecedentes: antecedentes,
+        NovosConhecimentos: conhecimentos,
+        NovasPericias: pericias,
+        NovosTalentos: talentos,
         Soco: 2,
         Chute: 5,
         Bloqueio: 2,
