@@ -5,7 +5,7 @@ Complementa a skill `personagem-sfrpg`: o que estiver lá vale aqui, e estas reg
 ## Origem e crédito
 
 - **A adaptação foi refeita pelo site** (decisão do usuário em dez/2026): a autoria é do SF RPG Brasil, e o material antigo (cenários alternativos **Darkstalkers: The Chaos Tower** e **Darkstalkers: Resurrection**, de Milton César, com revisão de Eric "Musashi" Souza, Odmir Fortes e Felipe Vasconcellos) **não é mais creditado**. Não cite esses nomes nos posts nem nas fichas.
-- **Crédito obrigatório no fim de todo post e de toda seção da franquia** (posts de personagem, `darkstalkers-rpg`, `criatura-sobrenatural`, habilidades), em itálico, antes das imagens e banners finais, sempre com este texto (um só por post, sem "Fontes"): `<em>Adaptação não-oficial feita pelo site SF RPG Brasil baseada nos jogos da franquia Darkstalkers. Os personagens e marcas pertencem aos seus autores. Ajude o site: não copie sem linkar a página.</em>`. Seções inseridas em outros posts (como "Manobras com Mascotes" no post `mascote` e as armas novas em `armas-de-fogo` e `armas-brancas`) hoje têm a versão curta antiga ("Veja mais em Darkstalkers RPG"); confira-as ao mexer nelas.
+- **Crédito obrigatório no fim de todo post e de toda seção da franquia** (posts de personagem, `darkstalkers-rpg`, `criatura-sobrenatural`, habilidades), em itálico, antes das imagens e banners finais, sempre com este texto (um só por post, sem "Fontes"): `<em>Adaptação não-oficial feita pelo site SF RPG Brasil baseada nos jogos da franquia Darkstalkers. Os personagens e marcas pertencem aos seus autores. Ajude o site: não copie sem linkar a página.</em>`.
 
 ## Posts da franquia
 
@@ -15,6 +15,7 @@ Complementa a skill `personagem-sfrpg`: o que estiver lá vale aqui, e estas reg
 
 ## Ficha
 
+- **Sem menção à fonte:** nenhum post com a tag `darkstalkers` pode citar "suplemento", "netbook" ou "Shotokan RPG" (decisão do usuário em dez/2026); fale em "adaptação" ou "Darkstalkers RPG". Confira com a busca nos posts da tag (`term_taxonomy_id` 330).
 - **Tags (obrigatórias):** todo post desta adaptação (personagens, `darkstalkers-rpg`, `criatura-sobrenatural` etc.) leva a tag `darkstalkers` (`term_taxonomy_id` 330). Todo personagem com o antecedente Criatura Sobrenatural (em qualquer versão da ficha) leva também a tag `criatura sobrenatural` (`term_taxonomy_id` 341), assim como o post `criatura-sobrenatural`.
 - **Botão de planilha:** `planilha-darkstalkers` (anexo 17355, `uploads/2026/12/planilha-darkstalkers.jpg`, 200x50, enviado pelo usuário; nunca o `planilha` genérico 13516) em todo personagem desta franquia, `title="Planilha em Darkstalkers"` (ou `"Planilha de <nome>"` nas fichas agrupadas), link `_character.php?name=darkstalkers/<slug>`, com `age` nas fichas agrupadas (`q-bee.js`: sem `age`, a Q-Bee; `age=q-bee` e `soul-bee`; `hsien-ko-e-mei-ling.js`: sem `age`, a Hsien-Ko; `age=hsien-ko` e `mei-ling`; `huitzil.js`: sem `age`, o Huitzil; `age=phobos`, o Soldado Phobos).
 - `Cronica: "Darkstalkers"`. Cronologia: ano de referência **1994** (Darkstalkers: The Night Warriors), formato "1483 (511 anos em Darkstalkers)"; datas muito antigas ou variáveis ficam sem idade ("2664 a.C.").

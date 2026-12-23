@@ -57,7 +57,7 @@ function SouthsideJim() {
         ForcaVontade: 6,
         Saude: 10,
         Divisao: "Livre",
-        Posto: 1
+        Posto: 2
     };
 }
 

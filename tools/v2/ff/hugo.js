@@ -168,7 +168,7 @@ function Andore() {
         Misterios: 0,
         Estilos: 0,
         Antecedentes: antecedentes,
-        Soco: 2,
+        Soco: 1,
         Chute: 2,
         Bloqueio: 0,
         Apresamento: 4,
@@ -180,7 +180,7 @@ function Andore() {
         Honra: 0,
         Chi: 1,
         ForcaVontade: 4,
-        Saude: 15,
+        Saude: 8,
         Divisao: "Tradicional",
         Posto: 1
     };

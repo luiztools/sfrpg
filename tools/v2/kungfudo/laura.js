@@ -1,7 +1,7 @@
 function LauraKungFuDoFighting() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Fama", 3);
-    antecedentes[1] = newCaracteristica("Recursos", 2);
+    antecedentes[1] = newCaracteristica("Recursos", 3);
 
     const laura = {
         Nome: "Laura",
@@ -14,9 +14,9 @@ function LauraKungFuDoFighting() {
         Forca: 2,
         Destreza: 5,
         Vigor: 3,
-        Carisma: 5,
+        Carisma: 4,
         Manipulacao: 1,
-        Aparencia: 4,
+        Aparencia: 3,
         Percepcao: 3,
         Inteligencia: 2,
         Raciocinio: 3,
@@ -32,28 +32,28 @@ function LauraKungFuDoFighting() {
         Seguranca: 0,
         Furtividade: 0,
         Sobrevivencia: 2,
-        Arena: 3,
+        Arena: 1,
         Computador: 0,
         Investigacao: 0,
         Medicina: 0,
-        Misterios: 2,
+        Misterios: 1,
         Estilos: 2,
         Antecedentes: antecedentes,
         Soco: 0,
-        Chute: 3,
+        Chute: 2,
         Bloqueio: 0,
         Apresamento: 0,
         Esportes: 3,
         Foco: 3,
-        ManobrasEspeciais: "Double Hit Kick, Backflip Kick, Cartwheel Kick, Handstand Kick, Jump",
-        Combos: "Cartwheel Kick para Backflip Kick;",
+        ManobrasEspeciais: "Double Hit Kick, Backflip Kick, Cartwheel Kick, Jump",
+        Combos: "",
         Gloria: 2,
         Honra: 1,
         Chi: 2,
         ForcaVontade: 8,
         Saude: 10,
         Divisao: "",
-        Posto: 2
+        Posto: 1
     };
     return laura;
 }

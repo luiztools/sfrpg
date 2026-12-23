@@ -299,7 +299,10 @@ function calcXP(char) {
     char.PPCriacao = ppCriacaoManobras + char.BonusPoder;
     const ppTotal = ppManobras.reduce((t, pp) => t + pp, 0);
     char.XPManobras = calcXPManobra(ppTotal - maiorSomaAte(ppManobras, char.PPCriacao));
-    char.XPCombos = calcXPCombos(char.Combos);
+    //os Pontos de Poder da criação que sobram das manobras compram combos, 1 cada (cobrem os de maior XP); o resto é XP
+    const sobra = char.PPCriacao - maiorSomaAte(ppManobras, char.PPCriacao);
+    char.XPCombos = (char.Combos || "").split(/[,;]/).map(calcXPCombo).filter(Boolean).sort((a, b) => b - a)
+        .slice(sobra).reduce((t, xp) => t + xp, 0);
 
     //bônus de atributo vale para físicos, mentais ou sociais: usa a divisão que dá o menor XP total;
     //Cibernético ganha também 1 ponto extra para um atributo físico ou mental (o que der menor XP)
@@ -587,8 +590,9 @@ function calcPC(char) {
      * Técnicas = peso 3: as três maiores de ataque (Soco, Chute, Apresamento, Foco e Novas Técnicas) + Bloqueio + Esportes
      *            (Elemental ou Cibernético substituem o Foco se forem maiores;
      *            Híbrido Animal ou Criatura Sobrenatural substituem o menor entre Apresamento e Esportes se forem maiores)
-     * Manobras = PC de cada manobra especial e de cada manobra básica com arma (getPCManobra);
+     * Manobras = PC de cada manobra especial e de cada manobra básica, desarmada ou com arma (getPCManobra);
      *            só as 10 maiores contam (um combate tem 10 turnos); as demais são ignoradas
+     *            Buffs e passivas (isBuffPassiva) somam sempre, fora desse limite
      * Combos = soma os 'para', '2x', '3x' (vale 2) e os dizzy (maiúsculo ou minúsculo) dos combos de maior PC
      *          até 10 manobras executadas (11 aceito); os demais são ignorados (calcComboPC)
      * FdV e Chi = soma x2 (peso 2)
@@ -620,13 +624,19 @@ function calcPC(char) {
     const techniques = ataque.concat([char.Bloqueio || 0, esportes]);
     const techPC = techniques.reduce((a, b) => a + (Number(b) || 0), 0) * 3;
 
-    const manobrasEspeciais = (char.ManobrasEspeciais || "").split(/[,;]/g).filter(m => m && m.trim()) || [];
-
+    const especiais = (char.ManobrasEspeciais || "").split(/[,;]/g).filter(m => m && m.trim()).map(m => normalizarNomeManobra(m));
+    //básicas desarmadas, como aparecem na tabela (as que já estão nas especiais não contam duas vezes)
+    const basicas = typeof getManobrasBasicas === "function" ? getManobrasBasicas(char).filter(m => !especiais.includes(m)) : [];
     const manobrasComArmas = typeof getManobrasComArmas === "function" ? getManobrasComArmas(char) : [];
-    const pcManobras = manobrasEspeciais.map(m => getPCManobra(normalizarNomeManobra(m), char))
+
+    //buffs e passivas não consomem o turno: somam sempre, fora do limite de 10
+    const ehBuff = nome => typeof isBuffPassiva === "function" && !!manobras[nome] && isBuffPassiva(manobras[nome]);
+    const nomes = especiais.concat(basicas);
+    const buffPC = nomes.filter(ehBuff).reduce((total, m) => total + getPCManobra(m, char), 0);
+    const pcManobras = nomes.filter(m => !ehBuff(m)).map(m => getPCManobra(m, char))
         .concat(manobrasComArmas.map(m => calculaPCManobra(m, char)))
         .sort((a, b) => b - a);
-    const manPC = pcManobras.reduce((total, pc, i) => total + (i < 10 ? pc : 0), 0);
+    const manPC = buffPC + pcManobras.reduce((total, pc, i) => total + (i < 10 ? pc : 0), 0);
     const comboPC = calcComboPC(char.Combos);
     const fdvChiPC = ((char.ForcaVontade || 0) + (char.Chi || 0)) * 2;//peso 2
     const saudePC = (char.Saude || 0) * 2;//peso 2

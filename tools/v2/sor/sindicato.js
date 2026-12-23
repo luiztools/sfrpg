@@ -306,11 +306,11 @@ function Hakuyo() {
         Misterios: 0,
         Estilos: 0,
         Antecedentes: antecedentes,
-        Soco: 3,
+        Soco: 2,
         Chute: 3,
-        Bloqueio: 2,
+        Bloqueio: 1,
         Apresamento: 1,
-        Esportes: 2,
+        Esportes: 1,
         Foco: 2,
         ManobrasEspeciais: "Energy Ball, Shadow Kick, Jump",
         Combos: "Jump para Shadow Kick",
@@ -318,7 +318,7 @@ function Hakuyo() {
         Honra: 1,
         Chi: 3,
         ForcaVontade: 4,
-        Saude: 10,
+        Saude: 6,
         Divisao: "Livre",
         Posto: 1
     };
@@ -455,78 +455,6 @@ function BigBen() {
     };
 }
 
-function Biker() {
-    const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Apoio", 1);
-
-    const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Arremesso", 2);
-
-    const pericias = [];
-    pericias[0] = newCaracteristica("Mecânica", 2);
-
-    const armas = [];
-    armas[0] = "Granada";
-
-    return {
-        Nome: "Storm",
-        Estilo: "Briga",
-        Escola: "Ruas da cidade",
-        Jogador: "NPC",
-        Assinatura: "Acelera a moto",
-        Conceito: "Motoqueiro da gangue de Blade",
-        Cronica: "Streets of Rage 2",
-        Equipe: "Sindicato",
-        Time: "Sindicato",
-        Forca: 3,
-        Destreza: 4,
-        Vigor: 3,
-        Carisma: 2,
-        Manipulacao: 2,
-        Aparencia: 2,
-        Percepcao: 2,
-        Inteligencia: 2,
-        Raciocinio: 2,
-        Prontidao: 0,
-        Interrogacao: 0,
-        Intimidacao: 2,
-        Perspicacia: 0,
-        Manha: 2,
-        Labia: 0,
-        LutaCega: 0,
-        Conducao: 4,
-        Lideranca: 0,
-        Seguranca: 1,
-        Furtividade: 1,
-        Sobrevivencia: 0,
-        NovasPericias: pericias,
-        Arena: 0,
-        Computador: 0,
-        Investigacao: 0,
-        Medicina: 0,
-        Misterios: 0,
-        Estilos: 0,
-        Antecedentes: antecedentes,
-        Soco: 3,
-        Chute: 0,
-        Bloqueio: 1,
-        Apresamento: 2,
-        Esportes: 3,
-        Foco: 0,
-        NovasTecnicas: tecnicas,
-        Armas: armas,
-        ManobrasEspeciais: "Power Uppercut, Double Hit Punch, Jump",
-        Combos: "Double Hit Punch para Power Uppercut",
-        Gloria: 1,
-        Honra: 0,
-        Chi: 1,
-        ForcaVontade: 3,
-        Saude: 9,
-        Divisao: "Livre",
-        Posto: 1
-    };
-}
-
 function Raven() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Apoio", 1);
@@ -570,10 +498,10 @@ function Raven() {
         Estilos: 0,
         Antecedentes: antecedentes,
         Soco: 3,
-        Chute: 3,
-        Bloqueio: 2,
+        Chute: 2,
+        Bloqueio: 1,
         Apresamento: 2,
-        Esportes: 2,
+        Esportes: 1,
         Foco: 0,
         ManobrasEspeciais: "Knee Basher, Double Hit Kick, Elbow Smash, Throw",
         Combos: "Double Hit Kick para Elbow Smash",
@@ -581,7 +509,7 @@ function Raven() {
         Honra: 0,
         Chi: 1,
         ForcaVontade: 4,
-        Saude: 10,
+        Saude: 8,
         Divisao: "Livre",
         Posto: 1
     };
@@ -911,8 +839,8 @@ function Palhaco() {
     antecedentes[0] = newCaracteristica("Apoio", 2);
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Faca", 2);
-    tecnicas[1] = newCaracteristica("Arremesso", 2);
+    tecnicas[0] = newCaracteristica("Faca", 1);
+    tecnicas[1] = newCaracteristica("Arremesso", 1);
     tecnicas[2] = newCaracteristica("Bastão", 1);
 
     const armas = [];
@@ -962,7 +890,7 @@ function Palhaco() {
         Chute: 1,
         Bloqueio: 1,
         Apresamento: 1,
-        Esportes: 3,
+        Esportes: 2,
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -972,7 +900,7 @@ function Palhaco() {
         Honra: 0,
         Chi: 2,
         ForcaVontade: 3,
-        Saude: 8,
+        Saude: 6,
         Divisao: "Duelistas",
         Posto: 1
     };
@@ -1022,17 +950,17 @@ function Tiger() {
         Antecedentes: antecedentes,
         Soco: 1,
         Chute: 4,
-        Bloqueio: 3,
+        Bloqueio: 1,
         Apresamento: 1,
-        Esportes: 3,
-        Foco: 1,
+        Esportes: 1,
+        Foco: 0,
         ManobrasEspeciais: "Double Hit Kick, Foot Sweep, Jump",
         Combos: "Double Hit Kick para Double Hit Kick para Roundhouse, Double Hit Kick para Double Hit Kick para Foot Sweep",
         Gloria: 1,
         Honra: 0,
         Chi: 3,
         ForcaVontade: 6,
-        Saude: 10,
+        Saude: 8,
         Divisao: "Livre",
         Posto: 1
     };
@@ -1047,7 +975,7 @@ function Blade() {
     tecnicas[0] = newCaracteristica("Arremesso", 3);
 
     const pericias = [];
-    pericias[0] = newCaracteristica("Mecânica", 3);
+    pericias[0] = newCaracteristica("Reparos", 3);
 
     const armas = [];
     armas[0] = "Granada";
@@ -1682,7 +1610,7 @@ function Dylan() {
         Honra: 0,
         Chi: 1,
         ForcaVontade: 3,
-        Saude: 9,
+        Saude: 8,
         Divisao: "Livre",
         Posto: 1
     };
@@ -1732,9 +1660,9 @@ function Ruby() {
         Antecedentes: antecedentes,
         Soco: 1,
         Chute: 3,
-        Bloqueio: 2,
+        Bloqueio: 1,
         Apresamento: 1,
-        Esportes: 4,
+        Esportes: 3,
         Foco: 0,
         ManobrasEspeciais: "Dive Kick, Backflip, Cartwheel Kick, Jump",
         Combos: "Backflip para Dive Kick",
@@ -1742,7 +1670,7 @@ function Ruby() {
         Honra: 0,
         Chi: 1,
         ForcaVontade: 3,
-        Saude: 9,
+        Saude: 7,
         Divisao: "Livre",
         Posto: 1
     };
@@ -1931,9 +1859,9 @@ function Victoria() {
         Antecedentes: antecedentes,
         Soco: 1,
         Chute: 2,
-        Bloqueio: 2,
+        Bloqueio: 1,
         Apresamento: 1,
-        Esportes: 3,
+        Esportes: 2,
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -1943,7 +1871,7 @@ function Victoria() {
         Honra: 0,
         Chi: 1,
         ForcaVontade: 3,
-        Saude: 9,
+        Saude: 7,
         Divisao: "Duelistas",
         Posto: 1
     };
@@ -2065,8 +1993,8 @@ function ShadowSoR() {
         Misterios: 1,
         Estilos: 1,
         Antecedentes: antecedentes,
-        Soco: 2,
-        Chute: 2,
+        Soco: 1,
+        Chute: 1,
         Bloqueio: 1,
         Apresamento: 1,
         Esportes: 4,
@@ -2127,8 +2055,6 @@ else if (age === 'jack')
     npc = Jack();
 else if (age === 'big-ben')
     npc = BigBen();
-else if (age === 'biker')
-    npc = Biker();
 else if (age === 'raven')
     npc = Raven();
 else if (age === 'kusanagi')

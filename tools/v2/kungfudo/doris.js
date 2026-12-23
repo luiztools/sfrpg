@@ -13,8 +13,8 @@ function DorisKungFuDoFighting() {
         Forca: 2,
         Destreza: 4,
         Vigor: 2,
-        Carisma: 3,
-        Manipulacao: 4,
+        Carisma: 2,
+        Manipulacao: 2,
         Aparencia: 3,
         Percepcao: 3,
         Inteligencia: 4,
@@ -40,19 +40,19 @@ function DorisKungFuDoFighting() {
         Antecedentes: antecedentes,
         Soco: 1,
         Chute: 1,
-        Bloqueio: 1,
+        Bloqueio: 2,
         Apresamento: 0,
         Esportes: 1,
-        Foco: 5,
-        ManobrasEspeciais: "Jump, Fireball, Improved Fireball",
-        Combos: "",
+        Foco: 3,
+        ManobrasEspeciais: "Jump, Fireball",
+        Combos: "Bloqueio para Fireball, Bloqueio para Fierce, Bloqueio para Roundhouse",
         Gloria: 2,
         Honra: 1,
         Chi: 10,
         ForcaVontade: 4,
         Saude: 10,
         Divisao: "",
-        Posto: 2
+        Posto: 1
     };
     return doris;
 }

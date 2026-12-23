@@ -4,12 +4,12 @@
 // Aceita pastas e arquivos .js. Cada arquivo é avaliado em todas as versões (age) que ele testa
 // (`getParameterByName('age') === 'x'` ou `age === 'x'`); versões repetidas (mesmo Nome, Crônica, PC e Posto) saem uma vez.
 // --diff mostra só as versões cujo Posto sugerido difere do atual; --tsv imprime em TSV
-// (pasta, arquivo, age, nome, crônica, PC, Posto atual, Posto sugerido), no formato lido por aplicar.js depois de editado.
+// (pasta, arquivo, age, nome, crônica, PC, Posto atual, Posto sugerido, XP, marcas), no formato lido por aplicar.js depois de editado.
 const vm = require("vm"), fs = require("fs"), path = require("path");
+const { agesProtegidas, lerCapangas, chaveFicha, ehPatente } = require("./protegidas");
 
-// Tabela calibrada em 2026-12-03 (médias de PC por Posto das fichas de v2/rpg e v2/sf, com os Postos 5 e 6 trocados
-// para a progressão ficar crescente). Só recalibre quando o usuário pedir (ver SKILL.md).
-const MEDIAS = { 1: 116.5, 2: 156.5, 3: 184.8, 4: 206.1, 5: 231.3, 6: 238.0, 7: 257.3, 8: 279.2, 9: 301.3, 10: 341.2 };
+// Tabela calibrada em 2026-12-23 (médias de PC por Posto das fichas de v2/rpg e v2/sf). Só recalibre quando o usuário pedir (ver SKILL.md).
+const MEDIAS = { 1: 141.3, 2: 183.7, 3: 211.5, 4: 223.8, 5: 236.4, 6: 237.7, 7: 261.6, 8: 299.0, 9: 304.3, 10: 327.0 };
 
 const base = fs.readFileSync("manobras.js", "utf8") + ";" + fs.readFileSync("scripts.js", "utf8");
 function carregar(arquivo, age) {
@@ -17,10 +17,12 @@ function carregar(arquivo, age) {
     const loc = { href: "http://x/_character.php" + q, search: q };
     const c = { window: { location: loc }, location: loc, document: { addEventListener() {}, getElementById() { return null; } }, console: { log() {}, warn() {}, error() {} } };
     vm.createContext(c);
-    vm.runInContext(base + ";" + fs.readFileSync(arquivo, "utf8").replace(/^﻿/, "") + ";this.n=npc", c);
+    vm.runInContext(base + ";" + fs.readFileSync(arquivo, "utf8").replace(/^﻿/, "") + ";this.n=npc;if(npc)calcXP(npc)", c);
     return c.n;
 }
-function postoSugerido(pc) {
+//XP zero = personagem recém-criado: Posto 1 com certeza; o PC só decide quando há XP gasto
+function postoSugerido(pc, xp) {
+    if (xp <= 0) return 1;
     let melhor = 1;
     for (const k of Object.keys(MEDIAS)) if (Math.abs(MEDIAS[k] - pc) < Math.abs(MEDIAS[melhor] - pc)) melhor = +k;
     return melhor;
@@ -32,8 +34,15 @@ for (const a of args.filter(x => !x.startsWith("--"))) {
     if (fs.statSync(a).isDirectory()) for (const f of fs.readdirSync(a).filter(f => f.endsWith(".js"))) arquivos.push(path.join(a, f));
     else arquivos.push(a);
 }
+(async () => {
+const capangas = await lerCapangas();
+if (!capangas) console.error("!! sem acesso ao blog: capangas NÃO identificados, confira a tag `capanga` de cada um");
+//teto dos capangas (decisão do usuário em 2026-12-23): PC do Genin Matador, o capanga oficial mais forte, e XP do
+//Guerreiro (capangas.js), o segundo
+const teto = { PC: carregar("v2/rpg/genin-matador.js", "-").PC, XPTotal: carregar("v2/rpg/capangas.js", "guerreiro").XPTotal };
 for (const arq of arquivos) {
     const src = fs.readFileSync(arq, "utf8");
+    const protegidas = agesProtegidas(arq, src, a => carregar(arq, a));
     const ages = ["-", ...new Set([...src.matchAll(/===\s*'([^']+)'/g)].map(m => m[1]))];
     const vistos = new Set();
     for (const age of ages) {
@@ -43,10 +52,15 @@ for (const arq of arquivos) {
         const chave = [n.Nome, n.Cronica, n.PC, n.Posto].join("|");
         if (vistos.has(chave)) continue;
         vistos.add(chave);
-        const sug = postoSugerido(n.PC);
-        if (so && sug === +n.Posto) continue;
+        const patente = ehPatente(arq, age), capanga = !patente && !!capangas && capangas.has(chaveFicha(arq, age)), oficial = protegidas.includes(age);
+        //oficial protegida fica como está; capanga é sempre Posto 1, com PC até o do Genin Matador e XP até o do Guerreiro
+        const sug = oficial || patente ? +n.Posto : capanga ? 1 : postoSugerido(n.PC, n.XPTotal);
+        const erroCapanga = capanga && (+n.Posto !== 1 || n.PC > teto.PC || n.XPTotal > teto.XPTotal);
+        const marcas = (oficial ? " [oficial: não alterar sem permissão]" : "") + (capanga ? " [capanga]" : "") + (erroCapanga ? ` !! capanga: Posto 1, PC até ${teto.PC} e XP até ${teto.XPTotal}` : "");
+        if (so && sug === +n.Posto && !erroCapanga) continue;
         const pasta = path.basename(path.dirname(arq)), nome = path.basename(arq);
-        if (tsv) console.log([pasta, nome, age, n.Nome, n.Cronica || "", n.PC, n.Posto, sug].join("\t"));
-        else console.log(`${pasta}/${nome}${age === "-" ? "" : "?age=" + age}  ${n.Nome} (${n.Cronica || "—"})  PC ${n.PC}  Posto ${n.Posto} → sugerido ${sug}`);
+        if (tsv) console.log([pasta, nome, age, n.Nome, n.Cronica || "", n.PC, n.Posto, sug, n.XPTotal, marcas.trim()].join("\t"));
+        else console.log(`${pasta}/${nome}${age === "-" ? "" : "?age=" + age}  ${n.Nome} (${n.Cronica || "—"})  XP ${n.XPTotal}  PC ${n.PC}  Posto ${n.Posto} → sugerido ${sug}${marcas}`);
     }
 }
+})();

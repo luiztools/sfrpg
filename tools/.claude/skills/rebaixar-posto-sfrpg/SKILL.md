@@ -9,6 +9,8 @@ Cada versão de cada ficha perde **1 Posto** (outro número, se o usuário pedir
 
 ## Regras
 
+**Antes de tudo** (decisão do usuário em 2026-12-23; detalhes e lista na skill `posto-sfrpg`): capanga é sempre Posto 1, com PC até o do Genin Matador e XP até o do Guerreiro (quem está abaixo não muda), e não precisa cumprir os mínimos de criação (Saúde de 6 a 10). Oficiais dos livros, capangas ou não, **não são alterados sem permissão** na versão SF2 ou na única versão: o `analisar.js` marca essas fichas e o `--conferir` acusa qualquer mudança nelas (`--autorizado` só com a permissão do usuário). Um pedido genérico ("todos os capangas", "a franquia toda") não é permissão para elas.
+
 Tetos do novo Posto P:
 
 - Glória + Honra ≤ 2 × P

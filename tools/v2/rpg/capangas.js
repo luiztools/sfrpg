@@ -430,7 +430,7 @@ function Motoqueiro() {
     const antecedentes = [];
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Arremesso", 2);
+    tecnicas[0] = newCaracteristica("Arremesso", 1);
 
     const pericias = [];
     pericias[0] = newCaracteristica("Reparos", 2);
@@ -482,8 +482,8 @@ function Motoqueiro() {
         Soco: 3,
         Chute: 0,
         Bloqueio: 1,
-        Apresamento: 2,
-        Esportes: 3,
+        Apresamento: 1,
+        Esportes: 2,
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -560,10 +560,10 @@ function MartialArtist() {
         Gloria: 1,
         Honra: 1,
         Chi: 2,
-        ForcaVontade: 3,
+        ForcaVontade: 1,
         Saude: 9,
         Divisao: "Duelistas",
-        Posto: 2
+        Posto: 1
     };
 }
 

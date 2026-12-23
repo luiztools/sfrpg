@@ -506,7 +506,7 @@ function BlackElmer() {
         Honra: 0,
         Chi: 2,
         ForcaVontade: 5,
-        Saude: 10,
+        Saude: 7,
         Divisao: "Livre",
         Posto: 1
     };
@@ -565,7 +565,7 @@ function HammerTerhune() {
         Honra: 0,
         Chi: 2,
         ForcaVontade: 5,
-        Saude: 10,
+        Saude: 7,
         Divisao: "Livre",
         Posto: 1
     };
@@ -624,7 +624,7 @@ function WrenchTerhune() {
         Honra: 0,
         Chi: 2,
         ForcaVontade: 5,
-        Saude: 10,
+        Saude: 7,
         Divisao: "Livre",
         Posto: 1
     };

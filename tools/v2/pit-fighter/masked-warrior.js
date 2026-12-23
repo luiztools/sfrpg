@@ -54,7 +54,7 @@ function MaskedWarrior() {
         ForcaVontade: 7,
         Saude: 11,
         Divisao: "Livre",
-        Posto: 2
+        Posto: 3
     };
 }
 

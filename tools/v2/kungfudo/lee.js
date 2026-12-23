@@ -1,6 +1,6 @@
 function LeeKungFuDoFighting() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Recursos", 1);
+    antecedentes[0] = newCaracteristica("Recursos", 2);
     antecedentes[1] = newCaracteristica("Arena", 1);
     antecedentes[2] = newCaracteristica("Sensei", 3);
 
@@ -12,7 +12,7 @@ function LeeKungFuDoFighting() {
         Assinatura: "Chuta o ar",
         Conceito: "",
         Cronica: "Kung Fu Do Fighting",
-        Forca: 3,
+        Forca: 4,
         Destreza: 5,
         Vigor: 3,
         Carisma: 2,
@@ -33,12 +33,12 @@ function LeeKungFuDoFighting() {
         Seguranca: 0,
         Furtividade: 3,
         Sobrevivencia: 0,
-        Arena: 2,
+        Arena: 1,
         Computador: 0,
         Investigacao: 1,
         Medicina: 0,
-        Misterios: 2,
-        Estilos: 3,
+        Misterios: 1,
+        Estilos: 1,
         Antecedentes: antecedentes,
         Soco: 0,
         Chute: 3,
@@ -54,7 +54,7 @@ function LeeKungFuDoFighting() {
         ForcaVontade: 6,
         Saude: 10,
         Divisao: "",
-        Posto: 2
+        Posto: 1
     };
 
     return lee;

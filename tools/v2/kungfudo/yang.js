@@ -1,6 +1,6 @@
 function YangKungFuDoFighting() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Aliados", 1);
+    antecedentes[0] = newCaracteristica("Aliados", 3);
     antecedentes[1] = newCaracteristica("Recursos", 2);
     antecedentes[2] = newCaracteristica("Staff", 2);
 
@@ -33,28 +33,28 @@ function YangKungFuDoFighting() {
         Seguranca: 1,
         Furtividade: 2,
         Sobrevivencia: 2,
-        Arena: 2,
+        Arena: 1,
         Computador: 0,
         Investigacao: 0,
-        Medicina: 2,
-        Misterios: 2,
-        Estilos: 2,
+        Medicina: 1,
+        Misterios: 1,
+        Estilos: 1,
         Antecedentes: antecedentes,
         Soco: 0,
         Chute: 2,
-        Bloqueio: 0,
+        Bloqueio: 2,
         Apresamento: 0,
         Esportes: 1,
-        Foco: 5,
-        ManobrasEspeciais: "Jump, Fireball, Repeating Fireball",
-        Combos: "",
+        Foco: 3,
+        ManobrasEspeciais: "Jump, Fireball",
+        Combos: "Bloqueio para Fireball",
         Gloria: 2,
         Honra: 1,
         Chi: 5,
         ForcaVontade: 5,
         Saude: 10,
         Divisao: "",
-        Posto: 2
+        Posto: 1
     };
 
     return yang;

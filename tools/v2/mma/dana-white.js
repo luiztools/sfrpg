@@ -45,7 +45,7 @@ function DanaWhite() {
         Chute: 1,
         Bloqueio: 2,
         Apresamento: 1,
-        Esportes: 3,
+        Esportes: 2,
         Foco: 0,
         NovasTecnicas: [],
         ManobrasEspeciais: "Jump, Power Uppercut",
@@ -53,7 +53,7 @@ function DanaWhite() {
         Gloria: 6,
         Honra: 3,
         Chi: 1,
-        ForcaVontade: 6,
+        ForcaVontade: 2,
         Saude: 10,
         Divisao: "Nenhuma",
         Posto: 1

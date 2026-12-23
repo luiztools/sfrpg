@@ -5,6 +5,7 @@
 //       compara com as fichas do git (ref, padrão HEAD): exige Posto N abaixo (padrão 1), PC na faixa, tetos,
 //       mesmas manobras, combos e armas, nenhum pré-requisito novo descumprido e nenhum atributo alterado
 const vm = require("vm"), fs = require("fs"), path = require("path"), cp = require("child_process");
+const { agesProtegidas } = require("../../posto-sfrpg/scripts/protegidas");
 const base = fs.readFileSync("manobras.js", "utf8") + ";" + fs.readFileSync("scripts.js", "utf8");
 // faixas de PC por Posto: as mesmas médias da skill posto-sfrpg
 const MEDIAS = eval("(" + /const MEDIAS = (\{.*?\});/.exec(fs.readFileSync(".claude/skills/posto-sfrpg/scripts/calcular.js", "utf8"))[1] + ")");
@@ -68,6 +69,8 @@ function custos(c, npc) {
 const calc = (c, npc) => { c.alvo = JSON.parse(JSON.stringify(npc)); return vm.runInContext("calcPC(alvo).PC", c); };
 
 const args = process.argv.slice(2);
+const autorizado = args.includes("--autorizado");
+if (autorizado) args.splice(args.indexOf("--autorizado"), 1);
 const conferir = args.includes("--conferir");
 const opcao = (nome, padrao) => { const i = args.indexOf(nome); if (i < 0) return padrao; const v = args[i + 1]; if (v === undefined || v.startsWith("--") || v.startsWith("v2/")) { args.splice(i, 1); return padrao; } args.splice(i, 2); return v; };
 const queda = +opcao("--queda", 1), ref = opcao("--conferir", "HEAD");
@@ -76,9 +79,12 @@ let falhas = 0;
 for (const arq of arquivos) {
     const atuais = versoes(fs.readFileSync(arq, "utf8"));
     const antigas = conferir ? versoes(cp.execSync(`git show ${ref}:./${arq}`, { encoding: "utf8" })) : [];
+    const fonte = fs.readFileSync(arq, "utf8");
+    const protegidas = autorizado ? [] : agesProtegidas(arq, fonte, a => carregar(fonte, a).n);
     for (const { age, c } of atuais) {
         const n = c.n, rotulo = `${arq}${age === "-" ? "" : "?age=" + age}`;
         if (!conferir) {
+            if (protegidas.includes(age)) { console.log(`\n${rotulo} ${n.Nome}: OFICIAL PROTEGIDA, não alterar sem permissão`); continue; }
             const p = n.Posto - queda, [min, max] = faixa(p), custo = custos(c, n);
             console.log(`\n${rotulo} ${n.Nome} [${n.Estilo}] PC ${n.PC} Posto ${n.Posto} → ${p} (PC ${min}-${max}) | G+H ${n.Gloria}+${n.Honra} Chi+FdV ${n.Chi}+${n.ForcaVontade} (máx ${2 * p}) Saúde ${n.Saude} (máx ${9 + p}) | maior custo Chi ${custo.Chi} FdV ${custo.FdV}`);
             console.log("  técnicas atual/mínimo: " + minimos(c, n).map(([t, v, m]) => `${t} ${v}/${m}`).join(", "));
@@ -87,6 +93,12 @@ for (const arq of arquivos) {
             continue;
         }
         const antes = antigas.find(v => v.age === age).c, a = antes.n, erros = [];
+        if (protegidas.includes(age)) {
+            const mudou = JSON.stringify(a) !== JSON.stringify(n);
+            if (mudou) falhas++;
+            console.log(`${mudou ? "!!" : "OK"} ${rotulo}: oficial protegida${mudou ? " FOI ALTERADA (só com permissão: --autorizado)" : ", sem mudança"}`);
+            continue;
+        }
         const p = a.Posto - queda, [min, max] = faixa(p);
         if (n.Posto !== p) erros.push(`Posto ${n.Posto}, esperado ${p}`);
         if (n.PC < min || n.PC > max) erros.push(`PC ${n.PC} fora de ${min}-${max}`);

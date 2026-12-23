@@ -13,7 +13,7 @@
         Jogador: "",
         Assinatura: "sorri...",
         Conceito: "Empresário corrupto",
-        Cronica: "",
+        Cronica: "Alto Risco",
         Equipe: "Shadaloo",
         Time: "",
         Forca: 2,

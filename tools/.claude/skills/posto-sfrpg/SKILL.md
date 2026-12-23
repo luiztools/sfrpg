@@ -5,30 +5,41 @@ description: Calcula e revisa o Posto das fichas de personagem do sfrpg.com.br p
 
 # Cálculo de Posto (SF RPG Brasil)
 
-O Posto mede o status do lutador no circuito. Quando a fonte não define o Posto, ou quando o usuário pede uma revisão, ele sai do **PC da ficha** (`calcPC` em `scripts.js`, que mede a eficiência em combate): fica o Posto cuja média de PC na tabela abaixo está mais perto do PC do personagem. Depois aplique as regras de teto e as exceções da franquia.
+O Posto mede o status do lutador no circuito. Quando a fonte não define o Posto, ou quando o usuário pede uma revisão, veja **primeiro o XP da ficha** (`calcXP`, `XPTotal`): **XP zero é Posto 1 com certeza**, qualquer que seja o PC (decisão do usuário em 2026-12-23). Só com XP maior que zero o Posto sai do **PC da ficha** (`calcPC` em `scripts.js`, que mede a eficiência em combate): fica o Posto cuja média de PC na tabela abaixo está mais perto do PC do personagem. Depois aplique as regras de teto e as exceções da franquia.
 
 ## Tabela de referência (fixa)
 
-Calibrada em 2026-12-03, depois da revisão das regras de PC (manobras: dano +3 por hit, movimento + 3, efeitos especiais; ficha: atributos físicos peso 3, técnicas peso 3 só nas três maiores de ataque + Bloqueio + Esportes, Saúde/Chi/FdV peso 2), com as médias de PC por Posto das fichas `.js` de `v2/rpg/` (`?age=sf2`) e `v2/sf/` (versão `age=sf2`, que é a SF2 ou a SF4; quem não tem nenhuma das duas entra com a versão mais fraca), **com os valores dos Postos 5 e 6 trocados** para a progressão ficar crescente (decisão do usuário). Os números ficam fixos: não recalcule a cada uso.
+Calibrada em 2026-12-23 **só com personagens oficiais dos livros** (decisão do usuário): as versões protegidas de `scripts/protegidas.js`, sem capangas. As médias saíram crescentes, sem precisar de ajuste. Os números ficam fixos: não recalcule a cada uso.
 
 | Posto | PC médio | Faixa de PC que dá esse Posto |
 |---|---|---|
-| 1 | 116,5 | até 136 |
-| 2 | 156,5 | 137 a 170 |
-| 3 | 184,8 | 171 a 195 |
-| 4 | 206,1 | 196 a 218 |
-| 5 | 231,3 | 219 a 234 |
-| 6 | 238,0 | 235 a 247 |
-| 7 | 257,3 | 248 a 268 |
-| 8 | 279,2 | 269 a 290 |
-| 9 | 301,3 | 291 a 321 |
-| 10 | 341,2 | 322 ou mais |
+| 1 | 141,3 | até 162 |
+| 2 | 183,7 | 163 a 197 |
+| 3 | 211,5 | 198 a 217 |
+| 4 | 223,8 | 218 a 230 |
+| 5 | 236,4 | 231 a 237 |
+| 6 | 237,7 | 238 a 249 |
+| 7 | 261,6 | 250 a 280 |
+| 8 | 299,0 | 281 a 301 |
+| 9 | 304,3 | 302 a 315 |
+| 10 | 327,0 | 316 ou mais |
 
-Os mesmos números estão em `MEDIAS`, no script `calcular.js`. **Recalibrar** só quando o usuário pedir (ou quando as regras de PC mudarem): recalcule as médias de `v2/rpg/` (`?age=sf2`) e `v2/sf/` (versão `age=sf2` = SF2/SF4; sem ela, a versão mais fraca), mostre-as ao usuário, corrija com ele as inversões (um Posto com média menor que a do Posto anterior) e atualize esta tabela e o `MEDIAS` juntos.
+Os mesmos números estão em `MEDIAS`, no script `calcular.js`. **Recalibrar** só quando o usuário pedir (ou quando as regras de PC mudarem): rode `node .claude/skills/posto-sfrpg/scripts/calibrar.js` (só oficiais, nunca fichas não oficiais nem capangas), mostre as médias ao usuário, corrija com ele as inversões (um Posto com média menor que a do Posto anterior) e atualize esta tabela e o `MEDIAS` juntos.
+
+## Antes de tudo: capangas e oficiais dos livros (decisão do usuário em 2026-12-23)
+
+- **Capanga (tag `capanga`) é sempre Posto 1**, com PC até o do **Genin Matador** (`v2/rpg/genin-matador.js`), o capanga oficial mais forte do jogo, e XP até o do **Guerreiro** (`capangas.js?age=guerreiro`, o segundo mais forte, 14 XP). Quem passar pode ser rebaixado até esses valores; quem estiver abaixo está na faixa e não precisa mudar. Exceção: as patentes ninja (Chunin e Jonin Matador, de `genin-matador.js`, são mais fortes que o Genin pela lore; o Chunin de `ninjas.js`, não oficial, fica entre o Genin e o Jonin do mesmo arquivo). A faixa de PC por Posto da tabela não vale para capanga, que não entra em recalibração. O `calcular.js` identifica os capangas pelas planilhas ligadas nos posts com a tag e avisa (`!!`) quem não está com Posto 1 ou passa do PC ou do XP do Genin Matador.
+- **Personagens oficiais dos livros, capangas ou não, não podem ser alterados sem permissão** (nada na ficha, não só o Posto) na versão SF2 ou, se só têm uma, nessa versão. Arquivos com vários personagens contam como vários. A lista está em `scripts/protegidas.js`:
+  - os 16 lutadores de Street Fighter 2 (`v2/sf/`), na versão SF2;
+  - em `v2/rpg/`: capangas, a-coisa, agente-especial, aka-zahn, alexander, arslan, arthur-parkington, asseclas-shadaloo, brett-e-natalie-hanson, castor-mitaxis, chimu-nihon, criatura-de-visoes, crusher, dhakmar, diablo, dragon-rising, drakis, dulcinea, dunatis, excalibur-producoes, extreme, forca-excessiva, gamal-qebesenef, genin-matador, gibson-girl, jackie-quace, jacques-desroche, jaq, jason-carahan, jean-lemonte, kai, karen-corr, kiritan, kraken, lady-kahn, massacre-anel-triplo, matrix, mercadores-negros, mestre-takashi, mestre-xaudo, meteora, midnight, mr-ray, ninjas, o-molusco, os-corvos, os-pressagios, paco-juarez, phoenix-bright, policial, praetorian, punhos-de-relampago, ravana, rix, robo-de-elite, rolling-thunder, rosa-radioativa, sai, samson-jr, sarah-lewis, shade, shadow-fist, shan-lung, soldados, ssslussthukha, venice, war-house, yuki-takada;
+  - só a ficha de SF1: `edu`, `kiet`, `korlov` e `raj`;
+  - só a versão SF2: `naldo`, `ravi` e `ybytu`.
+- **Não são oficiais**, apesar de estarem nesses arquivos: Chunin e Jonin Matador; o Chunin e o Ninja (Shuriken) de `ninjas.js`; o Martial Artist e o Motoqueiro de `capangas.js`; o Roger McRee (criado pelo usuário).
+- A proteção vale acima das regras abaixo. Se uma delas pedir mudança numa ficha protegida, **pergunte antes**; com a permissão, use `--autorizado` no `aplicar.js` e no `analisar.js`.
 
 ## Regras
 
-1. **Posto da fonte vale mais que o PC.** Se o livro, o PDF ou o suplemento define o Posto, ele fica, salvo decisão do usuário registrada no `REGRAS.md` da franquia. Exemplos fixados pelo usuário: os 16 lutadores de SF2 na versão SF2 (Ryu 10, os outros 9, valores do livro oficial; **jamais mudam**, nem em recalibração da tabela ou mudança nas regras de PC: o `aplicar.js` recusa gravar se o Posto da versão SF2 deles mudar; ver `v2/sf/REGRAS.md`); A Coisa Que Não Devia Existir, Posto 6 (`v2/rpg/REGRAS.md`).
+1. **Posto da fonte vale mais que o PC.** Se o livro, o PDF ou o suplemento define o Posto, ele fica, salvo decisão do usuário registrada no `REGRAS.md` da franquia. Exemplos fixados pelo usuário: os 16 lutadores de SF2 na versão SF2 (Ryu e Vega 10, os outros 9, valores do livro oficial, salvo M. Bison, 9 no livro e 10 no site por decisão do usuário; **jamais mudam**, nem em recalibração da tabela ou mudança nas regras de PC: o `aplicar.js` recusa gravar se o Posto da versão SF2 deles mudar; ver `v2/sf/REGRAS.md`); A Coisa Que Não Devia Existir, Posto 6 (`v2/rpg/REGRAS.md`).
 2. **Teto padrão de 8** para Posto calculado pelo PC: 9 é só para a elite mundial e 10 é raríssimo, e PC alto sozinho não basta. Cada franquia pode ter regra própria de quem chega a 9 ou 10 (chefes, Hero Team, número de jogos...): **leia sempre o `REGRAS.md` da pasta** antes de aplicar. **Regra geral (decisão do usuário em 2026-11-30): o protagonista de uma franquia que já participou de pelo menos 3 jogos (contados até o jogo da versão) libera o Posto 10, se tiver PC para isso**, mesmo onde o `REGRAS.md` reserva o 10 aos chefes (ex.: Liu Kang MK4/MKX, Sol Badguy, Billy e Jimmy Lee, Demitri e Morrigan, Kairi em Fighting EX, Jago). Em revisões, o usuário pode suspender o teto; isso vale só para aquela revisão.
 3. **Posto 0 não se usa:** quem estiver com Posto 0 recebe o Posto calculado (decisão do usuário em 2026-11-30).
 4. **Ordem dos jogos:** um mesmo personagem, em versões diferentes, nunca cai de Posto em um jogo mais novo nem sobe de Posto em um jogo mais antigo; o Posto pode ficar igual. A ordem é a da cronologia da franquia (ex.: SF1 < Alpha < SF2/SF4 < SF5/SF3 < SF6; Tekken `tk1` < `tk3` < `tk4` < `tk8`; AoF/FF < KoF < Garou). Só vale outra coisa se houver exceção no `REGRAS.md` da pasta do personagem (ex.: M. Bison, mais forte na Alpha que na SF2). Se o PC pedir o contrário, iguale o Posto da versão em conflito ao da versão vizinha ou consulte o usuário.
