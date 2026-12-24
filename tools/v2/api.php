@@ -1,19 +1,25 @@
 <?php
-// API de manobras do SF RPG Brasil: junta manobras.js (modificadores e regras de cálculo,
-// Pontos de Poder (PP) e pré-requisitos (PR)) com manobras-meta.js (dados dos posts) e entrega em JSON.
+// API do SF RPG Brasil: junta manobras.js (modificadores e regras de cálculo, Pontos de Poder (PP) e
+// pré-requisitos (PR)) com manobras-meta.js (dados dos posts) e scripts.js (Chi e FdV iniciais dos estilos) e entrega em JSON.
 //
-// Parâmetros (todos opcionais, combináveis):
-//   nome    = parte do nome, sem diferenciar maiúsculas nem acentos (ex.: ?nome=dragon)
-//   exato   = 1 para exigir o nome completo (ex.: ?nome=Jump&exato=1)
-//   tecnica = técnica da manobra (categoria do post, ex.: ?tecnica=soco); também casa com a técnica do cálculo de dano
-//   oficial = 1 (só oficiais da White Wolf) ou 0 (só não oficiais)
-//   lang    = en-US para os valores em inglês (nomes dos campos não mudam); o padrão é português.
-//             Descrição e Sistema vêm de manobras-meta-en.js; o Resumo e os termos, de manobras-en.js
+// Parâmetros (em inglês; todos opcionais, combináveis):
+//   resource  = maneuvers (padrão): Manobras Especiais | styles: estilos de luta, com Chi e FdV iniciais e a lista de manobras (custo em Pontos de Poder, do campo PP)
+//               | characters: personagens (nome completo, estilo, país, posto e link do post); exige ao menos um de name, style, country e rank
+//   name      = parte do nome (de manobra, estilo ou personagem), sem diferenciar maiúsculas nem acentos (ex.: ?name=dragon)
+//   exact     = 1 para exigir o nome completo (ex.: ?name=Jump&exact=1)
+//   technique = (só maneuvers) técnica da manobra (categoria do post, ex.: ?technique=soco); também casa com a técnica do cálculo de dano
+//   official  = em maneuvers, styles e characters: 1 só oficiais da White Wolf, 0 só não oficiais (em characters não basta para a busca)
+//   style, country, rank = (só characters) parte do estilo, parte do país (em português ou inglês) e posto (1 a 10)
+//   lang      = en-US para os valores em inglês (inclusive os nomes dos campos); o padrão é português.
+//               (os nomes dos campos também vêm em inglês: Name, Technique, PowerPoints, InitialChi...).
+//               Descrição e Sistema vêm de manobras-meta-en.js; o Resumo e os termos, de manobras-en.js
 //
 // Exemplos:
-//   /tools/v2/_maneuvers.php
-//   /tools/v2/_maneuvers.php?nome=dragon%20punch
-//   /tools/v2/_maneuvers.php?tecnica=foco&oficial=1
+//   /tools/v2/api.php?name=dragon%20punch
+//   /tools/v2/api.php?technique=foco&official=1
+//   /tools/v2/api.php?resource=styles
+//   /tools/v2/api.php?resource=styles&name=shotokan
+//   /tools/v2/api.php?resource=characters&style=shotokan&country=japao&rank=9
 
 const BASE_URL = 'https://www.sfrpg.com.br/';
 // manobras-meta.js usa nomes curtos (Ofc, Tec, Desc, Sis); a API devolve os longos (Oficial, Tecnica, Descricao, Sistema)
@@ -166,6 +172,7 @@ const TERMOS_EN = [
     'Força de Vontade' => 'Willpower',
     'Outros' => 'Others',
     'Estilos Armados' => 'Weapon Styles',
+    'Ou' => 'Or',
     'Um' => 'One',
     'Dois' => 'Two',
     'Três' => 'Three',
@@ -271,6 +278,36 @@ function estruturaEn($v, $en)
     return $r;
 }
 
+// com lang=en-US os nomes dos campos da resposta também vêm em inglês
+const CAMPOS_EN = [
+    'Nome' => 'Name', 'Oficial' => 'Official', 'Tecnica' => 'Technique', 'TecnicaDano' => 'DamageTechnique',
+    'PreRequisitos' => 'Prerequisites', 'PontosPoder' => 'PowerPoints', 'Descricao' => 'Description', 'Sistema' => 'System',
+    'Resumo' => 'Summary', 'Imagem' => 'Image', 'ModVel' => 'SpeedMod', 'ModDano' => 'DamageMod', 'ModMov' => 'MovementMod',
+    'FdV' => 'Willpower', 'Alcance' => 'Range', 'Vantagens' => 'Advantages', 'Desvantagens' => 'Disadvantages', 'PC' => 'CP',
+    'ChiInicial' => 'InitialChi', 'FdVInicial' => 'InitialWillpower', 'Manobras' => 'Maneuvers', 'Exceto' => 'Except',
+    'manobras' => 'maneuvers', 'estilos' => 'styles', 'personagens' => 'characters',
+    'Estilo' => 'Style', 'Pais' => 'Country', 'Posto' => 'Rank',
+];
+function camposEn($lista)
+{
+    $r = [];
+    foreach ($lista as $k => $v) $r[is_string($k) && isset(CAMPOS_EN[$k]) ? CAMPOS_EN[$k] : $k] = $v;
+    return $r;
+}
+function respostaEn($r)
+{
+    $r = camposEn($r);
+    foreach (['maneuvers', 'styles', 'characters'] as $c) {
+        if (!isset($r[$c])) continue;
+        $r[$c] = array_map(function ($i) {
+            $i = camposEn($i);
+            if (isset($i['Maneuvers'])) $i['Maneuvers'] = array_map('camposEn', $i['Maneuvers']);
+            return $i;
+        }, $r[$c]);
+    }
+    return $r;
+}
+
 // devolve ['total' => N, 'manobras' => [...]] conforme os parâmetros (os mesmos da URL), ou null se os dados não puderem ser lidos
 function consultarManobras(array $p)
 {
@@ -285,10 +322,10 @@ function consultarManobras(array $p)
     $ingles = isset($p['lang']) && is_string($p['lang']) && stripos($p['lang'], 'en') === 0;
     $en = $ingles ? lerObjetoJs($pasta . '/manobras-en.js', 'MANOBRAS_EN') : null;
     $metaEn = $ingles ? lerObjetoJs($pasta . '/manobras-meta-en.js', 'manobrasMetaEn') : null;
-    $fNome = isset($p['nome']) ? semAcento($p['nome']) : '';
-    $fExato = !empty($p['exato']);
-    $fTecnica = isset($p['tecnica']) ? semAcento($p['tecnica']) : '';
-    $fOficial = isset($p['oficial']) && $p['oficial'] !== '' ? (bool)(int)$p['oficial'] : null;
+    $fNome = isset($p['name']) ? semAcento($p['name']) : '';
+    $fExato = !empty($p['exact']);
+    $fTecnica = isset($p['technique']) ? semAcento($p['technique']) : '';
+    $fOficial = isset($p['official']) && $p['official'] !== '' ? (bool)(int)$p['official'] : null;
 
     $resultado = [];
     foreach ($manobras as $nome => $calc) {
@@ -344,16 +381,151 @@ function consultarManobras(array $p)
         $resultado[] = $item;
     }
 
-    return ['total' => count($resultado), 'manobras' => $resultado];
+    $r = ['total' => count($resultado), 'manobras' => $resultado];
+    return $ingles ? respostaEn($r) : $r;
+}
+
+// estilos de luta: Chi e FdV iniciais (chiFdVEstilos, em scripts.js) e manobras com o custo em Pontos de Poder (campo PP do manobras.js)
+function consultarEstilos(array $p)
+{
+    $pasta = __DIR__ . '/..';
+    $manobras = lerObjetoJs(arquivoJs($pasta, 'manobras'), 'manobras');
+    $arquivoScripts = arquivoJs($pasta, 'scripts');
+    $estilos = lerObjetoJs($arquivoScripts, 'chiFdVEstilos');
+    $meta = lerObjetoJs($pasta . '/estilos-meta.js', 'estilosMeta'); // slug do post e imagem de cada estilo
+    if (!is_array($manobras) || !is_array($estilos)) return null;
+    if (!is_array($meta)) $meta = [];
+    // "Estilos Armados" nos PP vale para os estilos de estilosArmados (scripts.js)
+    $armados = [];
+    if (preg_match('/estilosArmados\s*=\s*\[([^\]]*)\]/', (string)@file_get_contents($arquivoScripts), $m))
+        if (preg_match_all('/"([^"]+)"/', $m[1], $nomes)) $armados = $nomes[1];
+
+    $ingles = isset($p['lang']) && is_string($p['lang']) && stripos($p['lang'], 'en') === 0;
+    $en = $ingles ? lerObjetoJs($pasta . '/manobras-en.js', 'MANOBRAS_EN') : null;
+    $fNome = isset($p['name']) ? semAcento($p['name']) : '';
+    $fExato = !empty($p['exact']);
+    $fOficial = isset($p['official']) && $p['official'] !== '' ? (bool)(int)$p['official'] : null;
+
+    $resultado = [];
+    foreach ($estilos as $nome => $ini) {
+        if ($meta && !isset($meta[$nome])) continue; // especializações com Chi/FdV próprios (Wrestling (Glimae)) não são estilos do site
+        $oficial = isset($meta[$nome]['Ofc']) ? (bool)$meta[$nome]['Ofc'] : null;
+        if ($fOficial !== null && $oficial !== $fOficial) continue;
+        $nomes = [semAcento($nome)];
+        if ($ingles) $nomes[] = semAcento(termoEn($nome, $en));
+        if ($fNome !== '') {
+            $achou = false;
+            foreach ($nomes as $n) if ($fExato ? $n === $fNome : strpos($n, $fNome) !== false) $achou = true;
+            if (!$achou) continue;
+        }
+        $lista = [];
+        foreach ($manobras as $manobra => $calc) {
+            foreach (isset($calc['PP']) ? $calc['PP'] : [] as $pp) {
+                $custo = null;
+                if (isset($pp[$nome]) && is_int($pp[$nome])) $custo = $pp[$nome];
+                elseif (isset($pp['Estilos Armados']) && is_int($pp['Estilos Armados']) && in_array($nome, $armados, true)) $custo = $pp['Estilos Armados'];
+                if ($custo === null) continue;
+                $item = ['Nome' => $ingles ? termoEn($manobra, $en) : $manobra, 'PontosPoder' => $custo];
+                if (isset($pp['Exceto'])) $item['Exceto'] = $pp['Exceto']; // especializações que perderam esta manobra do estilo
+                $lista[] = $item;
+                break;
+            }
+        }
+        $slug = isset($meta[$nome]['ID']) ? $meta[$nome]['ID'] : null;
+        $link = $slug ? BASE_URL . 'post/' . $slug : null;
+        if ($link && $ingles) $link .= '?lang=en-US'; // o idioma da requisição vale nos links da resposta
+        $resultado[] = [
+            'Nome' => $nome,
+            'Slug' => $slug,
+            'Link' => $link,
+            'Imagem' => urlCompleta(isset($meta[$nome]['Img']) ? $meta[$nome]['Img'] : null),
+            'Oficial' => $oficial,
+            'ChiInicial' => $ini['Chi'],
+            'FdVInicial' => $ini['FdV'],
+            'Manobras' => $lista,
+        ];
+    }
+    $r = ['total' => count($resultado), 'estilos' => $resultado];
+    return $ingles ? respostaEn($r) : $r;
+}
+
+// países dos posts de personagens (campo "País:", que pode ter complemento: "EUA (Metro City)", "China?") em inglês
+const PAISES_EN = [
+    'EUA' => 'USA', 'Japão' => 'Japan', 'China' => 'China', 'Reino Unido' => 'United Kingdom', 'Rússia' => 'Russia', 'Brasil' => 'Brazil',
+    'França' => 'France', 'Coreia do Sul' => 'South Korea', 'Tailândia' => 'Thailand', 'Itália' => 'Italy', 'Alemanha' => 'Germany',
+    'México' => 'Mexico', 'Austrália' => 'Australia', 'Espanha' => 'Spain', 'Índia' => 'India', 'Canadá' => 'Canada', 'Egito' => 'Egypt',
+    'Irlanda' => 'Ireland', 'Grécia' => 'Greece', 'Turquia' => 'Turkey', 'Suécia' => 'Sweden', 'Quênia' => 'Kenya', 'Mônaco' => 'Monaco',
+    'Escócia' => 'Scotland', 'Arábia Saudita' => 'Saudi Arabia', 'Ucrânia' => 'Ukraine', 'Suíça' => 'Switzerland', 'Inglaterra' => 'England',
+    'Polônia' => 'Poland', 'Polo Norte' => 'North Pole', 'Noruega' => 'Norway', 'Mongólia' => 'Mongolia', 'Holanda' => 'Netherlands',
+    'Filipinas' => 'Philippines', 'Emirados Árabes' => 'United Arab Emirates', 'EAU' => 'UAE', 'Desconhecido' => 'Unknown', 'desconhecido' => 'Unknown',
+    'Edenia' => 'Edenia', 'Edênia' => 'Edenia', 'Makai' => 'Makai', 'Venezuela' => 'Venezuela', 'Trinidad e Tobago' => 'Trinidad and Tobago',
+    'Síria' => 'Syria', 'Sérvia' => 'Serbia', 'Romênia' => 'Romania', 'País de Gales' => 'Wales', 'Paquistão' => 'Pakistan',
+    'Papua-Nova Guiné' => 'Papua New Guinea', 'Panamá' => 'Panama', 'Malásia' => 'Malaysia', 'Iraque' => 'Iraq', 'Hungria' => 'Hungary',
+    'Colômbia' => 'Colombia', 'Bélgica' => 'Belgium', 'Bulgária' => 'Bulgaria', 'Bulgaria' => 'Bulgaria', 'Peru' => 'Peru', 'Jamaica' => 'Jamaica',
+    'Taiwan' => 'Taiwan', 'Hong Kong' => 'Hong Kong', 'Kuwait' => 'Kuwait', 'Madagascar' => 'Madagascar', 'Atlântida' => 'Atlantis',
+];
+// troca o nome do país no começo do texto (o complemento entre parênteses e o "?" ficam como estão)
+function paisEn($texto)
+{
+    if (!is_string($texto)) return $texto;
+    foreach (PAISES_EN as $pt => $en)
+        if (preg_match('/^' . preg_quote($pt, '/') . '(?![\p{L}])/u', $texto)) return $en . substr($texto, strlen($pt));
+    return $texto;
+}
+
+// personagens (personagens-meta.js, gerado por .claude/skills/personagem-sfrpg/scripts/personagens_meta.py): exige ao menos um filtro
+function consultarPersonagens(array $p)
+{
+    $pasta = __DIR__ . '/..';
+    $ingles = isset($p['lang']) && is_string($p['lang']) && stripos($p['lang'], 'en') === 0;
+    $fNome = isset($p['name']) && is_string($p['name']) ? semAcento($p['name']) : '';
+    $fEstilo = isset($p['style']) && is_string($p['style']) ? semAcento($p['style']) : '';
+    $fPais = isset($p['country']) && is_string($p['country']) ? semAcento($p['country']) : '';
+    $fPosto = isset($p['rank']) && $p['rank'] !== '' ? (int)$p['rank'] : null;
+    $fOficial = isset($p['official']) && $p['official'] !== '' ? (bool)(int)$p['official'] : null;
+    if ($fNome === '' && $fEstilo === '' && $fPais === '' && $fPosto === null)
+        return ['erro' => $ingles ? 'Pass at least one of: name, style, country, rank (official only narrows the search)' : 'Informe ao menos um dos parâmetros: name, style, country, rank (official só restringe a busca)'];
+    $meta = lerObjetoJs($pasta . '/personagens-meta.js', 'personagensMeta');
+    if (!is_array($meta)) return null;
+
+    $resultado = [];
+    foreach ($meta as $slug => $m) {
+        $pais = isset($m['Pais']) ? $m['Pais'] : null;
+        if ($fNome !== '' && strpos(semAcento($m['Nome']), $fNome) === false) continue;
+        if ($fEstilo !== '' && ($m['Estilo'] === null || strpos(semAcento($m['Estilo']), $fEstilo) === false)) continue;
+        if ($fPosto !== null && $m['Posto'] !== $fPosto) continue;
+        $oficial = !empty($m['Ofc']);
+        if ($fOficial !== null && $oficial !== $fOficial) continue;
+        if ($fPais !== '') { // vale o nome em português ou em inglês
+            if ($pais === null) continue;
+            if (strpos(semAcento($pais), $fPais) === false && strpos(semAcento(paisEn($pais)), $fPais) === false) continue;
+        }
+        $link = BASE_URL . 'post/' . $slug;
+        if ($ingles) $link .= '?lang=en-US'; // o idioma da requisição vale nos links da resposta
+        $resultado[] = [
+            'Nome' => $m['Nome'],
+            'Slug' => $slug,
+            'Link' => $link,
+            'Estilo' => $m['Estilo'],
+            'Pais' => $ingles ? paisEn($pais) : $pais,
+            'Posto' => $m['Posto'],
+            'Oficial' => $oficial,
+        ];
+    }
+    $r = ['total' => count($resultado), 'personagens' => $resultado];
+    return $ingles ? respostaEn($r) : $r;
 }
 
 if (!defined('SFRPG_MCP')) {
     header('Content-Type: application/json; charset=utf-8');
     header('Access-Control-Allow-Origin: *');
-    $resposta = consultarManobras($_GET);
-    if ($resposta === null) {
+    $recurso = isset($_GET['resource']) ? $_GET['resource'] : 'maneuvers';
+    $resposta = $recurso === 'styles' ? consultarEstilos($_GET) : ($recurso === 'characters' ? consultarPersonagens($_GET) : consultarManobras($_GET));
+    if (isset($resposta['erro'])) {
+        http_response_code(400);
+    } elseif ($resposta === null) {
         http_response_code(500);
-        $resposta = ['erro' => 'Não foi possível ler manobras.js ou manobras-meta.js'];
+        $resposta = ['erro' => 'Não foi possível ler os dados (manobras.js, manobras-meta.js, scripts.js)'];
     }
     echo json_encode($resposta, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT);
 }

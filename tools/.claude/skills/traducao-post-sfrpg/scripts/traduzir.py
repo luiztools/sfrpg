@@ -103,7 +103,7 @@ def carregar(dirt, nome, padrao):
 
 def extrair(dirt, slugs):
     os.makedirs(os.path.join(dirt, 'pacotes'), exist_ok=True); os.makedirs(os.path.join(dirt, 'tr'), exist_ok=True)
-    if slugs: filtro = "p.post_name IN (%s)" % ','.join(hexa(s) for s in slugs)
+    if slugs: filtro = "p.post_name IN (%s)" % ','.join(hexa(s) + ' COLLATE utf8mb4_unicode_ci' for s in slugs)
     else: filtro = PENDENTE
     posts = baixar(dirt, filtro)
     gl = glossario()

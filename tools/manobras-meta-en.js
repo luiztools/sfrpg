@@ -1,4 +1,4 @@
-﻿// Descrição e Sistema das manobras em inglês, tirados dos posts traduzidos; usado pela API v2/_maneuvers.php (?lang=en-US).
+﻿// Descrição e Sistema das manobras em inglês, tirados dos posts traduzidos; usado pela API v2/api.php (?lang=en-US).
 // Gerado por .claude/skills/traducao-post-sfrpg/scripts/meta_en.py: não edite à mão. Não é minificado.
 const manobrasMetaEn = {
 	"Jab": {"Sis": "Basic"},

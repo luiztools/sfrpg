@@ -61,4 +61,4 @@ const chaveFicha = (arquivo, age) => `${path.basename(path.dirname(path.resolve(
 
 const ehPatente = (arquivo, age) => PATENTES.includes(chaveFicha(arquivo, age));
 
-module.exports = { agesProtegidas, lerCapangas, chaveFicha, ehPatente };
+module.exports = { agesProtegidas, lerCapangas, chaveFicha, ehPatente, SF2_16, OFICIAIS_RPG, FIXAS_SF1, FIXAS_SF2 };

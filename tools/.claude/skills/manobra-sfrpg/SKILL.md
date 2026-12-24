@@ -1,6 +1,6 @@
 ---
 name: manobra-sfrpg
-description: Cadastra uma Manobra Especial nova no sfrpg.com.br — entrada em manobras.js (com cálculo de PC) e em manobras-meta.js (dados do post servidos pela API v2/_maneuvers.php), post do blog como rascunho, imagem, e atualização das listas da técnica, de Movimentos Comuns e dos posts de estilo, além das fichas que usam a manobra e da versão em inglês (post, listas e texto da ficha). Use quando o usuário pedir para cadastrar, adicionar, criar ou adaptar uma manobra especial, colar o texto de uma manobra (Pré-requisitos, Pontos de Poder, Sistema, Custo...) ou ajustar listas de manobras dos posts de técnicas e estilos.
+description: Cadastra uma Manobra Especial nova no sfrpg.com.br — entrada em manobras.js (com cálculo de PC) e em manobras-meta.js (dados do post servidos pela API v2/api.php), post do blog como rascunho, imagem, e atualização das listas da técnica, de Movimentos Comuns e dos posts de estilo, além das fichas que usam a manobra e da versão em inglês (post, listas e texto da ficha). Use quando o usuário pedir para cadastrar, adicionar, criar ou adaptar uma manobra especial, colar o texto de uma manobra (Pré-requisitos, Pontos de Poder, Sistema, Custo...) ou ajustar listas de manobras dos posts de técnicas e estilos.
 ---
 
 # Cadastro de Manobra Especial (SF RPG Brasil)
@@ -89,7 +89,7 @@ Quando o usuário mandar correções uma por mensagem, aplique cada uma e siga e
 
 ## manobras-meta.js e API
 
-`manobras-meta.js` (mesma pasta do `manobras.js`, UTF-8 **com BOM**, tabs) guarda os dados de cada manobra que vêm do post (campos com nomes curtos para o arquivo ficar menor: `Ofc`, `Tec`, `Desc`, `Sis`; a API devolve `Oficial`, `Tecnica`, `Descricao`, `Sistema`), com **as mesmas chaves, na mesma ordem e nos mesmos blocos de técnica** do `manobras.js`. A API `v2/_maneuvers.php` lê os dois arquivos a cada requisição e junta tudo em JSON. **Sempre que uma manobra for adicionada, editada (no `manobras.js` ou no post: pré-requisitos, descrição, Sistema, imagem, nome/slug) ou excluída, atualize `manobras-meta.js` junto** (os Pontos de Poder e os pré-requisitos ficam nos campos `PP` e `PR` do `manobras.js`, não no meta, porque as fichas carregam só o `manobras.js`: o `PR` é usado pelo parâmetro `buff` da ficha), envie por FTP e confira a API. O `_maneuvers.php` só precisa mudar se a estrutura dos campos mudar.
+`manobras-meta.js` (mesma pasta do `manobras.js`, UTF-8 **com BOM**, tabs) guarda os dados de cada manobra que vêm do post (campos com nomes curtos para o arquivo ficar menor: `Ofc`, `Tec`, `Desc`, `Sis`; a API devolve `Oficial`, `Tecnica`, `Descricao`, `Sistema`), com **as mesmas chaves, na mesma ordem e nos mesmos blocos de técnica** do `manobras.js`. A API `v2/api.php` lê os dois arquivos a cada requisição e junta tudo em JSON. **Sempre que uma manobra for adicionada, editada (no `manobras.js` ou no post: pré-requisitos, descrição, Sistema, imagem, nome/slug) ou excluída, atualize `manobras-meta.js` junto** (os Pontos de Poder e os pré-requisitos ficam nos campos `PP` e `PR` do `manobras.js`, não no meta, porque as fichas carregam só o `manobras.js`: o `PR` é usado pelo parâmetro `buff` da ficha), envie por FTP e confira a API. O `api.php` só precisa mudar se a estrutura dos campos mudar.
 
 ```js
 	"Dragon Punch": {
@@ -118,9 +118,9 @@ node --check manobras-meta.js && node -e 'const vm=require("vm"),fs=require("fs"
 node minificar.js   # a API lê o manobras-meta-<ts>.min.js mais recente
 wp_ftp_put manobras-meta.js public/tools/manobras-meta.js
 wp_ftp_minificados
-curl -s "https://www.sfrpg.com.br/tools/v2/_maneuvers.php?nome=<Nome>&exato=1"
+curl -s "https://www.sfrpg.com.br/tools/v2/api.php?name=<Nome>&exact=1"
 ```
-Parâmetros da API: `nome` (parte do nome, sem acento/maiúsculas), `exato=1`, `tecnica` (categoria ou técnica do dano, ex.: `soco`, `bastao`) e `oficial=1|0`. A resposta traz os campos do `manobras-meta.js` (com `ID` como `Slug`, `Img` como `Imagem` completa e `Link`), os modificadores do `manobras.js` (`ModVel`, `ModDano`, `ModMov`, `Chi`, `FdV`, `Alcance`, `Vantagens`, `Desvantagens`, `PC`: os nomes longos de antes; no `manobras.js` são `Vel`, `Dano`, `Mov`, `Alc`, `Vant`, `Desv`), `PontosPoder` (o `PP` do `manobras.js`), `PreRequisitos` (o `PR` do `manobras.js`), `TecnicaDano` (o `Tec` do `manobras.js`) e `Resumo` (o `Sis` do `manobras.js`).
+Parâmetros da API: `name` (parte do nome, sem acento/maiúsculas), `exact=1`, `technique` (categoria ou técnica do dano, ex.: `soco`, `bastao`) e `official=1|0` (todos em inglês; `resource=styles` devolve os estilos com Chi/FdV iniciais e as manobras de cada um, pelo `PP`). A resposta traz os campos do `manobras-meta.js` (com `ID` como `Slug`, `Img` como `Imagem` completa e `Link`), os modificadores do `manobras.js` (`ModVel`, `ModDano`, `ModMov`, `Chi`, `FdV`, `Alcance`, `Vantagens`, `Desvantagens`, `PC`: os nomes longos de antes; no `manobras.js` são `Vel`, `Dano`, `Mov`, `Alc`, `Vant`, `Desv`), `PontosPoder` (o `PP` do `manobras.js`), `PreRequisitos` (o `PR` do `manobras.js`), `TecnicaDano` (o `Tec` do `manobras.js`) e `Resumo` (o `Sis` do `manobras.js`).
 
 ## Post da manobra
 
@@ -269,4 +269,4 @@ Só quando o usuário pedir. Mensagem curta em português (ex.: "manobra Multipl
 ## API em inglês
 
 A API responde em inglês com `?lang=en-US`. A Descrição e o Sistema vêm do `manobras-meta-en.js`, gerado dos posts traduzidos: depois de publicar o inglês do post (e de atualizar o `manobras-meta.js`), rode em `tools/`
-`python3 .claude/skills/traducao-post-sfrpg/scripts/meta_en.py` e envie com `wp_ftp_put manobras-meta-en.js public/tools/manobras-meta-en.js`. O script lista os trechos que não achou no post: traduza-os em `.claude/skills/traducao-post-sfrpg/manual.json` e rode de novo. Termo novo de pré-requisito ou Pontos de Poder vai em `TERMOS_EN`, no `v2/_maneuvers.php`. Na exclusão de uma manobra, rodar o script de novo já a tira do arquivo.
+`python3 .claude/skills/traducao-post-sfrpg/scripts/meta_en.py` e envie com `wp_ftp_put manobras-meta-en.js public/tools/manobras-meta-en.js`. O script lista os trechos que não achou no post: traduza-os em `.claude/skills/traducao-post-sfrpg/manual.json` e rode de novo. Termo novo de pré-requisito ou Pontos de Poder vai em `TERMOS_EN`, no `v2/api.php`. Na exclusão de uma manobra, rodar o script de novo já a tira do arquivo.

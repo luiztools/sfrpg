@@ -1,11 +1,11 @@
 // Minifica manobras.js, manobras-meta.js e scripts.js em <nome>-AAAAMMDDhhmm.min.js (horário de São Paulo)
-// e aponta para eles v2/_framework.html, gerador.html e personagem.html (v2/_maneuvers.php acha o mais recente sozinho).
+// e aponta para eles v2/_framework.html, gerador.html e personagem.html (v2/api.php acha o mais recente sozinho).
 // O timestamp no nome substitui o cache-buster ?date=. Arquivo cuja minificação não mudou mantém o nome antigo;
 // as versões minificadas anteriores são apagadas da pasta (no servidor, wp_ftp_minificados do wp.sh sobe as novas e apaga as antigas).
 //
 // Uso (na pasta tools/): node minificar.js
 //
-// Só mangle (-m), sem compress: o compress troca true por !0 e quebra a leitura do objeto em v2/_maneuvers.php.
+// Só mangle (-m), sem compress: o compress troca true por !0 e quebra a leitura do objeto em v2/api.php.
 // O BOM do UTF-8 é mantido no arquivo minificado, como nos originais.
 const fs = require("fs");
 const path = require("path");

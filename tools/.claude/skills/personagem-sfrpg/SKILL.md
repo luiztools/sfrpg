@@ -29,7 +29,14 @@ Para gerar, extrair, converter e publicar imagens, use a skill `imagem-sfrpg`.
 8. **Inserir o post como rascunho** direto no banco. Ver "Banco".
 9. **Atualizar as listas cruzadas** (armas, estilos, mascote, Forças Especiais...). Ver "Listas cruzadas".
 10. **Versão em inglês** (sempre): do post do personagem e de todo post publicado que foi alterado. Ver "Versão em inglês".
-11. **Informar ao usuário** o link de edição `https://www.sfrpg.com.br/wp-admin/post.php?post=<ID>&action=edit` e todas as dúvidas de uma vez no final.
+11. **Atualizar o meta da API de personagens** (`personagens-meta.js`, que alimenta `resource=characters` da API `v2/api.php` e a ferramenta `search_characters` do MCP: nome completo, país, estilo, Posto e oficial). Depois de criar ou alterar personagem (ficha, Estilo, Posto, linha `País:` ou o título do post), rode a partir de `tools/`:
+    ```sh
+    source .claude/skills/personagem-sfrpg/scripts/wp.sh; wp_db_open
+    python3 .claude/skills/personagem-sfrpg/scripts/personagens_meta.py "$WP_CNF"; wp_db_close
+    wp_ftp_put personagens-meta.js public/tools/personagens-meta.js
+    ```
+    O script lê só posts **publicados** com a tag `personagem` e com link de planilha (`_character.php?name=`); post sem planilha (grupo, genérico) não entra (rascunho também não): se o post ainda é rascunho, rode de novo quando o usuário publicar e avise-o disso no fim. Não edite o `personagens-meta.js` à mão. Estilo e Posto vêm da versão padrão da ficha; `Ofc` (oficial) vem da lista das fichas protegidas (`posto-sfrpg/scripts/protegidas.js`).
+12. **Informar ao usuário** o link de edição `https://www.sfrpg.com.br/wp-admin/post.php?post=<ID>&action=edit` e todas as dúvidas de uma vez no final.
 
 O usuário prefere receber **todas as dúvidas juntas no fim** da geração, em vez de interromper a cada personagem. Quando ele mandar correções em sequência (uma por mensagem, enquanto você trabalha), aplique cada uma e siga em frente.
 
@@ -199,7 +206,7 @@ wp_db_close   # sempre; o my.cnf contém a senha
 - **Categoria:** "Personagens" (`term_taxonomy_id` 20).
 - **Tags (post_tag) obrigatórias em todo post de personagem:**
   - `personagem`;
-  - o **país** do campo "País", em minúsculas e sem acento (`japao`, `eua`, `coreia do sul`, `oriente medio`, `hong kong`...). Todo post deve ter a linha `<strong>País:</strong> X`; em posts antigos sem o campo, deduza o país pela história (ou por informação canônica óbvia) e insira a linha antes do primeiro parágrafo da história. Se não for possível presumir, não crie nem o campo nem a tag;
+  - o **país** do campo "País", em minúsculas e sem acento (`japao`, `eua`, `coreia do sul`, `oriente medio`, `hong kong`...). Todo post deve ter a linha `<strong>País:</strong> X`; em posts antigos sem o campo, deduza o país pela história (ou por informação canônica óbvia) e insira a linha antes do primeiro parágrafo da história. Mriganka (país da Shadaloo, de M. Bison e Seth) leva a tag `mriganka`. Se não for possível presumir, não crie nem o campo nem a tag;
   - **cada estilo** do campo `Estilo` da ficha, em todas as versões, separando os combinados (`"Forças Especiais (Bojutsu)"` → `forcas especiais` e `bojutsu`), em minúsculas e sem acento, usando o nome que já existe como tag (ex.: Kickboxing → `kickboxe`, Ninjutsu → `ninjitsu`, Muay Thai → `thai kickboxe`);
   - `cibernetico` (`term_taxonomy_id` 50) se tem o antecedente Cibernético em qualquer versão da ficha (inclusive personagens sem ficha .js cuja planilha no post traz o antecedente);
   - `artefato` (`term_taxonomy_id` 348) se tem um ou mais antecedentes Artefato em qualquer versão da ficha (e não leva `cibernetico` só por causa de equipamento);

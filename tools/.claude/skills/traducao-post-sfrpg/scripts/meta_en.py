@@ -60,7 +60,7 @@ def main():
             else: res.setdefault(nome, {})[campo] = '\n'.join(trad)
     j = lambda x: json.dumps(x, ensure_ascii=False)
     with open('manobras-meta-en.js', 'w', encoding='utf-8-sig') as f:
-        f.write('// Descrição e Sistema das manobras em inglês, tirados dos posts traduzidos; usado pela API v2/_maneuvers.php (?lang=en-US).\n'
+        f.write('// Descrição e Sistema das manobras em inglês, tirados dos posts traduzidos; usado pela API v2/api.php (?lang=en-US).\n'
                 '// Gerado por .claude/skills/traducao-post-sfrpg/scripts/meta_en.py: não edite à mão. Não é minificado.\n'
                 'const manobrasMetaEn = {\n')
         for nome, c in res.items():

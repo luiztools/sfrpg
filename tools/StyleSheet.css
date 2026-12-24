@@ -213,6 +213,36 @@ img
     }
 }
 
+/* smartphones: texto da ficha e das tabelas maior (a página é desenhada para 800px e o celular a mostra encolhida) */
+@media (max-width: 840px) {
+    .planilha:not(:has(.cartas)) td,
+    .planilha:not(:has(.cartas)) .ArialPadrao,
+    #seletorIdioma {
+        font-size: 17px;
+    }
+    .planilha .ArialBlackBlack,
+    .planilha .ArialBlackBlack tr td,
+    .planilha .ArialBlackBlack td,
+    .planilha .ArialBlackRed,
+    .planilha .arialBlack,
+    .planilha .ArialBlack,
+    .planilha .ArialBlack a {
+        font-size: 17px;
+    }
+    /* no celular "cursive" vira uma fonte itálica difícil de ler: campos preenchidos e tabelas em sans-serif */
+    .planilha .ArialBlack,
+    .planilha .ArialBlack a,
+    .planilha .ArialPadrao,
+    .planilha .ArialPadrao tr td,
+    #tbCalculada td,
+    #tbCalculada td a,
+    #tbBuffs td,
+    #tbBuffs td a {
+        font-family: Arial, Helvetica, sans-serif;
+        font-style: normal;
+    }
+}
+
 /* coluna Especial da tabela de manobras: texto longo resumido, expande ao clicar */
 #tbCalculada td.especial-longa {
     cursor: pointer;
