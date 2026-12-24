@@ -612,8 +612,28 @@ function semModificador(valor) {
 	return typeof valor === "string" && ["", "-", "nenhum"].includes(valor.trim().toLowerCase());
 }
 
+//links da coluna Especial no texto em inglês: uma passada só, para não trocar palavras dentro dos links já criados
+const LINKS_SISTEMA_EN = [["Strength", "forca", "STR"], ["Dexterity", "destreza", "DEX"], ["Stamina", "vigor", "STA"], ["Charisma", "carisma", "CHA"],
+	["Manipulation", "manipulacao", "MAN"], ["Perception", "percepcao", "PER"], ["Intelligence", "inteligencia", "INT"], ["Wits", "raciocinio", "WIT"],
+	["Athletics", "esportes"], ["Focus", "foco"], ["KD", "knockdown"], ["Aerial", "manobra-aerea"], ["Crouching", "manobra-de-agachamento"],
+	["Sustained Hold", "apresamento-sustentado"], ["Animal Hybrid Basic", "hibrido-animal#manobras-basicas"], ["Basic", "manobras-basicas"],
+	["Soak", "absorcao"], ["Dizzy", "dizzy"], ["Projectile", "manobra-de-projetil"], ["Aggravated Damage", "dano-agravado"], ["Jump", "jump"],
+	["Chi", "chi"], ["Line of Sight", "linha-de-visao"]];
+
+function estilizaSistemaEn(sistema) {
+	const usados = new Set();
+	const re = new RegExp("\\b(" + LINKS_SISTEMA_EN.map(l => l[0]).join("|") + ")\\b", "gi");
+	return sistema.replace(re, (texto) => {
+		const link = LINKS_SISTEMA_EN.find(l => l[0].toLowerCase() === texto.toLowerCase());
+		if (usados.has(link[0])) return texto;//só a primeira ocorrência de cada um, como em português
+		usados.add(link[0]);
+		return `<a href='/post/${link[1]}' target='_blank'>${link[2] || texto}</a>`;
+	});
+}
+
 function estilizaSistema(sistema) {
 	if (!sistema) return "";
+	if (emIngles()) return estilizaSistemaEn(sistema);
 	if (sistema.indexOf("Força") !== -1 || sistema.indexOf(" FOR ") !== -1) sistema = sistema.replace(/Força| FOR /, " <a href='/post/forca' target='_blank'>FOR</a> ");
 	if (sistema.indexOf("Destreza") !== -1 || sistema.indexOf(" DES ") !== -1) sistema = sistema.replace(/Destreza| DES /, " <a href='/post/destreza' target='_blank'>DES</a> ");
 	if (sistema.indexOf("Vigor") !== -1 || sistema.indexOf(" VIG ") !== -1) sistema = sistema.replace(/Vigor| VIG /, " <a href='/post/vigor' target='_blank'>VIG</a> ");
@@ -774,9 +794,9 @@ function erroArmaDistanciaManobra(npc, manobra) {
 	const arma = armaDistanciaManobra(npc, manobra);
 	if (!arma) return "";
 	const nome = arma.Nome || Object.keys(armas).find(k => armas[k] === arma) || arma.Tec;
-	if (ARMAS_DISTANCIA_SEM_ESPECIAIS.includes(nome)) return `${nome} não pode ser usada com manobras especiais`;
+	if (ARMAS_DISTANCIA_SEM_ESPECIAIS.includes(nome)) return L(`${nome} não pode ser usada com manobras especiais`, `${T(nome)} cannot be used with special maneuvers`);
 	const varios = typeof manobra.Dano === "string" && manobra.Dano.indexOf("/") !== -1;
-	if (varios && arma.Tec === "Arremesso" && !/^Kunai/.test(nome)) return `${nome} não pode ser usada com manobras de vários hits`;
+	if (varios && arma.Tec === "Arremesso" && !/^Kunai/.test(nome)) return L(`${nome} não pode ser usada com manobras de vários hits`, `${T(nome)} cannot be used with multiple hit maneuvers`);
 	return "";
 }
 
@@ -1520,7 +1540,7 @@ function celulaEspecial(sistemaHtml, limite = LIMITE_ESPECIAL) {
 	const texto = (sistemaHtml || "").replace(/<[^>]*>/g, "").replace(/\s+/g, " ").trim();
 	if (texto.length <= limite) return `<td class="especial">${sistemaHtml || ""}</td>`;
 	const resumo = texto.substring(0, limite).trim() + "…";
-	return `<td class="especial-longa" title="Clique para ver o texto completo"><span class="especial-resumo">${resumo}</span><span class="especial-completo">${sistemaHtml}</span>${SETA_ESPECIAL}</td>`;
+	return `<td class="especial-longa" title="${L("Clique para ver o texto completo", "Click to see the full text")}"><span class="especial-resumo">${resumo}</span><span class="especial-completo">${sistemaHtml}</span>${SETA_ESPECIAL}</td>`;
 }
 
 if (typeof document !== "undefined" && document.addEventListener) {
@@ -1555,13 +1575,13 @@ function linhasTelekinesisArmas(npc) {
 		else
 			dano = calculaDanoArma(mental, arma, { Dano: 0 });
 
-		html += `<tr><td>${v.trim()} ${GeraHtmlLink("Telekinesis")}</td>
+		html += `<tr><td>${T(v.trim())} ${GeraHtmlLink("Telekinesis")}</td>
 			<td>${calculaVelocidade(npc, telekinesis)}</td>
 			<td>${dano}</td>
 			<td>${calculaMovimento(npc, telekinesis)}</td>
 			<td>${npc.Foco}</td>
 			<td>${telekinesis.Chi} Chi</td>
-			${celulaEspecial(estilizaSistema("Projétil. A arma volta às mãos do dono ao final do turno, a menos que tenha uma falha crítica no teste de dano." + (arma.Sis ? " " + arma.Sis : "")))}</tr>`;
+			${celulaEspecial(estilizaSistema(L("Projétil. A arma volta às mãos do dono ao final do turno, a menos que tenha uma falha crítica no teste de dano.", "Projectile. The weapon returns to the owner's hands at the end of the turn, unless there is a botch on the damage roll.") + (arma.Sis ? " " + TSis(arma.Sis) : "")))}</tr>`;
 	});
 	return html;
 }
@@ -1629,11 +1649,17 @@ function removeColunasVazias(html, titulos) {
 
 const MANOBRAS_COM_ARMAS = ["Jab", "Strong", "Fierce", "Berserk", "Aparar", "Desarmar"];
 
+//nome da manobra com arma na tabela; no livro em inglês as de soco viram "Jab Strike", "Strong Strike" e "Fierce Strike"
+function nomeManobraArma(nome) {
+	const en = { "Jab": "Jab Strike", "Strong": "Strong Strike", "Fierce": "Fierce Strike", "Aparar": "Block", "Desarmar": "Disarm" };
+	return L(nome, en[nome] || nome);
+}
+
 //Arcos e bestas também servem como armas brancas de combate corpo a corpo, usados como bastões improvisados:
 //Vel -1, Dano +1, Mov -1, técnica Bastão (sem Bastão, a técnica vale 0 e o dano fica baixo). A tabela mostra,
 //além da linha do disparo, as manobras básicas com arma ("Besta Pesada Jab"...) com esses modificadores
 function armaCorpoACorpo() {
-	return Object.assign({}, armas["Bastão Improvisado"], { Sis: "Como bastão improvisado" });
+	return Object.assign({}, armas["Bastão Improvisado"], { Sis: L("Como bastão improvisado", "As an improvised staff") });
 }
 
 //Ficha com DuasArmas: true (luta com duas armas brancas corpo-a-corpo ao mesmo tempo; post armas-brancas, "Lutando com Duas Armas"):
@@ -1649,13 +1675,13 @@ function linhasManobrasComArma(npc, nomeArma, arma) {
 		const manobra = manobras[nomeManobra];
 		manobra.Nome = nomeManobra;
 
-		html += `<tr><td>${nomeArma} ${nomeManobra}</td>
+		html += `<tr><td>${T(nomeArma)} ${nomeManobraArma(nomeManobra)}</td>
 			<td>${calculaVelocidadeArma(npc, arma, manobra)}</td>
 			<td>${danoArmaNaTabela(npc, arma, manobra)}</td>
 			<td>${calculaMovimentoArma(npc, arma, manobra)}</td>
 			<td>${nomeManobra === "Aparar" ? "" : calculaAlcanceArma(arma)}</td>
-			<td>${manobra.FdV ? manobra.FdV + " FdV" : ""}</td>
-			${celulaEspecial(estilizaSistema(manobra.Sis + (arma.Sis ? ". " + arma.Sis : "")))}</tr>`;
+			<td>${manobra.FdV ? manobra.FdV + L(" FdV", " WP") : ""}</td>
+			${celulaEspecial(estilizaSistema(TSis(manobra.Sis) + (arma.Sis ? ". " + TSis(arma.Sis) : "")))}</tr>`;
 	});
 	return html;
 }
@@ -1669,13 +1695,13 @@ function linhasManobrasComEscudo(npc, nomeEscudo, escudo) {
 		const aparar = nomeManobra === "Aparar";
 		const dano = aparar ? absVermelho("ABS" + (npc["Vigor"] + npc["Bloqueio"] + bonusAparar(escudo)))
 			: npc["Força"] + npc["Soco"] + parseInt(escudo.Dano) + parseInt(manobra.Dano);
-		html += `<tr><td><a href='/post/armaduras-e-escudos' target='_blank'>${nomeEscudo}</a> ${nomeManobra}</td>
+		html += `<tr><td><a href='/post/armaduras-e-escudos' target='_blank'>${T(nomeEscudo)}</a> ${nomeManobraArma(nomeManobra)}</td>
 			<td>${npc.Destreza + parseInt(manobra.Vel)}</td>
 			<td>${dano}</td>
 			<td>-</td>
 			<td>${aparar ? "" : calculaAlcanceArma(escudo)}</td>
 			<td></td>
-			${celulaEspecial(estilizaSistema(manobra.Sis + (escudo.Sis ? ". " + escudo.Sis : "")))}</tr>`;
+			${celulaEspecial(estilizaSistema(TSis(manobra.Sis) + (escudo.Sis ? ". " + TSis(escudo.Sis) : "")))}</tr>`;
 	});
 	return html;
 }
@@ -1709,12 +1735,12 @@ function penalidadesEquipamento(npc) {
 function erroEscudoDuasMaos(npc) {
 	if (!escudosDoNpc(npc).length) return "";
 	const duasMaos = (npc.Armas || []).map(n => (n + "").trim()).filter(n => armas[n] && armaDuasMaos(armas[n]));
-	return duasMaos.length ? `${duasMaos.join(", ")}: arma de duas mãos não pode ser usada com escudo!` : "";
+	return duasMaos.length ? `${duasMaos.map(T).join(", ")}: ${L("arma de duas mãos não pode ser usada com escudo!", "a two-handed weapon cannot be used with a shield!")}` : "";
 }
 
 //ABS com bônus de escudo, armadura ou arma: em vermelho, como a Vel e o Mov com penalidade
 function absVermelho(texto) {
-	return `<span style="color:red;" title="Com o bônus de Absorção de armadura/escudo/arma">${texto}</span>`;
+	return `<span style="color:red;" title="${L("Com o bônus de Absorção de armadura/escudo/arma", "With the Soak bonus from armor/shield/weapon")}">${texto}</span>`;
 }
 
 //soma o bônus nos valores de ABS de uma célula de Dano ("ABS9", "ABS13 ou 7", "ABS12 vs. Espada; ABS6 vs. outros", "ABS9 e 8")
@@ -1725,7 +1751,7 @@ function somaAbs(texto, bonus) {
 	return absVermelho(limpo.replace(/ABS(\d+)(?: ou (\d+))?/g, (m, a, b) => "ABS" + (parseInt(a) + bonus) + (b !== undefined ? " ou " + (parseInt(b) + bonus) : "")));
 }
 
-function aplicaPenalidade(valor, mod, minimo, titulo = "Com a penalidade de armadura/escudo") {
+function aplicaPenalidade(valor, mod, minimo, titulo = L("Com a penalidade de armadura/escudo", "With the armor/shield penalty")) {
 	//valor já em vermelho (Tumbling Attack com arma): soma a penalidade ao número e mantém o vermelho
 	const vermelho = /^<span style="color:red;"( title="[^"]*")>(-?\d+)<\/span>$/.exec(valor);
 	if (vermelho) {
@@ -1763,10 +1789,10 @@ function aplicaPenalidadesTabela(html, pen) {
 //aviso em vermelho, como o das armas passivas, do que a armadura já mudou na tabela geral
 function avisoArmadura(a) {
 	const partes = [];
-	if (a.Abs) partes.push(`+${a.Abs} ABS já somado nas defesas`);
+	if (a.Abs) partes.push(L(`+${a.Abs} ABS já somado nas defesas`, `+${a.Abs} Soak already added to defenses`));
 	const pen = [[a.Vel, "Vel"], [a.Mov, "Mov"]].filter(p => p[0]).map(p => `${p[0]} ${p[1]}`);
-	if (pen.length) partes.push(`${pen.join(" e ")} já aplicado${pen.length > 1 ? "s" : ""} em vermelho nas manobras`);
-	return partes.join("; ") || "Bônus situacionais não somados na tabela";
+	if (pen.length) partes.push(L(`${pen.join(" e ")} já aplicado${pen.length > 1 ? "s" : ""} em vermelho nas manobras`, `${pen.join(" and ")} already applied in red to maneuvers`));
+	return partes.join("; ") || L("Bônus situacionais não somados na tabela", "Situational bonuses not added in the table");
 }
 
 //linhas da tabela de Buffs/Passivas com os dados das armaduras e dos escudos do lutador
@@ -1776,15 +1802,17 @@ function linhasEquipamentoPassivas(npc) {
 	armadurasDoNpc(npc).forEach(nome => {
 		const a = armaduras[nome];
 		const abs = [];
-		if (a.Abs) abs.push(`+${a.Abs} ABS contra todos os ataques, mesmo sem se defender (VIG + ${a.Abs} = ABS${npc["Vigor"] + a.Abs})`);
-		Object.keys(a.AbsContra || {}).forEach(contra => abs.push(`+${a.AbsContra[contra]} ABS contra ${contra}`));
-		const efeito = `Armadura: ${abs.join("; ")}. ${sinal(a.Vel)} Vel e ${sinal(a.Mov)} Mov em todas as manobras. Os apresamentos sustentados podem ignorar a ABS da armadura. ${a.Sis}`;
-		html += `<tr><td><a href='/post/armaduras-e-escudos' target='_blank'>${nome}</a></td><td></td><td>${estilizaSistema(efeito)} <span style="color:red;">(${avisoArmadura(a)})</span></td></tr>\r\n`;
+		if (a.Abs) abs.push(L(`+${a.Abs} ABS contra todos os ataques, mesmo sem se defender (VIG + ${a.Abs} = ABS${npc["Vigor"] + a.Abs})`, `+${a.Abs} Soak against all attacks, even without defending (STA + ${a.Abs} = Soak ${npc["Vigor"] + a.Abs})`));
+		Object.keys(a.AbsContra || {}).forEach(contra => abs.push(L(`+${a.AbsContra[contra]} ABS contra ${contra}`, `+${a.AbsContra[contra]} Soak against ${T(contra)}`)));
+		const efeito = L(`Armadura: ${abs.join("; ")}. ${sinal(a.Vel)} Vel e ${sinal(a.Mov)} Mov em todas as manobras. Os apresamentos sustentados podem ignorar a ABS da armadura. ${a.Sis}`,
+			`Armor: ${abs.join("; ")}. ${sinal(a.Vel)} Speed and ${sinal(a.Mov)} Move on all maneuvers. Sustained Holds may ignore the armor's Soak. ${TSis(a.Sis)}`);
+		html += `<tr class="equipamento"><td><a href='/post/armaduras-e-escudos' target='_blank'>${T(nome)}</a></td><td></td><td>${estilizaSistema(efeito)} <span class="aviso-tabela" style="color:red;">(${avisoArmadura(a)})</span></td></tr>\r\n`;
 	});
 	escudosDoNpc(npc).forEach(nome => {
 		const e = armas[nome];
-		const efeito = `Escudo: +${bonusAparar(e)} ABS em ${nome} Aparar e +2 ABS em manobras de Bloqueio. ${sinal(parseInt(e.Vel))} Vel e ${sinal(parseInt(e.Mov))} Mov em todas as manobras. Ocupa uma mão: sem armas ou golpes de duas mãos. Largá-lo é ação livre entre os turnos. Os apresamentos ignoram o escudo.`;
-		html += `<tr><td><a href='/post/armaduras-e-escudos' target='_blank'>${nome}</a></td><td></td><td>${estilizaSistema(efeito)} <span style="color:red;">(ABS do escudo já somada e penalidades de Vel e Mov já aplicadas em vermelho na tabela)</span></td></tr>\r\n`;
+		const efeito = L(`Escudo: +${bonusAparar(e)} ABS em ${nome} Aparar e +2 ABS em manobras de Bloqueio. ${sinal(parseInt(e.Vel))} Vel e ${sinal(parseInt(e.Mov))} Mov em todas as manobras. Ocupa uma mão: sem armas ou golpes de duas mãos. Largá-lo é ação livre entre os turnos. Os apresamentos ignoram o escudo.`,
+			`Shield: +${bonusAparar(e)} Soak on ${T(nome)} Block and +2 Soak on Block maneuvers. ${sinal(parseInt(e.Vel))} Speed and ${sinal(parseInt(e.Mov))} Move on all maneuvers. Occupies one hand: no two-handed weapons or blows. Dropping it is a free action between turns. Grabs ignore the shield.`);
+		html += `<tr class="equipamento"><td><a href='/post/armaduras-e-escudos' target='_blank'>${T(nome)}</a></td><td></td><td>${estilizaSistema(efeito)} <span class="aviso-tabela" style="color:red;">(${L("ABS do escudo já somada e penalidades de Vel e Mov já aplicadas em vermelho na tabela", "Shield Soak already added and Speed and Move penalties already applied in red in the table")})</span></td></tr>\r\n`;
 	});
 	return html;
 }
@@ -1801,12 +1829,12 @@ function linhasArmasPassivas(npc) {
 		const a = armas[nome];
 		if (!a || !a.Passiva || vistas.includes(nome)) return;
 		vistas.push(nome);
-		const efeito = `Arma passiva: ${sinal(a.Vel)} VEL, ${sinal(a.Dano)} DAN, ${sinal(a.Mov)} MOV nas manobras que usam a arma.${a.Sis ? " " + a.Sis : ""}`;
-		let aviso = `VEL, DAN e MOV já aplicados nas linhas de ${nome} na tabela`;
+		const efeito = L(`Arma passiva: ${sinal(a.Vel)} VEL, ${sinal(a.Dano)} DAN, ${sinal(a.Mov)} MOV nas manobras que usam a arma.`, `Passive weapon: ${sinal(a.Vel)} Speed, ${sinal(a.Dano)} Damage, ${sinal(a.Mov)} Move on maneuvers that use the weapon.`) + (a.Sis ? " " + TSis(a.Sis) : "");
+		let aviso = L(`VEL, DAN e MOV já aplicados nas linhas de ${nome} na tabela`, `Speed, Damage and Move already applied to the ${T(nome)} rows in the table`);
 		if (a.Tec === "Soco")
-			aviso = emUso && emUso.nome === nome ? "VEL, DAN e MOV já aplicados em vermelho nas manobras de Soco da tabela" : `Não somada: nas manobras de Soco vale ${emUso.nome}`;
-		if (a.BloqueioAbs && a.BloqueioAbs === bonusBloqueioArmas(npc)) aviso += `; +${a.BloqueioAbs} ABS já somado nas manobras de Bloqueio`;
-		html += `<tr><td><a href='/post/${a.Post || "armas-brancas"}' target='_blank'>${nome}</a></td><td></td><td>${estilizaSistema(efeito)} <span style="color:red;">(${aviso})</span></td></tr>\r\n`;
+			aviso = emUso && emUso.nome === nome ? L("VEL, DAN e MOV já aplicados em vermelho nas manobras de Soco da tabela", "Speed, Damage and Move already applied in red to the Punch maneuvers in the table") : L(`Não somada: nas manobras de Soco vale ${emUso.nome}`, `Not added: Punch maneuvers use ${T(emUso.nome)}`);
+		if (a.BloqueioAbs && a.BloqueioAbs === bonusBloqueioArmas(npc)) aviso += L(`; +${a.BloqueioAbs} ABS já somado nas manobras de Bloqueio`, `; +${a.BloqueioAbs} Soak already added to Block maneuvers`);
+		html += `<tr class="equipamento"><td><a href='/post/${a.Post || "armas-brancas"}' target='_blank'>${T(nome)}</a></td><td></td><td>${estilizaSistema(efeito)} <span class="aviso-tabela" style="color:red;">(${aviso})</span></td></tr>\r\n`;
 	});
 	return html;
 }
@@ -1814,7 +1842,7 @@ function linhasArmasPassivas(npc) {
 function custoManobra(manobra) {
 	let custo = "";
 	if (manobra.Chi > 0) custo += " " + manobra.Chi + " Chi<br />";
-	if (manobra.FdV > 0) custo += " " + manobra.FdV + " FdV ";
+	if (manobra.FdV > 0) custo += " " + manobra.FdV + L(" FdV ", " WP ");
 	return custo;
 }
 
@@ -1825,7 +1853,7 @@ function aplicaLightFeet(html) {
 		const celulas = celulasDaLinha(inner);
 		if (celulas.length !== 7) return linha;
 		const m = /^(<td[^>]*>)([\s\S]*)(<\/td>)$/.exec(celulas[3]);
-		if (m && m[2].trim()) celulas[3] = m[1] + aplicaPenalidade(m[2].trim(), 1, 0, "Com o +1 de Light Feet") + m[3];
+		if (m && m[2].trim()) celulas[3] = m[1] + aplicaPenalidade(m[2].trim(), 1, 0, L("Com o +1 de Light Feet", "With the +1 from Light Feet")) + m[3];
 		return `<tr${atributos}>${celulas.join("")}</tr>`;
 	});
 }
@@ -1833,8 +1861,8 @@ function aplicaLightFeet(html) {
 //Balance (post balance): +1 MOV nas manobras aéreas (Vant "Aérea"), em vermelho; movimento fixo (Um, Dois...) ou Nenhum não muda
 //observação na tabela de Buffs/Passivas (só nela: as cartas não somam esses bônus)
 const AVISOS_BONUS_APLICADO = {
-	"Balance": "Bônus já aplicado em vermelho na tabela",
-	"Light Feet": "O +1 passivo já está aplicado em vermelho na tabela"
+	"Balance": ["Bônus já aplicado em vermelho na tabela", "Bonus already applied in red in the table"],
+	"Light Feet": ["O +1 passivo já está aplicado em vermelho na tabela", "The passive +1 is already applied in red in the table"]
 };
 
 function temManobra(npc, nome) {
@@ -1843,7 +1871,22 @@ function temManobra(npc, nome) {
 
 function aplicaBalance(mov, manobra) {
 	if (typeof mov !== "number" || !(manobra.Vant || []).includes("Aérea")) return mov;
-	return `<span style="color:red;" title="Com o +1 de Balance">${mov + 1}</span>`;
+	return `<span style="color:red;" title="${L("Com o +1 de Balance", "With the +1 from Balance")}">${mov + 1}</span>`;
+}
+
+const TITULOS_EN = { "Manobra": "Maneuver", "Vel.": "Speed", "Dano": "Damage", "Mov.": "Move", "Alc.": "Range", "Custo": "Cost", "Especial": "Special" };
+
+//valores escritos por extenso nas colunas Vel., Dano, Mov. e Alc. ("Um", "Nenhum", "ABS9 ou 7"...), sem mexer nas tags
+function traduzValores(html) {
+	const troca = texto => texto.replace(/ABS(?=\d)/g, "Soak ").replace(/ ou (?=\d)/g, " or ").replace(/ e (?=\d)/g, " and ").replace(/\boutros\b/g, "others")
+		.replace(/vs\. ([A-Za-zÀ-ú ]+)/g, (t, nome) => "vs. " + T(nome))
+		.replace(/\b(Um|Dois|Três|Quatro|Nenhum|Especial)\b|\bEsp\./g, t => ({ "Um": "One", "Dois": "Two", "Três": "Three", "Quatro": "Four", "Nenhum": "None", "Especial": "Special", "Esp.": "Spec." })[t]);
+	return html.replace(/<tr([^>]*)>([\s\S]*?)<\/tr>/g, (linha, atributos, inner) => {
+		const celulas = celulasDaLinha(inner);
+		if (celulas.length < 5) return linha;//Combos e erros
+		for (let i = 1; i <= 3; i++) celulas[i] = celulas[i].replace(/>([^<]+)</g, (t, texto) => ">" + troca(texto) + "<");
+		return `<tr${atributos}>${celulas.join("")}</tr>`;
+	});
 }
 
 function carregarTabela(npc) {
@@ -1860,20 +1903,20 @@ function carregarTabela(npc) {
 	manobrasBasicas.forEach((v) => {
 		const manobra = manobras[v.trim()];
 		if (!manobra) {
-			html += `<tr><td>${v.trim()}</td><td></td><td></td><td></td><td></td><td></td><td>${erroTabela("Manobra " + v.trim() + " não encontrada!")}</td></tr>`;
+			html += `<tr><td>${v.trim()}</td><td></td><td></td><td></td><td></td><td></td><td>${erroTabela(L("Manobra " + v.trim() + " não encontrada!", "Maneuver " + v.trim() + " not found!"))}</td></tr>`;
 			return;
 		}
 		manobra.Nome = v.trim();
 
 		const modArma = armaModificadoraManobra(npc, manobra);
-		const celulaArma = (valor, mod) => modArma && mod ? `<span style="color:red;" title="Com os modificadores de ${modArma.nome}">${valor}</span>` : valor;
-		html += `<tr><td>${v.trim()}</td>
+		const celulaArma = (valor, mod) => modArma && mod ? `<span style="color:red;" title="${L("Com os modificadores de", "With the modifiers of")} ${T(modArma.nome)}">${valor}</span>` : valor;
+		html += `<tr><td>${T(v.trim())}</td>
 			<td>${celulaArma(calculaVelocidade(npc, manobra), modArma && modArma.vel)}</td>
 			<td>${manobra.Tec === "Bloqueio" ? somaAbs(calculaDano(npc, manobra), bonusBloqueioEscudo) : celulaArma(calculaDano(npc, manobra), modArma && modArma.dano)}</td>
 			<td>${celulaArma(calculaMovimento(npc, manobra), modArma && modArma.mov)}</td>
 			<td></td>
 			<td></td>
-			${celulaEspecial(estilizaSistema(manobra.Sis))}</tr>`;
+			${celulaEspecial(estilizaSistema(TSis(manobra.Sis)))}</tr>`;
 	})
 	//as básicas de Híbrido Animal (montadas com as especiais) entram aqui, logo depois das básicas comuns
 	const fimBasicas = html.length;
@@ -1885,7 +1928,7 @@ function carregarTabela(npc) {
 			const arma = armas[v.trim()];
 			if (arma && arma.Passiva && arma.Tec === "Soco") return;//arma passiva de Soco: soma nas manobras de Soco e fica na tabela de Buffs/Passivas
 			if (!arma) {
-				html += `<tr><td>${v.trim()}</td><td></td><td></td><td></td><td></td><td></td><td>${erroTabela("Arma " + v.trim() + " não encontrada!")}</td></tr>`;
+				html += `<tr><td>${v.trim()}</td><td></td><td></td><td></td><td></td><td></td><td>${erroTabela(L("Arma " + v.trim() + " não encontrada!", "Weapon " + v.trim() + " not found!"))}</td></tr>`;
 				return;
 			}
 			if (arma.Escudo) {
@@ -1895,51 +1938,51 @@ function carregarTabela(npc) {
 
 			const armasDeFogo = ["Armas de Fogo", "Pistola", "Metralhadora", "Fuzil", "Rifle", "Armas Pesadas"];
 			if (armasDeFogo.includes(arma.Tec)) {
-				html += `<tr><td><a href='/post/armas-de-fogo'>${v.trim()}</a></td>
+				html += `<tr><td><a href='/post/armas-de-fogo'>${T(v.trim())}</a></td>
 					<td>${calculaVelocidadeArmaFogo(npc, arma)}</td>
 					<td>${calculaDanoArmaFogo(npc, arma)}</td>
 					<td>-</td>
 					<td>${arma.Alc || "-"}</td>
 					<td></td>
-					${celulaEspecial(estilizaSistema(arma.Sis))}</tr>`;
+					${celulaEspecial(estilizaSistema(TSis(arma.Sis)))}</tr>`;
 			}
 			else if (arma.Tec === "Arco" || arma.Tec === "Arquearia") {
-				html += `<tr><td><a href='/post/armas-brancas-de-combate-a-distancia'>${v.trim()} Shot</a></td>
+				html += `<tr><td><a href='/post/armas-brancas-de-combate-a-distancia'>${T(v.trim())} Shot</a></td>
 					<td>${calculaVelocidadeArmaFogo(npc, arma)}</td>
 					<td>${npc.Destreza + npc["Arco"] + arma.Dano}</td>
 					<td>${calculaMovimentoArmaDistancia(npc, arma)}</td>
 					<td>${calculaAlcanceArremesso(npc, arma)}</td>
 					<td></td>
-					${celulaEspecial(estilizaSistema(arma.Sis))}</tr>`;
+					${celulaEspecial(estilizaSistema(TSis(arma.Sis)))}</tr>`;
 				html += linhasManobrasComArma(npc, v.trim(), armaCorpoACorpo());
 			}
 			else if (arma.Tec === "Besta") {
-				html += `<tr><td><a href='/post/armas-brancas-de-combate-a-distancia'>${v.trim()} Shot</a></td>
+				html += `<tr><td><a href='/post/armas-brancas-de-combate-a-distancia'>${T(v.trim())} Shot</a></td>
 					<td>${calculaVelocidadeArmaFogo(npc, arma)}</td>
 					<td>${npc.Destreza + npc["Besta"] + arma.Dano}</td>
 					<td>-</td>
 					<td>${arma.Alc}</td>
 					<td></td>
-					${celulaEspecial(estilizaSistema(arma.Sis))}</tr>`;
+					${celulaEspecial(estilizaSistema(TSis(arma.Sis)))}</tr>`;
 				html += linhasManobrasComArma(npc, v.trim(), armaCorpoACorpo());
 			}
 			else if (arma.Tec === "Arremesso") {
-				html += `<tr><td><a href='/post/armas-brancas-de-combate-a-distancia'>${v.trim()}</a></td>
+				html += `<tr><td><a href='/post/armas-brancas-de-combate-a-distancia'>${T(v.trim())}</a></td>
 					<td>${calculaVelocidadeArmaDistancia(npc, arma)}</td>
 					<td>${calculaDanoArmaDistancia(npc, arma)}</td>
 					<td>${calculaMovimentoArmaDistancia(npc, arma)}</td>
 					<td>${calculaAlcanceArremesso(npc, arma)}</td>
 					<td></td>
-					${celulaEspecial(estilizaSistema(arma.Sis))}</tr>`;
+					${celulaEspecial(estilizaSistema(TSis(arma.Sis)))}</tr>`;
 			}
 			else if (arma.Tec === "Apresamento") {
-				html += `<tr><td><a href='/post/armas-brancas'>${v.trim()}</a></td>
+				html += `<tr><td><a href='/post/armas-brancas'>${T(v.trim())}</a></td>
 					<td>${calculaVelocidadeArma(npc, arma, { Vel: 0 })}</td>
 					<td>${calculaDanoArma(npc, arma, { Dano: 0 })}</td>
 					<td>${calculaMovimentoArma(npc, arma, { Mov: 0 })}</td>
 					<td>${calculaAlcanceArma(arma)}</td>
 					<td></td>
-					${celulaEspecial(estilizaSistema(arma.Sis))}</tr>`;
+					${celulaEspecial(estilizaSistema(TSis(arma.Sis)))}</tr>`;
 			}
 			else html += linhasManobrasComArma(npc, v.trim(), arma);
 		})
@@ -1965,16 +2008,16 @@ function carregarTabela(npc) {
 			const item = artefatoDaManobra(npc, nome);
 			//manobra mista usada com arma branca: técnica da arma entre parênteses (ex.: "Power Uppercut (Faca)")
 			const usoArmado = manobra && !item ? usoArmadoManobra(npc, manobra) : undefined;
-			const celulaNome = `<td>${GeraHtmlLink(texto)}${usoArmado ? " (" + usoArmado.tecnica + ")" : ""}${item ? " <small>(" + GeraHtmlLink("Artefato") + (item.Nome ? ": " + item.Nome : "") + ")</small>" : ""}</td>`;
+			const celulaNome = `<td>${GeraHtmlLink(texto)}${usoArmado ? " (" + T(usoArmado.tecnica) + ")" : ""}${item ? " <small>(" + GeraHtmlLink("Artefato") + (item.Nome ? ": " + T(item.Nome) : "") + ")</small>" : ""}</td>`;
 
 			if (manobra == null || manobra == undefined) {
-				html += `<tr>${celulaNome}<td></td><td></td><td></td><td></td><td></td><td>${erroTabela("Manobra " + nome + " não encontrada!")}</td></tr>\r\n`;
+				html += `<tr>${celulaNome}<td></td><td></td><td></td><td></td><td></td><td>${erroTabela(L("Manobra " + nome + " não encontrada!", "Maneuver " + nome + " not found!"))}</td></tr>\r\n`;
 				return;
 			}
 			manobra.Nome = nome;
 
 			if (isBuffPassiva(manobra)) {
-				htmlBuffs += `<tr>${celulaNome}<td>${custoManobra(manobra)}</td><td>${estilizaSistema(manobra.Sis)}${AVISOS_BONUS_APLICADO[nome] ? ` <span style="color:red;">(${AVISOS_BONUS_APLICADO[nome]})</span>` : ""}</td></tr>\r\n`;
+				htmlBuffs += `<tr>${celulaNome}<td>${custoManobra(manobra)}</td><td>${estilizaSistema(TSis(manobra.Sis))}${AVISOS_BONUS_APLICADO[nome] ? ` <span class="aviso-tabela" style="color:red;">(${L(...AVISOS_BONUS_APLICADO[nome])})</span>` : ""}</td></tr>\r\n`;
 				return;
 			}
 
@@ -1985,7 +2028,7 @@ function carregarTabela(npc) {
 			if (manobra.Tec === "Bloqueio") dano = somaAbs(dano, bonusBloqueioEscudo);
 			//Tumbling Attack com arma leve com lâmina (Garra, Faca) ou manobra de Soco com arma passiva de Soco: células que a arma modifica em vermelho
 			const tumbling = armaModificadoraManobra(calc, manobra);
-			const celulaArma = (valor, mod) => tumbling && mod ? `<span style="color:red;" title="Com os modificadores de ${tumbling.nome}">${valor}</span>` : valor;
+			const celulaArma = (valor, mod) => tumbling && mod ? `<span style="color:red;" title="${L("Com os modificadores de", "With the modifiers of")} ${T(tumbling.nome)}">${valor}</span>` : valor;
 			let mov = calculaMovimento(calc, manobra);
 		if (tumbling) mov = celulaArma(mov, tumbling.mov);
 		if (balance) mov = aplicaBalance(mov, manobra);
@@ -1995,7 +2038,7 @@ function carregarTabela(npc) {
 				<td>${mov}</td>
 				<td>${calculaAlcance(calc, manobra)}</td>
 				<td>${custoManobra(manobra)}</td>
-				${celulaEspecial(estilizaSistema(manobra.Sis) + (npc.DuasArmas && nome === "Deflecting Weapon" ? ' <span style="color:red;">(+1 ABS na defesa por usar duas armas)</span>' : "") + (erroArmaDistanciaManobra(calc, manobra) ? " " + erroTabela(erroArmaDistanciaManobra(calc, manobra)) : ""))}</tr>\r\n`;
+				${celulaEspecial(estilizaSistema(TSis(manobra.Sis)) + (npc.DuasArmas && nome === "Deflecting Weapon" ? ` <span style="color:red;">(${L("+1 ABS na defesa por usar duas armas", "+1 Soak on defense for using two weapons")})</span>` : "") + (erroArmaDistanciaManobra(calc, manobra) ? " " + erroTabela(erroArmaDistanciaManobra(calc, manobra)) : ""))}</tr>\r\n`;
 			if (isBasicaHibrido(nome)) htmlHibridas += linha;
 			else html += linha;
 		})
@@ -2013,170 +2056,126 @@ function carregarTabela(npc) {
 
 	if (npc.Combos) {
 		html += `<tr style="font-weight:bold;background-color:Black;color:white;"><td colspan='7'>Combos:</td></tr>
-			<tr><td colspan='7'>${npc.Combos.replaceAll(/[;,]/g, ";<br />")}</td></tr>`;
+			<tr><td colspan='7'>${traduzCombos(npc.Combos).replaceAll(/[;,]/g, ";<br />")}</td></tr>`;
 	}
 
 	const cabecalho = 'style="font-weight:bold;background-color:Black;color:white;"';
 	const geral = removeColunasVazias(html, ["Manobra", "Vel.", "Dano", "Mov.", "Alc.", "Custo", "Especial"]);
-	const titulos = geral.titulos.map((t, i) => i === 0 ? `<td width="25%">${t}</td>` : `<td>${t}</td>`).join("");
+	const titulos = geral.titulos.map((t, i) => i === 0 ? `<td width="25%">${L(t, TITULOS_EN[t])}</td>` : `<td>${L(t, TITULOS_EN[t])}</td>`).join("");
+	if (emIngles()) geral.html = traduzValores(geral.html);
 	let tabelas = `<table id="tbCalculada" border=1><thead><tr ${cabecalho}>${titulos}</tr></thead><tbody>${geral.html}</tbody></table>`;
 	if (htmlBuffs) {
 		//Custo dos buffs/passivas também sai quando nenhum deles tem custo
 		const semCusto = [...htmlBuffs.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/g)].every(m => celulaVazia(celulasDaLinha(m[1])[1] || ""));
 		if (semCusto) htmlBuffs = htmlBuffs.replace(/<tr([^>]*)>([\s\S]*?)<\/tr>/g, (l, a, inner) => `<tr${a}>${celulasDaLinha(inner).filter((c, i) => i !== 1).join("")}</tr>`);
-		tabelas += `<table id="tbBuffs" border=1><thead><tr ${cabecalho}><td width="25%">Buffs/Passivas</td>${semCusto ? "" : "<td>Custo</td>"}<td>Efeito</td></tr></thead><tbody>${htmlBuffs}</tbody></table>`;
+		tabelas += `<table id="tbBuffs" border=1><thead><tr ${cabecalho}><td width="25%">${L("Buffs/Passivas", "Buffs/Passives")}</td>${semCusto ? "" : `<td>${L("Custo", "Cost")}</td>`}<td>${L("Efeito", "Effect")}</td></tr></thead><tbody>${htmlBuffs}</tbody></table>`;
 	}
 	return tabelas;
 }
 
-function montaCarta(npc, nomeManobra) {
-	const manobra = manobras[nomeManobra.trim()];
-	if (!manobra) return alert("Manobra " + nomeManobra.trim() + " não encontrada!");
-	manobra.Nome = nomeManobra.trim();
-	const usoArmado = usoArmadoManobra(npc, manobra);
+//Cartas de Combate (format=cards): uma por linha da tabela de manobras e uma por manobra da tabela de Buffs/Passivas.
+//Os valores vêm prontos de carregarTabela (armas, armaduras e bônus já aplicados)
+function carregarCartas(npc) {
+	const tabelas = document.createElement("div");
+	tabelas.innerHTML = carregarTabela(npc);
 
-	const x =
-		`<table style="border:1px solid black;">
-		<tr><td colspan="2" class="ArialBlackBlack" style="font-size:14px">${manobra.Nome}${usoArmado ? " (" + usoArmado.tecnica + ")" : ""}</td></tr>
-		<tr><td class="ArialBlackBlack">Vel.:</td><td class="ArialPadrao">${calculaVelocidade(npc, manobra)}</td></tr>
-		<tr><td class="ArialBlackBlack">Dano:</td><td class="ArialPadrao">${calculaDano(npc, manobra)}</td></tr>
-		<tr><td class="ArialBlackBlack">Mov.:</td><td class="ArialPadrao">${calculaMovimento(npc, manobra)}</td></tr>
-		<tr><td class="ArialBlackBlack">Chi/FdV:</td><td class="ArialPadrao">${manobra.Chi || ""}/${manobra.FdV | ""}</td></tr>
-		<tr><td class="ArialBlackBlack">Espec.:</td><td class="ArialPadrao">${manobra.Sis}</td></tr>
-	</table>`;
-	return x;
+	const cartas = [];
+	const titulos = [...tabelas.querySelectorAll("#tbCalculada thead td")].map(td => td.textContent.trim());
+	tabelas.querySelectorAll("#tbCalculada tbody tr").forEach(tr => {
+		//linhas de Combos e de erro ocupam a tabela toda: não viram carta
+		if (tr.cells.length !== titulos.length) return;
+		const celulas = {};
+		//as chaves ficam em português também quando os títulos estão em inglês
+		titulos.forEach((t, i) => celulas[Object.keys(TITULOS_EN).find(pt => TITULOS_EN[pt] === t) || t] = tr.cells[i]);
+		cartas.push(montaCarta(npc, celulas["Manobra"], celulas));
+	});
+	tabelas.querySelectorAll("#tbBuffs tbody tr").forEach(tr => {
+		const nome = tr.cells[0];
+		//armaduras, escudos e armas passivas não são manobras
+		if (tr.classList.contains("equipamento") || !manobras[normalizarNomeManobra(nome.textContent.replace(/\(.*$/, ""))]) return;
+		cartas.push(montaCarta(npc, nome, { "Custo": tr.cells.length === 3 ? tr.cells[1] : undefined, "Especial": tr.cells[tr.cells.length - 1] }));
+	});
+
+	//uma folha A4 a cada 12 cartas: as seguintes começam mais abaixo, em outra folha
+	let folhas = "";
+	for (let i = 0; i < cartas.length; i += 12)
+		folhas += `<div class="cartas">${cartas.slice(i, i + 12).join("")}</div>`;
+
+	//A4 em retrato, 12 cartas por folha (só nesta página: a impressão da ficha não muda)
+	setTimeout(ajustarCartas);//depois que as cartas entrarem na página
+	return `<style>@page { size: A4 portrait; margin: 5mm; }</style>${folhas}`;
 }
 
-function carregarCartas(npc) {
+//o Especial enche o resto da carta; o que não couber é cortado na última palavra inteira, com "…"
+function ajustarCartas() {
+	document.querySelectorAll(".carta-especial").forEach(especial => {
+		if (especial.scrollHeight <= especial.clientHeight) return;
+		const sistema = especial.querySelector(".carta-sistema");
+		const palavras = sistema.textContent.split(/\s+/);
+		while (palavras.length && especial.scrollHeight > especial.clientHeight) {
+			palavras.pop();
+			sistema.textContent = palavras.join(" ") + "…";
+		}
+	});
+}
 
-	npc = prepareNpc(npc);
+//campo Personagem das cartas: só o primeiro nome. Ficam inteiros os nomes que começam com inicial, título ou nome genérico, os apelidos
+//de duas palavras, os nomes chineses e coreanos (sobrenome antes) e os capangas
+const NOME_INTEIRO_INICIO = /^([A-Z]\.|Master|Soldier|Special|Agent|Captain|White|Elite|The|High|Evil|Police|Mr\.|Ms\.|Dr\.|Doutor|Mestre|Senhor|Agente|Soldado|Robô|Lady|Lord|Major|Capitão|Captain|Chief|Princess|Monge|Sheik|El|O|A|Dark|Evil|Neo|Shadow|True|Devil|Demon|Cyber|Zero|Doll|Ninja|Samurai|Shinobi|Genin|Chunin|Jonin|Ronin|Yakuza|Líder|Bi|Kuai|Chin|Kim|Li|Liu|Huang|Chen|Kang|Kwon|Baek|Choi|Chang|Cheng)\s/;
+const NOMES_INTEIROS = ["Aka Zahn", "Alto Sacerdote", "Armor King", "Assassino Profissional", "Big Ben", "Black Elmer", "Black Orchid", "Blue Mary",
+	"Bo Rai Cho", "Braço Direito", "Carta Branca", "Chainman Eddie", "Cham Cham", "Chun Li", "Ciborgue Monitor", "Condor Heads", "Cracker Jack",
+	"Criatura de Visões", "Crinsom Viper", "Cycloid Beta", "Cycloid Gamma", "Cão de Caça", "DJ K-Washi", "Damn D.", "Dee Jay", "Doctrine Dark",
+	"Drunk Master", "Duck King", "Duo Lon", "Edi E.", "Eternal Champion", "Fantasma Samurai", "Fat Jack", "Fei Long", "Feng Wei", "Ferra e Torr",
+	"Ghost Kick", "Guerreiro Ashigaru", "Gun Jack", "Heavy D", "Heavy Metal", "Holly Wood", "Hon Fu", "Hsu Hao", "Hwa Jai", "Jhun Hoon",
+	"Jogador de Hockey", "Killer Bee", "Koobo e Baabo", "Kotal Kahn", "Kraken Gigante", "Kung Jin", "Kung Lao", "Kwa So", "Lau Chan",
+	"Lee Chaolan", "Lee Dao Long", "Lee Diendou", "Lee Pai Long", "Lei Wulong", "Leão Branco", "Long Way", "Lotus Master", "Lótus Blossom",
+	"Mack the Knife", "Mad Miles", "Mandarin de Kowloon", "Martial Artist", "Masked Warrior", "Master Raven", "Max Thunder", "May Lee",
+	"Monkey Boy", "Muscle Power", "No Face", "Oboro Bishamon", "Oyama Brothers", "Pai Chan", "Poison Kiss", "Quan Chi", "Quinze x Kiet",
+	"Raiden / Big Bear", "Rainbow Mika", "Red Snake", "Rosa Radioativa", "Saucer Blade", "Selvagem Mrigankalês", "Shan Lung", "Shang Tsung",
+	"Shao Kahn", "Shen Woo", "Shoujo Tora", "Shun Di", "Sol Badguy", "Son Gokuu", "Soul Bee", "Southside Jim", "Tam Tam", "Tick e Tock",
+	"Tiranossauro Rex", "Tung Fu Rue", "Urquidez Brothers", "Urso Polar", "Wan Fu", "Wang Jinrei", "Wang Koh San", "Won Won", "Wong Who",
+	"Wu In-sik", "Xiang Wei", "Y. Signal", "Yang Lee", "Yáng Zhèng-lì"];
 
-	//preenchendo manobras básicas
-	const manobrasBasicas = getManobrasBasicas(npc);
+function primeiroNome(nome) {
+	//detalhe entre parênteses no fim (ex.: "Akuma (Gouki)") não vai para a carta
+	const limpo = (nome || "").replace(/\s+\([^)]*\)$/, "").trim();
+	if (NOMES_INTEIROS.includes(limpo) || NOME_INTEIRO_INICIO.test(limpo)) return limpo;
+	return limpo.split(/\s+/)[0];
+}
 
-	let html = "";
-	manobrasBasicas.forEach((v) => html += montaCarta(npc, v));
+//bolinhas de Velocidade, Dano e Movimento: o valor preenchido, em fileiras de 10 (linhas = mínimo de fileiras da carta);
+//o que não é número (8/8/8, Um, ABS12...) sai escrito
+function bolinhasCarta(celula, linhas) {
+	const texto = celula ? celula.textContent.trim() : "";
+	const vermelho = celula && celula.querySelector('span[style*="red"]') ? " modificado" : "";
+	if (texto && texto !== "-" && !/^\d+$/.test(texto)) return `<span class="valor-carta${vermelho}">${texto}</span>`;
 
-	// if (npc.Armas != null && npc.Armas != undefined) {
-	// 	npc.Armas.forEach((v) => {
-	// 		const arma = armas[v.trim()];
-	// 		if (!arma) return alert("Arma " + v.trim() + " não encontrada!");
+	const valor = parseInt(texto) || 0;
+	const total = Math.max(linhas, Math.ceil(valor / 10)) * 10;
+	let bolinhas = "";
+	for (let i = 0; i < total; i++) bolinhas += `<i${i < valor ? ' class="cheia"' : ""}></i>`;
+	return `<span class="bolinhas${vermelho}" title="${valor}">${bolinhas}</span>`;
+}
 
-	// 		const armasDeFogo = ["Armas de Fogo", "Pistola", "Metralhadora", "Fuzil", "Rifle", "Armas Pesadas"];
-	// 		if (armasDeFogo.includes(arma.Tec)) {
-	// 			html += "<tr><td><a href='/post/armas-de-fogo'>" + v.trim() + "</a></td>";
-	// 			html += "<td>" + calculaVelocidadeArmaFogo(npc, arma) + "</td>";
-	// 			html += "<td>" + calculaDanoArmaFogo(npc, arma) + "</td>";
-	// 			html += "<td>-</td>";
-	// 			html += "<td>-</td>";
-	// 			html += "<td></td>";
-	// 			html += "<td>" + estilizaSistema(arma.Sis) + "</td></tr>\r\n";
-	// 		}
-	// 		else if (arma.Tec === "Arco" || arma.Tec === "Arquearia") {
-	// 			html += "<tr><td><a href='/post/armas-brancas-de-combate-a-distancia'>" + v.trim() + "</a></td>";
-	// 			html += "<td>" + calculaVelocidadeArma(npc, arma, { Vel: 0 }) + "</td>";
-	// 			html += "<td>" + (npc.Destreza + npc["Arco"] + arma.Dano) + "</td>";
-	// 			html += "<td>-</td>";
-	// 			html += "<td>" + calculaAlcanceArremesso(npc, arma) + "</td>";
-	// 			html += "<td></td>";
-	// 			html += "<td>" + estilizaSistema(arma.Sis) + "</td></tr>\r\n";
-	// 		}
-	// 		else if (arma.Tec === "Besta") {
-	// 			html += "<tr><td><a href='/post/armas-brancas-de-combate-a-distancia'>" + v.trim() + "</a></td>";
-	// 			html += "<td>" + calculaVelocidadeArmaFogo(npc, arma) + "</td>";
-	// 			html += "<td>" + (npc.Destreza + npc["Besta"] + arma.Dano) + "</td>";
-	// 			html += "<td>-</td>";
-	// 			html += "<td>" + arma.Alc + "</td>";
-	// 			html += "<td></td>";
-	// 			html += "<td>" + estilizaSistema(arma.Sis) + "</td></tr>\r\n";
-	// 		}
-	// 		else if (arma.Tec === "Arremesso") {
-	// 			html += "<tr><td><a href='/post/armas-brancas-de-combate-a-distancia'>" + v.trim() + "</a></td>";
-	// 			html += "<td>" + calculaVelocidadeArmaDistancia(npc, arma) + "</td>";
-	// 			html += "<td>" + calculaDanoArmaDistancia(npc, arma) + "</td>";
-	// 			html += "<td>" + calculaMovimentoArmaDistancia(npc, arma) + "</td>";
-	// 			html += "<td>" + calculaAlcanceArremesso(npc, arma) + "</td>";
-	// 			html += "<td></td>";
-	// 			html += "<td>" + estilizaSistema(arma.Sis) + "</td></tr>\r\n";
-	// 		}
-	// 		else if (arma.Tec === "Apresamento") {
-	// 			html += "<tr><td><a href='/post/armas-brancas'>" + v.trim() + "</a></td>";
-	// 			html += "<td>" + calculaVelocidadeArma(npc, arma, { Vel: 0 }) + "</td>";
-	// 			html += "<td>" + calculaDanoArma(npc, arma, { Dano: 0 }) + "</td>";
-	// 			html += "<td>" + calculaMovimentoArma(npc, arma, { Mov: 0 }) + "</td>";
-	// 			html += "<td>" + calculaAlcanceArma(arma) + "</td>";
-	// 			html += "<td></td>";
-	// 			html += "<td>" + estilizaSistema(arma.Sis) + "</td></tr>\r\n";
-	// 		}
-	// 		else {
-	// 			const manobrasComArmas = ["Jab", "Strong", "Fierce", "Berserk", "Aparar", "Desarmar"];
-	// 			manobrasComArmas.forEach((v2) => {
-	// 				const manobra = manobras[v2];
-	// 				manobra.Nome = v2;
+function montaCarta(npc, celulaNome, celulas) {
+	const especial = celulas["Especial"];
+	//a carta leva o texto completo (a tabela só mostra o resumo); avisos sobre a tabela ficam de fora
+	const completo = especial && (especial.querySelector(".especial-completo") || especial).cloneNode(true);
+	if (completo) completo.querySelectorAll("span").forEach(aviso => { if (aviso.classList.contains("aviso-tabela") || aviso.textContent.includes("na tabela")) aviso.remove(); });
+	const sistema = completo ? completo.innerHTML.trim() : "";
+	const alcance = celulas["Alc."] ? celulas["Alc."].textContent.trim() : "";
+	const custo = celulas["Custo"] ? celulas["Custo"].textContent.trim().replace(/\s+/g, " ").replace(/Chi (?=\d)/, "Chi, ") : "";
+	const extras = [alcance && alcance !== "-" ? L("Alc ", "Range ") + alcance : "", custo].filter(Boolean).join(" | ");
 
-	// 				html += "<tr><td>" + v.trim() + " " + v2.trim() + "</td>";
-	// 				html += "<td>" + calculaVelocidadeArma(npc, arma, manobra) + "</td>";
-	// 				html += "<td>" + calculaDanoArma(npc, arma, manobra) + "</td>";
-	// 				html += "<td>" + calculaMovimentoArma(npc, arma, manobra) + "</td>";
-	// 				html += "<td>" + calculaAlcanceArma(arma) + "</td>";
-	// 				html += "<td></td>";
-	// 				html += "<td>" + estilizaSistema(manobra.Sis + (arma.Sis ? ". " + arma.Sis : "")) + "</td></tr>\r\n";
-	// 			})
-	// 		}
-	// 	})
-	// }
-
-	// if (npc.ManobrasEspeciais) {
-	// 	if (npc.ManobrasEspeciais.indexOf("Boxing Punches") !== -1)
-	// 		npc.ManobrasEspeciais += "Straight, Cross/hook, Uppercut";
-
-	// 	let manobrasNormalizadas = "";
-	// 	npc.ManobrasEspeciais.split(/[,;]/).sort().forEach((v) => {
-	// 		const nome = normalizarNomeManobra(v);
-	// 		manobrasNormalizadas += nome + ";";
-	// 		if (!manobras[nome]) {
-	// 			alert("Manobra " + nome + " não encontrada!");
-	// 			throw new Error("Manobra " + nome + " não encontrada!");
-	// 		}
-	// 		const manobra = manobras[nome];
-	// 		manobra.Nome = nome;
-
-	// 		html += "<tr><td>" + GeraHtmlLink(v.trim()) + "</td>";
-	// 		if (manobra == null || manobra == undefined) {
-	// 			html += "<td></td><td></td><td></td><td></td><td></td><td>Manobra não encontrada</td>";
-	// 		}
-	// 		else {
-	// 			html += "<td>" + calculaVelocidade(npc, manobra) + "</td>";
-	// 			html += "<td>" + calculaDano(npc, manobra) + "</td>";
-	// 			html += "<td>" + calculaMovimento(npc, manobra) + "</td>";
-	// 			html += "<td>" + calculaAlcance(npc, manobra) + "</td>";
-
-	// 			if (manobra.Chi || manobra.FdV) {
-	// 				html += "<td>";
-	// 				if (manobra.Chi > 0) html += " " + manobra.Chi + " Chi<br />";
-	// 				if (manobra.FdV > 0) html += " " + manobra.FdV + " FdV ";
-	// 				html += "</td>";
-	// 			} else {
-	// 				html += "<td></td>";
-	// 			}
-	// 			html += "<td>" + estilizaSistema(manobra.Sis) + "</td></tr>\r\n";
-	// 		}
-	// 	})
-	// 	npc.ManobrasEspeciais = manobrasNormalizadas;
-	// }
-	return html;
-	// return `<table id="tbCartas" border=1>
-	// 			<thead>
-	// 				<tr style="font-weight:bold;background-color:Black;color:white;">
-	// 					<td width="30%">Manobra</td><td>Vel.</td>
-	// 					<td>Dano</td><td>Mov.</td>
-	// 					<td>Alc.</td>
-	// 					<td>Custo</td>
-	// 					<td>Especial</td>
-	// 				</tr>
-	// 			</thead>
-	// 			<tbody>${html}</tbody>
-	// 		</table>`;
+	return `<div class="carta">
+		<div class="carta-titulo">${L("Carta de Combate", "Combat Card")}</div>
+		<div class="carta-campo">${L("Personagem", "Character")}: <span>${primeiroNome(T(npc.Nome))}</span></div>
+		<div class="carta-campo">${L("Manobra", "Maneuver")}: <span>${celulaNome.textContent.trim()}</span></div>
+		<div class="carta-valor"><label>${L("Velocidade", "Speed")}:</label>${bolinhasCarta(celulas["Vel."], 1)}</div>
+		<div class="carta-valor"><label>${L("Dano", "Damage")}:</label>${bolinhasCarta(celulas["Dano"], 2)}</div>
+		<div class="carta-valor"><label>${L("Movimento", "Move")}:</label>${bolinhasCarta(celulas["Mov."], 1)}</div>
+		<div class="carta-especial"><b>${L("Especial", "Special")}:</b> ${extras ? extras + "<br />" : ""}<span class="carta-sistema">${sistema}</span></div>
+	</div>`;
 }
 
 function numeroPorExtenso(valor) {

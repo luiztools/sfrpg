@@ -5,9 +5,39 @@
 <head>
     <title>Street Fighter RPG| Brasil</title>
     <meta charset="utf-8" />
-    <script src="https://www.sfrpg.com.br/tools/manobras-202612231603.min.js" type="text/javascript"></script>
-    <script src="https://www.sfrpg.com.br/tools/scripts-202612231732.min.js" type="text/javascript"></script>
-    <link href="https://www.sfrpg.com.br/tools/StyleSheet.css?date=202612052145" rel="stylesheet" type="text/css" />
+    <script src="https://www.sfrpg.com.br/tools/manobras-202612232240.min.js" type="text/javascript"></script>
+    <script src="https://www.sfrpg.com.br/tools/scripts-202612232240.min.js" type="text/javascript"></script>
+    [LANGSCRIPT]
+    <link href="/tools/StyleSheet.css?date=202612232004" rel="stylesheet" type="text/css" />
+<style>
+        #seletorIdioma { display: flex; justify-content: flex-start; gap: 4px; margin-bottom: 6px; font: bold 12px Arial, sans-serif; }
+        #seletorIdioma a { padding: 6px 8px; border: 1px solid #000; border-radius: 3px; background: #fff; color: #000; text-decoration: none; }
+        #seletorIdioma a.ativo { background: #000; color: #fff; }
+        #btCartas { padding: 8px 16px; border: 1px solid #000; border-radius: 3px; background: #000; color: #fff; font: bold 13px Arial, sans-serif; text-decoration: none; }
+        #seletorIdioma #btCartas { display: block; margin: 0 0 0 12px; padding: 6px 10px; font: inherit; background: #000; color: #fff; }
+        #btReset { margin-left: 4px; padding: 6px 10px; border: 1px solid #c00; border-radius: 3px; background: #fff; color: #c00; font: inherit; cursor: pointer; }
+        .marcadores { position: relative; display: inline-block; width: 150px; height: 14px; }
+        .marcadores img { display: block; }
+        .marcadores span { position: absolute; top: 0; width: 15px; height: 14px; cursor: pointer; }
+        .marcadores span.perdido::after { content: ""; position: absolute; top: 0; left: 0; width: 14px; height: 14px; border-radius: 50%; background: #e00; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        #btBaralho { padding: 6px 10px; border: 1px solid #000; border-radius: 3px; background: #000; color: #fff; font: inherit; cursor: pointer; }
+        #btBaralho[hidden] { display: none; }
+        @media screen {
+            .carta { cursor: pointer; user-select: none; }
+            .uma-carta .cartas { display: none; }
+            .uma-carta .cartas.com-escolhida { display: flex; justify-content: center; margin: 0; padding: 0; border: 0; }
+            .uma-carta .carta:not(.escolhida) { display: none; }
+            /* verso e revelação parcial: o conteúdo fica invisível, mas continua ocupando o lugar */
+            .carta.verso { background: url(/tools/sheet-img/logo.png) center / 85% no-repeat; }
+            .carta.verso > *, .carta.so-velocidade > *, .carta.vel-mov > * { visibility: hidden; }
+            .carta.so-velocidade > .carta-valor:nth-of-type(4), .carta.vel-mov > .carta-valor:nth-of-type(4), .carta.vel-mov > .carta-valor:nth-of-type(6) { visibility: visible; }
+        }
+        #seletorIdioma #btImprimir { display: block; padding: 6px 10px; margin: 0; }
+        #seletorIdioma button#btCartas { display: block; margin-left: 12px; border: 1px solid #000; border-radius: 3px; cursor: pointer; }
+        #seletorIdioma #btImprimir[hidden], #divFicha2[hidden], #divCartas[hidden] { display: none; }
+        @media screen and (max-width: 840px) { .planilha .cartas { grid-template-columns: repeat(auto-fill, 49.7mm); justify-content: center; } }
+        @media print { #seletorIdioma, #btCartas { display: none; } }
+    </style>
 </head>
 
 <body>
@@ -17,6 +47,83 @@
         <div id="divFicha2" class="planilha">
         </div>
     </div>
+    <script>
+        //clicar numa carta a separa do baralho, ao centro, de verso (logo); os cliques seguintes mostram a Velocidade, depois também o
+        //Movimento, depois a carta toda, e então ela volta ao verso. "Ver Baralho" traz todas de volta (a impressão sempre sai completa)
+        function virarCartas(ficha, seletor, emIngles) {
+            const fases = ["verso", "so-velocidade", "vel-mov", ""];
+            let escolhida = null, fase = 0;
+            const baralho = document.createElement("button");
+            baralho.id = "btBaralho";
+            baralho.type = "button";
+            baralho.textContent = emIngles ? "View Deck" : "Ver Baralho";
+            baralho.hidden = true;
+            seletor.appendChild(baralho);
+            const virar = () => {
+                escolhida.classList.remove(...fases.filter(Boolean));
+                if (fases[fase]) escolhida.classList.add(fases[fase]);
+            };
+            ficha.addEventListener("click", e => {
+                const carta = e.target.closest(".carta");
+                //nas fases em que o texto aparece, os links dele continuam funcionando
+                if (!carta || e.target.closest("a")) return;
+                if (escolhida) fase = (fase + 1) % fases.length;
+                else {
+                    escolhida = carta;
+                    fase = 0;
+                    carta.classList.add("escolhida");
+                    carta.closest(".cartas").classList.add("com-escolhida");
+                    ficha.classList.add("uma-carta");
+                    baralho.hidden = false;
+                    trazerParaTela(ficha);
+                }
+                virar();
+            });
+            baralho.onclick = () => {
+                if (!escolhida) return;
+                fase = 3;
+                virar();
+                escolhida.classList.remove("escolhida");
+                escolhida.closest(".cartas").classList.remove("com-escolhida");
+                ficha.classList.remove("uma-carta");
+                escolhida = null;
+                baralho.hidden = true;
+            };
+            return baralho.onclick;
+        }
+
+        //rola só se o bloco estiver fora de vista (ex.: cartas abaixo da ficha em telas estreitas), sem esconder os botões à toa
+        function trazerParaTela(bloco) {
+            const topo = bloco.getBoundingClientRect().top;
+            if (topo < 0 || topo > window.innerHeight / 2) bloco.scrollIntoView({ block: "start" });
+        }
+
+        //controle de perdas na luta: clicar numa bolinha cheia de Saúde, Chi ou Força de Vontade a pinta de vermelho (clicar de novo desfaz);
+        //nada é gravado: recarregar a página (botão Resetar Ficha) volta ao normal
+        function marcadoresDeDano(ficha) {
+            const imagens = [];
+            const linhaApos = (classe, n) => {
+                let linha = ficha.querySelector("." + classe)?.closest("tr");
+                for (let i = 0; i < n && linha; i++) linha = linha.nextElementSibling;
+                return linha ? [...linha.querySelectorAll('img[src$="-10bluedot.jpg"]')].pop() : null;
+            };
+            //Chi e FdV dividem a linha com Glória e Honra: vale a última imagem; a Saúde tem duas linhas
+            imagens.push(linhaApos("titulo-chi", 1), linhaApos("titulo-fdv", 1), linhaApos("titulo-saude", 1), linhaApos("titulo-saude", 2));
+            imagens.filter(Boolean).forEach(img => {
+                const cheias = parseInt(img.getAttribute("src").split("/").pop(), 10) || 0;
+                const caixa = document.createElement("span");
+                caixa.className = "marcadores";
+                img.replaceWith(caixa);
+                caixa.appendChild(img);
+                for (let i = 0; i < Math.min(cheias, 10); i++) {
+                    const bolinha = document.createElement("span");
+                    bolinha.style.left = (i * 15) + "px";
+                    bolinha.onclick = () => bolinha.classList.toggle("perdido");
+                    caixa.appendChild(bolinha);
+                }
+            });
+        }
+    </script>
     <script>
         document.addEventListener('DOMContentLoaded', function () {
             const divFicha = document.getElementById('divFicha');
@@ -34,6 +141,76 @@
             else {
                 divFicha2.innerHTML = carregarTabela(npc);
                 divFicha.innerHTML = AutoGeradorP(npc);
+            }
+            const formato = getParameterByName('format');
+            if (typeof linksNoIdioma === "function") linksNoIdioma(document.body);
+            //seletor PT | EN; criado depois de linksNoIdioma para o "PT" não ganhar o parâmetro
+            const seletor = document.createElement("div");
+            seletor.id = "seletorIdioma";
+            const emEn = /^en/i.test(new URLSearchParams(location.search).get("lang") || "");
+            [["PT", "Português", false], ["EN", "English", true]].forEach(([sigla, nome, en]) => {
+                const url = new URL(location.href);
+                if (en) url.searchParams.set("lang", "en-US"); else url.searchParams.delete("lang");
+                const link = document.createElement("a");
+                link.href = url.href;
+                link.textContent = sigla;
+                link.title = nome;
+                if (en === emEn) link.className = "ativo";
+                seletor.appendChild(link);
+            });
+            document.body.prepend(seletor);
+            const botao = (id, pt, en, aoClicar) => {
+                const b = document.createElement("button");
+                b.id = id;
+                b.type = "button";
+                b.textContent = emEn ? en : pt;
+                b.onclick = aoClicar;
+                seletor.appendChild(b);
+                return b;
+            };
+            //link para a ficha com ou sem format=cards (mantém name, age, buff e lang)
+            const link = (id, cartas, pt, en) => {
+                const url = new URL(location.href);
+                if (cartas) url.searchParams.set("format", "cards"); else url.searchParams.delete("format");
+                const a = document.createElement("a");
+                a.id = id;
+                a.href = url.href;
+                a.textContent = emEn ? en : pt;
+                seletor.appendChild(a);
+                return a;
+            };
+            if (formato === 'cards') {
+                //só as cartas, para imprimir
+                link("btCartas", false, "Voltar para a Ficha", "Back to Character Sheet");
+                virarCartas(divFicha, seletor, emEn);
+            }
+            else if (!formato) {
+                //as cartas entram no lugar das tabelas, ao lado da ficha
+                const divCartas = document.createElement("div");
+                divCartas.id = "divCartas";
+                divCartas.className = "planilha";
+                divCartas.hidden = true;
+                divFicha2.after(divCartas);
+                let voltarAoBaralho;
+                const alternar = botao("btCartas", "Ver Cartas de Combate", "View Combat Cards", () => {
+                    const abrir = divCartas.hidden;
+                    divCartas.hidden = !abrir;
+                    divFicha2.hidden = abrir;
+                    imprimir.hidden = !abrir;
+                    alternar.textContent = abrir ? (emEn ? "View Maneuver Table" : "Ver Tabela de Manobras") : (emEn ? "View Combat Cards" : "Ver Cartas de Combate");
+                    if (!abrir) voltarAoBaralho();
+                    else if (!divCartas.firstChild) {//montadas na primeira vez, já visíveis, para o texto ser cortado no tamanho certo
+                        //sem o <style> da página de impressão (A4), que valeria para a ficha também
+                        divCartas.innerHTML = carregarCartas(npc).replace(/<style>[\s\S]*?<\/style>/, "");
+                        if (typeof linksNoIdioma === "function") linksNoIdioma(divCartas);
+                    }
+                    if (abrir) trazerParaTela(divCartas);
+                });
+                const imprimir = link("btImprimir", true, "Imprimir Cartas", "Print Cards");
+                imprimir.hidden = true;
+                voltarAoBaralho = virarCartas(divCartas, seletor, emEn);
+                marcadoresDeDano(divFicha);
+                botao("btReset", "Resetar Ficha", "Reset Sheet", () => location.reload());
             }
         });
     </script>

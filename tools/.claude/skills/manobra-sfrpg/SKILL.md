@@ -1,6 +1,6 @@
 ---
 name: manobra-sfrpg
-description: Cadastra uma Manobra Especial nova no sfrpg.com.br — entrada em manobras.js (com cálculo de PC) e em manobras-meta.js (dados do post servidos pela API v2/_maneuvers.php), post do blog como rascunho, imagem, e atualização das listas da técnica, de Movimentos Comuns e dos posts de estilo, além das fichas que usam a manobra. Use quando o usuário pedir para cadastrar, adicionar, criar ou adaptar uma manobra especial, colar o texto de uma manobra (Pré-requisitos, Pontos de Poder, Sistema, Custo...) ou ajustar listas de manobras dos posts de técnicas e estilos.
+description: Cadastra uma Manobra Especial nova no sfrpg.com.br — entrada em manobras.js (com cálculo de PC) e em manobras-meta.js (dados do post servidos pela API v2/_maneuvers.php), post do blog como rascunho, imagem, e atualização das listas da técnica, de Movimentos Comuns e dos posts de estilo, além das fichas que usam a manobra e da versão em inglês (post, listas e texto da ficha). Use quando o usuário pedir para cadastrar, adicionar, criar ou adaptar uma manobra especial, colar o texto de uma manobra (Pré-requisitos, Pontos de Poder, Sistema, Custo...) ou ajustar listas de manobras dos posts de técnicas e estilos.
 ---
 
 # Cadastro de Manobra Especial (SF RPG Brasil)
@@ -25,8 +25,9 @@ Os scripts de banco e FTP são os da skill de personagens (`.claude/skills/perso
 7. **Listas cruzadas** (posts publicados): post da técnica, Movimentos Comuns, posts de estilo, posts das armas (`espada`, `faca`, `bastao`, `lanca`) quando a manobra usa arma branca e, se for Aérea, Manobras Aéreas. Ver "Listas cruzadas".
    - **Coluna PC de Estilos de Luta:** em seguida, atualize na tabela do post `/estilos-de-luta` as linhas dos estilos que recebem a manobra. Ver "Coluna PC de Estilos de Luta".
 8. **`manobras-meta.js` e API:** crie a entrada da manobra com os dados do post, envie por FTP e confira na API. Ver "manobras-meta.js e API".
-9. **Fichas:** se o usuário pedir para colocar a manobra em um personagem, edite todas as versões (`age`) da ficha, valide em Node e envie por FTP (fluxo da skill personagem-sfrpg).
-10. **Informar** o link de edição `https://www.sfrpg.com.br/wp-admin/post.php?post=<ID>&action=edit` e juntar todas as dúvidas no fim.
+9. **Versão em inglês** (sempre, em toda manobra nova ou alterada): post, listas cruzadas e `Sis` da ficha. Ver "Versão em inglês".
+10. **Fichas:** se o usuário pedir para colocar a manobra em um personagem, edite todas as versões (`age`) da ficha, valide em Node e envie por FTP (fluxo da skill personagem-sfrpg).
+11. **Informar** o link de edição `https://www.sfrpg.com.br/wp-admin/post.php?post=<ID>&action=edit` e juntar todas as dúvidas no fim.
 
 Quando o usuário mandar correções uma por mensagem, aplique cada uma e siga em frente. Se ele editar algo pelo wp-admin no meio do caminho, baixe o post de novo antes de mexer (o `wp_post_put` aborta se o post mudou).
 
@@ -236,6 +237,36 @@ wp_db_close; wp_cache_purge /estilos-de-luta
 
 A coluna soma só o que o `PP` diz: se o post de um estilo lista uma manobra cujos Pontos de Poder não o citam, é erro de cadastro (acrescente o estilo no post da manobra e no `PP`), salvo as exceções de "Listas cruzadas" (estilos armados pela arma dos pré-requisitos).
 
+## Versão em inglês
+
+A ficha e os posts aceitam `?lang=en-US`. É um post só por manobra: o inglês fica nos campos `_en_title` e `_en_content` (caixa "Versão em inglês" do editor). Manobra nova ou alterada ganha as três coisas abaixo no mesmo trabalho, sem esperar o usuário pedir.
+
+**1. Post da manobra.** Traduza o post inteiro, inclusive as seções extras (sinônimos, Conflitos, Atenção, Houserule, OBS, crédito), com o mesmo HTML do português: mesmos links, imagens e parágrafos, traduzindo o texto, os `title` e os `alt`. Não mude os `href` (o mu-plugin acrescenta o `lang`). Grave num arquivo na pasta temporária e:
+```sh
+wp_post_en_put <ID> "<título em inglês>" novo-en.html   # o título costuma ser o próprio nome da manobra
+```
+- A tradução é do texto do post do site. Os livros oficiais em inglês (`~/Downloads/core.pdf`, `players.pdf`, `shadoloo.pdf`, `contenders.pdf`, `perfect.pdf`, `shades.pdf`; são páginas escaneadas) servem para conferir nomes, termos e valores: não copie o texto corrido deles para o site (direito autoral). Se o valor do livro divergir do post, avise o usuário.
+- Termos: `Prerequisites:`, `Power Points:`, `System:`, `Cost:`, `Speed:`, `Damage:`, `Move:`, `none`, `Others`, `see description`, `Willpower`, `Soak`, `Abort Maneuver`, `Combat Card`, `Sustained Hold`, `Aerial`, `Crouching`, `Knockdown`, `Dizzy`, `Narrator`/`Storyteller`. Atributos, técnicas, habilidades, estilos e antecedentes: os nomes em inglês de `manobras-en.js` (`textos`). "Aparar" é Block/Deflecting Punch, nunca "Parry".
+
+**2. Listas cruzadas.** Todo post de lista que você alterar em português (técnica, Movimentos Comuns, estilos, armas, Aéreas...) e que já tenha inglês recebe a mesma alteração no inglês, senão a lista em inglês fica desatualizada:
+```sh
+wp_post_en_get <ID> en.orig.html   # vazio = ainda sem inglês: não crie só para a lista
+cp en.orig.html en.new.html        # edite en.new.html e confira o diff
+wp_post_en_put <ID> "<título em inglês atual>" en.new.html
+```
+O título atual: `SELECT meta_value FROM wp_postmeta WHERE post_id=<ID> AND meta_key='_en_title'`. Depois, `wp_cache_purge` não é preciso para o inglês (não tem cache).
+
+**3. `manobras-en.js`** (mostrado na coluna Especial da ficha e nas cartas). Em `sis`, acrescente a tradução do `Sis` com a chave **idêntica** ao `Sis` do `manobras.js` (se o `Sis` mudar, troque a chave). Estilo, antecedente ou arma novos ganham o nome em `textos`. Confira e envie (não é minificado):
+```sh
+node -e 'const vm=require("vm"),fs=require("fs");const c={};vm.createContext(c);vm.runInContext(fs.readFileSync("manobras.js","utf8").replace(/^\uFEFF/,"")+";"+fs.readFileSync("manobras-en.js","utf8").replace(/^\uFEFF/,"")+";this.f=Object.entries(manobras).filter(([k,m])=>m.Sis&&!MANOBRAS_EN.sis[m.Sis]).map(([k])=>k)",c);console.log(c.f.length?"SEM INGLÊS: "+c.f.join(", "):"Sis traduzidos")'
+wp_ftp_put manobras-en.js public/tools/manobras-en.js
+```
+
 ## Commit
 
 Só quando o usuário pedir. Mensagem curta em português (ex.: "manobra Multiple Stomp").
+
+## API em inglês
+
+A API responde em inglês com `?lang=en-US`. A Descrição e o Sistema vêm do `manobras-meta-en.js`, gerado dos posts traduzidos: depois de publicar o inglês do post (e de atualizar o `manobras-meta.js`), rode em `tools/`
+`python3 .claude/skills/traducao-post-sfrpg/scripts/meta_en.py` e envie com `wp_ftp_put manobras-meta-en.js public/tools/manobras-meta-en.js`. O script lista os trechos que não achou no post: traduza-os em `.claude/skills/traducao-post-sfrpg/manual.json` e rode de novo. Termo novo de pré-requisito ou Pontos de Poder vai em `TERMOS_EN`, no `v2/_maneuvers.php`. Na exclusão de uma manobra, rodar o script de novo já a tira do arquivo.

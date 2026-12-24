@@ -837,6 +837,53 @@ function getParameterByName(name) {
     return decodeURIComponent(results[2].replace(/\+/g, " "));
 }
 
+//Idioma da ficha: lang=en-US exibe em inglês (padrão pt-BR). Os textos traduzidos ficam em manobras-en.js, que o
+//v2/_character.php inclui só nesse caso; sem tradução, o texto aparece em português. Os dados e os cálculos continuam
+//em português: traduza só na hora de exibir
+function emIngles() {
+    return typeof MANOBRAS_EN !== "undefined" && /^en/i.test(getParameterByName("lang") || "");
+}
+
+//rótulo fixo nos dois idiomas
+function L(pt, en) {
+    return emIngles() ? en : pt;
+}
+
+//texto vindo dos dados (ficha, armas, antecedentes...)
+function T(texto) {
+    return emIngles() && Object.prototype.hasOwnProperty.call(MANOBRAS_EN.textos, texto) ? MANOBRAS_EN.textos[texto] : texto;
+}
+
+//Sis de manobra, arma ou armadura
+function TSis(sis) {
+    return emIngles() && sis && MANOBRAS_EN.sis[sis] || sis;
+}
+
+//combos: "para" vira "to" e nomes de armas e manobras básicas em português são traduzidos
+function traduzCombos(combos) {
+    if (!emIngles() || !combos) return combos;
+    return combos.split(/(\s*[,;]\s*|\s+para\s+)/).map((parte, i) => {
+        if (i % 2) return parte.replace("para", "to");
+        const palavras = parte.split(" ");
+        for (let n = palavras.length; n > 0; n--) {
+            const inicio = palavras.slice(0, n).join(" ");
+            if (T(inicio) !== inicio) return [T(inicio)].concat(palavras.slice(n).map(T)).join(" ");
+        }
+        return parte;
+    }).join("");
+}
+
+//lang=en-US: os links do site na ficha, na tabela e nas cartas levam o parâmetro, para o post abrir em inglês
+function linksNoIdioma(elemento) {
+    if (!emIngles()) return;
+    elemento.querySelectorAll("a[href]").forEach(a => {
+        const url = new URL(a.getAttribute("href"), "https://www.sfrpg.com.br/");
+        if (!/^(www\.)?sfrpg\.com\.br$/.test(url.hostname) || /\/wp-content\//.test(url.pathname)) return;
+        url.searchParams.set("lang", "en-US");
+        a.href = url.href;
+    });
+}
+
 String.prototype.replaceAll = function (search, replacement) {
     const target = this;
     return target.split(search).join(replacement);
@@ -859,8 +906,9 @@ function DesformatarAcentos(texto) {
 }
 
 function GeraHtmlLink(titulo, texto) {
+    //o link sai do nome em português; só o texto e o title são traduzidos
     if (titulo != null && titulo != '')
-        return "<a href=\"" + GeraLinkValido(titulo) + "\" target=\"_blank\" title=\"" + titulo + "\">" + (texto || titulo) + "</a>";
+        return "<a href=\"" + GeraLinkValido(titulo) + "\" target=\"_blank\" title=\"" + T(titulo) + "\">" + T(texto || titulo) + "</a>";
     else return "";
 }
 
@@ -1069,16 +1117,16 @@ function GeraLinkEstilo(estilo) {
         //especializações de Kung Fu (ex.: "Kung Fu (Kenpo)") levam ao post das especializações;
         //estilos combinados com post próprio (ex.: "Kung Fu (Bojutsu)") mantêm o próprio link
         const estilosComPost = ["bojutsu", "kenjutsu", "sojutsu", "kyujutsu"];
-        const textoEspecializacao = abreviacoesEstiloSecundario[especializacao] || especializacao;
+        const textoEspecializacao = T(abreviacoesEstiloSecundario[especializacao] || especializacao);
         let linkEspecializacao = GeraHtmlLink(especializacao, textoEspecializacao);
         if (GeraLinkValido(principal).endsWith("/kung-fu") && estilosComPost.indexOf(GeraLinkValido(especializacao).split("/").pop()) == -1)
-            linkEspecializacao = "<a href=\"http://www.sfrpg.com.br/post/especializacoes-do-kung-fu\" target=\"_blank\" title=\"" + especializacao + "\">" + textoEspecializacao + "</a>";
+            linkEspecializacao = "<a href=\"http://www.sfrpg.com.br/post/especializacoes-do-kung-fu\" target=\"_blank\" title=\"" + T(especializacao) + "\">" + textoEspecializacao + "</a>";
         //especializações de Wrestling (ex.: "Wrestling (Lucha Libre)") levam à seção delas no post Especializações de Luta-Livre
         else if (GeraLinkValido(principal).endsWith("/wrestling"))
-            linkEspecializacao = "<a href=\"http://www.sfrpg.com.br/post/luta-livre#" + GeraLinkValido(especializacao).split("/").pop() + "\" target=\"_blank\" title=\"" + especializacao + "\">" + textoEspecializacao + "</a>";
+            linkEspecializacao = "<a href=\"http://www.sfrpg.com.br/post/luta-livre#" + GeraLinkValido(especializacao).split("/").pop() + "\" target=\"_blank\" title=\"" + T(especializacao) + "\">" + textoEspecializacao + "</a>";
         //Ninjitsu (Mist), o ninjitsu armado, leva à seção Ninjas Armados do post Ninjitsu
         else if (GeraLinkValido(principal).endsWith("/ninjitsu") && especializacao === "Mist")
-            linkEspecializacao = "<a href=\"http://www.sfrpg.com.br/post/ninjitsu#ninjas-armados\" target=\"_blank\" title=\"" + especializacao + "\">" + textoEspecializacao + "</a>";
+            linkEspecializacao = "<a href=\"http://www.sfrpg.com.br/post/ninjitsu#ninjas-armados\" target=\"_blank\" title=\"" + T(especializacao) + "\">" + textoEspecializacao + "</a>";
         return FontPadrao(GeraHtmlLink(principal, abreviacoesEstiloPrincipal[principal]) + " (" + linkEspecializacao + ")");
     }
 }
@@ -1093,78 +1141,78 @@ function AutoGerador(nome, jogador, cronica, estilo, escola, equipe, time, conce
     let newWindow = "";
 
     newWindow += "<table width=\"100%\" class=\"topoTitulo\"><tr><td align=\"center\" colspan=\"6\"><img alt=\"Street Fighter RPG\" src=\"http://www.sfrpg.com.br/tools/sheet-img/logo.png\" /></td></tr>"
-        + "<tr><td colspan=\"2\"><span class=\"ArialBlackRed\">Nome: </span>" + FontPadrao(nome) + "</td>"
-        + "<td colspan=\"2\"><a class=\"ArialBlackRed\" href=\"http://www.sfrpg.com.br/estilos-de-luta\" target=\"_blank\">Estilo: </a>" + GeraLinkEstilo(estilo) + "</td>"//FontPadrao(GeraHtmlLink(estilo))
-        + "<td colspan=\"2\"><a class=\"ArialBlackRed\" href=\"http://www.sfrpg.com.br/post/times\" target=\"_blank\">Time: </a>" + FontPadrao(GeraHtmlLink(time)) + "</td></tr>"
-        + "<tr><td colspan=\"2\"><span class=\"ArialBlackRed\">Jogador: </span>" + FontPadrao(jogador) + "</td>"
-        + "<td colspan=\"2\"><span class=\"ArialBlackRed\">Escola: </span>" + FontPadrao(escola) + "</td>"
-        + "<td colspan=\"2\"><a class=\"ArialBlackRed\" href=\"http://www.sfrpg.com.br/post/equipes\" target=\"_blank\">Equipe: </a>" + FontPadrao(GeraHtmlLink(equipe)) + "</td></tr>"
-        + "<tr><td colspan=\"2\" valign=\"top\"><span class=\"ArialBlackRed\">Conceito: </span>" + FontPadrao(conceito) + "</td>"
-        + "<td colspan=\"2\" valign=\"top\"><a class=\"ArialBlackRed\" href=\"http://www.sfrpg.com.br/post/conceitos-de-cronicas\" target=\"_blank\">Cr&ocirc;nica: </a>" + FontPadrao(cronica) + "</td>"
-        + "<td colspan=\"2\" valign=\"top\"><span class=\"ArialBlackRed\">Assinatura: </span>" + FontPadrao(assinatura) + "</td></tr>";
+        + "<tr><td colspan=\"2\"><span class=\"ArialBlackRed\">" + L("Nome: ", "Name: ") + "</span>" + FontPadrao(T(nome)) + "</td>"
+        + "<td colspan=\"2\"><a class=\"ArialBlackRed\" href=\"http://www.sfrpg.com.br/estilos-de-luta\" target=\"_blank\">" + L("Estilo: ", "Style: ") + "</a>" + GeraLinkEstilo(estilo) + "</td>"//FontPadrao(GeraHtmlLink(estilo))
+        + "<td colspan=\"2\"><a class=\"ArialBlackRed\" href=\"http://www.sfrpg.com.br/post/times\" target=\"_blank\">" + L("Time: ", "Team: ") + "</a>" + FontPadrao(GeraHtmlLink(time)) + "</td></tr>"
+        + "<tr><td colspan=\"2\"><span class=\"ArialBlackRed\">" + L("Jogador: ", "Player: ") + "</span>" + FontPadrao(T(jogador)) + "</td>"
+        + "<td colspan=\"2\"><span class=\"ArialBlackRed\">" + L("Escola: ", "School: ") + "</span>" + FontPadrao(T(escola)) + "</td>"
+        + "<td colspan=\"2\"><a class=\"ArialBlackRed\" href=\"http://www.sfrpg.com.br/post/equipes\" target=\"_blank\">" + L("Equipe: ", "Stable: ") + "</a>" + FontPadrao(GeraHtmlLink(equipe)) + "</td></tr>"
+        + "<tr><td colspan=\"2\" valign=\"top\"><span class=\"ArialBlackRed\">" + L("Conceito: ", "Concept: ") + "</span>" + FontPadrao(T(conceito)) + "</td>"
+        + "<td colspan=\"2\" valign=\"top\"><a class=\"ArialBlackRed\" href=\"http://www.sfrpg.com.br/post/conceitos-de-cronicas\" target=\"_blank\">" + L("Cr&ocirc;nica: ", "Chronicle: ") + "</a>" + FontPadrao(T(cronica)) + "</td>"
+        + "<td colspan=\"2\" valign=\"top\"><span class=\"ArialBlackRed\">" + L("Assinatura: ", "Signature: ") + "</span>" + FontPadrao(T(assinatura)) + "</td></tr>";
 
     //atributos
-    newWindow += "<tr><td colspan=\"6\" align=\"center\" bgcolor=\"Red\"><a href=\"http://www.sfrpg.com.br/post/atributos\" target=\"_blank\"><img alt=\"Atributos\" src=\"http://www.sfrpg.com.br/tools/sheet-img/sfattributes.jpg\" /></a></td></tr>"
-        + "<tr><td align=\"center\" colspan=\"2\" style=\"padding-top:10px;\"><a href=\"http://www.sfrpg.com.br/post/atributos-fisicos\" target=\"_blank\"><img src=\"http://www.sfrpg.com.br/tools/sheet-img/sfphysical.jpg\" alt=\"Físicos\" /></a></td>"
-        + "<td align=\"center\" colspan=\"2\" style=\"padding-top:10px;\"><a href=\"http://www.sfrpg.com.br/post/atributos-sociais\" target=\"_blank\"><img alt=\"Sociais\" src=\"http://www.sfrpg.com.br/tools/sheet-img/sfsocial.jpg\" /></a>"
-        + "</td><td align=\"center\" colspan=\"2\" style=\"padding-top:10px;\"><a href=\"http://www.sfrpg.com.br/post/atributos-mentais\" target=\"_blank\"><img src=\"http://www.sfrpg.com.br/tools/sheet-img/sfmental.jpg\" alt=\"Mentais\" /></a></td></tr><tr class=\"ArialBlackBlack\">"
-        + "<td><a href=\"http://www.sfrpg.com.br/post/forca\" target=\"_blank\">For&ccedil;a</a></td><td>"
+    newWindow += "<tr><td colspan=\"6\" align=\"center\" bgcolor=\"Red\"><a href=\"http://www.sfrpg.com.br/post/atributos\" target=\"_blank\">" + tituloSecao(L("Atributos", "Attributes"), "faixa") + "</a></td></tr>"
+        + "<tr><td align=\"center\" colspan=\"2\" style=\"padding-top:10px;\"><a href=\"http://www.sfrpg.com.br/post/atributos-fisicos\" target=\"_blank\">" + tituloSecao(L("Físicos", "Physical"), "sub") + "</a></td>"
+        + "<td align=\"center\" colspan=\"2\" style=\"padding-top:10px;\"><a href=\"http://www.sfrpg.com.br/post/atributos-sociais\" target=\"_blank\">" + tituloSecao(L("Sociais", "Social"), "sub") + "</a>"
+        + "</td><td align=\"center\" colspan=\"2\" style=\"padding-top:10px;\"><a href=\"http://www.sfrpg.com.br/post/atributos-mentais\" target=\"_blank\">" + tituloSecao(L("Mentais", "Mental"), "sub") + "</a></td></tr><tr class=\"ArialBlackBlack\">"
+        + "<td><a href=\"http://www.sfrpg.com.br/post/forca\" target=\"_blank\">" + L("For&ccedil;a", "Strength") + "</a></td><td>"
         + PintaCaracteristica(8, forca) //for&ccedil;a
-        + "</td><td><a href=\"http://www.sfrpg.com.br/post/carisma\" target=\"_blank\">Carisma</a></td><td>"
+        + "</td><td><a href=\"http://www.sfrpg.com.br/post/carisma\" target=\"_blank\">" + L("Carisma", "Charisma") + "</a></td><td>"
         + PintaCaracteristica(8, carisma) //carisma
-        + "</td><td><a href=\"http://www.sfrpg.com.br/post/percepcao\" target=\"_blank\">Percep&ccedil;&atilde;o</a></td><td>"
+        + "</td><td><a href=\"http://www.sfrpg.com.br/post/percepcao\" target=\"_blank\">" + L("Percep&ccedil;&atilde;o", "Perception") + "</a></td><td>"
         + PintaCaracteristica(8, percepcao) //percep&ccedil;&atilde;o
-        + "</td></tr><tr class=\"ArialBlackBlack\"><td><a href=\"http://www.sfrpg.com.br/post/destreza\" target=\"_blank\">Destreza</a></td><td>"
+        + "</td></tr><tr class=\"ArialBlackBlack\"><td><a href=\"http://www.sfrpg.com.br/post/destreza\" target=\"_blank\">" + L("Destreza", "Dexterity") + "</a></td><td>"
         + PintaCaracteristica(8, destreza) //destreza
-        + "</td><td><a href=\"http://www.sfrpg.com.br/post/manipulacao\" target=\"_blank\">Manipula&ccedil;&atilde;o</a></td><td>"
+        + "</td><td><a href=\"http://www.sfrpg.com.br/post/manipulacao\" target=\"_blank\">" + L("Manipula&ccedil;&atilde;o", "Manipulation") + "</a></td><td>"
         + PintaCaracteristica(8, manipulacao) //manipula&ccedil;&atilde;o
-        + "</td><td><a href=\"http://www.sfrpg.com.br/post/inteligencia\" target=\"_blank\">Intelig&ecirc;ncia</a></td><td>"
+        + "</td><td><a href=\"http://www.sfrpg.com.br/post/inteligencia\" target=\"_blank\">" + L("Intelig&ecirc;ncia", "Intelligence") + "</a></td><td>"
         + PintaCaracteristica(8, inteligencia) //intelig&ecirc;ncia
-        + "</td></tr><tr class=\"ArialBlackBlack\"><td><a href=\"http://www.sfrpg.com.br/post/vigor\" target=\"_blank\">Vigor</a></td><td>"
+        + "</td></tr><tr class=\"ArialBlackBlack\"><td><a href=\"http://www.sfrpg.com.br/post/vigor\" target=\"_blank\">" + L("Vigor", "Stamina") + "</a></td><td>"
         + PintaCaracteristica(8, vigor) //vigor
-        + "</td><td><a href=\"http://www.sfrpg.com.br/post/aparencia\" target=\"_blank\">Apar&ecirc;ncia</a></td><td>"
+        + "</td><td><a href=\"http://www.sfrpg.com.br/post/aparencia\" target=\"_blank\">" + L("Apar&ecirc;ncia", "Appearance") + "</a></td><td>"
         + PintaCaracteristica(8, aparencia) //apar&ecirc;ncia
-        + "</td><td><a href=\"http://www.sfrpg.com.br/post/raciocinio\" target=\"_blank\">Racioc&iacute;nio</a></td><td>"
+        + "</td><td><a href=\"http://www.sfrpg.com.br/post/raciocinio\" target=\"_blank\">" + L("Racioc&iacute;nio", "Wits") + "</a></td><td>"
         + PintaCaracteristica(8, raciocinio); //racioc&iacute;nio
 
     //habilidades
-    newWindow += "</td></tr><tr><td bgcolor=\"Red\" colspan=\"6\" align=\"center\" ><a href=\"http://www.sfrpg.com.br/post/habilidades\" target=\"_blank\"><img alt=\"Habilidades\" src=\"http://www.sfrpg.com.br/tools/sheet-img/sfabilities.jpg\" /></a></td></tr><tr><td align=\"center\" colspan=\"2\" style=\"padding-top:10px;\">"
-        + "<a href=\"http://www.sfrpg.com.br/post/talentos\" target=\"_blank\"><img alt=\"Talentos\" src=\"http://www.sfrpg.com.br/tools/sheet-img/sftalents.jpg\" /></a></td><td align=\"center\" colspan=\"2\" style=\"padding-top:10px;\"><a href=\"http://www.sfrpg.com.br/post/pericias\" target=\"_blank\"><img alt=\"Perícias\" src=\"http://www.sfrpg.com.br/tools/sheet-img/sfskills.jpg\" /></a></td><td align=\"center\" colspan=\"2\" style=\"padding-top:10px;\">"
-        + "<a href=\"http://www.sfrpg.com.br/post/conhecimentos\" target=\"_blank\"><img alt=\"Conhecimentos\" src=\"http://www.sfrpg.com.br/tools/sheet-img/sfknowledges.jpg\" /></a></td></tr><tr class=\"ArialBlackBlack\"><td><a href=\"http://www.sfrpg.com.br/post/prontidao\" target=\"_blank\">Prontid&atilde;o</a></td><td>"
+    newWindow += "</td></tr><tr><td bgcolor=\"Red\" colspan=\"6\" align=\"center\" ><a href=\"http://www.sfrpg.com.br/post/habilidades\" target=\"_blank\">" + tituloSecao(L("Habilidades", "Abilities"), "faixa") + "</a></td></tr><tr><td align=\"center\" colspan=\"2\" style=\"padding-top:10px;\">"
+        + "<a href=\"http://www.sfrpg.com.br/post/talentos\" target=\"_blank\">" + tituloSecao(L("Talentos", "Talents"), "sub") + "</a></td><td align=\"center\" colspan=\"2\" style=\"padding-top:10px;\"><a href=\"http://www.sfrpg.com.br/post/pericias\" target=\"_blank\">" + tituloSecao(L("Perícias", "Skills"), "sub") + "</a></td><td align=\"center\" colspan=\"2\" style=\"padding-top:10px;\">"
+        + "<a href=\"http://www.sfrpg.com.br/post/conhecimentos\" target=\"_blank\">" + tituloSecao(L("Conhecimentos", "Knowledges"), "sub") + "</a></td></tr><tr class=\"ArialBlackBlack\"><td><a href=\"http://www.sfrpg.com.br/post/prontidao\" target=\"_blank\">" + L("Prontid&atilde;o", "Alertness") + "</a></td><td>"
         + PintaCaracteristica(8, prontidao) //prontid&atilde;o
-        + "</td><td nowrap=\"nowrap\"><a href=\"http://www.sfrpg.com.br/post/luta-as-cegas\" target=\"_blank\">Luta &aacute;s Cegas</a></td><td>"
+        + "</td><td nowrap=\"nowrap\"><a href=\"http://www.sfrpg.com.br/post/luta-as-cegas\" target=\"_blank\">" + L("Luta &aacute;s Cegas", "Blind Fighting") + "</a></td><td>"
         + PintaCaracteristica(8, lutacega) //luta &aacute;s cegas
-        + "</td><td><a href=\"http://www.sfrpg.com.br/post/conhecimento-de-arenas\" target=\"_blank\">Arenas</a></td><td>"
+        + "</td><td><a href=\"http://www.sfrpg.com.br/post/conhecimento-de-arenas\" target=\"_blank\">" + L("Arenas", "Arena") + "</a></td><td>"
         + PintaCaracteristica(8, arena) //arena
-        + "</td></tr><tr class=\"ArialBlackBlack\"><td><a href=\"http://www.sfrpg.com.br/post/interrogatorio\" target=\"_blank\">Interrogat&oacute;rio</a></td><td>"
+        + "</td></tr><tr class=\"ArialBlackBlack\"><td><a href=\"http://www.sfrpg.com.br/post/interrogatorio\" target=\"_blank\">" + L("Interrogat&oacute;rio", "Interrogation") + "</a></td><td>"
         + PintaCaracteristica(8, interrogacao) //interroga&ccedil;&atilde;o
-        + "</td><td><a href=\"http://www.sfrpg.com.br/post/conducao\" target=\"_blank\">Condu&ccedil;&atilde;o</a></td><td>"
+        + "</td><td><a href=\"http://www.sfrpg.com.br/post/conducao\" target=\"_blank\">" + L("Condu&ccedil;&atilde;o", "Drive") + "</a></td><td>"
         + PintaCaracteristica(8, conducao) //condu&ccedil;&atilde;o
-        + "</td><td><a href=\"http://www.sfrpg.com.br/post/computador\" target=\"_blank\">Computador</a></td><td>"
+        + "</td><td><a href=\"http://www.sfrpg.com.br/post/computador\" target=\"_blank\">" + L("Computador", "Computer") + "</a></td><td>"
         + PintaCaracteristica(8, computador) //computador
-        + "</td></tr><tr class=\"ArialBlackBlack\"><td><a href=\"http://www.sfrpg.com.br/post/intimidacao\" target=\"_blank\">Intimida&ccedil;&atilde;o</a></td><td>"
+        + "</td></tr><tr class=\"ArialBlackBlack\"><td><a href=\"http://www.sfrpg.com.br/post/intimidacao\" target=\"_blank\">" + L("Intimida&ccedil;&atilde;o", "Intimidation") + "</a></td><td>"
         + PintaCaracteristica(8, intimidacao) //intimida&ccedil;&atilde;o
-        + "</td><td><a href=\"http://www.sfrpg.com.br/post/lideranca\" target=\"_blank\">Lideran&ccedil;a</a></td><td>"
+        + "</td><td><a href=\"http://www.sfrpg.com.br/post/lideranca\" target=\"_blank\">" + L("Lideran&ccedil;a", "Leadership") + "</a></td><td>"
         + PintaCaracteristica(8, lideranca) //lideran&ccedil;a
-        + "</td><td><a href=\"http://www.sfrpg.com.br/post/investigacao\" target=\"_blank\">Investiga&ccedil;&atilde;o</a></td><td>"
+        + "</td><td><a href=\"http://www.sfrpg.com.br/post/investigacao\" target=\"_blank\">" + L("Investiga&ccedil;&atilde;o", "Investigation") + "</a></td><td>"
         + PintaCaracteristica(8, investigacao) //investiga&ccedil;&atilde;o
-        + "</td></tr><tr class=\"ArialBlackBlack\"><td><a href=\"http://www.sfrpg.com.br/post/perspicacia\" target=\"_blank\">Perspic&aacute;cia</a></td><td>"
+        + "</td></tr><tr class=\"ArialBlackBlack\"><td><a href=\"http://www.sfrpg.com.br/post/perspicacia\" target=\"_blank\">" + L("Perspic&aacute;cia", "Insight") + "</a></td><td>"
         + PintaCaracteristica(8, perspicacia) //perspic&aacute;cia
-        + "</td><td><a href=\"http://www.sfrpg.com.br/post/seguranca\" target=\"_blank\">Seguran&ccedil;a</a></td><td>"
+        + "</td><td><a href=\"http://www.sfrpg.com.br/post/seguranca\" target=\"_blank\">" + L("Seguran&ccedil;a", "Security") + "</a></td><td>"
         + PintaCaracteristica(8, seguranca) //seguran&ccedil;a
-        + "</td><td><a href=\"http://www.sfrpg.com.br/post/medicina\" target=\"_blank\">Medicina</a></td><td>"
+        + "</td><td><a href=\"http://www.sfrpg.com.br/post/medicina\" target=\"_blank\">" + L("Medicina", "Medicine") + "</a></td><td>"
         + PintaCaracteristica(8, medicina) //medicina
-        + "</td></tr><tr class=\"ArialBlackBlack\"><td><a href=\"http://www.sfrpg.com.br/post/manha\" target=\"_blank\">Manha</a></td><td>"
+        + "</td></tr><tr class=\"ArialBlackBlack\"><td><a href=\"http://www.sfrpg.com.br/post/manha\" target=\"_blank\">" + L("Manha", "Streetwise") + "</a></td><td>"
         + PintaCaracteristica(8, manha) //manha
-        + "</td><td><a href=\"http://www.sfrpg.com.br/post/furtividade\" target=\"_blank\">Furtividade</a></td><td>"
+        + "</td><td><a href=\"http://www.sfrpg.com.br/post/furtividade\" target=\"_blank\">" + L("Furtividade", "Stealth") + "</a></td><td>"
         + PintaCaracteristica(8, furtividade) //furtividade
-        + "</td><td><a href=\"http://www.sfrpg.com.br/post/misterios\" target=\"_blank\">Mist&eacute;rios</a></td><td>"
+        + "</td><td><a href=\"http://www.sfrpg.com.br/post/misterios\" target=\"_blank\">" + L("Mist&eacute;rios", "Mysteries") + "</a></td><td>"
         + PintaCaracteristica(8, misterios) //mist&eacute;rios
-        + "</td></tr><tr class=\"ArialBlackBlack\"><td><a href=\"http://www.sfrpg.com.br/post/labia\" target=\"_blank\">L&aacute;bia</a></td><td>"
+        + "</td></tr><tr class=\"ArialBlackBlack\"><td><a href=\"http://www.sfrpg.com.br/post/labia\" target=\"_blank\">" + L("L&aacute;bia", "Subterfuge") + "</a></td><td>"
         + PintaCaracteristica(8, labia) //l&aacute;bia
-        + "</td><td><a href=\"http://www.sfrpg.com.br/post/sobrevivencia\" target=\"_blank\">Sobreviv&ecirc;ncia</a></td><td>"
+        + "</td><td><a href=\"http://www.sfrpg.com.br/post/sobrevivencia\" target=\"_blank\">" + L("Sobreviv&ecirc;ncia", "Survival") + "</a></td><td>"
         + PintaCaracteristica(8, sobrevivencia) //sobreviv&ecirc;ncia
-        + "</td><td><a href=\"http://www.sfrpg.com.br/post/conhecimento-de-estilos\" target=\"_blank\">Estilos</a></td><td>"
+        + "</td><td><a href=\"http://www.sfrpg.com.br/post/conhecimento-de-estilos\" target=\"_blank\">" + L("Estilos", "Style Lore") + "</a></td><td>"
         + PintaCaracteristica(8, estilos); //estilos
 
     //novashabilidades
@@ -1244,8 +1292,8 @@ function AutoGerador(nome, jogador, cronica, estilo, escola, equipe, time, conce
     }
 
     // antecedentes
-    newWindow += "</td></tr><tr><td colspan=\"6\" style=\"padding-left:150px;\" bgcolor=\"Red\"><img alt=\"Vantagens\" src=\"http://www.sfrpg.com.br/tools/sheet-img/sfadvantages.jpg\" /></td>"
-        + "</tr><tr><td align=\"center\" colspan=\"2\" valign=\"top\" width=\"33%\" style=\"padding-top:10px;\"><a href=\"http://www.sfrpg.com.br/post/antecedentes\" target=\"_blank\"><img alt=\"Antecedentes\" src=\"http://www.sfrpg.com.br/tools/sheet-img/sfbackgrounds.jpg\" /></a><br />"
+    newWindow += "</td></tr><tr><td colspan=\"6\" style=\"padding-left:150px;\" bgcolor=\"Red\">" + tituloSecao(L("Vantagens", "Advantages"), "faixa") + "</td>"
+        + "</tr><tr><td align=\"center\" colspan=\"2\" valign=\"top\" width=\"33%\" style=\"padding-top:10px;\"><a href=\"http://www.sfrpg.com.br/post/antecedentes\" target=\"_blank\">" + tituloSecao(L("Antecedentes", "Backgrounds"), "sub") + "</a><br />"
         + "<table width=\"100%\" class=\"ArialPadrao\">";//tabela de antecedentes
 
     if (antecedentes != null) {   //pinta cada antecedente na ficha
@@ -1257,51 +1305,51 @@ function AutoGerador(nome, jogador, cronica, estilo, escola, equipe, time, conce
             //nomes longos abreviados na ficha (o link e o title continuam com o nome completo)
             const abreviados = { "Híbrido Animal": "H. Animal", "Criatura Sobrenatural": "C. Sobrenatural", "Fúria Assassina": "F. Assassina" };
             const textoAnt = abreviados[baseAnt] || baseAnt;
-            const htmlBase = "<a href=\"" + GeraLinkValido(baseAnt) + "\" target=\"_blank\" title=\"" + baseAnt + "\">" + textoAnt + "</a>";
-            const linkAnt = nomeAnt.length > 1 ? htmlBase + " (" + nomeAnt.slice(1).join('(') : htmlBase;
+            const htmlBase = "<a href=\"" + GeraLinkValido(baseAnt) + "\" target=\"_blank\" title=\"" + T(baseAnt) + "\">" + T(textoAnt) + "</a>";
+            const linkAnt = nomeAnt.length > 1 ? htmlBase + " (" + T(nomeAnt.slice(1).join('(').replace(/\)\s*$/, "")) + ")" : htmlBase;
             newWindow += "<tr><td>" + linkAnt + "</td><td>"
                 + PintaCaracteristica(8, ant.Valor) + "</td></tr>";
         }
     }
 
     // tecnicas
-    newWindow += "</table></td><td valign=\"top\" align=\"center\" colspan=\"2\" width=\"33%\" style=\"padding-top:10px;\" ><a href=\"http://www.sfrpg.com.br/post/tecnicas\" target=\"_blank\"><img alt=\"Técnicas\" src=\"http://www.sfrpg.com.br/tools/sheet-img/sftechniques.jpg\" /></a><br />"
-        + "<table width=\"100%\" class=\"ArialBlackBlack\"><tr><td><a href=\"http://www.sfrpg.com.br/post/soco\" target=\"_blank\">Soco</a></td><td>"
+    newWindow += "</table></td><td valign=\"top\" align=\"center\" colspan=\"2\" width=\"33%\" style=\"padding-top:10px;\" ><a href=\"http://www.sfrpg.com.br/post/tecnicas\" target=\"_blank\">" + tituloSecao(L("Técnicas", "Techniques"), "sub") + "</a><br />"
+        + "<table width=\"100%\" class=\"ArialBlackBlack\"><tr><td><a href=\"http://www.sfrpg.com.br/post/soco\" target=\"_blank\">" + L("Soco", "Punch") + "</a></td><td>"
         + PintaCaracteristica(8, soco) //soco
-        + "</td></tr><tr><td><a href=\"http://www.sfrpg.com.br/post/chute\" target=\"_blank\">Chute</a></td><td>"
+        + "</td></tr><tr><td><a href=\"http://www.sfrpg.com.br/post/chute\" target=\"_blank\">" + L("Chute", "Kick") + "</a></td><td>"
         + PintaCaracteristica(8, chute) //chute
-        + "</td></tr><tr><td><a href=\"http://www.sfrpg.com.br/post/bloqueio\" target=\"_blank\">Bloqueio</a></td><td>"
+        + "</td></tr><tr><td><a href=\"http://www.sfrpg.com.br/post/bloqueio\" target=\"_blank\">" + L("Bloqueio", "Block") + "</a></td><td>"
         + PintaCaracteristica(8, bloqueio) //bloqueio
-        + "</td></tr><tr><td><a href=\"http://www.sfrpg.com.br/post/apresamento\" target=\"_blank\">Apresamento</a></td><td>"
+        + "</td></tr><tr><td><a href=\"http://www.sfrpg.com.br/post/apresamento\" target=\"_blank\">" + L("Apresamento", "Grab") + "</a></td><td>"
         + PintaCaracteristica(8, apresamento) //apresamento
-        + "</td></tr><tr><td><a href=\"http://www.sfrpg.com.br/post/esportes\" target=\"_blank\">Esportes</a></td><td>"
+        + "</td></tr><tr><td><a href=\"http://www.sfrpg.com.br/post/esportes\" target=\"_blank\">" + L("Esportes", "Athletics") + "</a></td><td>"
         + PintaCaracteristica(8, esportes) //esportes
-        + "</td></tr><tr><td><a href=\"http://www.sfrpg.com.br/post/foco\" target=\"_blank\">Foco</a></td><td>"
+        + "</td></tr><tr><td><a href=\"http://www.sfrpg.com.br/post/foco\" target=\"_blank\">" + L("Foco", "Focus") + "</a></td><td>"
         + PintaCaracteristica(8, foco) //foco
         + "</td></tr>";
 
     if (novasTecnicas != null) {//pintando as técnicas doidas
         for (let x = 0; x < novasTecnicas.length; x++) {
             const tecnica = novasTecnicas[x];
-            newWindow += "<tr><td>" + tecnica.Nome + "</td><td>";
+            newWindow += "<tr><td>" + T(tecnica.Nome) + "</td><td>";
             newWindow += PintaCaracteristica(8, tecnica.Valor) + "</td></tr>";
         }
     }
 
     // manobras especiais e combos
     newWindow += "</table></td><td align=\"left\" valign=\"top\" colspan=\"2\" width=\"33%\" style=\"border-left:solid 20px Red;padding-left:10px;padding-top:10px;\" >"
-        + "<div align=\"center\"><a href=\"http://www.sfrpg.com.br/manobras-especiais\" target=\"_blank\"><img alt=\"Manobras Especiais\" src=\"http://www.sfrpg.com.br/tools/sheet-img/sfspecialmaneuvers.jpg\" /></a></div>"
+        + "<div align=\"center\"><a href=\"http://www.sfrpg.com.br/manobras-especiais\" target=\"_blank\">" + tituloSecao(L("Manobras Especiais", "Special Maneuvers"), "sub") + "</a></div>"
         + "<p><span class=\"ArialBlack\">" + GerarHtmlManobrasEspeciais(especiais) + "</span></p></td></tr>"
         + "<tr><td colspan=\"4\" bgcolor=\"Red\" height=\"20px\"></td><td colspan=\"2\" style=\"border-left:solid 20px Red;\"></td></tr><tr><td colspan=\"2\" valign=\"top\" align=\"center\">"
-        + "<a href=\"http://www.sfrpg.com.br/post/renome\" target=\"_blank\"><img src=\"http://www.sfrpg.com.br/tools/sheet-img/sfrenown.jpg\" alt=\"Renome\" /></a></td><td colspan=\"2\"></td><td colspan=\"2\" rowspan=\"5\" style=\"border-left:solid 20px Red;border-bottom:solid 20px Red;\">"
-        + "<span class=\"ArialBlack\"><b><a href=\"http://www.sfrpg.com.br/post/manobra-combo\" target=\"_blank\">Combos:</a> </b>" + combos + "</span></td></tr><tr><td colspan=\"2\" align=\"center\" class=\"ArialBlackBlack\"><a href=\"http://www.sfrpg.com.br/post/gloria\" target=\"_blank\">Gl&oacute;ria</a></td><td colspan=\"2\" align=\"center\">"
-        + "<a href=\"http://www.sfrpg.com.br/post/chi\" target=\"_blank\"><img src=\"http://www.sfrpg.com.br/tools/sheet-img/sfchi.jpg\" alt=\"Chi\" /></a></td></tr><tr><td colspan=\"2\" align=\"center\"><img src=\"http://www.sfrpg.com.br/tools/sheet-img/" + gloria + "-10bluedot.jpg\" alt=\"" + gloria + "\" /></td>"
+        + "<a href=\"http://www.sfrpg.com.br/post/renome\" target=\"_blank\">" + tituloSecao(L("Renome", "Renown"), "sub") + "</a></td><td colspan=\"2\"></td><td colspan=\"2\" rowspan=\"5\" style=\"border-left:solid 20px Red;border-bottom:solid 20px Red;\">"
+        + "<span class=\"ArialBlack\"><b><a href=\"http://www.sfrpg.com.br/post/manobra-combo\" target=\"_blank\">Combos:</a> </b>" + traduzCombos(combos) + "</span></td></tr><tr><td colspan=\"2\" align=\"center\" class=\"ArialBlackBlack\"><a href=\"http://www.sfrpg.com.br/post/gloria\" target=\"_blank\">" + L("Gl&oacute;ria", "Glory") + "</a></td><td colspan=\"2\" align=\"center\">"
+        + "<a href=\"http://www.sfrpg.com.br/post/chi\" target=\"_blank\">" + tituloSecao("Chi", "chi") + "</a></td></tr><tr><td colspan=\"2\" align=\"center\"><img src=\"http://www.sfrpg.com.br/tools/sheet-img/" + gloria + "-10bluedot.jpg\" alt=\"" + gloria + "\" /></td>"
         + "<td colspan=\"2\" align=\"center\"><img src=\"http://www.sfrpg.com.br/tools/sheet-img/" + chi + "-10bluedot.jpg\" alt=\"" + chi + "\" /></td></tr><tr><td colspan=\"2\" align=\"center\" style=\"padding-top:10px;\" class=\"ArialBlackBlack\">"
-        + "<a href=\"http://www.sfrpg.com.br/post/honra\" target=\"_blank\">Honra</a></td><td colspan=\"2\" align=\"center\" style=\"padding-top:10px;\"><a href=\"http://www.sfrpg.com.br/post/forca-de-vontade\" target=\"_blank\"><img src=\"http://www.sfrpg.com.br/tools/sheet-img/sfwillpower.jpg\" alt=\"Força de Vontade\" /></a></td></tr><tr><td colspan=\"2\" align=\"center\"><img src=\"http://www.sfrpg.com.br/tools/sheet-img/"
+        + "<a href=\"http://www.sfrpg.com.br/post/honra\" target=\"_blank\">" + L("Honra", "Honor") + "</a></td><td colspan=\"2\" align=\"center\" style=\"padding-top:10px;\"><a href=\"http://www.sfrpg.com.br/post/forca-de-vontade\" target=\"_blank\">" + tituloSecao(L("Força de Vontade", "Willpower"), "fdv") + "</a></td></tr><tr><td colspan=\"2\" align=\"center\"><img src=\"http://www.sfrpg.com.br/tools/sheet-img/"
         + honra + "-10bluedot.jpg\" alt=\"" + honra + "\" /></td><td colspan=\"2\" align=\"center\"><img src=\"http://www.sfrpg.com.br/tools/sheet-img/" + fdv + "-10bluedot.jpg\" alt=\"" + fdv + "\" /></td></tr>"
-        + "<tr><td class=\"ArialBlack\" colspan=\"2\" nowrap=\"nowrap\" style=\"padding-top:10px;padding-left:50px;\"><b><a href=\"http://www.sfrpg.com.br/post/divisao\" target=\"_blank\">Divis&atilde;o: </b></a><u>" + GeraHtmlLink(divisao) + "</u></td><td colspan=\"2\" align=\"center\" style=\"padding-top:10px;\">"
-        + "<a href=\"http://www.sfrpg.com.br/post/saude\" target=\"_blank\"><img src=\"http://www.sfrpg.com.br/tools/sheet-img/sfhealth.jpg\" alt=\"Saúde\" /></a></td><td colspan=\"2\" align=\"center\" rowspan=\"3\"></td></tr>"
-        + "<tr><td class=\"ArialBlack\" colspan=\"2\" valign=\"top\" nowrap=\"nowrap\" style=\"padding-top:10px;padding-left:50px;\"><a href=\"http://www.sfrpg.com.br/post/posto\" target=\"_blank\"><b>Posto: </b></a><u>" + posto + "</u></td>";
+        + "<tr><td class=\"ArialBlack\" colspan=\"2\" nowrap=\"nowrap\" style=\"padding-top:10px;padding-left:50px;\"><b><a href=\"http://www.sfrpg.com.br/post/divisao\" target=\"_blank\">" + L("Divis&atilde;o", "Division") + ": </b></a><u>" + GeraHtmlLink(divisao) + "</u></td><td colspan=\"2\" align=\"center\" style=\"padding-top:10px;\">"
+        + "<a href=\"http://www.sfrpg.com.br/post/saude\" target=\"_blank\">" + tituloSecao(L("Saúde", "Health"), "saude") + "</a></td><td colspan=\"2\" align=\"center\" rowspan=\"3\"></td></tr>"
+        + "<tr><td class=\"ArialBlack\" colspan=\"2\" valign=\"top\" nowrap=\"nowrap\" style=\"padding-top:10px;padding-left:50px;\"><a href=\"http://www.sfrpg.com.br/post/posto\" target=\"_blank\"><b>" + L("Posto", "Rank") + ": </b></a><u>" + posto + "</u></td>";
 
     //primeira linha de saúde
     if (saude >= 10)
@@ -1309,7 +1357,7 @@ function AutoGerador(nome, jogador, cronica, estilo, escola, equipe, time, conce
     else
         newWindow += "<td colspan=\"2\" align=\"center\"><img src=\"http://www.sfrpg.com.br/tools/sheet-img/" + saude + "-10bluedot.jpg\" alt=\"" + saude + "\" /></td></tr>";
 
-    newWindow += "<tr><td class=\"ArialBlack\" colspan=\"2\" valign=\"top\" nowrap=\"nowrap\" style=\"padding-top:10px;padding-left:50px;\"><b>Pontos de Combate: </b></a><u>" + pontosCombate + "</u></td>";
+    newWindow += "<tr><td class=\"ArialBlack\" colspan=\"2\" valign=\"top\" nowrap=\"nowrap\" style=\"padding-top:10px;padding-left:50px;\"><b>" + L("Pontos de Combate", "Combat Points") + ": </b></a><u>" + pontosCombate + "</u></td>";
 
     //preparando segunda linha de saúde
     //newWindow += "</tr><tr><td colspan=\"2\" align=\"center\" ></td><td colspan=\"2\" align=\"center\">";
@@ -1322,9 +1370,14 @@ function AutoGerador(nome, jogador, cronica, estilo, escola, equipe, time, conce
 
     //XP total gasto na ficha (calcXP, chamado pelo v2/_framework.html); sem calcXP, a linha não aparece
     if (xpTotal !== undefined && xpTotal !== null)
-        newWindow += "<tr><td class=\"ArialBlack\" colspan=\"2\" valign=\"top\" nowrap=\"nowrap\" style=\"padding-top:10px;padding-left:50px;\"><b>XP Gasto: </b><u>" + xpTotal + "</u></td><td colspan=\"4\"></td></tr>";
+        newWindow += "<tr><td class=\"ArialBlack\" colspan=\"2\" valign=\"top\" nowrap=\"nowrap\" style=\"padding-top:10px;padding-left:50px;\"><b>" + L("XP Gasto", "XP Spent") + ": </b><u>" + xpTotal + "</u></td><td colspan=\"4\"></td></tr>";
 
     return newWindow + "<tr><td colspan=\"6\" style=\"height:25px;\"></td></tr></table>";
+}
+
+//título de seção da ficha em texto, com a fonte oficial (Staccato222, classe titulo-secao do StyleSheet.css); cor: faixa, sub, chi, fdv ou saude
+function tituloSecao(texto, cor = "sub") {
+    return "<span class=\"titulo-secao titulo-" + cor + "\">" + texto + "</span>";
 }
 
 function newCaracteristica(nome, valor) {

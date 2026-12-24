@@ -28,7 +28,8 @@ Para gerar, extrair, converter e publicar imagens, use a skill `imagem-sfrpg`.
 7. **Montar o HTML do post** seguindo o post de referência da franquia. Ver "Estrutura do post".
 8. **Inserir o post como rascunho** direto no banco. Ver "Banco".
 9. **Atualizar as listas cruzadas** (armas, estilos, mascote, Forças Especiais...). Ver "Listas cruzadas".
-10. **Informar ao usuário** o link de edição `https://www.sfrpg.com.br/wp-admin/post.php?post=<ID>&action=edit` e todas as dúvidas de uma vez no final.
+10. **Versão em inglês** (sempre): do post do personagem e de todo post publicado que foi alterado. Ver "Versão em inglês".
+11. **Informar ao usuário** o link de edição `https://www.sfrpg.com.br/wp-admin/post.php?post=<ID>&action=edit` e todas as dúvidas de uma vez no final.
 
 O usuário prefere receber **todas as dúvidas juntas no fim** da geração, em vez de interromper a cada personagem. Quando ele mandar correções em sequência (uma por mensagem, enquanto você trabalha), aplique cada uma e siga em frente.
 
@@ -265,6 +266,17 @@ Você está procurando:
 Sem banners, imagem nem tags de personagem. **Liste só posts que existem** (confira o slug no banco, `post_status` `publish` ou `draft`): o personagem novo entra na desambiguação **já no momento em que o rascunho do post é criado**, sem esperar a publicação; nada de personagens sem post (a regra de linkar mesmo sem post não vale aqui) nem de posts que não são do mesmo nome de personagem ou manobra, como posts de regras em que o nome aparece só como palavra (ex.: `mantendo-a-lei` não entra em `lei`). Ao criar um personagem homônimo de outro que já tem post, crie (ou atualize) a desambiguação e avise que links antigos para o slug curto passam a cair nela. Para listar as existentes: `post_content LIKE '%Post de desambigua%'`.
 
 **Inserir seção em posts antigos:** coloque-a antes da nota de fontes (que pode estar em `<em>`, `<i>` ou `<strong>`) e antes do bloco final de imagens e banners, nunca dentro de um `<p>` aberto. Se a última imagem do post for só o link da planilha no topo, coloque o banner no fim do post. Depois confira que todas as linhas originais continuam lá, na mesma ordem.
+
+## Versão em inglês
+
+O site e a ficha têm versão em inglês (`?lang=en-US`); o WordPress não traduz sozinho. Regras, termos e comandos na skill `traducao-post-sfrpg` (leia o `INSTRUCOES.md` dela).
+
+- **Posts:** depois de gravar o português (post do personagem, mesmo em rascunho, e listas cruzadas), traduza **o texto do próprio post** e grave em `_en_title`/`_en_content`:
+  - post em rascunho: `wp_post_en_put <ID> "<título em inglês>" novo-en.html` (o `traduzir.py` só pega publicados);
+  - posts publicados alterados (listas cruzadas, banners, arenas...): `python3 -I .claude/skills/traducao-post-sfrpg/scripts/traduzir.py pendentes` os lista; aplique a mesma mudança no inglês com `wp_post_en_get`/`wp_post_en_put` (o `put` já tira o post dos pendentes), ou traduza o post de novo com `extrair`/`aplicar`.
+- **Ficha:** textos novos (nome com apelido, conceito, escola, equipe, assinatura, antecedentes, novas técnicas, armas, `Sis`) ganham a tradução em `manobras-en.js` (chave = texto em português, exatamente como na ficha). Valide com `node --check manobras-en.js`, envie com `wp_ftp_put manobras-en.js public/tools/manobras-en.js` e confira a ficha com `&lang=en-US`.
+- **Tag nova** com nome em português: nome em inglês no campo de termo `_en_name`.
+- Traduza o nosso texto; não copie o dos livros oficiais (servem para conferir nomes e termos).
 
 ## Alterações em manobras.js / scripts.js
 

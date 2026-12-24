@@ -131,3 +131,11 @@ Primeiro confira se cada uma tem um post vivo com o mesmo título ou slug (dupli
 ## Commit
 
 Só quando o usuário pedir. Mensagem curta em português (ex.: "Shoouken removida").
+
+## Versão em inglês
+
+A exclusão vale também para o inglês (`?lang=en-US`), no mesmo trabalho:
+- **Listas cruzadas:** todo post que perdeu a manobra em português e tem inglês perde também lá: `wp_post_en_get <ID> en.orig.html`, edite uma cópia, mostre o `diff` e grave com `wp_post_en_put <ID> "<título em inglês>" en.new.html` (funções em `wp.sh`; regras na skill `manobra-sfrpg`, seção "Versão em inglês").
+- **`manobras-en.js`:** apague a entrada do `Sis` da manobra em `sis`, se nenhuma outra manobra ou arma usar o mesmo texto, valide com `node --check` e envie com `wp_ftp_put manobras-en.js public/tools/manobras-en.js`.
+- O post na Lixeira não precisa de tradução nem de limpeza dos campos `_en_*`.
+- **API em inglês:** depois de tirar a manobra do `manobras-meta.js`, regenere o `manobras-meta-en.js` (`python3 .claude/skills/traducao-post-sfrpg/scripts/meta_en.py`) e envie com `wp_ftp_put manobras-meta-en.js public/tools/manobras-meta-en.js`.
