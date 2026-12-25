@@ -1,19 +1,17 @@
 function AndrewBell() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Aliados", 3);
-    antecedentes[1] = newCaracteristica("Apoio", 4);
-    antecedentes[2] = newCaracteristica("Arena", 3);
-    antecedentes[3] = newCaracteristica("Contatos", 4);
-    antecedentes[4] = newCaracteristica("Recursos", 3);
+    antecedentes[0] = newCaracteristica("Apoio", 3);
+    antecedentes[1] = newCaracteristica("Arena", 3);
+    antecedentes[2] = newCaracteristica("Contatos", 2);
+    antecedentes[3] = newCaracteristica("Recursos", 2);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Lança", 5);
-    tecnicas[1] = newCaracteristica("Armas de Fogo", 5);
+    tecnicas[1] = newCaracteristica("Armas de Fogo", 3);
     const armas = [];
     armas[0] = "Baioneta";
     armas[1] = "Fuzil";
     const novasPericias = [];
-    novasPericias[0] = newCaracteristica("Equitação", 3);
-    novasPericias[1] = newCaracteristica("Etiqueta", 2);
+    novasPericias[0] = newCaracteristica("Etiqueta", 2);
     const novosConhecimentos = [];
     novosConhecimentos[0] = newCaracteristica("Ciências", 2);
 
@@ -41,7 +39,7 @@ function AndrewBell() {
         Manha: 2,
         Labia: 3,
         LutaCega: 4,
-        Conducao: 0,
+        Conducao: 4,
         Lideranca: 0,
         Seguranca: 3,
         Furtividade: 3,
@@ -56,11 +54,11 @@ function AndrewBell() {
         NovasPericias: novasPericias,
         NovosConhecimentos: novosConhecimentos,
         Soco: 3,
-        Chute: 4,
-        Bloqueio: 4,
+        Chute: 3,
+        Bloqueio: 2,
         Apresamento: 3,
-        Esportes: 5,
-        Foco: 3,
+        Esportes: 4,
+        Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Kippup, Spinning Back Fist, Foot Sweep, Flying Thrust Kick, Air Throw, Throw, Suplex, Lunging Punch, Double Hit Punch, Spinning Knuckle",
@@ -69,9 +67,9 @@ function AndrewBell() {
         Honra: 7,
         Chi: 6,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
 }
 

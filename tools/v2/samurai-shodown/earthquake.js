@@ -1,9 +1,10 @@
 function Earthquake() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Apoio", 5);
+    antecedentes[0] = newCaracteristica("Aliados", 3);
     antecedentes[1] = newCaracteristica("Arena", 3);
     antecedentes[2] = newCaracteristica("Contatos", 2);
-    antecedentes[3] = newCaracteristica("Recursos", 2);
+    antecedentes[3] = newCaracteristica("Fama", 2);
+    antecedentes[4] = newCaracteristica("Recursos", 2);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Chicote", 5);
     const armas = [];
@@ -50,7 +51,7 @@ function Earthquake() {
         Bloqueio: 4,
         Apresamento: 4,
         Esportes: 5,
-        Foco: 5,
+        Foco: 4,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Air Smash, Tumbling Attack, Throw, Foot Sweep, Power Uppercut, Face Slam, Neck Choke, Toughskin, Yoga Flame, Acid Breath, Dislocate Limb, Weapon Choke",
@@ -59,9 +60,9 @@ function Earthquake() {
         Honra: 2,
         Chi: 7,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
 }
 

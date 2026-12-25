@@ -1,10 +1,10 @@
 function LiuYunfei() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Aliados", 3);
-    antecedentes[1] = newCaracteristica("Contatos", 5);
+    antecedentes[0] = newCaracteristica("Aliados", 1);
+    antecedentes[1] = newCaracteristica("Contatos", 2);
     antecedentes[2] = newCaracteristica("Elemental (Ar)", 5);
     antecedentes[3] = newCaracteristica("Fama", 1);
-    antecedentes[4] = newCaracteristica("Recursos", 4);
+    antecedentes[4] = newCaracteristica("Recursos", 1);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 5);
     tecnicas[1] = newCaracteristica("Arremesso", 4);
@@ -44,17 +44,17 @@ function LiuYunfei() {
         Sobrevivencia: 4,
         Arena: 5,
         Computador: 0,
-        Investigacao: 5,
-        Medicina: 5,
+        Investigacao: 4,
+        Medicina: 3,
         Misterios: 6,
         Estilos: 4,
         Antecedentes: antecedentes,
         NovasPericias: novasPericias,
         Soco: 4,
-        Chute: 5,
-        Bloqueio: 5,
+        Chute: 4,
+        Bloqueio: 2,
         Apresamento: 4,
-        Esportes: 4,
+        Esportes: 3,
         Foco: 6,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -62,11 +62,11 @@ function LiuYunfei() {
         Combos: "Push para Espada Jumping Strong para Espada Fierce (Dizzy), Vacuum para Dragon Punch para Criminal Upper, Espada Jumping Fierce para Stepping Front Kick para Dim Mak, Jumping Forward para Dim Mak para Leech (Dizzy), Aparar para Espada Jumping Jab para Dragon Punch",
         Gloria: 8,
         Honra: 7,
-        Chi: 10,
+        Chi: 9,
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 10
+        Posto: 9
     };
 }
 

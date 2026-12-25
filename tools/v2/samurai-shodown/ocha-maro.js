@@ -1,18 +1,17 @@
 function OchaMaro() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Aliados", 2);
-    antecedentes[1] = newCaracteristica("Apoio", 5);
-    antecedentes[2] = newCaracteristica("Arena", 4);
-    antecedentes[3] = newCaracteristica("Cibernético", 4);
+    antecedentes[0] = newCaracteristica("Apoio", 2);
+    antecedentes[1] = newCaracteristica("Arena", 4);
+    antecedentes[2] = newCaracteristica("Cibernético", 4);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Leque", 6);
     const armas = [];
     armas[0] = "Leque de Aço";
     armas[1] = "Engrenagens";
     const novasPericias = [];
-    novasPericias[0] = newCaracteristica("Etiqueta", 1);
+    novasPericias[0] = newCaracteristica("Etiqueta", 3);
     const novosConhecimentos = [];
-    novosConhecimentos[0] = newCaracteristica("Ciências", 5);
+    novosConhecimentos[0] = newCaracteristica("Ciências", 3);
 
     return {
         Nome: "Ocha-Maro",
@@ -54,8 +53,8 @@ function OchaMaro() {
         NovosConhecimentos: novosConhecimentos,
         Soco: 3,
         Chute: 0,
-        Bloqueio: 5,
-        Apresamento: 4,
+        Bloqueio: 2,
+        Apresamento: 3,
         Esportes: 4,
         Foco: 0,
         NovasTecnicas: tecnicas,
@@ -65,11 +64,11 @@ function OchaMaro() {
         Combos: "Leque Jab para Foot Sweep para Leque Fierce (Dizzy), Jumping Short para Leque Jumping Fierce para Brain Cracker, Bloqueio para Leque Fierce para Leque Fierce (Dizzy), Jumping Short para Leque Strong para Back Roll Throw, Aparar para Leque Fierce para Leque Strong (Dizzy)",
         Gloria: 7,
         Honra: 5,
-        Chi: 10,
+        Chi: 8,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
 }
 

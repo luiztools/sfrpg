@@ -1,6 +1,6 @@
 function NicotineCaffeine() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Aliados", 5);
+    antecedentes[0] = newCaracteristica("Aliados", 3);
     antecedentes[1] = newCaracteristica("Arena", 4);
     antecedentes[2] = newCaracteristica("Contatos", 3);
     antecedentes[3] = newCaracteristica("Fama", 3);
@@ -13,7 +13,7 @@ function NicotineCaffeine() {
     armas[0] = "Bastão Longo";
 
     const novasPericias = [];
-    novasPericias[0] = newCaracteristica("Etiqueta", 2);
+    novasPericias[0] = newCaracteristica("Etiqueta", 3);
 
     return {
         Nome: "Nicotine",
@@ -54,21 +54,21 @@ function NicotineCaffeine() {
         NovasPericias: novasPericias,
         Soco: 4,
         Chute: 4,
-        Bloqueio: 5,
+        Bloqueio: 2,
         Apresamento: 4,
-        Esportes: 4,
-        Foco: 6,
+        Esportes: 3,
+        Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Double Hit Punch, Foot Sweep, Lunging Punch, Bushin Sempu Kyaku, Throw, Jump, Kippup, Accuracy, Lightning, Fireball, Psychic Vise, Acid Breath, Final Wave, Zen No Mind",
         Combos: "Fireball para Lunging Punch para Final Wave (Dizzy), Bastão Jumping Fierce para Double Hit Punch para Final Wave (Dizzy), Bastão Jumping Fierce para Double Hit Punch para Foot Sweep (Dizzy), Bushin Sempu Kyaku para Foot Sweep (Dizzy), Psychic Vise para Bushin Sempu Kyaku para Bastão Jab (Dizzy)",
         Gloria: 8,
         Honra: 10,
-        Chi: 10,
-        ForcaVontade: 9,
-        Saude: 20,
+        Chi: 6,
+        ForcaVontade: 6,
+        Saude: 19,
         Divisao: "Duelistas",
-        Posto: 10
+        Posto: 8
     };
 }
 
@@ -78,6 +78,7 @@ function NicotineCaffeineJovem() {
     personagem.Forca = 6;
     personagem.Destreza = 6;
     personagem.Vigor = 6;
+    personagem.Posto = 9;
     return personagem;
 }
 

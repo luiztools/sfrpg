@@ -5,7 +5,7 @@ function KazukiKazama() {
     antecedentes[2] = newCaracteristica("Fúria Assassina (SS)", 2);
     antecedentes[3] = newCaracteristica("Herança de Clã", 4);
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Espada", 4);
+    tecnicas[0] = newCaracteristica("Espada", 5);
     const armas = [];
     armas[0] = "Kodachi";
     const novasPericias = [];
@@ -61,11 +61,11 @@ function KazukiKazama() {
         Combos: "Shrouded Moon para Cartwheel Kick para Elbow Smash, Spinning Back Fist para Elbow Smash para Fierce, Fireball para Shrouded Moon para Spontaneous Combustion, Bloqueio para Heel Stamp",
         Gloria: 7,
         Honra: 6,
-        Chi: 7,
-        ForcaVontade: 7,
-        Saude: 17,
+        Chi: 10,
+        ForcaVontade: 10,
+        Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 10
     };
 }
 

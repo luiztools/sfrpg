@@ -49,21 +49,21 @@ function Haohmaru() {
         NovasPericias: novasPericias,
         Soco: 3,
         Chute: 3,
-        Bloqueio: 4,
+        Bloqueio: 2,
         Apresamento: 3,
         Esportes: 4,
-        Foco: 5,
+        Foco: 3,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Throw, Back Roll Throw, Dragon Punch, Flaming Dragon Punch, Criminal Upper, Power Uppercut, Triple Strike, Air Blast, Psychokinetic Channeling",
-        Combos: "Espada Strong para Espada Fierce para Criminal Upper (Dizzy), Foot Sweep para Dragon Punch, Espada Fierce para Dragon Punch (Dizzy), Aparar para Espada Jab para Flaming Dragon Punch",
+        Combos: "Espada Strong para Espada Fierce para Criminal Upper (Dizzy), Foot Sweep para Dragon Punch, Espada Fierce para Dragon Punch (Dizzy), Aparar para Espada Jab para Flaming Dragon Punch, Bloqueio para Flaming Dragon Punch (Dizzy)",
         Gloria: 7,
         Honra: 8,
         Chi: 9,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 10
     };
 }
 

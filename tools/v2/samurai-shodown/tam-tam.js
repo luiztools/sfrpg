@@ -1,6 +1,6 @@
 function TamTam() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Aliados", 5);
+    antecedentes[0] = newCaracteristica("Aliados", 3);
     antecedentes[1] = newCaracteristica("Apoio", 3);
     antecedentes[2] = newCaracteristica("Arena", 3);
     antecedentes[3] = newCaracteristica("Mascote", 3);
@@ -49,8 +49,8 @@ function TamTam() {
         Estilos: 2,
         Antecedentes: antecedentes,
         Soco: 3,
-        Chute: 4,
-        Bloqueio: 5,
+        Chute: 3,
+        Bloqueio: 2,
         Apresamento: 3,
         Esportes: 4,
         Foco: 5,
@@ -60,11 +60,11 @@ function TamTam() {
         Combos: "Espada Jumping Fierce para Spinning Back Fist, Espada Jumping Fierce para Inferno Strike (Dizzy), Aparar para Hurricane Kick para Inferno Strike (Dizzy)",
         Gloria: 5,
         Honra: 6,
-        Chi: 9,
+        Chi: 8,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
 }
 

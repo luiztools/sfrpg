@@ -51,7 +51,7 @@ function Nakoruru() {
         Chute: 4,
         Bloqueio: 4,
         Apresamento: 4,
-        Esportes: 6,
+        Esportes: 5,
         Foco: 4,
         NovasTecnicas: tecnicas,
         Armas: armas,

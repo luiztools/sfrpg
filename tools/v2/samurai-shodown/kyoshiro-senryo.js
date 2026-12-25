@@ -2,7 +2,7 @@ function KyoshiroSenryo() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 3);
     antecedentes[1] = newCaracteristica("Arena", 3);
-    antecedentes[2] = newCaracteristica("Fama", 3);
+    antecedentes[2] = newCaracteristica("Fama", 4);
     antecedentes[3] = newCaracteristica("Recursos", 3);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Lança", 5);
@@ -10,7 +10,7 @@ function KyoshiroSenryo() {
     armas[0] = "Naginata";
     const novasPericias = [];
     novasPericias[0] = newCaracteristica("Etiqueta", 3);
-    novasPericias[1] = newCaracteristica("Performance", 3);
+    novasPericias[1] = newCaracteristica("Performance", 5);
 
     return {
         Nome: "Kyoshiro",
@@ -51,21 +51,21 @@ function KyoshiroSenryo() {
         NovasPericias: novasPericias,
         Soco: 3,
         Chute: 3,
-        Bloqueio: 5,
+        Bloqueio: 3,
         Apresamento: 3,
-        Esportes: 5,
-        Foco: 5,
+        Esportes: 4,
+        Foco: 4,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Throw, Brain Cracker, Power Uppercut, Fireball, Psychokinetic Channeling, Yoga Flame, Handstand Kick, Musical Accompaniment, Esquives, Hurricane Kick, Air Hurricane Kick, Flamingo Stance",
         Combos: "Fireball para Jumping Lança Strong para Lança Strong (Dizzy), Jumping Lança Strong para Air Hurricane Kick para Lança Fierce (Dizzy), Jumping Forward para Lança Strong para Brain Cracker, Aparar para Jumping Lança Strong para Lança Fierce, Esquives para Yoga Flame para Yoga Flame",
         Gloria: 7,
         Honra: 6,
-        Chi: 10,
+        Chi: 8,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
 }
 

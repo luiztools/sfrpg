@@ -61,10 +61,10 @@ function SogetsuKazama() {
         Gloria: 7,
         Honra: 6,
         Chi: 9,
-        ForcaVontade: 7,
+        ForcaVontade: 9,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 10
     };
 }
 

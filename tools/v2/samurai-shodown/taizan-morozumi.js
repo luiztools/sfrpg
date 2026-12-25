@@ -1,10 +1,9 @@
 function TaizanMorozumi() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Aliados", 3);
-    antecedentes[1] = newCaracteristica("Contatos", 3);
+    antecedentes[0] = newCaracteristica("Artefato (Lança-Pincel)", 2);
+    antecedentes[1] = newCaracteristica("Contatos", 1);
     antecedentes[2] = newCaracteristica("Fúria Assassina (SS)", 5);
-    antecedentes[3] = newCaracteristica("Artefato (Lança-Pincel)", 2);
-    antecedentes[4] = newCaracteristica("Recursos", 3);
+    antecedentes[3] = newCaracteristica("Recursos", 1);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Lança", 5);
     const armas = [];
@@ -37,24 +36,24 @@ function TaizanMorozumi() {
         Labia: 3,
         LutaCega: 5,
         Conducao: 0,
-        Lideranca: 3,
+        Lideranca: 1,
         Seguranca: 0,
         Furtividade: 2,
         Sobrevivencia: 3,
         Arena: 1,
         Computador: 0,
         Investigacao: 4,
-        Medicina: 4,
+        Medicina: 2,
         Misterios: 5,
         Estilos: 4,
         Antecedentes: antecedentes,
         NovasPericias: novasPericias,
         Soco: 3,
         Chute: 3,
-        Bloqueio: 5,
-        Apresamento: 4,
-        Esportes: 4,
-        Foco: 6,
+        Bloqueio: 2,
+        Apresamento: 3,
+        Esportes: 3,
+        Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Throw, Fireball, Improved Fireball, Slide Kick, Chi Push, Chi Kun Healing, Dim Mak, Back Roll Throw, Zen No Mind, Double Hit Punch, Breakfall, Yoga Flame, Spinning Clothesline",
@@ -62,11 +61,11 @@ function TaizanMorozumi() {
         Combos: "Bloqueio para Dim Mak para Yoga Flame, Lança Jab para Dim Mak para Lança Strong (Dizzy), Improved Fireball para Foot Sweep para Lança Fierce, Slide Kick para Cobra Charm para Chi Push, Lança Strong para Spinning Clothesline para Lança Fierce",
         Gloria: 5,
         Honra: 8,
-        Chi: 10,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 7,
+        ForcaVontade: 6,
+        Saude: 19,
         Divisao: "Duelistas",
-        Posto: 10
+        Posto: 8
     };
 }
 

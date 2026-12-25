@@ -3,12 +3,12 @@ function WanFu() {
     antecedentes[0] = newCaracteristica("Aliados", 5);
     antecedentes[1] = newCaracteristica("Apoio", 5);
     antecedentes[2] = newCaracteristica("Arena", 3);
-    antecedentes[3] = newCaracteristica("Fama", 1);
-    antecedentes[4] = newCaracteristica("Recursos", 3);
+    antecedentes[3] = newCaracteristica("Fama", 3);
+    antecedentes[4] = newCaracteristica("Recursos", 4);
     
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 5);
-    tecnicas[1] = newCaracteristica("Martelo", 5);
+    tecnicas[1] = newCaracteristica("Martelo", 4);
     
     const armas = [];
     armas[0] = "Cimitarra";
@@ -57,9 +57,9 @@ function WanFu() {
         NovasPericias: novasPericias,
         Soco: 4,
         Chute: 4,
-        Bloqueio: 4,
+        Bloqueio: 2,
         Apresamento: 4,
-        Esportes: 4,
+        Esportes: 3,
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -67,11 +67,11 @@ function WanFu() {
         Combos: "Espada Jumping Fierce para Espada Strong para Dragon Punch (Dizzy), Head Butt para Throw, Head Butt para Air Smash para Espada Fierce (Dizzy), Espada Jumping Fierce para Espada Fierce para Throw, Aparar para Flying Fireball",
         Gloria: 7,
         Honra: 7,
-        Chi: 7,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 6,
+        ForcaVontade: 7,
+        Saude: 19,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
 }
 

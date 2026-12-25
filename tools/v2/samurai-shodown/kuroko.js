@@ -1,9 +1,10 @@
 function Kuroko() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Apoio", 5);
-    antecedentes[1] = newCaracteristica("Contatos", 5);
-    antecedentes[2] = newCaracteristica("Fama", 2);
-    antecedentes[3] = newCaracteristica("Recursos", 4);
+    antecedentes[0] = newCaracteristica("Aliados", 3);
+    antecedentes[1] = newCaracteristica("Apoio", 2);
+    antecedentes[2] = newCaracteristica("Contatos", 3);
+    antecedentes[3] = newCaracteristica("Fama", 2);
+    antecedentes[4] = newCaracteristica("Recursos", 2);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Bastão", 5);
     tecnicas[1] = newCaracteristica("Arremesso", 5);
@@ -27,8 +28,8 @@ function Kuroko() {
         Carisma: 4,
         Manipulacao: 4,
         Aparencia: 4,
-        Percepcao: 6,
-        Inteligencia: 5,
+        Percepcao: 4,
+        Inteligencia: 4,
         Raciocinio: 5,
         Prontidao: 5,
         Interrogacao: 0,
@@ -45,29 +46,29 @@ function Kuroko() {
         Arena: 5,
         Computador: 0,
         Investigacao: 4,
-        Medicina: 3,
+        Medicina: 5,
         Misterios: 5,
         Estilos: 5,
         Antecedentes: antecedentes,
         NovasPericias: novasPericias,
         Soco: 4,
         Chute: 5,
-        Bloqueio: 4,
+        Bloqueio: 2,
         Apresamento: 4,
-        Esportes: 5,
+        Esportes: 4,
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
         DuasArmas: true,
-        ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Throw, Dashing Blade, Power Uppercut, Hundred Hand Slap, Zen No Mind, Telepathy, Light Feet, Flying Thrust Kick, Backflip Kick, Double Hit Kick, Power Up, Fireball, Improved Fireball, Breakfall, Balance",
-        Combos: "Dashing Blade para Backflip Kick (Dizzy), Improved Fireball para Foot Sweep para Bastão Fierce (Dizzy), Aparar para Hundred Hand Slap para Throw (Dizzy), Improved Fireball para Dashing Blade para Flying Thrust Kick (Dizzy)",
+        ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Throw, Dashing Punch, Power Uppercut, Hundred Hand Slap, Zen No Mind, Telepathy, Light Feet, Flying Thrust Kick, Backflip Kick, Double Hit Kick, Power Up, Fireball, Improved Fireball, Breakfall, Balance",
+        Combos: "Dashing Punch para Backflip Kick, Improved Fireball para Foot Sweep para Bastão Fierce, Aparar para Hundred Hand Slap para Throw, Improved Fireball para Dashing Punch para Flying Thrust Kick",
         Gloria: 8,
         Honra: 8,
-        Chi: 10,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 3,
+        ForcaVontade: 6,
+        Saude: 17,
         Divisao: "Duelistas",
-        Posto: 10
+        Posto: 8
     };
 }
 

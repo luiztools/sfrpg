@@ -50,7 +50,11 @@ Complementa a skill `personagem-sfrpg`: o que estiver lá vale aqui, e estas reg
 - Campo `Escola` obrigatório nas fichas de personagens (logo abaixo de `Estilo`), com a "Escola" do PDF traduzida/corrigida ("Dojo" → "Dojô"). Capangas não têm Escola na fonte.
 - Uma versão por personagem (`Cronica: "Samurai Shodown"`, `Jogador: "NPC"`). Versões extras por `age`: `gaoh.js` (`sombrio`, Gaoh Sombrio), `mizuki.js` (`maju`, o demônio Maju), `yuga.js` (`gandara`, o fantoche Gandara), `asura.js` (`shadow`, o clone Shadow Asura, o Hanmen no Asura do PDF; decisão do usuário em dez/2026: nome no site é Shadow Asura, e os dois ficam no post `asura`), `deku-e-dekuina.js` (Deku padrão, `dekuina`).
 - Divisão Duelistas para quem porta arma branca, tem Artefato ou Criatura Sobrenatural.
-- Posto sempre pelo PC, **sem teto** (decisão do usuário em dez/2026; o PDF não define): calculado com a skill `posto-sfrpg`. Saúde 20 da fonte mantida (mínimo 9 + Posto).
+- Posto pelo cânone da franquia (decisão do usuário em 2026-12-25; o PDF não define), com a skill `posto-sfrpg`; Posto abaixo do PC se resolve com a skill `rebaixar-posto-sfrpg` (técnicas, Chi, FdV e Saúde), nunca só trocando o número. Saúde 20 da fonte mantida enquanto o teto do Posto permitir (mínimo 9 + Posto).
+  - **Posto 10:** só os bosses (os chefes que o cânone dá como ameaça central, inclusive a metade maligna de Amakusa e o Imperador das Trevas) e o herói que derrotou boss **sozinho** no cânone, ou o protagonista da série (Haohmaru).
+  - **Posto 9:** herói que derrotou boss só com ajuda, herói sem boss derrotado no cânone e lutador de peso na história; quando vários personagens dizem ter derrotado o mesmo boss sozinhos e não dá para saber qual vale, ninguém sobe ao 10.
+  - **Posto 8 (teto):** samurai escolhido do prólogo sem feito relevante e lutadores de elenco sem papel central.
+  - Quem "derrotou" um boss num final alternativo não conta: o post do personagem só cita o que é cânone (quem derrotou cada boss está no post do boss e no principal).
 
 ## Posts
 

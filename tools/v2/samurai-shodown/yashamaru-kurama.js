@@ -1,10 +1,10 @@
 function YashamaruKurama() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Contatos", 4);
+    antecedentes[0] = newCaracteristica("Contatos", 2);
     antecedentes[1] = newCaracteristica("Elemental (Ar)", 4);
-    antecedentes[2] = newCaracteristica("Fama", 1);
+    antecedentes[2] = newCaracteristica("Fama", 2);
     antecedentes[3] = newCaracteristica("Fúria Assassina (SS)", 4);
-    antecedentes[4] = newCaracteristica("Herança de Clã", 5);
+    antecedentes[4] = newCaracteristica("Herança de Clã", 3);
     antecedentes[5] = newCaracteristica("Recursos", 1);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Lança", 5);
@@ -52,9 +52,9 @@ function YashamaruKurama() {
         NovasPericias: novasPericias,
         Soco: 4,
         Chute: 4,
-        Bloqueio: 4,
+        Bloqueio: 2,
         Apresamento: 3,
-        Esportes: 5,
+        Esportes: 4,
         Foco: 4,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -62,11 +62,11 @@ function YashamaruKurama() {
         Combos: "Speed Of The Mongoose para Shoot Upper para Backflip Kick (Dizzy), Shrouded Moon para Flying Heel Stomp para Lança Fierce (Dizzy), Air Blast para Shrouded Moon para Double Hit Punch, Speed Of The Mongoose para Flying Heel Stomp para Lança Fierce, Lança Jumping Jab para Lunging Punch para Shoot Upper (Dizzy)",
         Gloria: 7,
         Honra: 6,
-        Chi: 8,
-        ForcaVontade: 9,
-        Saude: 20,
+        Chi: 6,
+        ForcaVontade: 6,
+        Saude: 19,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
 }
 
