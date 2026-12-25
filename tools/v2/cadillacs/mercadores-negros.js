@@ -641,7 +641,7 @@ function Joe() {
 
     return {
         Nome: "Joe",
-        Estilo: "Briga",
+        Estilo: "Forças Especiais",
         Escola: "Exército",
         Jogador: "NPC",
         Assinatura: "Mira com o rifle",
@@ -708,7 +708,7 @@ function Gutter() {
 
     return {
         Nome: "Gutter",
-        Estilo: "Briga",
+        Estilo: "Forças Especiais",
         Escola: "Exército",
         Jogador: "NPC",
         Assinatura: "Mira com o rifle",
@@ -775,7 +775,7 @@ function Skinner() {
 
     return {
         Nome: "Skinner",
-        Estilo: "Briga",
+        Estilo: "Forças Especiais",
         Escola: "Exército",
         Jogador: "NPC",
         Assinatura: "Mira com o rifle",
