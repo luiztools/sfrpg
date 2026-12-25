@@ -1,5 +1,7 @@
 function LennyCreston() {
     const antecedentes = [];
+    antecedentes[0] = newCaracteristica("Aliados", 1);
+    antecedentes[1] = newCaracteristica("Contatos", 4);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Chicote", 5);
@@ -59,7 +61,7 @@ function LennyCreston() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 5
+        Posto: 7
     };
     return personagem;
 }

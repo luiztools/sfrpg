@@ -2,8 +2,9 @@ function ChizuruKagura() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 5);
     antecedentes[1] = newCaracteristica("Apoio", 3);
-    antecedentes[2] = newCaracteristica("Recursos", 3);
+    antecedentes[2] = newCaracteristica("Recursos", 4);
     antecedentes[3] = newCaracteristica("Elemental (Ar)", 5);
+    antecedentes[4] = newCaracteristica("Contatos", 3);
 
     const talentos = [];
     talentos[0] = newCaracteristica("Instrução", 2);
@@ -42,7 +43,7 @@ function ChizuruKagura() {
         Computador: 0,
         Investigacao: 2,
         Medicina: 4,
-        Misterios: 3,
+        Misterios: 5,
         Estilos: 4,
         Antecedentes: antecedentes,
         Soco: 5,

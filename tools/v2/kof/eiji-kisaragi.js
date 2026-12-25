@@ -2,6 +2,8 @@ function EijiKisaragi() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Fama", 1);
     antecedentes[1] = newCaracteristica("Herança de Clã", 4);
+    antecedentes[2] = newCaracteristica("Contatos", 2);
+    antecedentes[3] = newCaracteristica("Recursos", 2);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Faca", 4);
@@ -62,7 +64,7 @@ function EijiKisaragi() {
         ForcaVontade: 5,
         Saude: 16,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 8
     };
     return personagem;
 }
@@ -77,7 +79,7 @@ function EijiKoF() {
     personagem.Chi = Math.min(personagem.Chi + 1, 10);
     personagem.ForcaVontade = Math.min(personagem.ForcaVontade + 1, 10);
     personagem.Saude = Math.min(personagem.Saude + 2, 20);
-    personagem.Posto = Math.min(personagem.Posto + 1, 9);
+    personagem.Posto = 8;
     return personagem;
 }
 

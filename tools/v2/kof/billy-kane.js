@@ -38,7 +38,7 @@ function BillyKane() {
         Labia: 2,
         LutaCega: 0,
         Conducao: 2,
-        Lideranca: 0,
+        Lideranca: 2,
         Seguranca: 3,
         Furtividade: 3,
         Sobrevivencia: 2,
@@ -65,7 +65,7 @@ function BillyKane() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 8
     };
     return personagem;
 }
@@ -110,7 +110,7 @@ function BillyKaneKoF() {
         Labia: 2,
         LutaCega: 0,
         Conducao: 2,
-        Lideranca: 0,
+        Lideranca: 2,
         Seguranca: 3,
         Furtividade: 3,
         Sobrevivencia: 2,

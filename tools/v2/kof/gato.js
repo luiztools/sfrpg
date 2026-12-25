@@ -2,8 +2,7 @@ function GatoGarou() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Arena", 3);
     antecedentes[1] = newCaracteristica("Contatos", 2);
-    antecedentes[2] = newCaracteristica("Recursos", 3);
-    antecedentes[3] = newCaracteristica("Sensei", 3);
+    antecedentes[2] = newCaracteristica("Recursos", 1);
 
     const talentos = [];
     talentos[0] = newCaracteristica("Instrução", 4);

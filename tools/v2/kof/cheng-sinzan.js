@@ -4,6 +4,7 @@ function ChengFF() {
     antecedentes[1] = newCaracteristica("Recursos", 5);
     antecedentes[2] = newCaracteristica("Fama", 2);
     antecedentes[3] = newCaracteristica("Staff", 3);
+    antecedentes[4] = newCaracteristica("Contatos", 2);
 
     const personagem = {
         Nome: "Cheng Sinzan",
@@ -29,7 +30,7 @@ function ChengFF() {
         Intimidacao: 3,
         Perspicacia: 4,
         Manha: 2,
-        Labia: 1,
+        Labia: 3,
         LutaCega: 0,
         Conducao: 0,
         Lideranca: 0,

@@ -63,6 +63,8 @@ function RobertKoF() {
 
 function RobertAoF() {
     const personagem = RobertKoF();
+    personagem.Antecedentes = personagem.Antecedentes.slice();
+    personagem.Antecedentes[1] = newCaracteristica("Recursos", 5);
     personagem.Cronica = "Art of Fighting";
     personagem.Combos = "Roundhouse para Fireball; Short para Forward para Roundhouse (Dizzy); Double Hit Kick para Dragon Punch para Foot Sweep; Movimento para Lightning Leg para Dragon Punch (Dizzy); Short para Forward para Double Hit Kick (Dizzy); Slide Kick para Foot Sweep (Dizzy)";
     personagem.Chi = 8;
@@ -71,6 +73,8 @@ function RobertAoF() {
     personagem.Gloria = 9;
     personagem.Honra = 5;
     personagem.Saude = 18;
+    personagem.Soco = 4;
+    personagem.Foco = 5;
     return personagem;
 }
 

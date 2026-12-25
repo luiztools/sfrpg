@@ -45,18 +45,18 @@ function JinChonshu() {
         Soco: 4,
         Chute: 3,
         Bloqueio: 5,
-        Apresamento: 4,
+        Apresamento: 5,
         Esportes: 4,
         Foco: 5,
         ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Throw, Elbow Smash, Dragon Punch, Power Uppercut, Fireball, Improved Fireball, Breakfall, Punch Defense, Gekiro, Hyper Tackle, Fire Strike",
         Combos: "",
         Gloria: 4,
         Honra: 2,
-        Chi: 10,
-        ForcaVontade: 10,
+        Chi: 8,
+        ForcaVontade: 8,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
     return personagem;
 }
@@ -115,11 +115,11 @@ function JinChonrei() {
         Combos: "",
         Gloria: 4,
         Honra: 2,
-        Chi: 10,
-        ForcaVontade: 10,
+        Chi: 8,
+        ForcaVontade: 8,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
     return personagem;
 }

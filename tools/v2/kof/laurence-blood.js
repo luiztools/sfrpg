@@ -1,8 +1,8 @@
 function LaurenceFF() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Apoio", 4);
-    antecedentes[1] = newCaracteristica("Fama", 1);
-    antecedentes[2] = newCaracteristica("Recursos", 2);
+    antecedentes[1] = newCaracteristica("Fama", 4);
+    antecedentes[2] = newCaracteristica("Recursos", 3);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 5);

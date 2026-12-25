@@ -47,9 +47,9 @@ function JhunHoon() {
         Soco: 3,
         Chute: 7,
         Bloqueio: 5,
-        Apresamento: 4,
+        Apresamento: 3,
         Esportes: 6,
-        Foco: 5,
+        Foco: 4,
         NovosTalentos: talentos,
         ManobrasEspeciais: "Jump, Throw, Kippup, Double Hit Kick, Foot Sweep, Sonic Scythe, Flash Kick, Wheel Kick, Kick Defense, Lightning Leg, Flying Heel Stomp, Multiple Stomp, Flying Thrust Kick, Slide Kick",
         Combos: "Short para Flash Kick para Lightning Leg (Dizzy); Slide Kick para Flying Thrust Kick; Short para Forward para Roundhouse; Foot Sweep para Sonic Scythe",
@@ -59,7 +59,7 @@ function JhunHoon() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 9
     };
     return personagem;
 }

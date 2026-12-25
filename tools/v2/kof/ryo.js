@@ -4,6 +4,7 @@ function RyoKoF() {
     antecedentes[1] = newCaracteristica("Arena", 3);
     antecedentes[2] = newCaracteristica("Sensei", 3);
     antecedentes[3] = newCaracteristica("Mascote", 1);
+    antecedentes[4] = newCaracteristica("Fama", 3);
 
     const personagem = {
         Nome: "Ryo Sakazaki",
@@ -32,7 +33,7 @@ function RyoKoF() {
         Labia: 1,
         LutaCega: 5,
         Conducao: 0,
-        Lideranca: 0,
+        Lideranca: 3,
         Seguranca: 0,
         Furtividade: 3,
         Sobrevivencia: 5,
@@ -44,16 +45,16 @@ function RyoKoF() {
         Estilos: 4,
         Antecedentes: antecedentes,
         Soco: 6,
-        Chute: 5,
-        Bloqueio: 5,
+        Chute: 4,
+        Bloqueio: 3,
         Apresamento: 4,
-        Esportes: 4,
-        Foco: 6,
+        Esportes: 3,
+        Foco: 5,
         ManobrasEspeciais: "Punch Defense, Kick Defense, Hyper Fist, Power Uppercut, Throw, Fireball, Dragon Punch, Jump, Kippup, Hurricane Kick, Flying Fireball, Breakfall, Tameshiwari, Foot Sweep, Improved Fireball, Triple Strike",
         Combos: "Power Uppercut para Fireball; Foot Sweep para Throw para Improved Fireball (Dizzy); Power Uppercut para Dragon Punch; Short para Short para Foot Sweep (Dizzy); Jab para Strong para Power Uppercut (Dizzy); Movimento para Hyper Fist para Dragon Punch (dizzy); Bloqueio para Improved Fireball; Bloqueio para Hyper Fist; Bloqueio para Dragon Punch",
         Gloria: 6,
         Honra: 9,
-        Chi: 10,
+        Chi: 8,
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",
@@ -68,6 +69,7 @@ function RyoAoF() {
     antecedentes[1] = newCaracteristica("Arena", 3);
     antecedentes[2] = newCaracteristica("Sensei", 3);
     antecedentes[3] = newCaracteristica("Mascote", 1);
+    antecedentes[4] = newCaracteristica("Fama", 2);
 
     const personagem = {
         Nome: "Ryo Sakazaki",
@@ -96,7 +98,7 @@ function RyoAoF() {
         Labia: 1,
         LutaCega: 5,
         Conducao: 0,
-        Lideranca: 0,
+        Lideranca: 2,
         Seguranca: 0,
         Furtividade: 3,
         Sobrevivencia: 5,
@@ -109,15 +111,15 @@ function RyoAoF() {
         Antecedentes: antecedentes,
         Soco: 5,
         Chute: 4,
-        Bloqueio: 5,
+        Bloqueio: 2,
         Apresamento: 3,
-        Esportes: 4,
+        Esportes: 3,
         Foco: 5,
         ManobrasEspeciais: "Punch Defense, Kick Defense, Hyper Fist, Power Uppercut, Throw, Fireball, Dragon Punch, Jump, Kippup, Hurricane Kick, Flying Fireball, Breakfall, Tameshiwari, Foot Sweep, Improved Fireball, Triple Strike",
         Combos: "Power Uppercut para Fireball; Foot Sweep para Throw para Improved Fireball (Dizzy); Power Uppercut para Dragon Punch; Short para Short para Foot Sweep (Dizzy); Jab para Strong para Power Uppercut (Dizzy); Movimento para Hyper Fist para Dragon Punch (dizzy)",
         Gloria: 5,
         Honra: 8,
-        Chi: 9,
+        Chi: 7,
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Livre",

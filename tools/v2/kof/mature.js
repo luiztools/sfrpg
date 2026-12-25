@@ -47,7 +47,7 @@ function Mature() {
         Furtividade: 5,
         Sobrevivencia: 3,
         Arena: 2,
-        Computador: 0,
+        Computador: 4,
         Investigacao: 4,
         Medicina: 3,
         Misterios: 1,

@@ -43,20 +43,20 @@ function K9999() {
         Estilos: 2,
         Antecedentes: antecedentes,
         Soco: 6,
-        Chute: 5,
-        Bloqueio: 5,
+        Chute: 4,
+        Bloqueio: 4,
         Apresamento: 4,
-        Esportes: 4,
+        Esportes: 3,
         Foco: 5,
         ManobrasEspeciais: "Jump, Throw, Elemental Rage, Elemental Explosion, Knife Hand Strike, Haymaker, Widowmaker, Slide Kick, Extendible Limbs, Regeneration, Air Throw, Rekka Ken, Fireball, Repeating Fireball, San He, Shock Treatment, Elemental Skin, Power Uppercut, Hyper Fist, Hundred Shots",
         Combos: "Jumping Forward para Rekka Ken para Slide Kick; Rekka Ken para Knife Hand Strike para Elemental Explosion; Fireball para Repeating Fireball (Dizzy); Fireball para Extendible Limbs para Extendible Limbs (Dizzy)",
         Gloria: 6,
         Honra: 1,
-        Chi: 10,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 8,
+        ForcaVontade: 8,
+        Saude: 19,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 9
     };
     return personagem;
 }

@@ -2,7 +2,7 @@ function BenimaruNikaido() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 4);
     antecedentes[1] = newCaracteristica("Fama", 4);
-    antecedentes[2] = newCaracteristica("Recursos", 4);
+    antecedentes[2] = newCaracteristica("Recursos", 5);
     antecedentes[3] = newCaracteristica("Apoio", 2);
     antecedentes[4] = newCaracteristica("Elemental (Eletricidade)", 4);
 
@@ -44,19 +44,19 @@ function BenimaruNikaido() {
         Misterios: 2,
         Estilos: 3,
         Antecedentes: antecedentes,
-        Soco: 4,
-        Chute: 6,
-        Bloqueio: 5,
-        Apresamento: 5,
-        Esportes: 5,
+        Soco: 5,
+        Chute: 7,
+        Bloqueio: 7,
+        Apresamento: 6,
+        Esportes: 7,
         Foco: 4,
         ManobrasEspeciais: "Jump, Kippup, Throw, Suplex, Foot Sweep, Spinning Foot Sweep, Sonic Scythe, Double Hit Kick, Flying Body Spear, Shock Treatment, Elemental Rage, Flash Kick, Lightning Bolt",
         Combos: "Sonic Scythe para Flying Body Spear (Dizzy); Jumping Forward para Lightning Bolt; Double Hit Kick para Flash Kick (Dizzy)",
         Gloria: 7,
         Honra: 6,
-        Chi: 8,
+        Chi: 7,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Livre",
         Posto: 8
     };

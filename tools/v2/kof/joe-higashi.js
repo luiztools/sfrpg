@@ -3,6 +3,7 @@ function JoeFF() {
     antecedentes[0] = newCaracteristica("Aliados", 4);
     antecedentes[1] = newCaracteristica("Recursos", 3);
     antecedentes[2] = newCaracteristica("Arena", 2);
+    antecedentes[3] = newCaracteristica("Fama", 3);
 
     const personagem = {
         Nome: "Joe Higashi",
@@ -66,6 +67,7 @@ function JoeKoF() {
     antecedentes[0] = newCaracteristica("Aliados", 4);
     antecedentes[1] = newCaracteristica("Recursos", 3);
     antecedentes[2] = newCaracteristica("Arena", 2);
+    antecedentes[3] = newCaracteristica("Fama", 3);
 
     const personagem = {
         Nome: "Joe Higashi",

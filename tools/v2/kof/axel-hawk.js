@@ -1,7 +1,7 @@
 function AxelFF() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 1);
-    antecedentes[1] = newCaracteristica("Fama", 2);
+    antecedentes[1] = newCaracteristica("Fama", 3);
     antecedentes[2] = newCaracteristica("Recursos", 3);
 
     const personagem = {
@@ -35,7 +35,7 @@ function AxelFF() {
         Seguranca: 0,
         Furtividade: 0,
         Sobrevivencia: 0,
-        Arena: 0,
+        Arena: 2,
         Computador: 0,
         Investigacao: 0,
         Medicina: 1,

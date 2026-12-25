@@ -56,7 +56,7 @@ function RalfJones() {
         Antecedentes: antecedentes,
         Soco: 6,
         Chute: 4,
-        Bloqueio: 5,
+        Bloqueio: 4,
         Apresamento: 4,
         Esportes: 4,
         Foco: 5,

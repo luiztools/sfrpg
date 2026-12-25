@@ -2,6 +2,7 @@ function ZeroClone() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 2);
     antecedentes[1] = newCaracteristica("Apoio", 5);
+    antecedentes[2] = newCaracteristica("Staff", 4);
 
     const personagem = {
         Nome: "Zero Clone (Ling)",
@@ -42,16 +43,16 @@ function ZeroClone() {
         Estilos: 3,
         Antecedentes: antecedentes,
         Soco: 6,
-        Chute: 5,
-        Bloqueio: 5,
+        Chute: 4,
+        Bloqueio: 4,
         Apresamento: 4,
-        Esportes: 5,
+        Esportes: 3,
         Foco: 5,
         ManobrasEspeciais: "Jump, Throw, Power Uppercut, Elemental Rage, Shock Treatment, Rekka Ken, Flash Kick, Face Slam, Maka Wara, Energy Reflection, Missile Reflection, Haymaker, Repeating Fireball, Fireball, Levitation",
         Combos: "",
         Gloria: 7,
         Honra: 1,
-        Chi: 8,
+        Chi: 7,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
@@ -65,6 +66,7 @@ function ZeroOriginal() {
     antecedentes[0] = newCaracteristica("Aliados", 2);
     antecedentes[1] = newCaracteristica("Apoio", 5);
     antecedentes[2] = newCaracteristica("Mascote", 3);
+    antecedentes[3] = newCaracteristica("Staff", 4);
 
     const personagem = {
         Nome: "Zero (Original)",
@@ -105,20 +107,20 @@ function ZeroOriginal() {
         Estilos: 3,
         Antecedentes: antecedentes,
         Soco: 6,
-        Chute: 5,
-        Bloqueio: 5,
+        Chute: 4,
+        Bloqueio: 4,
         Apresamento: 4,
-        Esportes: 5,
+        Esportes: 4,
         Foco: 5,
         ManobrasEspeciais: "Jump, Throw, Power Uppercut, Elemental Rage, Shock Treatment, Rekka Ken, Flash Kick, Face Slam, Maka Wara, Energy Reflection, Missile Reflection, Haymaker, Repeating Fireball, Fireball, Levitation",
         Combos: "",
         Gloria: 7,
         Honra: 6,
-        Chi: 8,
+        Chi: 7,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 10
     };
     return personagem;
 }

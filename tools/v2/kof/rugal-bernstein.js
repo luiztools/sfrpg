@@ -3,7 +3,7 @@ function Rugal() {
     antecedentes[0] = newCaracteristica("Contatos", 5);
     antecedentes[1] = newCaracteristica("Fama", 3);
     antecedentes[2] = newCaracteristica("Recursos", 5);
-    antecedentes[3] = newCaracteristica("Staff", 4);
+    antecedentes[3] = newCaracteristica("Staff", 5);
     antecedentes[4] = newCaracteristica("Cibernético", 1);
     antecedentes[5] = newCaracteristica("Fúria Assassina (Orochi)", 3);
 
@@ -50,20 +50,20 @@ function Rugal() {
         Estilos: 5,
         Antecedentes: antecedentes,
         Soco: 5,
-        Chute: 6,
-        Bloqueio: 5,
+        Chute: 5,
+        Bloqueio: 4,
         Apresamento: 5,
-        Esportes: 5,
-        Foco: 6,
+        Esportes: 4,
+        Foco: 5,
         NovosTalentos: talentos,
         NovosConhecimentos: conhecimentos,
         ManobrasEspeciais: "Jump, Foot Sweep, Kippup, Fireball, Throw, Grappling Defense, Flash Kick, Wheel Kick, Suplex, Somersault Kick, Air Suplex, Flying Tackle, Knife Hand Strike, Sense Orochi, Face Slam, Iron Claw, Missile Reflection, Energy Reflection, Maka Wara, Improved Fireball, Buffalo Punch",
         Combos: "Strong para Forward para Fireball; Flying Tackle para Face Slam (Dizzy); Forward para Buffalo Punch (Dizzy); Somersault Kick para Wheel Kick (Dizzy)",
         Gloria: 9,
         Honra: 0,
-        Chi: 10,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 7,
+        ForcaVontade: 8,
+        Saude: 18,
         Divisao: "Duelistas",
         Posto: 10
     };

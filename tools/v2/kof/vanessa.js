@@ -4,6 +4,7 @@ function Vanessa() {
     antecedentes[1] = newCaracteristica("Apoio", 4);
     antecedentes[2] = newCaracteristica("Recursos", 3);
     antecedentes[3] = newCaracteristica("Elemental (Ar)", 3);
+    antecedentes[4] = newCaracteristica("Contatos", 3);
 
     const personagem = {
         Nome: "Vanessa",

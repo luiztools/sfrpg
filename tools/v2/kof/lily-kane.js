@@ -1,10 +1,10 @@
 function LilyKane() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Aliados", 1);
-    antecedentes[1] = newCaracteristica("Recursos", 1);
+    antecedentes[0] = newCaracteristica("Aliados", 3);
+    antecedentes[1] = newCaracteristica("Recursos", 2);
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Bastão", 4);
+    tecnicas[0] = newCaracteristica("Bastão", 2);
 
     const armas = [];
     armas[0] = "Bastão";
@@ -20,17 +20,17 @@ function LilyKane() {
         Equipe: "Nenhuma",
         Time: "Nenhum",
         Forca: 3,
-        Destreza: 5,
+        Destreza: 4,
         Vigor: 3,
-        Carisma: 2,
+        Carisma: 3,
         Manipulacao: 2,
         Aparencia: 4,
-        Percepcao: 2,
+        Percepcao: 4,
         Inteligencia: 2,
         Raciocinio: 2,
         Prontidao: 2,
         Interrogacao: 0,
-        Intimidacao: 3,
+        Intimidacao: 2,
         Perspicacia: 1,
         Manha: 3,
         Labia: 1,
@@ -39,31 +39,31 @@ function LilyKane() {
         Lideranca: 0,
         Seguranca: 2,
         Furtividade: 2,
-        Sobrevivencia: 1,
-        Arena: 1,
+        Sobrevivencia: 2,
+        Arena: 2,
         Computador: 0,
         Investigacao: 0,
         Medicina: 0,
         Misterios: 0,
         Estilos: 2,
         Antecedentes: antecedentes,
-        Soco: 2,
+        Soco: 1,
         Chute: 2,
-        Bloqueio: 3,
-        Apresamento: 3,
-        Esportes: 5,
-        Foco: 4,
+        Bloqueio: 1,
+        Apresamento: 1,
+        Esportes: 1,
+        Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Slide Kick, Breakfall, Throw, Jump, Wall Spring, Power Uppercut, Hundred Hand Slap, Fireball, Handstand Kick",
-        Combos: "Bastão Strong para Bastão Fierce; Handstand Kick para Jump para Bastão Fierce (Dizzy); Hundred Hand Slap para Fireball (Dizzy)",
-        Gloria: 7,
-        Honra: 3,
-        Chi: 4,
-        ForcaVontade: 8,
-        Saude: 18,
+        ManobrasEspeciais: "Jump, Throw, Power Uppercut, Handstand Kick",
+        Combos: "Bastão Strong para Bastão Fierce; Handstand Kick para Jump",
+        Gloria: 1,
+        Honra: 2,
+        Chi: 1,
+        ForcaVontade: 6,
+        Saude: 10,
         Divisao: "Duelistas",
-        Posto: 6
+        Posto: 1
     };
     return personagem;
 }

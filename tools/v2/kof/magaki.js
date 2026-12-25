@@ -2,6 +2,7 @@ function Magaki() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Fúria Assassina (Orochi)", 5);
     antecedentes[1] = newCaracteristica("Apoio", 3);
+    antecedentes[2] = newCaracteristica("Recursos", 4);
 
     const personagem = {
         Nome: "Magaki",
@@ -55,7 +56,7 @@ function Magaki() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 10
     };
     return personagem;
 }

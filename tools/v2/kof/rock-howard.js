@@ -4,7 +4,7 @@ function RockGarou() {
     antecedentes[1] = newCaracteristica("Contatos", 3);
     antecedentes[2] = newCaracteristica("Arena", 2);
     antecedentes[3] = newCaracteristica("Sensei", 4);
-    antecedentes[4] = newCaracteristica("Recursos", 3);
+    antecedentes[4] = newCaracteristica("Recursos", 1);
 
     const talentos = [];
     talentos[0] = newCaracteristica("Administrar", 2);
@@ -59,9 +59,9 @@ function RockGarou() {
         Antecedentes: antecedentes,
         Soco: 5,
         Chute: 5,
-        Bloqueio: 4,
+        Bloqueio: 5,
         Apresamento: 3,
-        Esportes: 5,
+        Esportes: 6,
         Foco: 5,
         NovosTalentos: talentos,
         NovasPericias: pericias,

@@ -62,7 +62,7 @@ function MarcoGarou() {
         Estilos: 2,
         Antecedentes: antecedentes,
         Soco: 6,
-        Chute: 5,
+        Chute: 4,
         Bloqueio: 5,
         Apresamento: 3,
         Esportes: 4,
@@ -78,7 +78,7 @@ function MarcoGarou() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 9
     };
     return personagem;
 }

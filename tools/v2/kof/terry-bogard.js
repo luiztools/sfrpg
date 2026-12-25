@@ -4,6 +4,7 @@ function TerryFF() {
     antecedentes[1] = newCaracteristica("Recursos", 2);
     antecedentes[2] = newCaracteristica("Fama", 3);
     antecedentes[3] = newCaracteristica("Arena", 2);
+    antecedentes[4] = newCaracteristica("Sensei", 3);
 
     const personagem = {
         Nome: "Terry Bogard",
@@ -32,7 +33,7 @@ function TerryFF() {
         Labia: 3,
         LutaCega: 4,
         Conducao: 4,
-        Lideranca: 0,
+        Lideranca: 3,
         Seguranca: 2,
         Furtividade: 2,
         Sobrevivencia: 3,
@@ -44,20 +45,20 @@ function TerryFF() {
         Estilos: 4,
         Antecedentes: antecedentes,
         Soco: 6,
-        Chute: 5,
-        Bloqueio: 5,
+        Chute: 4,
+        Bloqueio: 4,
         Apresamento: 3,
         Esportes: 4,
-        Foco: 6,
+        Foco: 5,
         ManobrasEspeciais: "Fireball, Shockwave, Burn Knuckle, Throw, Jump, Kippup, Foot Sweep, Flying Knee Thrust, Spinning Back Fist, Wheel Kick, Hyper Tackle, Gekiro, Final Wave",
         Combos: "Fireball para Fireball; Flying Knee Thrust para Burn Knuckle (Dizzy); Burn Knuckle para Fireball (Dizzy); Hyper Tackle para Shockwave (Dizzy); Short para Jab para Burn Knuckle (Dizzy); Foot Sweep para Spinning Back Fist para Wheel Kick",
-        Gloria: 10,
+        Gloria: 9,
         Honra: 7,
-        Chi: 10,
-        ForcaVontade: 10,
+        Chi: 8,
+        ForcaVontade: 8,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
     return personagem;
 }
@@ -68,6 +69,7 @@ function TerrySF6() {
     antecedentes[1] = newCaracteristica("Recursos", 2);
     antecedentes[2] = newCaracteristica("Fama", 3);
     antecedentes[3] = newCaracteristica("Arena", 3);
+    antecedentes[4] = newCaracteristica("Sensei", 3);
 
     const personagem = {
         Nome: "Terry Bogard",
@@ -96,7 +98,7 @@ function TerrySF6() {
         Labia: 3,
         LutaCega: 4,
         Conducao: 4,
-        Lideranca: 0,
+        Lideranca: 3,
         Seguranca: 3,
         Furtividade: 2,
         Sobrevivencia: 2,
@@ -108,7 +110,7 @@ function TerrySF6() {
         Estilos: 4,
         Antecedentes: antecedentes,
         Soco: 6,
-        Chute: 5,
+        Chute: 6,
         Bloqueio: 5,
         Apresamento: 3,
         Esportes: 4,
@@ -117,17 +119,17 @@ function TerrySF6() {
         Combos: "Flying Knee Thrust para Monkey Grab Punch (Dizzy); Flying Knee Thrust para Burn Knuckle (Dizzy); Fireball para Wheel Kick; Triple Strike para Gekiro (Dizzy); Burn Knuckle para Energy Ball",
         Gloria: 8,
         Honra: 9,
-        Chi: 10,
-        ForcaVontade: 10,
+        Chi: 9,
+        ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 10
+        Posto: 9
     };
     return personagem;
 }
 
 let npc;
-if (getParameterByName('age') === 'sf6' || getParameterByName('age') === 'garou')
+if (getParameterByName('age') === 'kof' || getParameterByName('age') === 'sf6' || getParameterByName('age') === 'garou')
     npc = TerrySF6();
 else
     npc = TerryFF();

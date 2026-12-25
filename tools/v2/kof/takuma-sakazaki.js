@@ -32,7 +32,7 @@ function TakumaSakazaki() {
         Labia: 2,
         LutaCega: 4,
         Conducao: 0,
-        Lideranca: 2,
+        Lideranca: 4,
         Seguranca: 0,
         Furtividade: 3,
         Sobrevivencia: 4,
@@ -57,7 +57,7 @@ function TakumaSakazaki() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 9
     };
     return personagem;
 }
@@ -71,7 +71,7 @@ function TakumaKoF() {
     personagem.Chi = Math.min(personagem.Chi + 1, 10);
     personagem.ForcaVontade = Math.min(personagem.ForcaVontade + 1, 10);
     personagem.Saude = 20;
-    personagem.Posto = Math.min(personagem.Posto + 1, 10);
+    personagem.Posto = 9;
     return personagem;
 }
 

@@ -1,6 +1,7 @@
 function WangKohSan() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Mascote", 1);
+    antecedentes[1] = newCaracteristica("Aliados", 1);
 
     const personagem = {
         Nome: "Wang Koh San",
@@ -52,7 +53,7 @@ function WangKohSan() {
         ForcaVontade: 9,
         Saude: 15,
         Divisao: "Livre",
-        Posto: 5
+        Posto: 7
     };
     return personagem;
 }

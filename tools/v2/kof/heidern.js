@@ -44,7 +44,7 @@ function Heidern() {
         Labia: 3,
         LutaCega: 2,
         Conducao: 3,
-        Lideranca: 4,
+        Lideranca: 5,
         Seguranca: 4,
         Furtividade: 3,
         Sobrevivencia: 4,

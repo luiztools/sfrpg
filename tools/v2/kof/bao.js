@@ -45,22 +45,22 @@ function Bao() {
         Misterios: 3,
         Estilos: 1,
         Antecedentes: antecedentes,
-        Soco: 4,
-        Chute: 4,
-        Bloqueio: 3,
+        Soco: 3,
+        Chute: 3,
+        Bloqueio: 1,
         Apresamento: 3,
-        Esportes: 5,
-        Foco: 6,
+        Esportes: 3,
+        Foco: 5,
         NovosTalentos: talentos,
         ManobrasEspeciais: "Jump, Throw, Kippup, Fireball, Missile Reflection, Energy Reflection, Flying Fireball, Head Butt, Foot Sweep, Rolling Attack, Shock Treatment, Improved Fireball, Yoga Teleport",
         Combos: "Throw para Flying Fireball (Dizzy); Rolling Attack para Head Butt (Dizzy); Fireball para Improved Fireball (Dizzy); Short para Strong para Fierce",
         Gloria: 3,
         Honra: 8,
         Chi: 8,
-        ForcaVontade: 5,
-        Saude: 16,
+        ForcaVontade: 4,
+        Saude: 14,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
     return personagem;
 }

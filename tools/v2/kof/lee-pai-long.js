@@ -4,6 +4,7 @@ function LeePaiLong() {
     antecedentes[1] = newCaracteristica("Arena", 1);
     antecedentes[2] = newCaracteristica("Recursos", 3);
     antecedentes[3] = newCaracteristica("Contatos", 3);
+    antecedentes[4] = newCaracteristica("Apoio", 2);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Garra", 5);
@@ -49,7 +50,7 @@ function LeePaiLong() {
         Antecedentes: antecedentes,
         Soco: 4,
         Chute: 4,
-        Bloqueio: 4,
+        Bloqueio: 3,
         Apresamento: 5,
         Esportes: 5,
         Foco: 4,

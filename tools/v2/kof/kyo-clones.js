@@ -55,7 +55,7 @@ function Kyo1() {
         ForcaVontade: 7,
         Saude: 16,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 9
     };
     return personagem;
 }
@@ -117,7 +117,7 @@ function Kyo2() {
         ForcaVontade: 7,
         Saude: 16,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 9
     };
     return personagem;
 }

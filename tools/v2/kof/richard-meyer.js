@@ -4,7 +4,7 @@ function RichardMeyer() {
     antecedentes[1] = newCaracteristica("Arena", 3);
     antecedentes[2] = newCaracteristica("Contatos", 3);
     antecedentes[3] = newCaracteristica("Recursos", 3);
-    antecedentes[4] = newCaracteristica("Staff", 5);
+    antecedentes[4] = newCaracteristica("Staff", 3);
 
     const personagem = {
         Nome: "Richard Meyer",
@@ -56,7 +56,7 @@ function RichardMeyer() {
         ForcaVontade: 6,
         Saude: 15,
         Divisao: "Tradicional",
-        Posto: 4
+        Posto: 6
     };
     return personagem;
 }
@@ -67,7 +67,7 @@ function RichardMeyerKoF() {
     antecedentes[1] = newCaracteristica("Arena", 3);
     antecedentes[2] = newCaracteristica("Contatos", 3);
     antecedentes[3] = newCaracteristica("Recursos", 3);
-    antecedentes[4] = newCaracteristica("Staff", 5);
+    antecedentes[4] = newCaracteristica("Staff", 3);
 
     const personagem = {
         Nome: "Richard Meyer",
@@ -119,7 +119,7 @@ function RichardMeyerKoF() {
         ForcaVontade: 7,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 5
+        Posto: 7
     };
     return personagem;
 }

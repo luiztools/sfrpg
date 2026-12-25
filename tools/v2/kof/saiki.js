@@ -43,7 +43,7 @@ function Saiki() {
         Misterios: 5,
         Estilos: 3,
         Antecedentes: antecedentes,
-        Soco: 5,
+        Soco: 7,
         Chute: 5,
         Bloqueio: 5,
         Apresamento: 5,
@@ -53,11 +53,11 @@ function Saiki() {
         Combos: "Flash Kick para Yoga Teleport para Haymaker; Flash Kick para Yoga Teleport para Hurricane Kick (Dizzy); Power Kick para Yoga Teleport; Jump para Yoga Teleport para Roundhouse",
         Gloria: 7,
         Honra: 0,
-        Chi: 10,
+        Chi: 9,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 10
     };
     return personagem;
 }
@@ -108,10 +108,10 @@ function SaikiDesperto() {
         Estilos: 3,
         Antecedentes: antecedentes,
         Soco: 5,
-        Chute: 5,
-        Bloqueio: 5,
-        Apresamento: 5,
-        Esportes: 5,
+        Chute: 7,
+        Bloqueio: 7,
+        Apresamento: 7,
+        Esportes: 7,
         Foco: 7,
         ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Fireball, Flash Kick, Power Kick, Yoga Teleport, Hurricane Kick, Sonic Boom, Elemental Rage, Final Wave, Haymaker, Ice Blast, Stomach Pump, Criminal Upper, Improved Fireball, Power Uppercut, Wounded Knee, San He",
         Combos: "Flash Kick para Yoga Teleport para Haymaker; Flash Kick para Yoga Teleport para Hurricane Kick (Dizzy); Power Kick para Yoga Teleport; Jump para Yoga Teleport para Roundhouse; Criminal Upper para Ice Blast; Bloqueio para Stomach Pump",

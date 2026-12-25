@@ -1,7 +1,7 @@
 function HotaruGarou() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Contatos", 2);
-    antecedentes[1] = newCaracteristica("Recursos", 3);
+    antecedentes[1] = newCaracteristica("Recursos", 1);
     antecedentes[2] = newCaracteristica("Mascote", 2);
     antecedentes[3] = newCaracteristica("Arena", 3);
 

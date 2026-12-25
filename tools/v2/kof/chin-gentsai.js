@@ -1,7 +1,7 @@
 function ChinGentsai() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 4);
-    antecedentes[1] = newCaracteristica("Recursos", 3);
+    antecedentes[1] = newCaracteristica("Recursos", 2);
     antecedentes[2] = newCaracteristica("Arena", 3);
     antecedentes[3] = newCaracteristica("Contatos", 2);
 
@@ -52,14 +52,14 @@ function ChinGentsai() {
         Investigacao: 4,
         Medicina: 2,
         Misterios: 3,
-        Estilos: 4,
+        Estilos: 5,
         Antecedentes: antecedentes,
         Soco: 5,
         Chute: 4,
         Bloqueio: 6,
         Apresamento: 3,
         Esportes: 6,
-        Foco: 5,
+        Foco: 4,
         NovasTecnicas: tecnicas,
         NovosTalentos: talentos,
         NovosConhecimentos: conhecimentos,
@@ -68,7 +68,7 @@ function ChinGentsai() {
         Combos: "Fierce para Double Hit Kick (Dizzy); Drunken Monkey Roll para Lunging Punch; Jumping Short para Fierce para Yoga Flame (Dizzy)",
         Gloria: 6,
         Honra: 7,
-        Chi: 10,
+        Chi: 9,
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Duelistas",

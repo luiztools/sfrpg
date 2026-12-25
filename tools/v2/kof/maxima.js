@@ -1,7 +1,7 @@
 function Maxima() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 3);
-    antecedentes[1] = newCaracteristica("Apoio", 5);
+    antecedentes[1] = newCaracteristica("Apoio", 2);
     antecedentes[2] = newCaracteristica("Cibernético", 5);
 
     const tecnicas = [];
@@ -68,7 +68,7 @@ function Maxima() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
     return personagem;
 }
