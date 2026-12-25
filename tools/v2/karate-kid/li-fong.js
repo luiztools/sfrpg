@@ -17,7 +17,7 @@ function LiFong() {
         Destreza: 4,
         Vigor: 3,
         Carisma: 3,
-        Manipulacao: 2,
+        Manipulacao: 1,
         Aparencia: 3,
         Percepcao: 3,
         Inteligencia: 3,
@@ -41,21 +41,21 @@ function LiFong() {
         Misterios: 0,
         Estilos: 1,
         Antecedentes: antecedentes,
-        Soco: 2,
+        Soco: 1,
         Chute: 2,
         Bloqueio: 3,
         Apresamento: 0,
         Esportes: 2,
         Foco: 0,
-        ManobrasEspeciais: "Jump, Punch Defense, Kick Defense, Deflecting Punch, Double Hit Kick, Backflip Kick",
-        Combos: "Deflecting Punch para Double Hit Kick",
+        ManobrasEspeciais: "Jump, Punch Defense, Kick Defense, Double Hit Kick, Backflip Kick",
+        Combos: "Kick Defense para Double Hit Kick",
         Gloria: 1,
         Honra: 2,
         Chi: 3,
         ForcaVontade: 4,
         Saude: 10,
         Divisao: "Tradicional",
-        Posto: 2
+        Posto: 1
     };
 }
 

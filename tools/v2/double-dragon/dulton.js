@@ -53,9 +53,9 @@ function Dulton() {
         Honra: 7,
         Chi: 7,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
 }
 

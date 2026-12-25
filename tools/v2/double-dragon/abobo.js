@@ -1,14 +1,14 @@
 function Abobo() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Apoio", 3);
-    antecedentes[1] = newCaracteristica("Contatos", 4);
-    antecedentes[2] = newCaracteristica("Fama", 2);
+    antecedentes[1] = newCaracteristica("Contatos", 3);
+    antecedentes[2] = newCaracteristica("Fama", 3);
     antecedentes[3] = newCaracteristica("Recursos", 2);
     antecedentes[4] = newCaracteristica("Staff", 4);
 
     return {
         Nome: "Abobo",
-        Estilo: "Briga",
+        Estilo: "Wrestling",
         Escola: "As Ruas",
         Jogador: "NPC",
         Assinatura: "Bate no peito",
@@ -31,8 +31,8 @@ function Abobo() {
         Labia: 3,
         LutaCega: 1,
         Conducao: 4,
-        Lideranca: 4,
-        Seguranca: 4,
+        Lideranca: 3,
+        Seguranca: 2,
         Furtividade: 0,
         Sobrevivencia: 2,
         Arena: 3,
@@ -48,7 +48,7 @@ function Abobo() {
         Apresamento: 6,
         Esportes: 3,
         Foco: 4,
-        ManobrasEspeciais: "Buffalo Punch, Power Uppercut, Head Butt, Triple Strike, Shockwave, Foot Sweep, Throw, Bear Hug, Suplex, Pile Driver, Jump, Air Smash, Thunderclap, Toughskin",
+        ManobrasEspeciais: "Buffalo Punch, Power Uppercut, Head Butt, Triple Strike, Shockwave, Foot Sweep, Throw, Bear Hug, Suplex, Pile Driver, Jump, Air Smash, Thunderclap, Toughskin, Grappling Defense",
         Combos: "Pile Driver para Pile Driver para Throw (Dizzy), Shockwave para Shockwave para Shockwave, Movimento para Buffalo Punch",
         Gloria: 8,
         Honra: 1,

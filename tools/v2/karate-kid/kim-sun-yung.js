@@ -15,7 +15,7 @@ function KimSunYung() {
         Cronica: "Cobra Kai",
         Equipe: "Dohk Sa",
         Time: "Dohk Sa",
-        Forca: 3,
+        Forca: 4,
         Destreza: 4,
         Vigor: 3,
         Carisma: 4,
@@ -45,19 +45,19 @@ function KimSunYung() {
         Antecedentes: antecedentes,
         Soco: 4,
         Chute: 5,
-        Bloqueio: 5,
+        Bloqueio: 3,
         Apresamento: 2,
-        Esportes: 3,
+        Esportes: 4,
         Foco: 2,
-        ManobrasEspeciais: "Jump, Double Hit Kick, Ax Kick, Reverse Frontal Kick, Backflip Kick, Slide Kick, Kick Defense, Punch Defense, Double Dread Kick, Foot Sweep",
-        Combos: "Kick Defense para Double Dread Kick, Double Hit Kick para Ax Kick (Dizzy), Foot Sweep para Reverse Frontal Kick",
+        ManobrasEspeciais: "Jump, Double Hit Kick, Ax Kick, Reverse Frontal Kick, Backflip Kick, Slide Kick, Double Dread Kick, Foot Sweep",
+        Combos: "Double Hit Kick para Double Dread Kick, Double Hit Kick para Ax Kick (Dizzy), Foot Sweep para Reverse Frontal Kick",
         Gloria: 5,
         Honra: 5,
         Chi: 5,
-        ForcaVontade: 8,
-        Saude: 14,
+        ForcaVontade: 10,
+        Saude: 15,
         Divisao: "Tradicional",
-        Posto: 6
+        Posto: 7
     };
 }
 

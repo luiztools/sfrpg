@@ -41,7 +41,7 @@ function ChengFu() {
         Misterios: 5,
         Estilos: 5,
         Antecedentes: antecedentes,
-        Soco: 4,
+        Soco: 5,
         Chute: 5,
         Bloqueio: 4,
         Apresamento: 3,

@@ -18,7 +18,7 @@ function KimDaEun() {
         Destreza: 5,
         Vigor: 4,
         Carisma: 3,
-        Manipulacao: 4,
+        Manipulacao: 3,
         Aparencia: 3,
         Percepcao: 4,
         Inteligencia: 3,
@@ -28,7 +28,7 @@ function KimDaEun() {
         Intimidacao: 3,
         Perspicacia: 3,
         Manha: 2,
-        Labia: 3,
+        Labia: 2,
         LutaCega: 2,
         Conducao: 2,
         Lideranca: 3,
@@ -44,19 +44,19 @@ function KimDaEun() {
         Antecedentes: antecedentes,
         Soco: 5,
         Chute: 5,
-        Bloqueio: 5,
+        Bloqueio: 3,
         Apresamento: 2,
-        Esportes: 4,
+        Esportes: 5,
         Foco: 1,
-        ManobrasEspeciais: "Jump, Double Hit Kick, Ax Kick, Reverse Frontal Kick, Backflip Kick, Slide Kick, Kick Defense, Punch Defense, Double Dread Kick, Foot Sweep",
-        Combos: "Kick Defense para Double Dread Kick, Double Hit Kick para Ax Kick (Dizzy), Foot Sweep para Reverse Frontal Kick",
+        ManobrasEspeciais: "Jump, Double Hit Kick, Ax Kick, Reverse Frontal Kick, Backflip Kick, Slide Kick, Double Dread Kick, Foot Sweep",
+        Combos: "Double Hit Kick para Double Dread Kick, Double Hit Kick para Ax Kick (Dizzy), Foot Sweep para Reverse Frontal Kick",
         Gloria: 4,
         Honra: 2,
         Chi: 3,
-        ForcaVontade: 6,
+        ForcaVontade: 9,
         Saude: 13,
         Divisao: "Tradicional",
-        Posto: 6
+        Posto: 7
     };
 }
 
