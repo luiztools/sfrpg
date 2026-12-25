@@ -1,8 +1,9 @@
 function Eileen() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Contatos", 4);
+    antecedentes[0] = newCaracteristica("Contatos", 3);
     antecedentes[1] = newCaracteristica("Aliados", 1);
-    antecedentes[2] = newCaracteristica("Recursos", 3);
+    antecedentes[2] = newCaracteristica("Recursos", 1);
+    antecedentes[3] = newCaracteristica("Sensei", 4);
     const conhecimentos = [];
     conhecimentos[0] = newCaracteristica("Linguística", 1);
 
@@ -55,9 +56,9 @@ function Eileen() {
         Honra: 3,
         Chi: 4,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 18,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 

@@ -4,6 +4,7 @@ function LionRafale() {
     antecedentes[1] = newCaracteristica("Aliados", 1);
     antecedentes[2] = newCaracteristica("Contatos", 1);
     antecedentes[3] = newCaracteristica("Arena", 2);
+    antecedentes[4] = newCaracteristica("Sensei", 3);
     const conhecimentos = [];
     conhecimentos[0] = newCaracteristica("Linguística", 4);
 
@@ -58,7 +59,7 @@ function LionRafale() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 
@@ -68,6 +69,7 @@ function LionRafaleVF4() {
     antecedentes[1] = newCaracteristica("Aliados", 1);
     antecedentes[2] = newCaracteristica("Contatos", 1);
     antecedentes[3] = newCaracteristica("Arena", 2);
+    antecedentes[4] = newCaracteristica("Sensei", 3);
     const conhecimentos = [];
     conhecimentos[0] = newCaracteristica("Linguística", 4);
 
@@ -85,9 +87,9 @@ function LionRafaleVF4() {
         Carisma: 4,
         Manipulacao: 3,
         Aparencia: 4,
-        Percepcao: 4,
+        Percepcao: 3,
         Inteligencia: 3,
-        Raciocinio: 4,
+        Raciocinio: 3,
         Prontidao: 1,
         Interrogacao: 0,
         Intimidacao: 2,
@@ -110,19 +112,19 @@ function LionRafaleVF4() {
         Antecedentes: antecedentes,
         Soco: 5,
         Chute: 4,
-        Bloqueio: 4,
+        Bloqueio: 2,
         Apresamento: 3,
-        Esportes: 4,
+        Esportes: 2,
         Foco: 0,
         ManobrasEspeciais: "Jump, Throw, Monkey Grab Punch, Hair Throw, Foot Sweep, Hundred Hand Slap, Double Hit Kick, Brain Cracker, Stepping Front Kick, Power Uppercut, Thigh Press, Esquives",
         Combos: "Jab para Monkey Grab Punch para Hair Throw (Dizzy), Jab para Esquives para Hundred Hand Slap, Esquives para Stepping Front Kick para Fierce (Dizzy), Jab para Strong para Thigh Press",
         Gloria: 5,
         Honra: 3,
         Chi: 4,
-        ForcaVontade: 8,
-        Saude: 18,
+        ForcaVontade: 7,
+        Saude: 16,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 
@@ -132,6 +134,7 @@ function LionRafaleVF3() {
     antecedentes[1] = newCaracteristica("Aliados", 1);
     antecedentes[2] = newCaracteristica("Contatos", 1);
     antecedentes[3] = newCaracteristica("Arena", 2);
+    antecedentes[4] = newCaracteristica("Sensei", 3);
     const conhecimentos = [];
     conhecimentos[0] = newCaracteristica("Linguística", 4);
 
@@ -149,9 +152,9 @@ function LionRafaleVF3() {
         Carisma: 4,
         Manipulacao: 3,
         Aparencia: 4,
-        Percepcao: 4,
+        Percepcao: 3,
         Inteligencia: 3,
-        Raciocinio: 4,
+        Raciocinio: 3,
         Prontidao: 1,
         Interrogacao: 0,
         Intimidacao: 2,
@@ -173,20 +176,20 @@ function LionRafaleVF3() {
         NovosConhecimentos: conhecimentos,
         Antecedentes: antecedentes,
         Soco: 5,
-        Chute: 4,
-        Bloqueio: 4,
+        Chute: 3,
+        Bloqueio: 3,
         Apresamento: 3,
-        Esportes: 3,
+        Esportes: 2,
         Foco: 0,
         ManobrasEspeciais: "Jump, Throw, Monkey Grab Punch, Hair Throw, Foot Sweep, Hundred Hand Slap, Double Hit Kick, Brain Cracker, Power Uppercut, Thigh Press, Esquives",
         Combos: "Jab para Monkey Grab Punch para Hair Throw (Dizzy), Jab para Esquives para Hundred Hand Slap",
         Gloria: 4,
         Honra: 2,
         Chi: 4,
-        ForcaVontade: 7,
+        ForcaVontade: 5,
         Saude: 16,
         Divisao: "Livre",
-        Posto: 6
+        Posto: 5
     };
 }
 

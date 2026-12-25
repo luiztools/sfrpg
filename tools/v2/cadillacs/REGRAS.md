@@ -5,10 +5,12 @@ Complementa a skill `personagem-sfrpg`: o que estiver lá vale aqui, e estas reg
 ## Origem e crédito
 
 - Fonte: ebook **Cadillacs & Dinosaurs** da Shotokan RPG, adaptado por Arnaldo Ferrão (agradecimentos a G. Rabello, E. Souza, I. Muller, Himsky, J. Aragão e P. Vitiello), baseado no arcade Cadillacs and Dinosaurs (Capcom, 1993) e nos quadrinhos Xenozoic Tales, de Mark Schultz.
-- **Crédito obrigatório em todo post desta franquia**, em itálico, antes das imagens e banners finais:
+- **Crédito obrigatório em todo post desta franquia** (decisão do usuário em 2026-12-25), em itálico, antes das imagens e banners finais, exatamente neste texto (em inglês: "Unofficial adaptation made by the SF RPG Brasil website, based on the game Cadillacs &amp; Dinosaurs. The characters and trademarks belong to their authors. Help the site: do not copy without linking the page."):
   ```html
-  <em><strong>* Fontes:</strong> adaptação extraída e modificada a partir do ebook <strong>Cadillacs &amp; Dinosaurs</strong> da <a href="https://www.sfrpg.com.br/shotokan">Shotokan RPG</a>, adaptado por Arnaldo Ferrão, com agradecimentos especiais a G. Rabello, E. Souza, I. Muller, Himsky, J. Aragão e P. Vitiello, baseado no arcade Cadillacs and Dinosaurs da Capcom (1993) e nos quadrinhos Xenozoic Tales, de Mark Schultz. Créditos aos autores.</em>
+  <em>Adaptação não-oficial feita pelo site SF RPG Brasil baseada no jogo Cadillacs &amp; Dinosaurs. Os personagens e marcas pertencem aos seus autores. Ajude o site: não copie sem linkar a página.</em>
   ```
+- **Nenhum post (nem o crédito) cita o suplemento/ebook de origem** (Shotokan RPG, Arnaldo Ferrão etc.): os posts foram reescritos e as fichas recriadas. Texto como "Na aventura do ebook" vira "Na aventura da adaptação". A fonte acima é só para consulta ao criar fichas; não vai para o site.
+- Posts fora da franquia (`hibrido-animal`, `armas-brancas-de-combate-a-distancia`, `lutando-com-bastoes`) também não citam o suplemento: dizem só "adaptação não oficial Cadillacs & Dinossauros" (decisão do usuário em 2026-12-25).
 - Armas do ebook acrescentadas aos posts de armas levam `**` e a nota "** Armas marcadas com **" (posts `armas-de-fogo`, `armas-brancas` e `armas-brancas-de-combate-a-distancia`).
 
 ## Post da franquia

@@ -2,7 +2,7 @@ function WolfHawkfield() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Contatos", 3);
     antecedentes[1] = newCaracteristica("Aliados", 1);
-    antecedentes[2] = newCaracteristica("Fama", 1);
+    antecedentes[2] = newCaracteristica("Fama", 4);
     antecedentes[3] = newCaracteristica("Arena", 2);
 
     return {
@@ -63,7 +63,7 @@ function WolfHawkfieldVF4() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Contatos", 3);
     antecedentes[1] = newCaracteristica("Aliados", 1);
-    antecedentes[2] = newCaracteristica("Fama", 1);
+    antecedentes[2] = newCaracteristica("Fama", 4);
     antecedentes[3] = newCaracteristica("Arena", 2);
 
     return {
@@ -82,7 +82,7 @@ function WolfHawkfieldVF4() {
         Aparencia: 4,
         Percepcao: 5,
         Inteligencia: 2,
-        Raciocinio: 4,
+        Raciocinio: 3,
         Prontidao: 2,
         Interrogacao: 0,
         Intimidacao: 5,
@@ -103,7 +103,7 @@ function WolfHawkfieldVF4() {
         Estilos: 2,
         Antecedentes: antecedentes,
         Soco: 3,
-        Chute: 4,
+        Chute: 3,
         Bloqueio: 3,
         Apresamento: 4,
         Esportes: 3,
@@ -114,7 +114,7 @@ function WolfHawkfieldVF4() {
         Honra: 4,
         Chi: 4,
         ForcaVontade: 8,
-        Saude: 18,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };
@@ -124,7 +124,7 @@ function WolfHawkfieldVF3() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Contatos", 3);
     antecedentes[1] = newCaracteristica("Aliados", 1);
-    antecedentes[2] = newCaracteristica("Fama", 1);
+    antecedentes[2] = newCaracteristica("Fama", 4);
     antecedentes[3] = newCaracteristica("Arena", 2);
 
     return {
@@ -143,7 +143,7 @@ function WolfHawkfieldVF3() {
         Aparencia: 4,
         Percepcao: 5,
         Inteligencia: 2,
-        Raciocinio: 4,
+        Raciocinio: 3,
         Prontidao: 2,
         Interrogacao: 0,
         Intimidacao: 5,
@@ -174,7 +174,7 @@ function WolfHawkfieldVF3() {
         Gloria: 4,
         Honra: 3,
         Chi: 3,
-        ForcaVontade: 7,
+        ForcaVontade: 6,
         Saude: 16,
         Divisao: "Livre",
         Posto: 5

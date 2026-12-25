@@ -4,6 +4,7 @@ function JackyBryant() {
     antecedentes[1] = newCaracteristica("Aliados", 2);
     antecedentes[2] = newCaracteristica("Arena", 2);
     antecedentes[3] = newCaracteristica("Recursos", 3);
+    antecedentes[4] = newCaracteristica("Fama", 3);
 
     return {
         Nome: "Jacky Bryant",
@@ -55,7 +56,7 @@ function JackyBryant() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 
@@ -65,6 +66,7 @@ function JackyBryantVF4() {
     antecedentes[1] = newCaracteristica("Aliados", 2);
     antecedentes[2] = newCaracteristica("Arena", 2);
     antecedentes[3] = newCaracteristica("Recursos", 3);
+    antecedentes[4] = newCaracteristica("Fama", 3);
 
     return {
         Nome: "Jacky Bryant",
@@ -82,7 +84,7 @@ function JackyBryantVF4() {
         Aparencia: 4,
         Percepcao: 3,
         Inteligencia: 2,
-        Raciocinio: 5,
+        Raciocinio: 4,
         Prontidao: 5,
         Interrogacao: 0,
         Intimidacao: 2,
@@ -102,11 +104,11 @@ function JackyBryantVF4() {
         Misterios: 1,
         Estilos: 3,
         Antecedentes: antecedentes,
-        Soco: 4,
+        Soco: 3,
         Chute: 4,
-        Bloqueio: 3,
-        Apresamento: 3,
-        Esportes: 4,
+        Bloqueio: 2,
+        Apresamento: 2,
+        Esportes: 3,
         Foco: 2,
         ManobrasEspeciais: "Jump, Kippup, Throw, Spinning Back Fist, Spinning Knuckle, Flash Kick, Foot Sweep, Triple Strike, Lightning Leg, Double Hit Kick, Brain Cracker, Monkey Grab Punch, Head Butt, Displacement, Esquives",
         Combos: "Spinning Knuckle para Triple Strike para Fierce (Dizzy), Monkey Grab Punch para Foot Sweep para Flash Kick, Short para Lightning Leg para Flash Kick (Dizzy), Monkey Grab Punch para Throw para Brain Cracker (Dizzy)",
@@ -114,9 +116,9 @@ function JackyBryantVF4() {
         Honra: 4,
         Chi: 3,
         ForcaVontade: 8,
-        Saude: 18,
+        Saude: 17,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 
@@ -126,6 +128,7 @@ function JackyBryantVF3() {
     antecedentes[1] = newCaracteristica("Aliados", 2);
     antecedentes[2] = newCaracteristica("Arena", 2);
     antecedentes[3] = newCaracteristica("Recursos", 3);
+    antecedentes[4] = newCaracteristica("Fama", 3);
 
     return {
         Nome: "Jacky Bryant",
@@ -143,7 +146,7 @@ function JackyBryantVF3() {
         Aparencia: 4,
         Percepcao: 3,
         Inteligencia: 2,
-        Raciocinio: 5,
+        Raciocinio: 4,
         Prontidao: 5,
         Interrogacao: 0,
         Intimidacao: 2,
@@ -173,11 +176,11 @@ function JackyBryantVF3() {
         Combos: "Spinning Knuckle para Triple Strike para Fierce (Dizzy), Monkey Grab Punch para Foot Sweep para Flash Kick, Short para Lightning Leg para Flash Kick (Dizzy)",
         Gloria: 3,
         Honra: 3,
-        Chi: 2,
-        ForcaVontade: 7,
+        Chi: 1,
+        ForcaVontade: 6,
         Saude: 16,
         Divisao: "Livre",
-        Posto: 6
+        Posto: 5
     };
 }
 

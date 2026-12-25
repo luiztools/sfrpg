@@ -55,9 +55,9 @@ function VanessaLewis() {
         Honra: 5,
         Chi: 1,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 18,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 
@@ -85,7 +85,7 @@ function VanessaLewisVF4() {
         Aparencia: 3,
         Percepcao: 5,
         Inteligencia: 3,
-        Raciocinio: 4,
+        Raciocinio: 3,
         Prontidao: 4,
         Interrogacao: 0,
         Intimidacao: 4,
@@ -108,19 +108,19 @@ function VanessaLewisVF4() {
         Antecedentes: antecedentes,
         Soco: 3,
         Chute: 3,
-        Bloqueio: 3,
-        Apresamento: 4,
-        Esportes: 3,
+        Bloqueio: 2,
+        Apresamento: 3,
+        Esportes: 2,
         Foco: 0,
         ManobrasEspeciais: "Jump, Suplex, Kippup, Spinning Back Fist, Spinning Knuckle, Double Hit Kick, Buffalo Punch, Foot Sweep, Flying Tackle, Brain Cracker, Kick Defense, Double Dread Kick, Choke Throw, Knee Basher, Neck Choke, Arm Wrist Lock, Esquives",
         Combos: "Esquives para Spinning Knuckle para Double Dread Kick (Dizzy), Flying Tackle para Brain Cracker (Dizzy), Esquives para Choke Throw para Neck Choke, Kick Defense para Knee Basher",
         Gloria: 4,
         Honra: 4,
         Chi: 1,
-        ForcaVontade: 9,
-        Saude: 18,
+        ForcaVontade: 8,
+        Saude: 16,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 

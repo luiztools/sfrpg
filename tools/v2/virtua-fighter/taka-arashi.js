@@ -4,7 +4,7 @@ function TakaArashi() {
     antecedentes[1] = newCaracteristica("Sensei", 3);
     antecedentes[2] = newCaracteristica("Arena", 2);
     antecedentes[3] = newCaracteristica("Recursos", 3);
-    antecedentes[4] = newCaracteristica("Fama", 3);
+    antecedentes[4] = newCaracteristica("Fama", 4);
     const conhecimentos = [];
     conhecimentos[0] = newCaracteristica("Linguística", 1);
 
@@ -59,7 +59,7 @@ function TakaArashi() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 
@@ -89,7 +89,7 @@ function TakaArashiVF3() {
         Aparencia: 4,
         Percepcao: 4,
         Inteligencia: 2,
-        Raciocinio: 4,
+        Raciocinio: 3,
         Prontidao: 1,
         Interrogacao: 0,
         Intimidacao: 5,
@@ -113,18 +113,18 @@ function TakaArashiVF3() {
         Soco: 4,
         Chute: 4,
         Bloqueio: 2,
-        Apresamento: 4,
-        Esportes: 4,
+        Apresamento: 3,
+        Esportes: 3,
         Foco: 2,
         ManobrasEspeciais: "Jump, Throw, Buffalo Punch, Back Breaker, Bear Hug, Power Uppercut, Air Smash, Head Butt, Face Slam, Flying Tackle, Jumping Shoulder Butt, Push Body, Double Hit Kick, Toughskin, Esquives",
         Combos: "Strong para Strong para Buffalo Punch (Dizzy), Flying Tackle para Back Breaker para Air Smash (Dizzy), Jab para Push Body para Jumping Shoulder Butt (Dizzy), Esquives para Flying Tackle",
         Gloria: 5,
         Honra: 2,
-        Chi: 3,
+        Chi: 2,
         ForcaVontade: 9,
-        Saude: 18,
+        Saude: 17,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 

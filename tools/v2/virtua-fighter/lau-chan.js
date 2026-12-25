@@ -2,8 +2,9 @@ function LauChan() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Contatos", 2);
     antecedentes[1] = newCaracteristica("Recursos", 3);
-    antecedentes[2] = newCaracteristica("Fama", 2);
+    antecedentes[2] = newCaracteristica("Fama", 3);
     antecedentes[3] = newCaracteristica("Arena", 3);
+    antecedentes[4] = newCaracteristica("Aliados", 1);
 
     return {
         Nome: "Lau Chan",
@@ -63,8 +64,9 @@ function LauChanVF4() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Contatos", 2);
     antecedentes[1] = newCaracteristica("Recursos", 3);
-    antecedentes[2] = newCaracteristica("Fama", 2);
+    antecedentes[2] = newCaracteristica("Fama", 3);
     antecedentes[3] = newCaracteristica("Arena", 3);
+    antecedentes[4] = newCaracteristica("Aliados", 1);
 
     return {
         Nome: "Lau Chan",
@@ -124,8 +126,9 @@ function LauChanVF3() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Contatos", 2);
     antecedentes[1] = newCaracteristica("Recursos", 3);
-    antecedentes[2] = newCaracteristica("Fama", 2);
+    antecedentes[2] = newCaracteristica("Fama", 3);
     antecedentes[3] = newCaracteristica("Arena", 3);
+    antecedentes[4] = newCaracteristica("Aliados", 1);
 
     return {
         Nome: "Lau Chan",
