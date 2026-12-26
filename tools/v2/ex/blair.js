@@ -58,7 +58,7 @@ function BlairEX() {
         ForcaVontade: 9,
         Saude: 17,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 6
     };
 }
 

@@ -55,7 +55,7 @@ function ShadowgeistEX() {
         ForcaVontade: 9,
         Saude: 17,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 6
     };
 }
 

@@ -54,7 +54,7 @@ function AllenEX() {
         Honra: 6,
         Chi: 6,
         ForcaVontade: 8,
-        Saude: 16,
+        Saude: 18,
         Divisao: "Livre",
         Posto: 7
     };

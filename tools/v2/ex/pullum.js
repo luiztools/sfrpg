@@ -58,7 +58,7 @@ function PullumEX() {
         ForcaVontade: 9,
         Saude: 17,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 
@@ -121,7 +121,7 @@ function PullumFEX() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
 }
 

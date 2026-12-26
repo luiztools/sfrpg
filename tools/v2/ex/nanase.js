@@ -65,7 +65,7 @@ function NanaseEX() {
         ForcaVontade: 8,
         Saude: 17,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
 }
 
@@ -136,7 +136,7 @@ function SananeFEX() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
 }
 

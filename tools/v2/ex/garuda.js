@@ -61,7 +61,7 @@ function GarudaEX() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 10
+        Posto: 9
     };
 }
 
@@ -85,8 +85,8 @@ function GarudaFEX() {
         Conceito: "Demônio",
         Cronica: "Fighting EX",
         Forca: 6,
-        Destreza: 5,
-        Vigor: 6,
+        Destreza: 7,
+        Vigor: 7,
         Carisma: 2,
         Manipulacao: 4,
         Aparencia: 2,
@@ -115,13 +115,13 @@ function GarudaFEX() {
         Soco: 5,
         Chute: 5,
         Bloqueio: 5,
-        Apresamento: 4,
+        Apresamento: 5,
         Esportes: 5,
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Power Uppercut, Foot Sweep, Throw, Hyper Tackle, Ashura Senku, Air Throw, Gekiro, Double Hit Kick, Dragon Punch, Maka Wara, Jump, Ansatsuken",
-        Combos: "Ashura Senku para Dragon Punch; Double Hit Kick para Hyper Tackle (Dizzy); Throw para Hyper Tackle (Dizzy)",
+        Combos: "Ashura Senku para Dragon Punch; Double Hit Kick para Hyper Tackle (Dizzy); Throw para Hyper Tackle (Dizzy); Bloqueio para Gekiro",
         Gloria: 9,
         Honra: 0,
         Chi: 10,

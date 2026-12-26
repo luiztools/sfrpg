@@ -57,7 +57,7 @@ function DarunEX() {
         ForcaVontade: 10,
         Saude: 16,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 5
     };
 }
 

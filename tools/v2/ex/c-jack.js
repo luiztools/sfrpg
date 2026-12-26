@@ -61,7 +61,7 @@ function CrackerJackEX() {
         ForcaVontade: 10,
         Saude: 17,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
 }
 
