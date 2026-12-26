@@ -64,7 +64,7 @@ function ZazieMuhaba() {
         ForcaVontade: 5,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 

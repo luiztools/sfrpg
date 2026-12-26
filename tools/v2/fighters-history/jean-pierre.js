@@ -60,7 +60,7 @@ function JeanPierre() {
         ForcaVontade: 7,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 

@@ -59,7 +59,7 @@ function RyokoKano() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 7
+        Posto: 5
     };
 }
 

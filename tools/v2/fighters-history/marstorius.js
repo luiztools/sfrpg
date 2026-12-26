@@ -64,7 +64,7 @@ function Marstorius() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 8
+        Posto: 6
     };
 }
 

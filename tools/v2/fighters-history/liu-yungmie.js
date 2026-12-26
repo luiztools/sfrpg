@@ -47,7 +47,7 @@ function LiuYungmie() {
         Antecedentes: antecedentes,
         Soco: 0,
         Chute: 5,
-        Bloqueio: 4,
+        Bloqueio: 5,
         Apresamento: 3,
         Esportes: 6,
         Foco: 4,
@@ -61,7 +61,7 @@ function LiuYungmie() {
         ForcaVontade: 7,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 
