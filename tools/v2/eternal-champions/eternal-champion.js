@@ -6,6 +6,9 @@ function EternalChampion() {
     antecedentes[3] = newCaracteristica("Recursos", 5);
     antecedentes[4] = newCaracteristica("Criatura Sobrenatural", 5);
 
+    const talentos = [];
+    talentos[0] = newCaracteristica("Instrução", 4);
+
     return {
         Nome: "Eternal Champion",
         Estilo: "Jeet Kune Dô",
@@ -42,6 +45,7 @@ function EternalChampion() {
         Misterios: 5,
         Estilos: 5,
         Antecedentes: antecedentes,
+        NovosTalentos: talentos,
         Soco: 4,
         Chute: 5,
         Bloqueio: 3,

@@ -1,6 +1,8 @@
 function Lucky() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 2);
+    antecedentes[1] = newCaracteristica("Fama", 2);
+    antecedentes[2] = newCaracteristica("Recursos", 2);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Arremesso", 5);

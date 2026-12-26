@@ -8,7 +8,7 @@
         Jogador: "",
         Assinatura: "",
         Conceito: "Contador",
-        Cronica: "",
+        Cronica: "Alto Risco",
         Equipe: "Shadaloo",
         Time: "",
         Forca: 2,

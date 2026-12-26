@@ -18,6 +18,8 @@ function KliffUndersnGG() {
         Jogador: "NPC",
         Assinatura: "Baixinho de barba branca com uma espada gigante",
         Conceito: "Cavaleiro da Luz veterano",
+        Equipe: "Sacred Order",
+        Time: "Sacred Order",
         Cronica: "Guilty Gear",
         Forca: 6,
         Destreza: 4,

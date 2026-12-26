@@ -115,7 +115,7 @@ function Gandara() {
         ForcaVontade: 6,
         Saude: 15,
         Divisao: "Duelistas",
-        Posto: 4
+        Posto: 5
     };
 }
 

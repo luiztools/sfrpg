@@ -17,7 +17,7 @@ function Galford() {
 
     return {
         Nome: "Galford",
-        Estilo: "Ninjitsu (Mist)",
+        Estilo: "Ninjitsu (Bukijutsu)",
         Escola: "Dojô Koga",
         Jogador: "NPC",
         Assinatura: "Simplesmente desaparece",
@@ -55,8 +55,8 @@ function Galford() {
         NovosConhecimentos: novosConhecimentos,
         Soco: 3,
         Chute: 4,
-        Bloqueio: 5,
-        Apresamento: 5,
+        Bloqueio: 2,
+        Apresamento: 4,
         Esportes: 4,
         Foco: 5,
         NovasTecnicas: tecnicas,

@@ -1,7 +1,7 @@
 function AthenaAsamiya() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 5);
-    antecedentes[1] = newCaracteristica("Fama", 3);
+    antecedentes[1] = newCaracteristica("Fama", 4);
     antecedentes[2] = newCaracteristica("Recursos", 3);
     antecedentes[3] = newCaracteristica("Sensei", 3);
     antecedentes[4] = newCaracteristica("Paranormal", 5);
@@ -33,7 +33,7 @@ function AthenaAsamiya() {
         Prontidao: 2,
         Interrogacao: 0,
         Intimidacao: 0,
-        Perspicacia: 0,
+        Perspicacia: 3,
         Manha: 3,
         Labia: 4,
         LutaCega: 3,

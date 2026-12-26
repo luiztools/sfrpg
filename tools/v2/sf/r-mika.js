@@ -69,6 +69,7 @@ function RMikaSF5() {
         Nome: "Rainbow Mika",
         Estilo: "Wrestling",
         Escola: "Dojô de Yoko",
+        Equipe: "CWA",
         Jogador: "NPC",
         Assinatura: "Levanta os braços!",
         Conceito: "Estrela da Luta Livre",

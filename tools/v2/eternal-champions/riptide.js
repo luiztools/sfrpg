@@ -11,6 +11,9 @@ function Riptide() {
     const armas = [];
     armas[0] = "Faca";
 
+    const conhecimentos = [];
+    conhecimentos[0] = newCaracteristica("Linguística", 2);
+
     return {
         Nome: "Riptide",
         Estilo: "Karatê Shotokan",
@@ -47,6 +50,7 @@ function Riptide() {
         Misterios: 3,
         Estilos: 1,
         Antecedentes: antecedentes,
+        NovosConhecimentos: conhecimentos,
         Soco: 2,
         Chute: 2,
         Bloqueio: 4,

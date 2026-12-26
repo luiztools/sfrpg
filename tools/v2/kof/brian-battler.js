@@ -1,7 +1,7 @@
 function Brian() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 2);
-    antecedentes[1] = newCaracteristica("Fama", 2);
+    antecedentes[1] = newCaracteristica("Fama", 4);
     antecedentes[2] = newCaracteristica("Recursos", 3);
 
     const personagem = {

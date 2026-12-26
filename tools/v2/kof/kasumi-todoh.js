@@ -1,5 +1,7 @@
 function KasumiTodoh() {
     const antecedentes = [];
+    antecedentes[0] = newCaracteristica("Aliados", 1);
+    antecedentes[1] = newCaracteristica("Sensei", 2);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 1);
@@ -48,9 +50,9 @@ function KasumiTodoh() {
         Estilos: 3,
         Antecedentes: antecedentes,
         Soco: 4,
-        Chute: 4,
+        Chute: 3,
         Bloqueio: 5,
-        Apresamento: 4,
+        Apresamento: 3,
         Esportes: 4,
         Foco: 5,
         NovasTecnicas: tecnicas,
@@ -59,25 +61,26 @@ function KasumiTodoh() {
         Combos: "Fireball para Final Wave (Dizzy); Bloqueio para Final Wave; Jab para Power Uppercut para Fireball (Dizzy)",
         Gloria: 1,
         Honra: 2,
-        Chi: 6,
+        Chi: 5,
         ForcaVontade: 8,
-        Saude: 18,
+        Saude: 17,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }
 
 function KasumiKoF() {
     const personagem = KasumiTodoh();
+    personagem.Antecedentes = personagem.Antecedentes.slice();
+    personagem.Antecedentes[0] = newCaracteristica("Aliados", 2);
     personagem.Cronica = "The King of Fighters";
     personagem.Combos += "; Bloqueio para Elbow Smash; Bloqueio para Power Uppercut; Bloqueio para Fireball";
     personagem.Gloria = Math.min(personagem.Gloria + 1, 9);
     personagem.Honra = Math.min(personagem.Honra + 1, 9);
     personagem.Chi = Math.min(personagem.Chi + 1, 10);
     personagem.ForcaVontade = Math.min(personagem.ForcaVontade + 1, 10);
-    personagem.Saude = Math.min(personagem.Saude + 2, 20);
-    personagem.Posto = Math.min(personagem.Posto + 1, 9);
+    personagem.Posto = 8;
     return personagem;
 }
 

@@ -10,9 +10,8 @@ function NeinhaltSieger() {
     const armas = [];
     armas[0] = "Krayfish Klaw";
     const novasPericias = [];
-    novasPericias[0] = newCaracteristica("Equitação", 3);
-    novasPericias[1] = newCaracteristica("Etiqueta", 1);
-    novasPericias[2] = newCaracteristica("Armeiro", 4);
+    novasPericias[0] = newCaracteristica("Etiqueta", 1);
+    novasPericias[1] = newCaracteristica("Armeiro", 4);
 
     return {
         Nome: "Neinhalt",
@@ -38,7 +37,7 @@ function NeinhaltSieger() {
         Manha: 3,
         Labia: 3,
         LutaCega: 3,
-        Conducao: 0,
+        Conducao: 3,
         Lideranca: 5,
         Seguranca: 5,
         Furtividade: 1,

@@ -54,7 +54,7 @@ function KageMaru() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
 }
 
@@ -78,9 +78,9 @@ function KageMaruVF4() {
         Carisma: 3,
         Manipulacao: 4,
         Aparencia: 2,
-        Percepcao: 4,
-        Inteligencia: 4,
-        Raciocinio: 4,
+        Percepcao: 3,
+        Inteligencia: 3,
+        Raciocinio: 3,
         Prontidao: 4,
         Interrogacao: 0,
         Intimidacao: 3,
@@ -104,8 +104,8 @@ function KageMaruVF4() {
         Chute: 4,
         Bloqueio: 3,
         Apresamento: 4,
-        Esportes: 5,
-        Foco: 3,
+        Esportes: 4,
+        Foco: 0,
         ManobrasEspeciais: "Jump, Throw, Back Roll Throw, Air Throw, Backflip Kick, Kippup, Backflip, Handstand Kick, Drunken Monkey Roll, Elbow Smash, Foot Sweep, Flying Thrust Kick, Dragon Punch, Thigh Press, Ax Kick, Slide Kick, Double Dread Kick, Flying Knee Thrust",
         Combos: "Drunken Monkey Roll para Handstand Kick para Flying Thrust Kick, Slide Kick para Flying Knee Thrust para Backflip Kick (Dizzy), Elbow Smash para Back Roll Throw para Double Dread Kick (Dizzy)",
         Gloria: 4,
@@ -114,7 +114,7 @@ function KageMaruVF4() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 
@@ -139,8 +139,8 @@ function KageMaruVF3() {
         Manipulacao: 4,
         Aparencia: 2,
         Percepcao: 4,
-        Inteligencia: 4,
-        Raciocinio: 4,
+        Inteligencia: 3,
+        Raciocinio: 3,
         Prontidao: 4,
         Interrogacao: 0,
         Intimidacao: 3,
@@ -162,19 +162,19 @@ function KageMaruVF3() {
         Antecedentes: antecedentes,
         Soco: 4,
         Chute: 4,
-        Bloqueio: 2,
+        Bloqueio: 0,
         Apresamento: 2,
         Esportes: 4,
-        Foco: 2,
+        Foco: 0,
         ManobrasEspeciais: "Jump, Throw, Back Roll Throw, Air Throw, Backflip Kick, Kippup, Backflip, Handstand Kick, Drunken Monkey Roll, Elbow Smash, Foot Sweep, Flying Thrust Kick, Dragon Punch, Thigh Press, Ax Kick, Slide Kick, Double Dread Kick, Flying Knee Thrust",
         Combos: "Drunken Monkey Roll para Handstand Kick para Flying Thrust Kick, Slide Kick para Flying Knee Thrust para Backflip Kick (Dizzy)",
         Gloria: 3,
         Honra: 2,
         Chi: 5,
-        ForcaVontade: 7,
-        Saude: 16,
+        ForcaVontade: 4,
+        Saude: 15,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 

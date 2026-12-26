@@ -68,7 +68,7 @@ function Hogg() {
         ForcaVontade: 9,
         Saude: 15,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 

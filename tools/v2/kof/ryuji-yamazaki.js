@@ -1,8 +1,9 @@
 function YamazakiFF() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Fama", 1);
-    antecedentes[1] = newCaracteristica("Recursos", 2);
+    antecedentes[1] = newCaracteristica("Recursos", 4);
     antecedentes[2] = newCaracteristica("Fúria Assassina (Orochi)", 1);
+    antecedentes[3] = newCaracteristica("Contatos", 4);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Faca", 5);
@@ -50,10 +51,10 @@ function YamazakiFF() {
         Antecedentes: antecedentes,
         Soco: 6,
         Chute: 5,
-        Bloqueio: 5,
-        Apresamento: 6,
-        Esportes: 5,
-        Foco: 4,
+        Bloqueio: 4,
+        Apresamento: 5,
+        Esportes: 4,
+        Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Kippup, Breakfall, Grappling Defense, Throw, Foot Sweep, Power Uppercut, Dragon Punch, Daikyou Burning, Rekka Ken, Wheel Kick, Head Butt, Face Slam, Brain Cracker, Flying Tackle, Pile Driver",
@@ -72,8 +73,9 @@ function YamazakiFF() {
 function YamazakiKoF() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Fama", 1);
-    antecedentes[1] = newCaracteristica("Recursos", 2);
+    antecedentes[1] = newCaracteristica("Recursos", 4);
     antecedentes[2] = newCaracteristica("Fúria Assassina (Orochi)", 3);
+    antecedentes[3] = newCaracteristica("Contatos", 4);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Faca", 5);
@@ -122,9 +124,9 @@ function YamazakiKoF() {
         Soco: 6,
         Chute: 5,
         Bloqueio: 5,
-        Apresamento: 6,
+        Apresamento: 5,
         Esportes: 5,
-        Foco: 4,
+        Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Kippup, Breakfall, Grappling Defense, Throw, Foot Sweep, Power Uppercut, Dragon Punch, Daikyou Burning, Rekka Ken, Wheel Kick, Head Butt, Face Slam, Brain Cracker, Flying Tackle, Pile Driver",

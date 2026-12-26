@@ -1,8 +1,6 @@
 function Rera() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Aliados", 1);
-    antecedentes[1] = newCaracteristica("Mascote", 5);
-    antecedentes[2] = newCaracteristica("Recursos", 2);
+    antecedentes[0] = newCaracteristica("Mascote", 5);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Faca", 5);
     const armas = [];
@@ -45,11 +43,11 @@ function Rera() {
         Estilos: 3,
         Antecedentes: antecedentes,
         Soco: 3,
-        Chute: 4,
-        Bloqueio: 3,
+        Chute: 3,
+        Bloqueio: 2,
         Apresamento: 3,
-        Esportes: 6,
-        Foco: 5,
+        Esportes: 4,
+        Foco: 4,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Throw, Stomach Pump, Back Roll Throw, Disengage, Monkey Grab Punch, Slide Kick, Wall Spring, Diving Hawk, Chi Kun Healing, Balance, Missile Reflection, Energy Reflection, Knife Hand Strike",
@@ -57,10 +55,10 @@ function Rera() {
         Gloria: 8,
         Honra: 4,
         Chi: 7,
-        ForcaVontade: 10,
-        Saude: 20,
+        ForcaVontade: 9,
+        Saude: 19,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
 }
 

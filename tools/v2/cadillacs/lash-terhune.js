@@ -61,7 +61,7 @@ function LashTerhune() {
         ForcaVontade: 6,
         Saude: 12,
         Divisao: "Duelistas",
-        Posto: 4
+        Posto: 2
     };
 }
 

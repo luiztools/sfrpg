@@ -11,6 +11,9 @@ function XavierPendragon() {
     const armas = [];
     armas[0] = "Bastão Longo";
 
+    const conhecimentos = [];
+    conhecimentos[0] = newCaracteristica("Ciências", 5);
+
     return {
         Nome: "Xavier Pendragon",
         Estilo: "Kabaddi (Bojutsu)",
@@ -47,6 +50,7 @@ function XavierPendragon() {
         Misterios: 5,
         Estilos: 2,
         Antecedentes: antecedentes,
+        NovosConhecimentos: conhecimentos,
         Soco: 2,
         Chute: 2,
         Bloqueio: 3,

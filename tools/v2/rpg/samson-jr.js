@@ -13,6 +13,7 @@
         Jogador: "NPC",
         Assinatura: "Ergue o braço em vitória!",
         Conceito: "Discípulo de Balrog",
+        Cronica: "Alto Risco",
         Equipe: "Mr. Ray",
         Time: "Nenhum",
         Forca: 5,
@@ -48,7 +49,7 @@
         ForcaVontade: 6,
         Saude: 13,
         Divisao: "Tradicional",
-        Posto: 1
+        Posto: 2
     };
     return samson;
 }

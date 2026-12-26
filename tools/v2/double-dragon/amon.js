@@ -48,15 +48,15 @@ function Amon() {
         Apresamento: 4,
         Esportes: 4,
         Foco: 5,
-        ManobrasEspeciais: "Buffalo Punch, Double Hit Punch, Head Butt, Rekka Ken, Monkey Grab Punch, Triple Strike, Double Hit Kick, Double Hit Knee, Handstand Kick, Slide Kick, Punch Defense, Kick Defense, Air Throw, Hair Throw, Drunken Monkey Roll, Jump, Kippup, Wall Spring, Shock Treatment, Yoga Teleport",
+        ManobrasEspeciais: "Buffalo Punch, Double Hit Punch, Head Butt, Rekka Ken, Monkey Grab Punch, Triple Strike, Double Hit Kick, Double Hit Knee, Handstand Kick, Slide Kick, Punch Defense, Kick Defense, Throw, Air Throw, Hair Throw, Drunken Monkey Roll, Jump, Kippup, Wall Spring, Shock Treatment, Yoga Teleport",
         Combos: "Rekka Ken para Rekka Ken para Shock Treatment (Dizzy), Monkey Grab Punch para Monkey Grab Punch para Shock Treatment (Dizzy), Jumping Roundhouse para Handstand Kick para Shock Treatment (Dizzy), Jumping Fierce para Forward para Slide Kick, Bloqueio para Strong para Hair Throw, Yoga Teleport para Fierce",
         Gloria: 7,
         Honra: 8,
         Chi: 8,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
 }
 

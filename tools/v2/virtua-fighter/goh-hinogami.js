@@ -90,8 +90,8 @@ function GohHinogamiVF4() {
         Manipulacao: 3,
         Aparencia: 3,
         Percepcao: 4,
-        Inteligencia: 4,
-        Raciocinio: 4,
+        Inteligencia: 3,
+        Raciocinio: 3,
         Prontidao: 4,
         Interrogacao: 0,
         Intimidacao: 4,
@@ -116,7 +116,7 @@ function GohHinogamiVF4() {
         Chute: 3,
         Bloqueio: 3,
         Apresamento: 4,
-        Esportes: 3,
+        Esportes: 2,
         Foco: 0,
         ManobrasEspeciais: "Jump, Throw, Back Roll Throw, Foot Sweep, Grappling Defense, Breakfall, Kippup, Suplex, Head Butt, Pin, Face Slam, Dislocate Limb, Arm Wrist Lock, Back Breaker, Esquives",
         Combos: "Jab para Strong para Face Slam (Dizzy), Short para Back Breaker para Pin, Esquives para Dislocate Limb para Suplex (Dizzy), Head Butt para Back Roll Throw para Pin",
@@ -124,7 +124,7 @@ function GohHinogamiVF4() {
         Honra: 2,
         Chi: 3,
         ForcaVontade: 9,
-        Saude: 18,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

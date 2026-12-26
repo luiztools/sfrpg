@@ -4,11 +4,7 @@ function MBisonSF2() {
     antecedentes[1] = newCaracteristica("Fama", 4);
     antecedentes[2] = newCaracteristica("Recursos", 5);
     antecedentes[3] = newCaracteristica("Staff", 5);
-    antecedentes[4] = newCaracteristica("Paranormal", 4);
 
-    const talentos = [];
-    talentos[0] = newCaracteristica("Instrução", 1);
-    
     const bison = {
         Nome: "M. Bison",
         Estilo: "Ler Drit",
@@ -33,7 +29,6 @@ function MBisonSF2() {
         Perspicacia: 5,
         Manha: 3,
         Labia: 6,
-        NovosTalentos: talentos,
         LutaCega: 5,
         Conducao: 3,
         Lideranca: 5,
@@ -53,14 +48,14 @@ function MBisonSF2() {
         Esportes: 6,
         Foco: 6,
         ManobrasEspeciais: "Ducking Fierce, Psychic Rage, Power Uppercut, Jump, Flying Knee Thrust, Telepathy, Scissor Kick, Throw, Psychokinetic Channeling, Flying Heel Stomp, Flying Punch, Psychic Vise, Psycho Crusher, Mind Control, Mind Reading, Forward Slide Kick",
-        Combos: "Forward Slide Kick para Ducking Fierce; Bloqueio para Psycho Crusher; Flying Heel Stomp para Jump + Fierce (Dizzy);",
+        Combos: "Forward Slide Kick para Ducking Fierce; Bloqueio para Scissor Kick; Bloqueio para Psycho Crusher; Flying Heel Stomp para Jump + Fierce (Dizzy);",
         Gloria: 10,
         Honra: 0,
         Chi: 10,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 9
+        Posto: 10
     };
     return bison;
 }

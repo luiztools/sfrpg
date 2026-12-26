@@ -9,14 +9,16 @@ Cada versão de cada ficha perde **1 Posto** (outro número, se o usuário pedir
 
 ## Regras
 
+**Antes de tudo** (decisão do usuário em 2026-12-23; detalhes e lista na skill `posto-sfrpg`): capanga é sempre Posto 1, com PC até o do Genin Matador e XP até o do Guerreiro (quem está abaixo não muda), e não precisa cumprir os mínimos de criação (Saúde de 6 a 10). Oficiais dos livros, capangas ou não, **não são alterados sem permissão** na versão SF2 ou na única versão: o `analisar.js` marca essas fichas e o `--conferir` acusa qualquer mudança nelas (`--autorizado` só com a permissão do usuário). Um pedido genérico ("todos os capangas", "a franquia toda") não é permissão para elas.
+
 Tetos do novo Posto P:
 
 - Glória + Honra ≤ 2 × P
 - Chi + FdV ≤ 2 × P
-- Saúde ≤ 9 + P
+- Saúde ≤ 11 + P, no máximo 20 (regra do livro; decisão do usuário em 2026-12-25)
 - PC dentro da faixa de P
 
-O que pode mudar para o PC caber na faixa: **técnicas, Chi, FdV e Saúde**. Atributos, manobras, combos e armas não mudam.
+O que pode mudar para o PC caber na faixa: **técnicas, Chi, FdV e Saúde**. Atributos, manobras, combos e armas não mudam. Cortar técnica, Chi, FdV e Saúde também baixa o XP de combate, e com ele a referência de XP livre (0,46 × XP de combate, seção "XP livre" da `posto-sfrpg`). O `reduzir.js` imprime, por ficha, o XP de combate e o livre antes e depois e, se o livre passar da referência (mais de 25%, mínimo 15 XP), lista os candidatos a reduzir **que o PC ignora**: Sociais, Habilidades, Antecedentes (fora os que entram no PC ou nas manobras) e técnicas de ataque fora das três maiores, cada um com o XP de 1 ponto. Escolha entre eles pelo lore (revisão de Habilidades e Antecedentes, abaixo) até o livre chegar perto da referência; confira os pré-requisitos antes de baixar uma técnica.
 
 - **Nenhuma manobra é perdida:** nenhum pré-requisito (campo `PR`) que a ficha cumpria pode deixar de ser cumprido, e Chi/FdV não ficam abaixo do custo da manobra mais cara. Chi e FdV não ficam abaixo dos iniciais do estilo (`chiFdVEstilos`).
 - **Evite diminuir a técnica principal de ataque** (a da arma, num duelista).
@@ -34,6 +36,7 @@ A partir de `tools/`:
    node .claude/skills/rebaixar-posto-sfrpg/scripts/analisar.js v2/<pasta>
    ```
 2. Leia os posts (`https://www.sfrpg.com.br/wp-json/wp/v2/posts?slug=a,b,c&_fields=slug,content`) e edite as fichas, preservando as quebras de linha de cada arquivo.
+2b. Para fazer o corte das técnicas, Chi, FdV e Saúde de uma vez, simule e grave com `node .claude/skills/rebaixar-posto-sfrpg/scripts/reduzir.js <Posto alvo> v2/<pasta>/<ficha>.js ... [--max N] [--gravar]`: ele só mexe nesses campos, respeita os mínimos das manobras e do estilo e corta do que menos descaracteriza ao que mais (quem luta com arma pode ficar com Bloqueio 2, já que a manobra Aparar usa a técnica da arma; decisão do usuário em 2026-12-25). Revise o resultado: fichas com muito a cortar ficam estranhas (Chi 3, Bloqueio 1) e pedem alternativas. Para a lógica inversa, veja a skill `elevar-posto-sfrpg`.
 3. Confira contra o git (ou outra referência: `--conferir <ref>`; outra queda: `--queda 2`) até não sobrar `!!`:
    ```sh
    node .claude/skills/rebaixar-posto-sfrpg/scripts/analisar.js v2/<pasta> --conferir

@@ -47,11 +47,11 @@ function Vice() {
         Misterios: 3,
         Estilos: 3,
         Antecedentes: antecedentes,
-        Soco: 4,
+        Soco: 3,
         Chute: 3,
-        Bloqueio: 5,
-        Apresamento: 6,
-        Esportes: 5,
+        Bloqueio: 4,
+        Apresamento: 5,
+        Esportes: 4,
         Foco: 4,
         NovasTecnicas: tecnicas,
         ManobrasEspeciais: "Jump, Kippup, Throw, Extendible Limbs, Flying Tackle, Hyper Tackle, Balance, Foot Sweep, Widowmaker, Haymaker, Air Throw, Thunderstrike, Suplex, Thigh Press, Awakening Blood, Lightning Leg, Daikyou Burning, Pile Driver",
@@ -60,9 +60,9 @@ function Vice() {
         Honra: 3,
         Chi: 4,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 7
     };
     return personagem;
 }

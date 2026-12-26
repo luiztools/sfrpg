@@ -2,8 +2,9 @@ function JohnCrawley() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 5);
     antecedentes[1] = newCaracteristica("Arena", 2);
-    antecedentes[2] = newCaracteristica("Recursos", 3);
+    antecedentes[2] = newCaracteristica("Recursos", 2);
     antecedentes[3] = newCaracteristica("Fama", 1);
+    antecedentes[4] = newCaracteristica("Contatos", 2);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Armas de Fogo", 3);

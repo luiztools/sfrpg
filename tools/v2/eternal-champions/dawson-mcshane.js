@@ -12,6 +12,9 @@ function DawsonMcShane() {
     armas[0] = "Escopeta";
     armas[1] = "Faca Arremessada";
 
+    const pericias = [];
+    pericias[0] = newCaracteristica("Apostar", 5);
+
     return {
         Nome: "Dawson McShane",
         Estilo: "Karatê Shotokan",
@@ -33,11 +36,11 @@ function DawsonMcShane() {
         Interrogacao: 2,
         Intimidacao: 3,
         Perspicacia: 4,
-        Manha: 4,
+        Manha: 5,
         Labia: 4,
         LutaCega: 0,
         Conducao: 2,
-        Lideranca: 3,
+        Lideranca: 1,
         Seguranca: 2,
         Furtividade: 2,
         Sobrevivencia: 3,
@@ -45,9 +48,10 @@ function DawsonMcShane() {
         Computador: 0,
         Investigacao: 2,
         Medicina: 0,
-        Misterios: 2,
+        Misterios: 0,
         Estilos: 2,
         Antecedentes: antecedentes,
+        NovasPericias: pericias,
         Soco: 3,
         Chute: 2,
         Bloqueio: 1,

@@ -52,10 +52,10 @@ function Oswald() {
         NovasTecnicas: tecnicas,
         Soco: 4,
         Chute: 6,
-        Bloqueio: 4,
+        Bloqueio: 3,
         Apresamento: 4,
         Esportes: 5,
-        Foco: 6,
+        Foco: 5,
         Armas: armas,
         ManobrasEspeciais: "Jump, Kippup, Slide Kick, Knife Hand Strike, Haymaker, Power Uppercut, Esquives, Widowmaker, Gekiro, Double Hit Punch, Hundred Hand Slap, Two Sided Jumping Kick",
         Combos: "Carta Jab para Carta Jab para Carta Jab; Haymaker para Power Uppercut para Gekiro (Dizzy); Power Uppercut para Widowmaker; Hundred Hand Slap para Hundred Hand Slap",
@@ -65,7 +65,7 @@ function Oswald() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 9
     };
     return personagem;
 }

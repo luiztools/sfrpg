@@ -13,6 +13,9 @@ function ShadowYamoto() {
     armas[1] = "Leque de Aço";
     armas[2] = "Bomba de Fumaça";
 
+    const pericias = [];
+    pericias[0] = newCaracteristica("Disfarce", 4);
+
     return {
         Nome: "Shadow Yamoto",
         Estilo: "Ninjitsu",
@@ -49,6 +52,7 @@ function ShadowYamoto() {
         Misterios: 0,
         Estilos: 2,
         Antecedentes: antecedentes,
+        NovasPericias: pericias,
         Soco: 3,
         Chute: 5,
         Bloqueio: 2,

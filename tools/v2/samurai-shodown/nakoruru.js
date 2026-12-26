@@ -13,7 +13,7 @@ function Nakoruru() {
 
     return {
         Nome: "Nakoruru",
-        Estilo: "Ninjitsu (Mist)",
+        Estilo: "Ninjitsu (Bukijutsu)",
         Escola: "Seu pai",
         Jogador: "NPC",
         Assinatura: "Risadas envergonhadas.",
@@ -51,7 +51,7 @@ function Nakoruru() {
         Chute: 4,
         Bloqueio: 4,
         Apresamento: 4,
-        Esportes: 6,
+        Esportes: 5,
         Foco: 4,
         NovasTecnicas: tecnicas,
         Armas: armas,

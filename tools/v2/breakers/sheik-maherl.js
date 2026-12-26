@@ -13,6 +13,9 @@ function MaherlBreakers() {
     const armas = [];
     armas[0] = "Cimitarra";
 
+    const novosConhecimentos = [];
+    novosConhecimentos[0] = newCaracteristica("Finanças", 3);
+
     return {
         Nome: "Sheik Maherl",
         Estilo: "Baraqah (Kenjutsu)",
@@ -29,7 +32,7 @@ function MaherlBreakers() {
         Percepcao: 3,
         Inteligencia: 3,
         Raciocinio: 5,
-        Prontidao: 2,
+        Prontidao: 3,
         Interrogacao: 3,
         Intimidacao: 3,
         Perspicacia: 5,
@@ -37,16 +40,17 @@ function MaherlBreakers() {
         Labia: 4,
         LutaCega: 2,
         Conducao: 4,
-        Lideranca: 3,
+        Lideranca: 5,
         Seguranca: 2,
         Furtividade: 1,
-        Sobrevivencia: 2,
+        Sobrevivencia: 3,
         Arena: 4,
         Computador: 3,
         Investigacao: 4,
         Medicina: 3,
         Misterios: 5,
         Estilos: 3,
+        NovosConhecimentos: novosConhecimentos,
         Antecedentes: antecedentes,
         Soco: 5,
         Chute: 4,
@@ -60,11 +64,11 @@ function MaherlBreakers() {
         Combos: "Jumping Shoulder Butt para Short para Jumping Shoulder Butt (Dizzy); Short para Jumping Shoulder Butt para Short (Dizzy); Jumping Roundhouse para Jab para Dashing Blade; Drunken Monkey Roll para Yoga Flame; Levitation para Chi Push; Dragon Punch para Espada Fierce para Dashing Blade (Dizzy)",
         Gloria: 7,
         Honra: 8,
-        Chi: 8,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 7,
+        ForcaVontade: 9,
+        Saude: 19,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
 }
 

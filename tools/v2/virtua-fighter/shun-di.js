@@ -3,6 +3,7 @@ function ShunDi() {
     antecedentes[0] = newCaracteristica("Recursos", 1);
     antecedentes[1] = newCaracteristica("Aliados", 4);
     antecedentes[2] = newCaracteristica("Arena", 2);
+    antecedentes[3] = newCaracteristica("Fama", 2);
     const conhecimentos = [];
     conhecimentos[0] = newCaracteristica("Linguística", 1);
 
@@ -66,6 +67,7 @@ function ShunDiVF4() {
     antecedentes[0] = newCaracteristica("Recursos", 1);
     antecedentes[1] = newCaracteristica("Aliados", 4);
     antecedentes[2] = newCaracteristica("Arena", 2);
+    antecedentes[3] = newCaracteristica("Fama", 2);
     const conhecimentos = [];
     conhecimentos[0] = newCaracteristica("Linguística", 1);
 
@@ -129,6 +131,7 @@ function ShunDiVF3() {
     antecedentes[0] = newCaracteristica("Recursos", 1);
     antecedentes[1] = newCaracteristica("Aliados", 4);
     antecedentes[2] = newCaracteristica("Arena", 2);
+    antecedentes[3] = newCaracteristica("Fama", 2);
     const conhecimentos = [];
     conhecimentos[0] = newCaracteristica("Linguística", 1);
 
@@ -146,9 +149,9 @@ function ShunDiVF3() {
         Carisma: 5,
         Manipulacao: 2,
         Aparencia: 3,
-        Percepcao: 4,
-        Inteligencia: 4,
-        Raciocinio: 4,
+        Percepcao: 3,
+        Inteligencia: 3,
+        Raciocinio: 3,
         Prontidao: 5,
         Interrogacao: 0,
         Intimidacao: 3,

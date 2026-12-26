@@ -1,7 +1,7 @@
 function AndyFF() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 4);
-    antecedentes[1] = newCaracteristica("Sensei", 2);
+    antecedentes[1] = newCaracteristica("Sensei", 4);
     antecedentes[2] = newCaracteristica("Recursos", 3);
 
     const personagem = {
@@ -64,7 +64,7 @@ function AndyFF() {
 function AndyKoF() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 4);
-    antecedentes[1] = newCaracteristica("Sensei", 2);
+    antecedentes[1] = newCaracteristica("Sensei", 4);
     antecedentes[2] = newCaracteristica("Recursos", 3);
 
     const personagem = {

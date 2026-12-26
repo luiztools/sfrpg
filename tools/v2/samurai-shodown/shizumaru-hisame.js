@@ -5,7 +5,7 @@ function ShizumaruHisame() {
     antecedentes[2] = newCaracteristica("Sensei", 3);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 6);
-    tecnicas[1] = newCaracteristica("Arremesso", 5);
+    tecnicas[1] = newCaracteristica("Arremesso", 4);
     const armas = [];
     armas[0] = "Katana";
     armas[1] = "Guarda-Chuva";
@@ -48,21 +48,21 @@ function ShizumaruHisame() {
         Antecedentes: antecedentes,
         Soco: 3,
         Chute: 3,
-        Bloqueio: 5,
+        Bloqueio: 4,
         Apresamento: 3,
-        Esportes: 5,
+        Esportes: 3,
         Foco: 4,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Kippup, Slide Kick, Throw, Foot Sweep, Wall Spring, Power Uppercut, Hundred Hand Slap, Missile Reflection, Energy Reflection, Dashing Blade, Telekinesis, Dragon Punch, Alacer Wrist, Ducking Fierce",
-        Combos: "Espada Jumping Fierce para Dragon Punch para Hundred Hand Slap, Espada Jumping Fierce para Espada Fierce (Dizzy), Espada Jumping Fierce para Ducking Fierce para Movimento para Hundred Hand Slap (Dizzy)",
+        Combos: "Espada Jumping Fierce para Dragon Punch para Hundred Hand Slap, Espada Jumping Fierce para Espada Fierce (Dizzy), Espada Jumping Fierce para Ducking Fierce para Movimento para Hundred Hand Slap (Dizzy), Bloqueio para Hundred Hand Slap (Dizzy)",
         Gloria: 6,
         Honra: 7,
         Chi: 6,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 10
     };
 }
 

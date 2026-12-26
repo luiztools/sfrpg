@@ -223,7 +223,7 @@ function NinjaShuriken() {
     antecedentes[1] = newCaracteristica("Aliados", 1);
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Arremesso", 2);
+    tecnicas[0] = newCaracteristica("Arremesso", 1);
     tecnicas[1] = newCaracteristica("Espada", 1);
 
     const armas = [];
@@ -266,9 +266,9 @@ function NinjaShuriken() {
         Misterios: 0,
         Estilos: 1,
         Antecedentes: antecedentes,
-        Soco: 3,
+        Soco: 1,
         Chute: 3,
-        Bloqueio: 2,
+        Bloqueio: 1,
         Apresamento: 1,
         Esportes: 2,
         Foco: 0,
@@ -278,11 +278,11 @@ function NinjaShuriken() {
         Combos: "",
         Gloria: 1,
         Honra: 0,
-        Chi: 2,
-        ForcaVontade: 3,
-        Saude: 8,
+        Chi: 1,
+        ForcaVontade: 1,
+        Saude: 6,
         Divisao: "Duelistas",
-        Posto: 2
+        Posto: 1
     };
 }
 

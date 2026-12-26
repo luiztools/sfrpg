@@ -54,7 +54,7 @@ function Tyrog() {
         ForcaVontade: 5,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 

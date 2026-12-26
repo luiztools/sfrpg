@@ -506,7 +506,7 @@ function BlackElmer() {
         Honra: 0,
         Chi: 2,
         ForcaVontade: 5,
-        Saude: 10,
+        Saude: 7,
         Divisao: "Livre",
         Posto: 1
     };
@@ -565,7 +565,7 @@ function HammerTerhune() {
         Honra: 0,
         Chi: 2,
         ForcaVontade: 5,
-        Saude: 10,
+        Saude: 7,
         Divisao: "Livre",
         Posto: 1
     };
@@ -624,7 +624,7 @@ function WrenchTerhune() {
         Honra: 0,
         Chi: 2,
         ForcaVontade: 5,
-        Saude: 10,
+        Saude: 7,
         Divisao: "Livre",
         Posto: 1
     };
@@ -641,7 +641,7 @@ function Joe() {
 
     return {
         Nome: "Joe",
-        Estilo: "Briga",
+        Estilo: "Forças Especiais",
         Escola: "Exército",
         Jogador: "NPC",
         Assinatura: "Mira com o rifle",
@@ -708,7 +708,7 @@ function Gutter() {
 
     return {
         Nome: "Gutter",
-        Estilo: "Briga",
+        Estilo: "Forças Especiais",
         Escola: "Exército",
         Jogador: "NPC",
         Assinatura: "Mira com o rifle",
@@ -775,7 +775,7 @@ function Skinner() {
 
     return {
         Nome: "Skinner",
-        Estilo: "Briga",
+        Estilo: "Forças Especiais",
         Escola: "Exército",
         Jogador: "NPC",
         Assinatura: "Mira com o rifle",

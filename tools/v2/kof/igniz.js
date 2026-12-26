@@ -3,6 +3,7 @@ function Igniz() {
     antecedentes[0] = newCaracteristica("Aliados", 3);
     antecedentes[1] = newCaracteristica("Recursos", 5);
     antecedentes[2] = newCaracteristica("Apoio", 5);
+    antecedentes[3] = newCaracteristica("Staff", 5);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Chicote", 5);

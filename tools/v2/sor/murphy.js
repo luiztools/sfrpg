@@ -1,4 +1,4 @@
-function John() {
+function Murphy() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Apoio", 3);
     antecedentes[1] = newCaracteristica("Fama", 3);
@@ -23,7 +23,7 @@ function John() {
     armas[1] = "Uniforme Tático Completo";
 
     return {
-        Nome: "John",
+        Nome: "Murphy",
         Estilo: "Forças Especiais",
         Escola: "Área de treinamento da polícia",
         Jogador: "NPC",
@@ -81,7 +81,7 @@ function John() {
     };
 }
 
-function JohnSoR4() {
+function MurphySoR4() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Apoio", 3);
     antecedentes[1] = newCaracteristica("Fama", 3);
@@ -108,7 +108,7 @@ function JohnSoR4() {
     armas[2] = "Uniforme Tático Completo";
 
     return {
-        Nome: "John",
+        Nome: "Murphy",
         Estilo: "Forças Especiais",
         Escola: "Área de treinamento da polícia",
         Jogador: "NPC",
@@ -168,8 +168,8 @@ function JohnSoR4() {
 
 let npc;
 if (getParameterByName('age') === 'sor4')
-    npc = JohnSoR4();
+    npc = MurphySoR4();
 else
-    npc = John();
+    npc = Murphy();
 
 npc = calcPC(npc);

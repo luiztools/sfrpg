@@ -1,9 +1,6 @@
 function Iroha() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Aliados", 1);
-    antecedentes[1] = newCaracteristica("Apoio", 3);
-    antecedentes[2] = newCaracteristica("Contatos", 1);
-    antecedentes[3] = newCaracteristica("Criatura Sobrenatural", 3);
+    antecedentes[0] = newCaracteristica("Criatura Sobrenatural", 3);
     
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 5);
@@ -46,16 +43,16 @@ function Iroha() {
         Arena: 2,
         Computador: 0,
         Investigacao: 2,
-        Medicina: 5,
+        Medicina: 3,
         Misterios: 4,
         Estilos: 2,
         Antecedentes: antecedentes,
         NovasPericias: novasPericias,
         Soco: 3,
-        Chute: 5,
-        Bloqueio: 4,
+        Chute: 4,
+        Bloqueio: 2,
         Apresamento: 3,
-        Esportes: 5,
+        Esportes: 3,
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -64,11 +61,11 @@ function Iroha() {
         Combos: "Espada Jumping Jab para Improved Fireball para Espada Fierce, Aparar para Forward para Air Hurricane Kick, Espada Jumping Jab para Spinning Knuckle para Hurricane Kick (Dizzy), Jumping Forward para Slide Kick para Espada Fierce",
         Gloria: 4,
         Honra: 8,
-        Chi: 10,
-        ForcaVontade: 9,
-        Saude: 20,
+        Chi: 5,
+        ForcaVontade: 6,
+        Saude: 19,
         Divisao: "Duelistas",
-        Posto: 10
+        Posto: 8
     };
 }
 

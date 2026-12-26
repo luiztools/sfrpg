@@ -3,6 +3,7 @@ function TomWyler() {
     antecedentes[0] = newCaracteristica("Aliados", 5);
     antecedentes[1] = newCaracteristica("Contatos", 3);
     antecedentes[2] = newCaracteristica("Recursos", 3);
+    antecedentes[3] = newCaracteristica("Staff", 2);
 
     const personagem = {
         Nome: "Tom Wyler",
@@ -54,7 +55,7 @@ function TomWyler() {
         ForcaVontade: 10,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 8
     };
     return personagem;
 }

@@ -1,8 +1,8 @@
 function HanmaYagyu() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Apoio", 4);
-    antecedentes[1] = newCaracteristica("Herança de Clã", 4);
-    antecedentes[2] = newCaracteristica("Artefato (Canhão de Braço)", 3);
+    antecedentes[1] = newCaracteristica("Artefato (Canhão de Braço)", 3);
+    antecedentes[2] = newCaracteristica("Herança de Clã", 3);
     antecedentes[3] = newCaracteristica("Recursos", 2);
     const armas = [];
     armas[0] = "Cestus";
@@ -43,7 +43,7 @@ function HanmaYagyu() {
         Arena: 3,
         Computador: 0,
         Investigacao: 4,
-        Medicina: 4,
+        Medicina: 2,
         Misterios: 2,
         Estilos: 1,
         Antecedentes: antecedentes,
@@ -51,9 +51,9 @@ function HanmaYagyu() {
         NovosConhecimentos: novosConhecimentos,
         Soco: 5,
         Chute: 0,
-        Bloqueio: 5,
-        Apresamento: 5,
-        Esportes: 4,
+        Bloqueio: 3,
+        Apresamento: 4,
+        Esportes: 3,
         Foco: 3,
         Armas: armas,
         ManobrasEspeciais: "Jump, Kippup, Fist Sweep, Throw, Improved Fireball, Punch Defense, Deflecting Punch, Power Uppercut, Head Butt, Back Breaker, Stomach Pump, Hundred Hand Slap, Air Throw, Jumping Shoulder Butt",
@@ -61,11 +61,11 @@ function HanmaYagyu() {
         Combos: "Bloqueio para Head Butt para Stomach Pump, Jumping Shoulder Butt para Back Breaker para Cestus Fierce (Dizzy), Improved Fireball para Cestus Jab para Hundred Hand Slap, Jumping Jab para Head Butt para Fierce (Dizzy), Bloqueio para Fist Sweep para Stomach Pump",
         Gloria: 8,
         Honra: 5,
-        Chi: 7,
-        ForcaVontade: 9,
-        Saude: 20,
+        Chi: 6,
+        ForcaVontade: 7,
+        Saude: 19,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
 }
 

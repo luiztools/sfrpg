@@ -54,7 +54,7 @@ function ChainmanEddie() {
         ForcaVontade: 7,
         Saude: 10,
         Divisao: "Livre",
-        Posto: 1
+        Posto: 2
     };
 }
 

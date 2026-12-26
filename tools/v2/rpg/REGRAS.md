@@ -11,9 +11,11 @@ NPCs originais e de campanhas, aventuras e suplementos de RPG (White Wolf, Shoto
 - **Posto, quando a fonte não define:** calibre pelo PC, pela skill `posto-sfrpg`. O teto é 8: Posto 9 é só para a elite mundial, e 10 é raríssimo mesmo entre a elite. PC alto não basta para dar 9 (Gamal "Fênix" Qebesenef, com PC 204, ficou com 8).
 - **Postos do livro que não mudam pelo PC** (postos oficiais nunca mudam, mesmo que o PC diga o contrário; decisões do usuário em 2026-11-30 e 2026-12-03). Não recalibre pelo PC:
   - A Coisa Que Não Devia Existir (`a-coisa.js`): 6;
+  - Samson Jr. (`samson-jr.js`): 2 (oficial; decisão do usuário em 2026-12-23);
+  - Os Corvos (`os-corvos.js`): Dehrik Savitch e Pantara 1 (oficiais; decisão do usuário em 2026-12-23);
   - Praetorian (`praetorian.js`): 9;
   - Shadow Fist (`shadow-fist.js`): Lady Death 8, Itoketip 8, Hu 9;
-  - times oficiais do livro, com todos os membros: Força Excessiva (`forca-excessiva.js`: Major Carnage, Hammer e Anvil, 6), Punhos de Relâmpago (`punhos-de-relampago.js`: Bonnie Brown, Mustafa e Sanjo Hidetoshi 4, Fixer e Hércules Harrison 5) e Rolling Thunder (`rolling-thunder.js`: Roger McRee 1, Mace 4, Nychus 4, Legion 5);
+  - times oficiais do livro, com todos os membros: Força Excessiva (`forca-excessiva.js`: Major Carnage, Hammer e Anvil, 6), Punhos de Relâmpago (`punhos-de-relampago.js`: Bonnie Brown, Mustafa e Sanjo Hidetoshi 4, Fixer e Hércules Harrison 5) e Rolling Thunder (`rolling-thunder.js`: Mace 4, Nychus 4, Legion 5; o Roger McRee não é oficial: foi criado pelo usuário com base na lore dos demais, e o Posto dele é o do PC);
   - Delta Red: só a Cammy tem Posto oficial (ela fica em `v2/sf/cammy.js`); Keith B. Wolfman, Lita C. Luwanda e Matthew R. McCoy vão pelo PC. Polecats também vão pelo PC.
 - **Animais e criaturas** (Diablo, Kraken Gigante, Leão Branco, Criatura de Visões...) e os mascotes podem ter o Posto pelo PC como qualquer ficha.
 

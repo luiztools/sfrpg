@@ -3,7 +3,7 @@ function Gaoh() {
     antecedentes[0] = newCaracteristica("Apoio", 5);
     antecedentes[1] = newCaracteristica("Arena", 4);
     antecedentes[2] = newCaracteristica("Contatos", 5);
-    antecedentes[3] = newCaracteristica("Fama", 3);
+    antecedentes[3] = newCaracteristica("Fama", 4);
     antecedentes[4] = newCaracteristica("Recursos", 4);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Lança", 7);
@@ -26,9 +26,9 @@ function Gaoh() {
         Carisma: 5,
         Manipulacao: 5,
         Aparencia: 4,
-        Percepcao: 5,
-        Inteligencia: 6,
-        Raciocinio: 6,
+        Percepcao: 3,
+        Inteligencia: 5,
+        Raciocinio: 4,
         Prontidao: 5,
         Interrogacao: 0,
         Intimidacao: 6,
@@ -51,21 +51,21 @@ function Gaoh() {
         NovasPericias: novasPericias,
         Soco: 3,
         Chute: 4,
-        Bloqueio: 6,
+        Bloqueio: 2,
         Apresamento: 4,
-        Esportes: 5,
-        Foco: 6,
+        Esportes: 3,
+        Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Throw, Head Butt, Head Butt Hold, Zen No Mind, Power Uppercut, Dashing Blade, Ground Fireball, Accuracy, Hundred Hand Slap, Power Up, Buffalo Punch",
-        Combos: "Ground Fireball para Dashing Blade (Dizzy), Dashing Blade para Foot Sweep para Buffalo Punch (Dizzy), Head Butt para Head Butt Hold, Lança Jumping Jab para Movimento para Hundred Hand Slap para Lança Fierce (Dizzy), Bloqueio para Lança Fierce, Bloqueio para Movimento para Hundred Hand Slap (Dizzy)",
+        Combos: "Ground Fireball para Dashing Blade, Dashing Blade para Foot Sweep para Buffalo Punch, Head Butt para Head Butt Hold, Lança Jumping Jab para Movimento para Hundred Hand Slap para Lança Fierce, Bloqueio para Lança Fierce, Bloqueio para Movimento para Hundred Hand Slap",
         Gloria: 7,
         Honra: 8,
-        Chi: 10,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 9,
+        ForcaVontade: 9,
+        Saude: 18,
         Divisao: "Duelistas",
-        Posto: 10
+        Posto: 9
     };
 }
 

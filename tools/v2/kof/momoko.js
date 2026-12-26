@@ -2,6 +2,7 @@ function Momoko() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 3);
     antecedentes[1] = newCaracteristica("Recursos", 1);
+    antecedentes[2] = newCaracteristica("Sensei", 2);
 
     const talentos = [];
 

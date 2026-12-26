@@ -2,7 +2,7 @@ function MaiFF() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 2);
     antecedentes[1] = newCaracteristica("Arena", 2);
-    antecedentes[2] = newCaracteristica("Sensei", 1);
+    antecedentes[2] = newCaracteristica("Sensei", 3);
     antecedentes[3] = newCaracteristica("Elemental (Fogo)", 3);
 
     const tecnicas = [];
@@ -13,7 +13,7 @@ function MaiFF() {
 
     const personagem = {
         Nome: "Mai Shiranui",
-        Estilo: "Ninjitsu (Mist)",
+        Estilo: "Ninjitsu (Bukijutsu)",
         Escola: "Hanzo Shiranui / Jubei Yamada",
         Jogador: "NPC",
         Assinatura: "Aponta para o oponente com o leque e pisca",
@@ -85,7 +85,7 @@ function MaiSF6() {
 
     const personagem = {
         Nome: "Mai Shiranui",
-        Estilo: "Ninjitsu (Mist)",
+        Estilo: "Ninjitsu (Bukijutsu)",
         Escola: "Hanzo Shiranui / Jubei Yamada",
         Jogador: "NPC",
         Assinatura: "Posa e abre o leque, piscando",
@@ -143,7 +143,7 @@ function MaiSF6() {
 }
 
 let npc;
-if (getParameterByName('age') === 'sf6')
+if (getParameterByName('age') === 'kof' || getParameterByName('age') === 'sf6')
     npc = MaiSF6();
 else
     npc = MaiFF();

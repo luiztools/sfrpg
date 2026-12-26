@@ -54,7 +54,7 @@ function YoshitoraTokugawa() {
         Bloqueio: 4,
         Apresamento: 3,
         Esportes: 4,
-        Foco: 5,
+        Foco: 3,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Throw, Back Roll Throw, Dragon Punch, Power Uppercut, Triple Strike, Psychokinetic Channeling, Hundred Hand Slap, Ducking Fierce, Shoot Upper",

@@ -2367,14 +2367,6 @@ const manobrasMeta = {
 		Sis: "Adicione o modificador de Dano abaixo aos Socos básicos. O jogador deve selecionar a carta do Soco básico e executar o Flaming Fist com ela. O Flaming Fist não afeta Velocidade ou Movimento da manobra, somente o Dano.",
 		Img: "2025/04/Flaming-Fist.png",
 	},
-	"Freeze Strike": {
-		ID: "freeze-strike",
-		Ofc: false,
-		Tec: "Foco",
-		Desc: "Um lutador que domine os poderes do gelo pode invocá-los durante seus ataques normais. Assim funciona o Freeze Strike, em que o lutador soca e chuta com rajadas de gelo, podendo também congelar seus oponentes.",
-		Sis: "Pode ser usado com Socos, Chutes ou o Apresamento básicos. O lutador gasta 2 Chi e adiciona à manobra +2 dano e os efeitos de congelamento do Ice Blast. Como o ponto de contato é menor que no projétil, a vítima pode quebrar o gelo com três sucessos no teste de Força, ao invés de quatro.",
-		Img: "2026/10/freeze-strike.webp",
-	},
 	"Flight": {
 		ID: "flight",
 		Ofc: true,

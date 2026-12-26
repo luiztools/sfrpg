@@ -53,7 +53,7 @@ function Gill() {
         Apresamento: 6,
         Esportes: 5,
         Foco: 8,
-        ManobrasEspeciais: "Jump, Air Smash, Air Throw, Throw, Power Uppercut, Wheel Kick, Neck Choke, Pile Driver, Fireball, Ice Blast, Foot Sweep, Accuracy, Heal, Elbow Smash, Flaming Fist, Freeze Strike, Fire Strike, Regeneration, Hyper Tackle",
+        ManobrasEspeciais: "Jump, Air Smash, Air Throw, Throw, Power Uppercut, Wheel Kick, Neck Choke, Pile Driver, Fireball, Ice Blast, Foot Sweep, Accuracy, Heal, Elbow Smash, Flaming Fist, Chill Touch, Fire Strike, Regeneration, Hyper Tackle",
         Combos: "Elbow Smash para Forward para Wheel Kick (dizzy), Fire Strike para Ice Blast (dizzy), Air Smash para Strong para Power Uppercut (dizzy), Jab para Jab para Jab (dizzy)",
         Gloria: 9,
         Honra: 4,

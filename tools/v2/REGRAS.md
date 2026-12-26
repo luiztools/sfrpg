@@ -49,6 +49,14 @@ npc = calcPC(npc);
 - Antecedentes "únicos" (Elemental, Híbrido Animal, Tarkatan, Fúria Assassina, Paranormal, Criatura Sobrenatural...) afetam manobras; ver lista em `prepareNpc` em [manobras.js](../manobras.js). Criatura Sobrenatural substitui o Foco quando é maior (`focoEfetivo`: alcance, dano e movimento; o Cibernético também, só quando é maior), e no nível 3+ a Criatura Sobrenatural vale como Híbrido Animal no dano das manobras de Híbrido (básicas como Claw, Bite, Horn, Wing Slash, Tongue Slap... e especiais como Tearing Bite), em `prepareNpc`. Básicas grátis: 1 no nível 3 ou 4, 2 no nível 5; as demais custam 1 Ponto de Poder cada no `calcXP` (`isBasicaHibrido`, em [manobras.js](../manobras.js), identifica as básicas pelo `Sis` "Básica de Híbrido Animal"). Quem tem Criatura Sobrenatural 3+ deve ter as básicas que combinam com o corpo na ficha (regra em `v2/darkstalkers/REGRAS.md`).
 - Muitas fichas antigas (principalmente em `v2/rpg/` e `v2/mma/`) ainda são `.html` autocontidas. O caminho atual é migrar para `.js` no formato acima (remover o `.html` e criar o `.js` equivalente).
 
+## Capangas
+
+Capangas (tag `capanga`) são sempre **Posto 1** e não seguem as regras de criação de personagem: podem ficar abaixo dos mínimos, com Saúde de 6 a 10. O teto de PC é o do **Genin Matador**, o capanga oficial mais forte do jogo, e o de XP é o do **Guerreiro** (`capangas.js`, o segundo, 14 XP): quem passar pode ser rebaixado até eles, e quem estiver abaixo está na faixa. As patentes ninja acima do Genin (Chunin e Jonin) ficam fora do teto, e o Chunin fica entre o Genin e o Jonin do mesmo arquivo (decisões do usuário em 2026-12-23).
+
+## Oficiais dos livros
+
+**Não altere sem permissão do usuário** a ficha de personagem oficial dos livros, capanga ou não, na versão SF2 ou na única versão que ele tiver (arquivos de grupo contam como vários personagens). Lista na skill `posto-sfrpg` (`scripts/protegidas.js`).
+
 ## Escolha de manobras na ficha
 
 - **Rasteira de lutador armado** (decisão do usuário em dez/2026): personagem com arma branca usa `Foot Sweep` (aceita Espada, Bastão, Lança, Machado, Mangual e Chicote), nunca `Fist Sweep`, que é só de Soco; quem luta só com Faca, Garra, Leque ou arma de soco (Cestus) continua com o Fist Sweep se o tiver.

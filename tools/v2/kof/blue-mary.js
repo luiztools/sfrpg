@@ -62,7 +62,7 @@ function BlueMaryFF() {
         ForcaVontade: 8,
         Saude: 16,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }

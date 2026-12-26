@@ -45,6 +45,19 @@ wp_post_put() { # <ID> <original> <novo>
     cmp -s "$cur" "$3" && echo "OK post $1" || { echo "FALHOU post $1"; return 1; }
 }
 
+# Versão em inglês de um post (?lang=en-US, mu-plugin sfrpg-idioma.php): campos _en_title e _en_content.
+wp_post_en_get() { # <ID> <arquivo>   (arquivo vazio = o post ainda não tem inglês)
+    wp_sql -N -e "SELECT HEX(meta_value) FROM wp_postmeta WHERE post_id=$1 AND meta_key='_en_content' LIMIT 1" | xxd -r -p > "$2"
+}
+wp_post_en_put() { # <ID> <título em inglês> <arquivo com o HTML>
+    local t c cur="$WP_TMP/en-$1.html"
+    [ -s "$3" ] || { echo "ABORTADO: $3 vazio"; return 1; }
+    t=$(printf '%s' "$2" | xxd -p | tr -d '\n'); c=$(xxd -p "$3" | tr -d '\n')
+    wp_sql -e "START TRANSACTION; DELETE FROM wp_postmeta WHERE post_id=$1 AND meta_key IN ('_en_title','_en_content','_en_md5'); INSERT INTO wp_postmeta (post_id,meta_key,meta_value) VALUES ($1,'_en_title',CONVERT(0x$t USING utf8mb4)),($1,'_en_content',CONVERT(0x$c USING utf8mb4)); INSERT INTO wp_postmeta (post_id,meta_key,meta_value) SELECT ID,'_en_md5',MD5(CONCAT(post_title,'\\n',post_content)) FROM wp_posts WHERE ID=$1; COMMIT;"
+    wp_post_en_get "$1" "$cur"
+    cmp -s "$cur" "$3" && echo "OK inglês do post $1" || { echo "FALHOU inglês do post $1"; return 1; }
+}
+
 # Envia um arquivo por FTP. <remoto> é relativo à raiz do FTP, ex.: public/tools/v2/kof/ryo.js
 wp_ftp_put() { # <local> <remoto>
     curl -sS --user "$(envget FTP_USER):$(envget FTP_PASSWORD)" -T "$1" "ftp://$(envget FTP_HOST)/$2"

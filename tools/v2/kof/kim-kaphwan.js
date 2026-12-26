@@ -3,7 +3,7 @@ function KimFF() {
     antecedentes[0] = newCaracteristica("Aliados", 4);
     antecedentes[1] = newCaracteristica("Sensei", 3);
     antecedentes[2] = newCaracteristica("Recursos", 3);
-    antecedentes[3] = newCaracteristica("Fama", 2);
+    antecedentes[3] = newCaracteristica("Fama", 4);
 
     const personagem = {
         Nome: "Kim Kaphwan",
@@ -32,7 +32,7 @@ function KimFF() {
         Labia: 2,
         LutaCega: 3,
         Conducao: 0,
-        Lideranca: 0,
+        Lideranca: 4,
         Seguranca: 0,
         Furtividade: 3,
         Sobrevivencia: 2,
@@ -67,7 +67,8 @@ function KimKoF() {
     antecedentes[0] = newCaracteristica("Aliados", 4);
     antecedentes[1] = newCaracteristica("Sensei", 3);
     antecedentes[2] = newCaracteristica("Recursos", 3);
-    antecedentes[3] = newCaracteristica("Fama", 2);
+    antecedentes[3] = newCaracteristica("Fama", 4);
+    antecedentes[4] = newCaracteristica("Contatos", 2);
 
     const personagem = {
         Nome: "Kim Kaphwan",
@@ -96,7 +97,7 @@ function KimKoF() {
         Labia: 2,
         LutaCega: 3,
         Conducao: 0,
-        Lideranca: 0,
+        Lideranca: 4,
         Seguranca: 0,
         Furtividade: 3,
         Sobrevivencia: 2,

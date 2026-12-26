@@ -60,11 +60,11 @@ function FreemanGarou() {
         Misterios: 3,
         Estilos: 3,
         Antecedentes: antecedentes,
-        Soco: 6,
+        Soco: 7,
         Chute: 3,
-        Bloqueio: 4,
-        Apresamento: 5,
-        Esportes: 5,
+        Bloqueio: 5,
+        Apresamento: 6,
+        Esportes: 7,
         Foco: 4,
         NovosTalentos: talentos,
         NovasPericias: pericias,
@@ -75,9 +75,9 @@ function FreemanGarou() {
         Honra: 2,
         Chi: 8,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 8
     };
     return personagem;
 }

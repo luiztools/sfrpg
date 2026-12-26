@@ -5,6 +5,9 @@ function Midknight() {
     antecedentes[2] = newCaracteristica("Recursos", 3);
     antecedentes[3] = newCaracteristica("Arena", 2);
 
+    const conhecimentos = [];
+    conhecimentos[0] = newCaracteristica("Ciências", 5);
+
     return {
         Nome: "Midknight",
         Estilo: "Jeet Kune Dô",
@@ -35,12 +38,13 @@ function Midknight() {
         Furtividade: 5,
         Sobrevivencia: 3,
         Arena: 0,
-        Computador: 3,
+        Computador: 4,
         Investigacao: 3,
         Medicina: 5,
         Misterios: 2,
         Estilos: 0,
         Antecedentes: antecedentes,
+        NovosConhecimentos: conhecimentos,
         Soco: 5,
         Chute: 3,
         Bloqueio: 3,

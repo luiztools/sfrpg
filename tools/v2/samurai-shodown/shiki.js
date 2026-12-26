@@ -1,11 +1,9 @@
 function Shiki() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Aliados", 2);
-    antecedentes[1] = newCaracteristica("Apoio", 5);
-    antecedentes[2] = newCaracteristica("Contatos", 1);
+    antecedentes[0] = newCaracteristica("Apoio", 3);
+    antecedentes[1] = newCaracteristica("Artefato (Lâmina da Luz)", 1);
+    antecedentes[2] = newCaracteristica("Artefato (Lâmina das Trevas)", 3);
     antecedentes[3] = newCaracteristica("Fúria Assassina (SS)", 4);
-    antecedentes[4] = newCaracteristica("Artefato (Lâmina da Luz)", 1);
-    antecedentes[5] = newCaracteristica("Artefato (Lâmina das Trevas)", 3);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Faca", 5);
     const armas = [];
@@ -48,10 +46,10 @@ function Shiki() {
         Estilos: 5,
         Antecedentes: antecedentes,
         Soco: 3,
-        Chute: 5,
-        Bloqueio: 4,
+        Chute: 4,
+        Bloqueio: 2,
         Apresamento: 4,
-        Esportes: 6,
+        Esportes: 4,
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -61,11 +59,11 @@ function Shiki() {
         Combos: "Shockwave para Alacer Wrist para Flying Thrust Kick (Dizzy), Shoot Upper para Faca Jab para Flying Body Spear, Faca Jumping Strong para Faca Fierce (Dizzy), Flying Body Spear para Double Hit Punch para Faca Fierce",
         Gloria: 8,
         Honra: 5,
-        Chi: 9,
-        ForcaVontade: 10,
+        Chi: 8,
+        ForcaVontade: 8,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 10
+        Posto: 9
     };
 }
 

@@ -1,4 +1,4 @@
-function Commissioner() {
+function Comissario() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Apoio", 5);
     antecedentes[1] = newCaracteristica("Contatos", 4);
@@ -9,7 +9,7 @@ function Commissioner() {
     conhecimentos[0] = newCaracteristica("Direito", 3);
 
     return {
-        Nome: "Commissioner",
+        Nome: "Comissário",
         Estilo: "Forças Especiais",
         Escola: "Polícia de Wood Oak",
         Jogador: "NPC",
@@ -67,6 +67,6 @@ function Commissioner() {
 
 let npc;
 const age = getParameterByName('age');
-npc = Commissioner();
+npc = Comissario();
 
 npc = calcPC(npc);

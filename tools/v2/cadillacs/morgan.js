@@ -64,7 +64,7 @@ function Morgan() {
         ForcaVontade: 7,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 4
+        Posto: 5
     };
 }
 
@@ -127,7 +127,7 @@ function Morgue() {
         ForcaVontade: 2,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 3
+        Posto: 1
     };
 }
 

@@ -1,5 +1,9 @@
 function KarmanCole() {
     const antecedentes = [];
+    antecedentes[0] = newCaracteristica("Aliados", 1);
+    antecedentes[1] = newCaracteristica("Apoio", 3);
+    antecedentes[2] = newCaracteristica("Contatos", 2);
+    antecedentes[3] = newCaracteristica("Recursos", 2);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Armas de Fogo", 3);

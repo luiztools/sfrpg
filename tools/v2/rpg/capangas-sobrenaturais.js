@@ -40,7 +40,7 @@ function Stoneman() {
         Estilos: 0,
         Antecedentes: antecedentes,
         Soco: 4,
-        Chute: 3,
+        Chute: 2,
         Bloqueio: 3,
         Apresamento: 2,
         Esportes: 2,
@@ -51,7 +51,7 @@ function Stoneman() {
         Honra: 0,
         Chi: 1,
         ForcaVontade: 3,
-        Saude: 9,
+        Saude: 8,
         Divisao: "Livre",
         Posto: 1
     };

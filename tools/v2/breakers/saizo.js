@@ -1,7 +1,7 @@
 function SaizoBreakers() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Mascote", 5);
-    antecedentes[1] = newCaracteristica("Contatos", 5);
+    antecedentes[1] = newCaracteristica("Contatos", 2);
     antecedentes[2] = newCaracteristica("Arena", 2);
 
     const tecnicas = [];
@@ -13,6 +13,10 @@ function SaizoBreakers() {
     armas[1] = "Shuriken";
     armas[2] = "Granada";
     armas[3] = "Shuko";
+
+    const novasPericias = [];
+    novasPericias[0] = newCaracteristica("Demolições", 3);
+    novasPericias[1] = newCaracteristica("Disfarce", 3);
 
     return {
         Nome: "Saizo",
@@ -31,29 +35,30 @@ function SaizoBreakers() {
         Inteligencia: 4,
         Raciocinio: 4,
         Prontidao: 5,
-        Interrogacao: 4,
+        Interrogacao: 3,
         Intimidacao: 4,
         Perspicacia: 3,
         Manha: 4,
-        Labia: 4,
+        Labia: 0,
         LutaCega: 5,
-        Conducao: 3,
-        Lideranca: 4,
+        Conducao: 1,
+        Lideranca: 0,
         Seguranca: 5,
         Furtividade: 6,
         Sobrevivencia: 4,
-        Arena: 3,
-        Computador: 4,
-        Investigacao: 5,
+        Arena: 1,
+        Computador: 1,
+        Investigacao: 4,
         Medicina: 3,
         Misterios: 4,
-        Estilos: 4,
+        Estilos: 3,
+        NovasPericias: novasPericias,
         Antecedentes: antecedentes,
         Soco: 5,
-        Chute: 6,
-        Bloqueio: 5,
+        Chute: 5,
+        Bloqueio: 4,
         Apresamento: 5,
-        Esportes: 5,
+        Esportes: 4,
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -62,10 +67,10 @@ function SaizoBreakers() {
         Gloria: 7,
         Honra: 4,
         Chi: 5,
-        ForcaVontade: 10,
-        Saude: 20,
+        ForcaVontade: 8,
+        Saude: 17,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
 }
 

@@ -4,7 +4,7 @@ function BobWilson() {
     antecedentes[1] = newCaracteristica("Arena", 3);
     antecedentes[2] = newCaracteristica("Contatos", 3);
     antecedentes[3] = newCaracteristica("Recursos", 3);
-    antecedentes[4] = newCaracteristica("Staff", 5);
+    antecedentes[4] = newCaracteristica("Staff", 2);
 
     const personagem = {
         Nome: "Bob Wilson",
@@ -56,7 +56,7 @@ function BobWilson() {
         ForcaVontade: 7,
         Saude: 18,
         Divisao: "Tradicional",
-        Posto: 6
+        Posto: 7
     };
     return personagem;
 }

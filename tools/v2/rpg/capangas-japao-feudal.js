@@ -249,7 +249,7 @@ function Ashigaru() {
         ForcaVontade: 6,
         Saude: 8,
         Divisao: "Duelistas",
-        Posto: 2
+        Posto: 1
     };
 }
 
@@ -1032,7 +1032,7 @@ function Brutamonte() {
         ForcaVontade: 6,
         Saude: 10,
         Divisao: "Duelistas",
-        Posto: 2
+        Posto: 1
     };
 }
 
@@ -1116,7 +1116,7 @@ function Jonin() {
 
     return {
         Nome: "Shinobi (Jonin)",
-        Estilo: "Ninjitsu (Mist)",
+        Estilo: "Ninjitsu (Bukijutsu)",
         Jogador: "NPC",
         Assinatura: "",
         Conceito: "Ninja",

@@ -4,7 +4,11 @@ function TiaBreakers() {
     antecedentes[1] = newCaracteristica("Contatos", 3);
     antecedentes[2] = newCaracteristica("Aliados", 2);
     antecedentes[3] = newCaracteristica("Recursos", 2);
-    antecedentes[4] = newCaracteristica("Sensei", 3);
+    antecedentes[4] = newCaracteristica("Sensei", 4);
+    antecedentes[5] = newCaracteristica("Fama", 4);
+
+    const novasPericias = [];
+    novasPericias[0] = newCaracteristica("Publicidade", 3);
 
     return {
         Nome: "Tia Langray",
@@ -34,12 +38,13 @@ function TiaBreakers() {
         Seguranca: 1,
         Furtividade: 3,
         Sobrevivencia: 3,
-        Arena: 3,
+        Arena: 4,
         Computador: 3,
-        Investigacao: 2,
+        Investigacao: 3,
         Medicina: 2,
         Misterios: 3,
         Estilos: 4,
+        NovasPericias: novasPericias,
         Antecedentes: antecedentes,
         Soco: 4,
         Chute: 6,
@@ -53,9 +58,9 @@ function TiaBreakers() {
         Honra: 7,
         Chi: 7,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
 }
 

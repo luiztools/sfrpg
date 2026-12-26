@@ -4,6 +4,7 @@ function BradBurns() {
     antecedentes[1] = newCaracteristica("Aliados", 1);
     antecedentes[2] = newCaracteristica("Recursos", 3);
     antecedentes[3] = newCaracteristica("Arena", 1);
+    antecedentes[4] = newCaracteristica("Fama", 3);
     const conhecimentos = [];
     conhecimentos[0] = newCaracteristica("Linguística", 2);
 
@@ -68,6 +69,7 @@ function BradBurnsVF4() {
     antecedentes[1] = newCaracteristica("Aliados", 1);
     antecedentes[2] = newCaracteristica("Recursos", 3);
     antecedentes[3] = newCaracteristica("Arena", 1);
+    antecedentes[4] = newCaracteristica("Fama", 2);
     const conhecimentos = [];
     conhecimentos[0] = newCaracteristica("Linguística", 2);
 
@@ -87,7 +89,7 @@ function BradBurnsVF4() {
         Aparencia: 4,
         Percepcao: 3,
         Inteligencia: 3,
-        Raciocinio: 4,
+        Raciocinio: 3,
         Prontidao: 1,
         Interrogacao: 0,
         Intimidacao: 4,
@@ -120,7 +122,7 @@ function BradBurnsVF4() {
         Honra: 3,
         Chi: 2,
         ForcaVontade: 9,
-        Saude: 18,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

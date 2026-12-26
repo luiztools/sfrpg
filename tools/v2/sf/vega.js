@@ -84,9 +84,6 @@ function VegaSF2() {
     antecedentes[4] = newCaracteristica("Recursos", 5);
     antecedentes[5] = newCaracteristica("Staff", 5);
 
-    const talentos = [];
-    talentos[0] = newCaracteristica("Instrução", 1);
-
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Garra", 5);
 
@@ -117,7 +114,6 @@ function VegaSF2() {
         Perspicacia: 3,
         Manha: 2,
         Labia: 5,
-        NovosTalentos: talentos,
         LutaCega: 5,
         Conducao: 4,
         Lideranca: 4,
@@ -139,7 +135,7 @@ function VegaSF2() {
         Foco: 2,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Forward Slide Kick, Throw, Air Throw, Choke Throw, Suplex, Jump, Backflip Kick, Light Feet, Tumbling Attack, Wall Spring, Backflip",
+        ManobrasEspeciais: "Forward Slide Kick, Throw, Air Throw, Choke Throw, Suplex, Jump, Light Feet, Tumbling Attack, Wall Spring, Backflip",
         Combos: "Wall Spring para Suplex; Tumbling Attack para Tumbling Attack (Dizzy); Jump + Forward para Strong para Tumbling Attack (Dizzy);",
         Gloria: 8,
         Honra: 0,
@@ -147,7 +143,7 @@ function VegaSF2() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 10
     };
     return vega;
 }

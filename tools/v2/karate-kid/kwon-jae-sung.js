@@ -1,8 +1,7 @@
 function KwonJaeSung() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 3);
-    antecedentes[1] = newCaracteristica("Contatos", 1);
-    antecedentes[2] = newCaracteristica("Sensei", 2);
+    antecedentes[1] = newCaracteristica("Sensei", 2);
 
     return {
         Nome: "Kwon Jae-Sung",
@@ -25,7 +24,7 @@ function KwonJaeSung() {
         Raciocinio: 3,
         Prontidao: 2,
         Interrogacao: 1,
-        Intimidacao: 3,
+        Intimidacao: 2,
         Perspicacia: 2,
         Manha: 1,
         Labia: 1,
@@ -42,14 +41,14 @@ function KwonJaeSung() {
         Misterios: 0,
         Estilos: 1,
         Antecedentes: antecedentes,
-        Soco: 2,
+        Soco: 3,
         Chute: 3,
-        Bloqueio: 2,
+        Bloqueio: 1,
         Apresamento: 0,
         Esportes: 2,
         Foco: 0,
-        ManobrasEspeciais: "Jump, Double Hit Kick, Backflip Kick, Reverse Frontal Kick, Kick Defense",
-        Combos: "Double Hit Kick para Reverse Frontal Kick (Dizzy), Kick Defense para Backflip Kick",
+        ManobrasEspeciais: "Jump, Double Hit Kick, Backflip Kick, Reverse Frontal Kick",
+        Combos: "Double Hit Kick para Reverse Frontal Kick (Dizzy), Double Hit Kick para Backflip Kick",
         Gloria: 1,
         Honra: 2,
         Chi: 3,

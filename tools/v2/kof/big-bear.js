@@ -3,7 +3,7 @@ function BigBearFF() {
     antecedentes[0] = newCaracteristica("Aliados", 2);
     antecedentes[1] = newCaracteristica("Apoio", 3);
     antecedentes[2] = newCaracteristica("Recursos", 1);
-    antecedentes[3] = newCaracteristica("Fama", 2);
+    antecedentes[3] = newCaracteristica("Fama", 3);
 
     const personagem = {
         Nome: "Raiden / Big Bear",
@@ -67,7 +67,7 @@ function BigBearKoF() {
     antecedentes[0] = newCaracteristica("Aliados", 2);
     antecedentes[1] = newCaracteristica("Apoio", 3);
     antecedentes[2] = newCaracteristica("Recursos", 1);
-    antecedentes[3] = newCaracteristica("Fama", 2);
+    antecedentes[3] = newCaracteristica("Fama", 3);
 
     const personagem = {
         Nome: "Raiden / Big Bear",
@@ -121,7 +121,7 @@ function BigBearKoF() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }

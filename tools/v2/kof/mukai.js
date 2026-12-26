@@ -43,11 +43,11 @@ function Mukai() {
         Estilos: 3,
         Antecedentes: antecedentes,
         Soco: 5,
-        Chute: 5,
-        Bloqueio: 5,
-        Apresamento: 5,
-        Esportes: 3,
-        Foco: 5,
+        Chute: 7,
+        Bloqueio: 7,
+        Apresamento: 7,
+        Esportes: 5,
+        Foco: 7,
         ManobrasEspeciais: "Jump, Slide Kick, Elemental Skin, Sense Element, Stunning Shout, Wall, Wounded Knee, Haymaker, Power Uppercut, Stone, Elemental Rage, Air Smash",
         Combos: "Elemental Rage para Haymaker; Wounded Knee para Wounded Knee (Dizzy); Elemental Explosion (Dizzy)",
         Gloria: 8,
@@ -56,7 +56,7 @@ function Mukai() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 10
     };
     return personagem;
 }

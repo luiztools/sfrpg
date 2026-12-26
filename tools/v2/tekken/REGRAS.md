@@ -44,7 +44,7 @@ Complementa a skill `personagem-sfrpg`: o que estiver lá vale aqui, e estas reg
 
 ## Estilos de ninjas
 
-- Ninjas: Kunimitsu (todas as versões) `Ninjitsu (Mist)`; Yoshimitsu e Master Raven `Ninjitsu (Kenjutsu)`.
+- Ninjas: Kunimitsu (todas as versões) `Ninjitsu (Bukijutsu)`; Yoshimitsu e Master Raven `Ninjitsu (Kenjutsu)`.
 - **Troca de personagem (decisão do usuário em 2026-12-20; vale sobre o que houver acima sobre identidades passadas adiante e Miharu):** King I e King II ficam juntos em `king.js`, e Armor King I e II em `armor-king.js` (compartilham o post); só Miharu (`miharu-hirano`) tem arquivo separado. Em quem sucede outro (Kuma (filho), Kunimitsu II, King II, Armor King II, Julia, e Forest em relação a Marshall), a primeira versão do sucessor e a do antecessor são iguais (só muda a identidade), usando a mais fraca das duas; depois cada um sobe no máximo 1 Posto por jogo. O Kuma de Tekken 3 em diante se chama "Kuma (filho)".
 - **Sem evolução (decisão do usuário em 2026-12-20):** Doutor Bosconovitch (só a ficha de Tekken 3; velho demais e não é lutador de torneios) e Mestre Monteiro (mesmo caso).
 - **Escada por jogo (decisão do usuário em 2026-12-20):** cada versão fica 1 Posto abaixo da seguinte, com o maior Posto do personagem como teto. As formas Devil não mudaram. Forest Law tem uma versão só, igual ao Marshall de Tekken 1; Roger Jr. começa igual ao Roger.

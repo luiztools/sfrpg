@@ -144,7 +144,7 @@ function Dione() {
         Antecedentes: antecedentes,
         Soco: 1,
         Chute: 2,
-        Bloqueio: 2,
+        Bloqueio: 1,
         Apresamento: 0,
         Esportes: 2,
         Foco: 0,
@@ -155,8 +155,8 @@ function Dione() {
         Gloria: 2,
         Honra: 0,
         Chi: 2,
-        ForcaVontade: 6,
-        Saude: 8,
+        ForcaVontade: 5,
+        Saude: 6,
         Divisao: "Livre",
         Posto: 1
     };

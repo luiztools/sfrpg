@@ -2,6 +2,7 @@ function Ripper() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Recursos", 2);
     antecedentes[1] = newCaracteristica("Contatos", 2);
+    antecedentes[2] = newCaracteristica("Apoio", 3);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Faca", 1);
@@ -66,7 +67,7 @@ function Ripper() {
         ForcaVontade: 4,
         Saude: 8,
         Divisao: "Duelistas",
-        Posto: 1
+        Posto: 2
     };
     return personagem;
 }
@@ -75,6 +76,7 @@ function Hopper() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Recursos", 2);
     antecedentes[1] = newCaracteristica("Contatos", 2);
+    antecedentes[2] = newCaracteristica("Apoio", 3);
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Armas de Fogo", 1);

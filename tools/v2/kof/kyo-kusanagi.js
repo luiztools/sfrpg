@@ -2,7 +2,7 @@ function KyoKusanagi() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 5);
     antecedentes[1] = newCaracteristica("Elemental (Fogo)", 5);
-    antecedentes[2] = newCaracteristica("Fama", 1);
+    antecedentes[2] = newCaracteristica("Fama", 3);
     antecedentes[3] = newCaracteristica("Recursos", 2);
     antecedentes[4] = newCaracteristica("Sensei", 4);
 
@@ -62,7 +62,7 @@ function KyoKusanagi() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 10
     };
     return personagem;
 }

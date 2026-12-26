@@ -1,11 +1,10 @@
 function ZaraMalik() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Aliados", 3);
-    antecedentes[1] = newCaracteristica("Contatos", 1);
-    antecedentes[2] = newCaracteristica("Sensei", 3);
+    antecedentes[0] = newCaracteristica("Aliados", 2);
+    antecedentes[1] = newCaracteristica("Sensei", 3);
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Bastão", 2);
+    tecnicas[0] = newCaracteristica("Bastão", 1);
 
     const armas = [];
     armas[0] = "Bastão Longo";
@@ -24,14 +23,14 @@ function ZaraMalik() {
         Destreza: 5,
         Vigor: 3,
         Carisma: 2,
-        Manipulacao: 2,
-        Aparencia: 3,
-        Percepcao: 3,
+        Manipulacao: 3,
+        Aparencia: 4,
+        Percepcao: 2,
         Inteligencia: 2,
-        Raciocinio: 3,
+        Raciocinio: 2,
         Prontidao: 2,
         Interrogacao: 1,
-        Intimidacao: 3,
+        Intimidacao: 2,
         Perspicacia: 2,
         Manha: 1,
         Labia: 1,
@@ -48,23 +47,24 @@ function ZaraMalik() {
         Misterios: 0,
         Estilos: 1,
         Antecedentes: antecedentes,
-        Soco: 2,
-        Chute: 2,
-        Bloqueio: 2,
+        Soco: 1,
+        Chute: 3,
+        Bloqueio: 1,
         Apresamento: 0,
         Esportes: 2,
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Double Hit Kick, Foot Sweep, Backflip Kick, Kick Defense",
-        Combos: "Kick Defense para Backflip Kick",
+        ManobrasEspeciais: "Jump, Double Hit Kick, Foot Sweep, Backflip Kick",
+        Combos: "Double Hit Kick para Backflip Kick",
         Gloria: 1,
         Honra: 2,
         Chi: 3,
         ForcaVontade: 4,
         Saude: 10,
         Divisao: "Livre",
-        Posto: 3
+        Posto: 1,
+        PriorizaSociais: true
     };
 }
 

@@ -7,7 +7,7 @@ function WuRuixiang() {
     const armas = [];
     armas[0] = "Escudo";
     const novasPericias = [];
-    novasPericias[0] = newCaracteristica("Etiqueta", 2);
+    novasPericias[0] = newCaracteristica("Etiqueta", 3);
 
     return {
         Nome: "Wu-Ruixiang",
@@ -40,7 +40,7 @@ function WuRuixiang() {
         Sobrevivencia: 2,
         Arena: 1,
         Computador: 0,
-        Investigacao: 3,
+        Investigacao: 4,
         Medicina: 2,
         Misterios: 5,
         Estilos: 1,
@@ -48,21 +48,21 @@ function WuRuixiang() {
         NovasPericias: novasPericias,
         Soco: 3,
         Chute: 3,
-        Bloqueio: 5,
+        Bloqueio: 4,
         Apresamento: 3,
-        Esportes: 4,
-        Foco: 6,
+        Esportes: 3,
+        Foco: 5,
         Armas: armas,
         ManobrasEspeciais: "Jump, Kippup, Slide Kick, Throw, Zen No Mind, Fireball, Improved Fireball, Fire Strike, Wall, Heal, Sense Element, Flying Fireball, Missile Reflection, Energy Reflection, San He, Drunken Monkey Roll, Shock Treatment",
         Artefatos: { "Escudo Feng Shui": "Air Blast, Drench" },
         Combos: "Bloqueio para Fire Strike para Drench (Dizzy), Escudo Strike para Escudo Jumping Strike para Flying Fireball (Dizzy), Wall para Escudo Strike para Shock Treatment (Dizzy), Escudo Strike para San He para Improved Fireball (Dizzy), Escudo Jumping Strike para Energy Reflection para Improved Fireball (Dizzy), Air Blast para Drunken Monkey Roll para Flying Fireball (Dizzy)",
         Gloria: 5,
         Honra: 8,
-        Chi: 10,
+        Chi: 6,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
 }
 

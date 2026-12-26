@@ -12,6 +12,9 @@ function RamsesIII() {
     const armas = [];
     armas[0] = "Nunchaku";
 
+    const talentos = [];
+    talentos[0] = newCaracteristica("Administrar", 4);
+
     return {
         Nome: "Ramsés III",
         Estilo: "Kung Fu",
@@ -40,7 +43,7 @@ function RamsesIII() {
         Lideranca: 5,
         Seguranca: 3,
         Furtividade: 0,
-        Sobrevivencia: 4,
+        Sobrevivencia: 1,
         Arena: 2,
         Computador: 0,
         Investigacao: 1,
@@ -48,6 +51,7 @@ function RamsesIII() {
         Misterios: 2,
         Estilos: 2,
         Antecedentes: antecedentes,
+        NovosTalentos: talentos,
         Soco: 5,
         Chute: 2,
         Bloqueio: 4,

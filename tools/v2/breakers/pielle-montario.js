@@ -3,7 +3,7 @@ function PielleBreakers() {
     antecedentes[0] = newCaracteristica("Recursos", 5);
     antecedentes[1] = newCaracteristica("Staff", 4);
     antecedentes[2] = newCaracteristica("Arena", 3);
-    antecedentes[3] = newCaracteristica("Fama", 2);
+    antecedentes[3] = newCaracteristica("Fama", 3);
     antecedentes[4] = newCaracteristica("Aliados", 3);
     antecedentes[5] = newCaracteristica("Contatos", 4);
 
@@ -34,19 +34,19 @@ function PielleBreakers() {
         Intimidacao: 2,
         Perspicacia: 4,
         Manha: 2,
-        Labia: 4,
+        Labia: 5,
         LutaCega: 4,
         Conducao: 4,
-        Lideranca: 2,
+        Lideranca: 3,
         Seguranca: 5,
         Furtividade: 4,
-        Sobrevivencia: 2,
+        Sobrevivencia: 0,
         Arena: 5,
         Computador: 4,
         Investigacao: 4,
         Medicina: 2,
         Misterios: 3,
-        Estilos: 3,
+        Estilos: 4,
         Antecedentes: antecedentes,
         Soco: 3,
         Chute: 4,
@@ -62,9 +62,9 @@ function PielleBreakers() {
         Honra: 6,
         Chi: 8,
         ForcaVontade: 6,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
 }
 

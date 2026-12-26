@@ -59,7 +59,7 @@ function Rick() {
 function RickKof() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Recursos", 2);
-    antecedentes[1] = newCaracteristica("Fama", 2);
+    antecedentes[1] = newCaracteristica("Fama", 4);
 
     const personagem = {
         Nome: "Rick Strowd",

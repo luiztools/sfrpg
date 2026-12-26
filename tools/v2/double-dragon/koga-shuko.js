@@ -47,7 +47,7 @@ function KogaShuko() {
         Soco: 5,
         Chute: 4,
         Bloqueio: 7,
-        Apresamento: 4,
+        Apresamento: 5,
         Esportes: 5,
         Foco: 7,
         ManobrasEspeciais: "Buffalo Punch, Head Butt, Power Uppercut, Triple Strike, Dim Mak, Double Hit Punch, Spinning Back Fist, Double Hit Kick, Foot Sweep, Slide Kick, Wounded Knee, Maka Wara, San He, Energy Reflection, Missile Reflection, Punch Defense, Kick Defense, Deflecting Punch, Iron Claw, Throw, Jump, Kippup, Chi Kun Healing, Fireball, Improved Fireball, Flying Fireball, Inferno Strike, Cobra Charm, Ghost Form, Mind Reading, Telepathy, Yoga Teleport",

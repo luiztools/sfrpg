@@ -47,7 +47,7 @@ Trabalhe numa pasta própria no scratchpad (ex.: `<scratchpad>/limpeza-<slug>/`)
    wp_ftp_put v2/_framework.html public/tools/v2/_framework.html
    wp_ftp_put gerador.html public/tools/gerador.html
    ```
-   Tire o nome dela dos `PR` (pré-requisitos) de outras entradas do `manobras.js` se a manobra deixou de existir (troque pela sucessora quando for fusão). Apague também a entrada da manobra em `manobras-meta.js` (mesma chave; ver "manobras-meta.js e API" na skill `manobra-sfrpg`), envie com `wp_ftp_put manobras-meta.js public/tools/manobras-meta.js` (junto do `.min.js` gerado acima) e confira que a API não a devolve mais: `curl -s "https://www.sfrpg.com.br/tools/v2/_maneuvers.php?nome=<Nome>&exato=1"` deve trazer `"total": 0`.
+   Tire o nome dela dos `PR` (pré-requisitos) de outras entradas do `manobras.js` se a manobra deixou de existir (troque pela sucessora quando for fusão). Apague também a entrada da manobra em `manobras-meta.js` (mesma chave; ver "manobras-meta.js e API" na skill `manobra-sfrpg`), envie com `wp_ftp_put manobras-meta.js public/tools/manobras-meta.js` (junto do `.min.js` gerado acima) e confira que a API não a devolve mais: `curl -s "https://www.sfrpg.com.br/tools/v2/api.php?name=<Nome>&exact=1"` deve trazer `"total": 0`.
 7. **Varredura do site** (ver "Links espalhados"). Apresente os posts encontrados para decisão.
 8. **Conferência final:** repita a busca de links no banco e confira as páginas alteradas no ar (ver "Conferência"). Informe o que foi feito, o que ficou de propósito e as dúvidas, tudo junto no fim.
 
@@ -131,3 +131,11 @@ Primeiro confira se cada uma tem um post vivo com o mesmo título ou slug (dupli
 ## Commit
 
 Só quando o usuário pedir. Mensagem curta em português (ex.: "Shoouken removida").
+
+## Versão em inglês
+
+A exclusão vale também para o inglês (`?lang=en-US`), no mesmo trabalho:
+- **Listas cruzadas:** todo post que perdeu a manobra em português e tem inglês perde também lá: `wp_post_en_get <ID> en.orig.html`, edite uma cópia, mostre o `diff` e grave com `wp_post_en_put <ID> "<título em inglês>" en.new.html` (funções em `wp.sh`; regras na skill `manobra-sfrpg`, seção "Versão em inglês").
+- **`manobras-en.js`:** apague a entrada do `Sis` da manobra em `sis`, se nenhuma outra manobra ou arma usar o mesmo texto, valide com `node --check` e envie com `wp_ftp_put manobras-en.js public/tools/manobras-en.js`.
+- O post na Lixeira não precisa de tradução nem de limpeza dos campos `_en_*`.
+- **API em inglês:** depois de tirar a manobra do `manobras-meta.js`, regenere o `manobras-meta-en.js` (`python3 .claude/skills/traducao-post-sfrpg/scripts/meta_en.py`) e envie com `wp_ftp_put manobras-meta-en.js public/tools/manobras-meta-en.js`.

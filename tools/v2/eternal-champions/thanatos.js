@@ -29,7 +29,7 @@ function Thanatos() {
         Percepcao: 2,
         Inteligencia: 3,
         Raciocinio: 3,
-        Prontidao: 0,
+        Prontidao: 3,
         Interrogacao: 1,
         Intimidacao: 4,
         Perspicacia: 4,

@@ -42,10 +42,10 @@ function ShingoYabuki() {
         Estilos: 1,
         Antecedentes: antecedentes,
         Soco: 5,
-        Chute: 5,
-        Bloqueio: 5,
-        Apresamento: 4,
-        Esportes: 4,
+        Chute: 4,
+        Bloqueio: 4,
+        Apresamento: 3,
+        Esportes: 3,
         Foco: 3,
         ManobrasEspeciais: "Jump, Throw, Power Uppercut, Dragon Punch, Hurricane Kick, Spinning Back Fist, Foot Sweep, Breakfall, Kippup, Haymaker, Double Hit Kick, Punch Defense, Deflecting Punch, Hyper Tackle",
         Combos: "Fierce para Dragon Punch; Jab para Strong para Fierce (Dizzy); Deflecting Punch para Power Uppercut para Dragon Punch (Dizzy)",
@@ -53,9 +53,9 @@ function ShingoYabuki() {
         Honra: 7,
         Chi: 4,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }

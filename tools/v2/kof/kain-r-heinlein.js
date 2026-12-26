@@ -5,6 +5,7 @@ function KainGarou() {
     antecedentes[2] = newCaracteristica("Contatos", 4);
     antecedentes[3] = newCaracteristica("Recursos", 5);
     antecedentes[4] = newCaracteristica("Elemental (Fogo)", 5);
+    antecedentes[5] = newCaracteristica("Staff", 5);
 
     const talentos = [];
     talentos[0] = newCaracteristica("Instrução", 2);
@@ -50,7 +51,7 @@ function KainGarou() {
         Labia: 5,
         LutaCega: 3,
         Conducao: 5,
-        Lideranca: 3,
+        Lideranca: 5,
         Seguranca: 3,
         Furtividade: 2,
         Sobrevivencia: 3,
@@ -61,11 +62,11 @@ function KainGarou() {
         Misterios: 2,
         Estilos: 1,
         Antecedentes: antecedentes,
-        Soco: 5,
-        Chute: 5,
-        Bloqueio: 4,
+        Soco: 6,
+        Chute: 7,
+        Bloqueio: 6,
         Apresamento: 4,
-        Esportes: 4,
+        Esportes: 6,
         Foco: 6,
         NovosTalentos: talentos,
         NovasPericias: pericias,
@@ -74,8 +75,8 @@ function KainGarou() {
         Combos: "Jumping Shoulder Butt para Jab para Flaming Fist; Jumping Shoulder Butt para Roundhouse para Flaming Heel; Buffalo Punch para Flying Fireball; Flash Kick para Widowmaker",
         Gloria: 8,
         Honra: 4,
-        Chi: 10,
-        ForcaVontade: 10,
+        Chi: 8,
+        ForcaVontade: 8,
         Saude: 20,
         Divisao: "Livre",
         Posto: 9
