@@ -41,7 +41,7 @@ function FantasmaSamurai() {
         Antecedentes: antecedentes,
         Soco: 0,
         Chute: 4,
-        Bloqueio: 0,
+        Bloqueio: 2,
         Apresamento: 0,
         Esportes: 2,
         Foco: 5,

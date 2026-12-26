@@ -6,7 +6,7 @@ function BruceLeeSensei() {
     antecedentes[3] = newCaracteristica("Recursos", 4);
     antecedentes[4] = newCaracteristica("Sensei", 3);
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Mangual", 4);
+    tecnicas[0] = newCaracteristica("Mangual", 5);
     const armas = [];
     armas[0] = "Nunchaku";
 
@@ -49,7 +49,7 @@ function BruceLeeSensei() {
         Soco: 5,
         Chute: 5,
         Bloqueio: 4,
-        Apresamento: 3,
+        Apresamento: 4,
         Esportes: 5,
         Foco: 0,
         NovasTecnicas: tecnicas,

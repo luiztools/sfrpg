@@ -7,7 +7,7 @@ function SenhorHan() {
     antecedentes[3] = newCaracteristica("Contatos", 3);
     antecedentes[4] = newCaracteristica("Recursos", 5);
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Garra", 4);
+    tecnicas[0] = newCaracteristica("Garra", 5);
     tecnicas[1] = newCaracteristica("Lança", 2);
     const armas = [];
     armas[0] = "Garra";
@@ -49,8 +49,8 @@ function SenhorHan() {
         Soco: 4,
         Chute: 4,
         Bloqueio: 4,
-        Apresamento: 2,
-        Esportes: 3,
+        Apresamento: 3,
+        Esportes: 4,
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -60,7 +60,7 @@ function SenhorHan() {
         Honra: 0,
         Chi: 4,
         ForcaVontade: 9,
-        Saude: 16,
+        Saude: 18,
         Divisao: "Duelistas",
         Posto: 7
     };
