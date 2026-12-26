@@ -65,4 +65,4 @@ Art of Fighting, Fatal Fury, The King of Fighters e Garou: Mark of the Wolves. C
 
 ## Estilos de ninjas
 
-- Ninjas: Mai Shiranui e Eiji Kisaragi `Ninjitsu (Mist)`; Hokutomaru `Ninjitsu (Kenjutsu)`; Laurence Blood e Malin `Ninjitsu Espanhol` (Laurence é ninja ocidental por origem).
+- Ninjas: Mai Shiranui e Eiji Kisaragi `Ninjitsu (Bukijutsu)`; Hokutomaru `Ninjitsu (Kenjutsu)`; Laurence Blood e Malin `Ninjitsu Espanhol` (Laurence é ninja ocidental por origem).

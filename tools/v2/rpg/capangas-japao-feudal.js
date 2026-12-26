@@ -1116,7 +1116,7 @@ function Jonin() {
 
     return {
         Nome: "Shinobi (Jonin)",
-        Estilo: "Ninjitsu (Mist)",
+        Estilo: "Ninjitsu (Bukijutsu)",
         Jogador: "NPC",
         Assinatura: "",
         Conceito: "Ninja",

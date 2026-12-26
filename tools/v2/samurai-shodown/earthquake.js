@@ -12,7 +12,7 @@ function Earthquake() {
 
     return {
         Nome: "Earthquake",
-        Estilo: "Ninjitsu (Mist)",
+        Estilo: "Ninjitsu (Bukijutsu)",
         Escola: "Autodidata / Dojô do clã",
         Jogador: "NPC",
         Assinatura: "Come Carne, Gargalhando",

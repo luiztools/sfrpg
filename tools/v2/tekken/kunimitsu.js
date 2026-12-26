@@ -19,7 +19,7 @@ function KunimitsuITk1() {
 
     return {
         Nome: "Kunimitsu I",
-        Estilo: "Ninjitsu (Mist)",
+        Estilo: "Ninjitsu (Bukijutsu)",
         Escola: "Clã Manji",
         Jogador: "NPC",
         Assinatura: "Esconde o rosto atrás da máscara de raposa e aponta a kunai para o oponente.",

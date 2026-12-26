@@ -126,6 +126,7 @@ function ZangiefSF5() {
         Nome: "Zangief",
         Estilo: "Sanbo",
         Escola: "Campo de Treino Siberiano",
+        Equipe: "CWA",
         Jogador: "NPC",
         Assinatura: "Levanta os braços em vitória",
         Conceito: "Homem forte russo",

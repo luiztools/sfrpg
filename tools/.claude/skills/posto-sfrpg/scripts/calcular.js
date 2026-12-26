@@ -4,7 +4,7 @@
 // Aceita pastas e arquivos .js. Cada arquivo é avaliado em todas as versões (age) que ele testa
 // (`getParameterByName('age') === 'x'` ou `age === 'x'`); versões repetidas (mesmo Nome, Crônica, PC e Posto) saem uma vez.
 // --diff mostra só as versões cujo Posto sugerido difere do atual; --tsv imprime em TSV
-// (pasta, arquivo, age, nome, crônica, PC, Posto atual, Posto sugerido, XP, marcas), no formato lido por aplicar.js depois de editado.
+// (pasta, arquivo, age, nome, crônica, PC, Posto atual, Posto sugerido, XP, marcas, XP de combate, XP livre), no formato lido por aplicar.js depois de editado.
 const vm = require("vm"), fs = require("fs"), path = require("path");
 const { agesProtegidas, lerCapangas, chaveFicha, ehPatente } = require("./protegidas");
 
@@ -20,6 +20,7 @@ function carregar(arquivo, age) {
     vm.runInContext(base + ";" + fs.readFileSync(arquivo, "utf8").replace(/^﻿/, "") + ";this.n=npc;if(npc)calcXP(npc)", c);
     return c.n;
 }
+const { RAZAO: RAZAO_XP_LIVRE } = require("./xplivre");//XP livre de referência = 0,46 x XP de combate (SKILL.md, "XP livre")
 //XP zero = personagem recém-criado: Posto 1 com certeza; o PC só decide quando há XP gasto
 function postoSugerido(pc, xp) {
     if (xp <= 0) return 1;
@@ -55,12 +56,14 @@ for (const arq of arquivos) {
         const patente = ehPatente(arq, age), capanga = !patente && !!capangas && capangas.has(chaveFicha(arq, age)), oficial = protegidas.includes(age);
         //oficial protegida fica como está; capanga é sempre Posto 1, com PC até o do Genin Matador e XP até o do Guerreiro
         const sug = oficial || patente ? +n.Posto : capanga ? 1 : postoSugerido(n.PC, n.XPTotal);
+        //XP que o PC mede (Técnicas, Físicos, Mentais, Manobras, Combos, Saúde) e XP que ele ignora (Sociais, Habilidades, Antecedentes)
+        const xpCombate = n.XPTecnicas + n.XPFisicos + n.XPMentais + n.XPManobras + n.XPCombos + n.XPSaude, xpLivre = n.XPTotal - xpCombate;
         const erroCapanga = capanga && (+n.Posto !== 1 || n.PC > teto.PC || n.XPTotal > teto.XPTotal);
         const marcas = (oficial ? " [oficial: não alterar sem permissão]" : "") + (capanga ? " [capanga]" : "") + (erroCapanga ? ` !! capanga: Posto 1, PC até ${teto.PC} e XP até ${teto.XPTotal}` : "");
         if (so && sug === +n.Posto && !erroCapanga) continue;
         const pasta = path.basename(path.dirname(arq)), nome = path.basename(arq);
-        if (tsv) console.log([pasta, nome, age, n.Nome, n.Cronica || "", n.PC, n.Posto, sug, n.XPTotal, marcas.trim()].join("\t"));
-        else console.log(`${pasta}/${nome}${age === "-" ? "" : "?age=" + age}  ${n.Nome} (${n.Cronica || "—"})  XP ${n.XPTotal}  PC ${n.PC}  Posto ${n.Posto} → sugerido ${sug}${marcas}`);
+        if (tsv) console.log([pasta, nome, age, n.Nome, n.Cronica || "", n.PC, n.Posto, sug, n.XPTotal, marcas.trim(), xpCombate, xpLivre].join("\t"));
+        else console.log(`${pasta}/${nome}${age === "-" ? "" : "?age=" + age}  ${n.Nome} (${n.Cronica || "—"})  XP ${n.XPTotal} (combate ${xpCombate} + livre ${xpLivre}, referência ${Math.round(RAZAO_XP_LIVRE * xpCombate)})  PC ${n.PC}  Posto ${n.Posto} → sugerido ${sug}${marcas}`);
     }
 }
 })();

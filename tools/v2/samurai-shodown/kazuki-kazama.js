@@ -13,7 +13,7 @@ function KazukiKazama() {
 
     return {
         Nome: "Kazuki",
-        Estilo: "Ninjitsu (Mist)",
+        Estilo: "Ninjitsu (Bukijutsu)",
         Escola: "Dojô Kazama",
         Jogador: "NPC",
         Assinatura: "",

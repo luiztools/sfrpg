@@ -13,7 +13,7 @@ function Nakoruru() {
 
     return {
         Nome: "Nakoruru",
-        Estilo: "Ninjitsu (Mist)",
+        Estilo: "Ninjitsu (Bukijutsu)",
         Escola: "Seu pai",
         Jogador: "NPC",
         Assinatura: "Risadas envergonhadas.",

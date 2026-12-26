@@ -14,7 +14,7 @@ function DinoAlossauro() {
         Cronica: "Cadillacs & Dinossauros",
         Forca: 4,
         Destreza: 4,
-        Vigor: 2,
+        Vigor: 4,
         Carisma: 1,
         Manipulacao: 1,
         Aparencia: 1,
@@ -43,7 +43,7 @@ function DinoAlossauro() {
         Soco: 0,
         Chute: 0,
         Bloqueio: 0,
-        Apresamento: 4,
+        Apresamento: 5,
         Esportes: 5,
         Foco: 0,
         NovasTecnicas: tecnicas,
@@ -53,7 +53,7 @@ function DinoAlossauro() {
         Honra: 0,
         Chi: 1,
         ForcaVontade: 2,
-        Saude: 12,
+        Saude: 15,
         Divisao: "Livre",
         Posto: 2
     };
@@ -73,7 +73,7 @@ function DinoBrontossauro() {
         Assinatura: "",
         Conceito: "Dinossauro",
         Cronica: "Cadillacs & Dinossauros",
-        Forca: 8,
+        Forca: 10,
         Destreza: 2,
         Vigor: 7,
         Carisma: 1,
@@ -101,14 +101,14 @@ function DinoBrontossauro() {
         Misterios: 0,
         Estilos: 0,
         Antecedentes: antecedentes,
-        Soco: 0,
+        Soco: 4,
         Chute: 2,
         Bloqueio: 0,
         Apresamento: 5,
         Esportes: 5,
-        Foco: 0,
+        Foco: 2,
         NovasTecnicas: tecnicas,
-        ManobrasEspeciais: "Tail Slash, Shockwave, Tail Sweep",
+        ManobrasEspeciais: "Tail Slash, Upper Tail Strike, Tail Sweep, Shockwave",
         Combos: "",
         Gloria: 0,
         Honra: 0,
@@ -116,7 +116,7 @@ function DinoBrontossauro() {
         ForcaVontade: 2,
         Saude: 16,
         Divisao: "Livre",
-        Posto: 2
+        Posto: 5
     };
 }
 
@@ -165,11 +165,11 @@ function DinoHadrossauro() {
         Soco: 0,
         Chute: 0,
         Bloqueio: 0,
-        Apresamento: 3,
+        Apresamento: 0,
         Esportes: 4,
         Foco: 0,
         NovasTecnicas: tecnicas,
-        ManobrasEspeciais: "Bite, Tail Slash, Tail Sweep",
+        ManobrasEspeciais: "Tail Slash, Upper Tail Strike, Tail Sweep",
         Combos: "",
         Gloria: 0,
         Honra: 0,
@@ -226,11 +226,11 @@ function DinoPaquicefalossauro() {
         Soco: 0,
         Chute: 0,
         Bloqueio: 4,
-        Apresamento: 2,
+        Apresamento: 0,
         Esportes: 4,
         Foco: 0,
         NovasTecnicas: tecnicas,
-        ManobrasEspeciais: "Head Butt, Head Butt Hold, Hyper Tackle",
+        ManobrasEspeciais: "Horn, Hyper Tackle",
         Combos: "",
         Gloria: 0,
         Honra: 0,
@@ -238,7 +238,7 @@ function DinoPaquicefalossauro() {
         ForcaVontade: 2,
         Saude: 15,
         Divisao: "Livre",
-        Posto: 2
+        Posto: 1
     };
 }
 
@@ -319,7 +319,7 @@ function DinoPterossauro() {
         Cronica: "Cadillacs & Dinossauros",
         Forca: 2,
         Destreza: 4,
-        Vigor: 3,
+        Vigor: 2,
         Carisma: 1,
         Manipulacao: 1,
         Aparencia: 1,
@@ -352,15 +352,15 @@ function DinoPterossauro() {
         Esportes: 5,
         Foco: 0,
         NovasTecnicas: tecnicas,
-        ManobrasEspeciais: "Flight, Bite, Claw, Iron Claw, Thunderstrike",
+        ManobrasEspeciais: "Flight, Bite, Claw, Iron Claw, Jump, Thunderstrike",
         Combos: "",
         Gloria: 0,
         Honra: 0,
         Chi: 1,
         ForcaVontade: 2,
-        Saude: 13,
+        Saude: 10,
         Divisao: "Livre",
-        Posto: 2
+        Posto: 1
     };
 }
 
@@ -378,7 +378,7 @@ function DinoEstegossauro() {
         Assinatura: "",
         Conceito: "Dinossauro",
         Cronica: "Cadillacs & Dinossauros",
-        Forca: 4,
+        Forca: 6,
         Destreza: 2,
         Vigor: 3,
         Carisma: 1,
@@ -441,7 +441,7 @@ function DinoTiranossauroRex() {
         Cronica: "Cadillacs & Dinossauros",
         Forca: 7,
         Destreza: 1,
-        Vigor: 4,
+        Vigor: 5,
         Carisma: 1,
         Manipulacao: 1,
         Aparencia: 1,
@@ -450,7 +450,7 @@ function DinoTiranossauroRex() {
         Raciocinio: 1,
         Prontidao: 3,
         Interrogacao: 0,
-        Intimidacao: 0,
+        Intimidacao: 5,
         Perspicacia: 0,
         Manha: 0,
         Labia: 0,
@@ -480,7 +480,7 @@ function DinoTiranossauroRex() {
         Honra: 0,
         Chi: 1,
         ForcaVontade: 2,
-        Saude: 14,
+        Saude: 16,
         Divisao: "Livre",
         Posto: 2
     };
@@ -500,7 +500,7 @@ function DinoTriceratope() {
         Assinatura: "",
         Conceito: "Dinossauro",
         Cronica: "Cadillacs & Dinossauros",
-        Forca: 6,
+        Forca: 8,
         Destreza: 3,
         Vigor: 3,
         Carisma: 1,
@@ -535,7 +535,7 @@ function DinoTriceratope() {
         Esportes: 4,
         Foco: 0,
         NovasTecnicas: tecnicas,
-        ManobrasEspeciais: "Hyper Tackle, Horn, Head Butt",
+        ManobrasEspeciais: "Hyper Tackle, Horn",
         Combos: "",
         Gloria: 0,
         Honra: 0,
@@ -543,7 +543,7 @@ function DinoTriceratope() {
         ForcaVontade: 2,
         Saude: 13,
         Divisao: "Livre",
-        Posto: 2
+        Posto: 1
     };
 }
 
@@ -563,7 +563,7 @@ function DinoVelociraptor() {
         Cronica: "Cadillacs & Dinossauros",
         Forca: 3,
         Destreza: 4,
-        Vigor: 4,
+        Vigor: 3,
         Carisma: 1,
         Manipulacao: 1,
         Aparencia: 1,
@@ -602,9 +602,9 @@ function DinoVelociraptor() {
         Honra: 0,
         Chi: 1,
         ForcaVontade: 2,
-        Saude: 14,
+        Saude: 12,
         Divisao: "Livre",
-        Posto: 2
+        Posto: 1
     };
 }
 

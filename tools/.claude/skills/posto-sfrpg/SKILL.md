@@ -1,11 +1,11 @@
 ---
 name: posto-sfrpg
-description: Calcula e revisa o Posto das fichas de personagem do sfrpg.com.br pelo PC (Pontos de Combate) — tabela fixa de PC médio por Posto, regras de teto e exceções por franquia, coerência entre versões (age) do mesmo personagem, aplicação nas fichas .js de v2/ e atualização das faixas da página Personagens. Use quando o usuário pedir para definir, calcular, calibrar, revisar ou conferir o Posto de um personagem ou de uma franquia, quando uma ficha nova não tiver Posto na fonte, quando um Posto parecer incoerente com o PC, ou quando pedir as médias de PC por Posto. A skill personagem-sfrpg usa esta skill para o Posto de fichas novas.
+description: Calcula e revisa o Posto das fichas de personagem do sfrpg.com.br pelo PC (Pontos de Combate) — tabela fixa de PC médio por Posto, referência de XP livre, regras de teto e exceções por franquia, coerência entre versões (age) do mesmo personagem, aplicação nas fichas .js de v2/ e atualização das faixas da página Personagens. Use quando o usuário pedir para definir, calcular, calibrar, revisar ou conferir o Posto de um personagem ou de uma franquia, quando uma ficha nova não tiver Posto na fonte, quando um Posto parecer incoerente com o PC, ou quando pedir as médias de PC por Posto. A skill personagem-sfrpg usa esta skill para o Posto de fichas novas.
 ---
 
 # Cálculo de Posto (SF RPG Brasil)
 
-O Posto mede o status do lutador no circuito. Quando a fonte não define o Posto, ou quando o usuário pede uma revisão, veja **primeiro o XP da ficha** (`calcXP`, `XPTotal`): **XP zero é Posto 1 com certeza**, qualquer que seja o PC (decisão do usuário em 2026-12-23). Só com XP maior que zero o Posto sai do **PC da ficha** (`calcPC` em `scripts.js`, que mede a eficiência em combate): fica o Posto cuja média de PC na tabela abaixo está mais perto do PC do personagem. Depois aplique as regras de teto e as exceções da franquia.
+O Posto mede o status do lutador no circuito. Quando a fonte não define o Posto, ou quando o usuário pede uma revisão, veja **primeiro o XP da ficha** (`calcXP`, `XPTotal`): **XP zero é Posto 1 com certeza**, qualquer que seja o PC (decisão do usuário em 2026-12-23). Só com XP maior que zero o Posto sai do **PC da ficha** (`calcPC` em `scripts.js`, que mede a eficiência em combate; o XP não define o Posto, mas orienta quanto gastar fora do PC: seção "XP livre"): fica o Posto cuja média de PC na tabela abaixo está mais perto do PC do personagem. Depois aplique as regras de teto e as exceções da franquia.
 
 ## Tabela de referência (fixa)
 
@@ -25,6 +25,32 @@ Calibrada em 2026-12-23 **só com personagens oficiais dos livros** (decisão do
 | 10 | 362,0 | 349 ou mais |
 
 Os mesmos números estão em `MEDIAS`, no script `calcular.js`. **Recalibrar** só quando o usuário pedir (ou quando as regras de PC mudarem): rode `node .claude/skills/posto-sfrpg/scripts/calibrar.js` (só oficiais, nunca fichas não oficiais nem capangas), mostre as médias ao usuário, corrija com ele as inversões (um Posto com média menor que a do Posto anterior) e atualize esta tabela e o `MEDIAS` juntos.
+
+## XP livre (referência de gasto fora do PC)
+
+**O XP não define o Posto** (decisão do usuário em 2026-12-25): parte dele paga o que o PC ignora. O `XPTotal` já conta só o que passa dos valores iniciais da criação (pontos de criação e pontos bônus gastos antes), e se divide em:
+
+- **XP de combate** (o PC mede): Técnicas, Físicos, Mentais, Manobras, Combos e Saúde;
+- **XP livre** (o PC ignora): Sociais, Habilidades (Talentos, Perícias e Conhecimentos) e Antecedentes.
+
+Serve para saber **quanto o personagem pode ou deveria gastar em Habilidades, Sociais e Antecedentes depois de pagar o combate**, ao criar ou revisar uma ficha. O `calcular.js` mostra `XP (combate N + livre M, referência R)`, e o `reduzir.js` (rebaixar) e o `elevar.js` (elevar) usam o `scripts/xplivre.js` para apontar, depois de cada ajuste, o que dá para mudar em Habilidades, Sociais, Antecedentes e técnicas fora do PC para aproximar o XP livre da referência.
+
+Médias das oficiais dos livros (sem capangas), calculadas em 2026-12-25:
+
+| Posto | XP total | XP de combate | XP livre |
+|---|---|---|---|
+| 1 | 35,9 | 9,1 | 26,8 |
+| 2 | 52,3 | 37,1 | 15,2 |
+| 3 | 122,8 | 78,9 | 43,8 |
+| 4 | 171,7 | 109,3 | 62,4 |
+| 5 | 294,4 | 204,9 | 89,5 |
+| 6 | 241,3 | 169,8 | 71,6 |
+| 7 | 362,4 | 249,8 | 112,6 |
+| 8 | 658,4 | 477,1 | 181,3 |
+| 9 | 593,5 | 418,1 | 175,4 |
+| 10 | 943,0 | 576,0 | 367,0 |
+
+O XP livre oscila por Posto (Posto 10 tem só 3 fichas; 1 > 2, 5 > 6 e 8 > 9), então **a referência usada é a razão**: XP livre ≈ **0,46 × o XP de combate** da ficha (`RAZAO_XP_LIVRE`, no `calcular.js`; cerca de um terço do XP total). É guia, não limite: o livro e a história do personagem mandam (um mestre tem mais Habilidades; um capanga, quase nenhuma). No Posto 1 com XP de combate quase zero, a razão não se aplica. Recalibrar só quando o usuário pedir: o `calibrar.js` imprime as duas tabelas.
 
 ## Antes de tudo: capangas e oficiais dos livros (decisão do usuário em 2026-12-23)
 
@@ -54,7 +80,7 @@ Os mesmos números estão em `MEDIAS`, no script `calcular.js`. **Recalibrar** s
    ```sh
    node .claude/skills/posto-sfrpg/scripts/calcular.js v2/<pasta> [v2/<pasta>/<ficha>.js ...] --diff
    ```
-   Sem `--diff`, lista todas as versões; com `--tsv`, sai em colunas (pasta, arquivo, age, nome, crônica, PC, Posto atual, sugerido).
+   Sem `--diff`, lista todas as versões; com `--tsv`, sai em colunas (pasta, arquivo, age, nome, crônica, PC, Posto atual, sugerido, XP, marcas, XP de combate, XP livre).
 2. Aplique as regras acima e as do `REGRAS.md` da franquia. Em revisão de vários personagens, **apresente a lista ao usuário antes de gravar** (separando quem sobe e quem desce) e aplique só o que ele aprovar.
 3. Grave com o `aplicar.js`: escreva os alvos em um arquivo no scratchpad (`<pasta> <arquivo.js> <age> <Posto>`, age `-` para a versão padrão), rode sem `--gravar` para simular, resolva os avisos `!!` (veja o cabeçalho do script) e rode com `--gravar`. Confira de novo com o `calcular.js` e com `git diff` (só linhas de Posto devem mudar).
 4. Envie as fichas por FTP e confira (`wp_ftp_put`, da skill `personagem-sfrpg`), como em qualquer ficha:

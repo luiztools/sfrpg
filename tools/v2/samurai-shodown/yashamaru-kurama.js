@@ -15,7 +15,7 @@ function YashamaruKurama() {
 
     return {
         Nome: "Yashamaru",
-        Estilo: "Ninjitsu (Mist)",
+        Estilo: "Ninjitsu (Bukijutsu)",
         Escola: "Treinamento Tengu",
         Jogador: "NPC",
         Assinatura: "Desaparece",

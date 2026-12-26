@@ -88,6 +88,7 @@ function BirdieSF5() {
         Nome: "Birdie",
         Estilo: "Wrestling",
         Escola: "Becos da  Inglaterra",
+        Equipe: "CWA",
         Jogador: "NPC",
         Assinatura: "Moicano loiro",
         Conceito: "Leão-de-Chácara",

@@ -23,3 +23,7 @@ Complementa a skill `personagem-sfrpg`: o que estiver lá vale aqui, e estas reg
 ## Estilos de ninjas
 
 - Ninjas: Vega `Ninjitsu Espanhol` (ninja ocidental por origem); Ibuki e Geki `Ninjitsu`.
+
+## Capcom Wrestling Association (CWA)
+
+- Zangief, R. Mika e Birdie (versão SF5/SF3) têm `Equipe: "CWA"` na ficha, a tag `capcom wrestling association` (`term_taxonomy_id` 392) e o banner `capcom-wrestling-association.jpg` (anexo 19011, link `/post/capcom-wrestling-association`) no fim do post, depois dos demais banners. Mike Haggar (pasta `ff/`) também leva a tag e o banner, mas a ficha dele fica com `Equipe: "Prefeitura de Metro City"`.

@@ -86,7 +86,7 @@ for (const arq of arquivos) {
         if (!conferir) {
             if (protegidas.includes(age)) { console.log(`\n${rotulo} ${n.Nome}: OFICIAL PROTEGIDA, não alterar sem permissão`); continue; }
             const p = n.Posto - queda, [min, max] = faixa(p), custo = custos(c, n);
-            console.log(`\n${rotulo} ${n.Nome} [${n.Estilo}] PC ${n.PC} Posto ${n.Posto} → ${p} (PC ${min}-${max}) | G+H ${n.Gloria}+${n.Honra} Chi+FdV ${n.Chi}+${n.ForcaVontade} (máx ${2 * p}) Saúde ${n.Saude} (máx ${9 + p}) | maior custo Chi ${custo.Chi} FdV ${custo.FdV}`);
+            console.log(`\n${rotulo} ${n.Nome} [${n.Estilo}] PC ${n.PC} Posto ${n.Posto} → ${p} (PC ${min}-${max}) | G+H ${n.Gloria}+${n.Honra} Chi+FdV ${n.Chi}+${n.ForcaVontade} (máx ${2 * p}) Saúde ${n.Saude} (máx ${Math.min(11 + p, 20)}) | maior custo Chi ${custo.Chi} FdV ${custo.FdV}`);
             console.log("  técnicas atual/mínimo: " + minimos(c, n).map(([t, v, m]) => `${t} ${v}/${m}`).join(", "));
             const d = descumpridas(c, n);
             if (d.length) console.log("  PR já descumprido hoje: " + d.join(", "));
@@ -104,7 +104,7 @@ for (const arq of arquivos) {
         if (n.PC < min || n.PC > max) erros.push(`PC ${n.PC} fora de ${min}-${max}`);
         if (n.Gloria + n.Honra > 2 * p) erros.push("Glória + Honra acima do teto");
         if (n.Chi + n.ForcaVontade > 2 * p) erros.push("Chi + FdV acima do teto");
-        if (n.Saude > 9 + p) erros.push("Saúde acima do teto");
+        if (n.Saude > Math.min(11 + p, 20)) erros.push("Saúde acima do teto");
         const custo = custos(c, n);
         if (n.Chi < custo.Chi || n.ForcaVontade < custo.FdV) erros.push("Chi/FdV abaixo do custo de uma manobra");
         c.alvo = n;

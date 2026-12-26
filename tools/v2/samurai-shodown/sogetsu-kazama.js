@@ -13,7 +13,7 @@ function SogetsuKazama() {
 
     return {
         Nome: "Sogetsu",
-        Estilo: "Ninjitsu (Mist)",
+        Estilo: "Ninjitsu (Bukijutsu)",
         Escola: "Dojô Kazama (templo)",
         Jogador: "NPC",
         Assinatura: "",

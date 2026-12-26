@@ -357,6 +357,7 @@ function calcXP(char) {
 //- padrão: físicos 7, sociais 3, mentais 5, teto 5
 //- estilos de estilosMentais (Kabaddi, Soul Power): físicos 5, mentais 7
 //- antecedentesAnimais (Híbrido Animal, Tarkatan, Centaurian; prevalecem sobre o estilo): físicos 9 (teto 6), sociais 4, mentais 2 (teto 4)
+//- campo PriorizaSociais da ficha (quem não usa os mentais, sem manobras de Foco): sociais 5, mentais 3
 //- Cibernético: -1 ponto nos sociais (os multiplicadores ficam em regraAtributo); o ponto extra para físico ou mental é
 //  tratado no calcXP
 function criacaoAtributos(char) {
@@ -367,6 +368,7 @@ function criacaoAtributos(char) {
         const mentais = priorizaMentais(char);
         c = { Fisicos: mentais ? 5 : 7, Sociais: 3, Mentais: mentais ? 7 : 5, TetoFisicos: 5, TetoSociais: 5, TetoMentais: 5 };
     }
+    if (char.PriorizaSociais) { c.Sociais = 5; c.Mentais = 3; }
     if (ehCibernetico(char)) c.Sociais--;
     return c;
 }
@@ -628,6 +630,7 @@ function calcPC(char) {
      *          até 10 manobras executadas (11 aceito); os demais são ignorados (calcComboPC)
      * FdV e Chi = soma x2 (peso 2)
      * Artefato = 1 por ponto de cada item (as manobras que só o item dá não contam)
+     * Armas = cada arma da ficha (Armas) soma Vel + Dano + Mov (ABS no lugar do Dano em armaduras e escudos), mínimo 1 PC (pcArmasFicha)
      * Saúde = soma x2 (peso 2)
      * */
 
@@ -685,9 +688,18 @@ function calcPC(char) {
 
     //Artefato: 1 PC por ponto de cada item, independente do efeito; as manobras que só o item dá (campo Artefatos,
     //fora de ManobrasEspeciais) não entram no PC das manobras
-    const artefatoPC = (char.Antecedentes || []).filter(an => /^Artefato/i.test(an.Nome)).reduce((t, an) => t + (Number(an.Valor) || 0), 0);
+    //ArtefatosBonus { "<item>": N }: pontos gastos em bônus que já estão na arma ou armadura da ficha; contam só nela
+    const artefatoPC = (char.Antecedentes || []).filter(an => /^Artefato/i.test(an.Nome)).reduce((t, an) => {
+        const item = (an.Nome.match(/\((.+)\)/) || [])[1];
+        return t + Math.max(0, (Number(an.Valor) || 0) - ((char.ArtefatosBonus || {})[item] || 0));
+    }, 0);
 
-    char.PC = attrPC + techPC + manPC + comboPC + fdvChiPC + saudePC + backgroundPC + artefatoPC;
+    //armas da ficha: Vel + Dano + Mov de cada uma, mínimo 1 (pcArmasFicha, em manobras.js)
+    //ArmasSemPC: forma base de uma arma que só conta na forma final (ex.: artefato ativado)
+    const armasComPC = (char.Armas || []).filter(a => !(char.ArmasSemPC || []).includes(a));
+    const armasPC = typeof pcArmasFicha === "function" ? pcArmasFicha({ ...char, Armas: armasComPC }) : 0;
+
+    char.PC = attrPC + techPC + manPC + comboPC + fdvChiPC + saudePC + backgroundPC + artefatoPC + armasPC;
     return char;
 }
 
@@ -968,6 +980,8 @@ function GeraLinkValido(titulo) {
 
     //antecedentes sem post próprio, explicados numa seção de outro post
     const secoes = {
+        //a equipe S.I.N. ("sin" é a desambiguação)
+        "sin": "sin-sf",
         "devil-gene": "furia-assassina#devil-gene",
         //antecedentes de Netherrealm
         "espectro": "netherrealm#espectros",
@@ -1124,8 +1138,8 @@ function GeraLinkEstilo(estilo) {
         //especializações de Wrestling (ex.: "Wrestling (Lucha Libre)") levam à seção delas no post Especializações de Luta-Livre
         else if (GeraLinkValido(principal).endsWith("/wrestling"))
             linkEspecializacao = "<a href=\"http://www.sfrpg.com.br/post/luta-livre#" + GeraLinkValido(especializacao).split("/").pop() + "\" target=\"_blank\" title=\"" + T(especializacao) + "\">" + textoEspecializacao + "</a>";
-        //Ninjitsu (Mist), o ninjitsu armado, leva à seção Ninjas Armados do post Ninjitsu
-        else if (GeraLinkValido(principal).endsWith("/ninjitsu") && especializacao === "Mist")
+        //Ninjitsu (Bukijutsu), o ninjitsu armado, leva à seção Ninjas Armados do post Ninjitsu
+        else if (GeraLinkValido(principal).endsWith("/ninjitsu") && especializacao === "Bukijutsu")
             linkEspecializacao = "<a href=\"http://www.sfrpg.com.br/post/ninjitsu#ninjas-armados\" target=\"_blank\" title=\"" + T(especializacao) + "\">" + textoEspecializacao + "</a>";
         return FontPadrao(GeraHtmlLink(principal, abreviacoesEstiloPrincipal[principal]) + " (" + linkEspecializacao + ")");
     }

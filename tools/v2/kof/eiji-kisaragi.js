@@ -13,7 +13,7 @@ function EijiKisaragi() {
 
     const personagem = {
         Nome: "Eiji Kisaragi",
-        Estilo: "Ninjitsu (Mist)",
+        Estilo: "Ninjitsu (Bukijutsu)",
         Escola: "Desconhecida",
         Jogador: "NPC",
         Assinatura: "Cumprimento oriental",
