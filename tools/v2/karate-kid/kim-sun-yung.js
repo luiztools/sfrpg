@@ -57,7 +57,7 @@ function KimSunYung() {
         ForcaVontade: 10,
         Saude: 15,
         Divisao: "Tradicional",
-        Posto: 7
+        Posto: 5
     };
 }
 

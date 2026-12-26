@@ -63,7 +63,7 @@ function TerrySilverKarateKid() {
         ForcaVontade: 7,
         Saude: 15,
         Divisao: "Tradicional",
-        Posto: 7
+        Posto: 5
     };
 }
 

@@ -61,7 +61,7 @@ function ChozenToguchiKarateKid() {
         ForcaVontade: 6,
         Saude: 16,
         Divisao: "Tradicional",
-        Posto: 5
+        Posto: 4
     };
 }
 
@@ -115,7 +115,7 @@ function ChozenToguchiCobraKai() {
         Armas: armas,
         DuasArmas: true,
         Antecedentes: antecedentes,
-        Soco: 5,
+        Soco: 4,
         Chute: 5,
         Bloqueio: 5,
         Apresamento: 2,
@@ -127,9 +127,9 @@ function ChozenToguchiCobraKai() {
         Honra: 4,
         Chi: 3,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Tradicional",
-        Posto: 7
+        Posto: 6
     };
 }
 

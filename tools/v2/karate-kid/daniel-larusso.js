@@ -42,13 +42,13 @@ function DanielLaRussoKarateKid() {
         Misterios: 0,
         Estilos: 0,
         Antecedentes: antecedentes,
-        Soco: 2,
+        Soco: 3,
         Chute: 3,
         Bloqueio: 4,
         Apresamento: 0,
         Esportes: 2,
         Foco: 0,
-        ManobrasEspeciais: "Punch Defense, Kick Defense, Jump, Flamingo Stance",
+        ManobrasEspeciais: "Punch Defense, Kick Defense, Jump, Flamingo Stance, Esquives",
         Combos: "Bloqueio para Flamingo Roundhouse",
         Gloria: 1,
         Honra: 2,
@@ -111,7 +111,7 @@ function DanielLaRussoCobraKai() {
         Apresamento: 2,
         Esportes: 5,
         Foco: 4,
-        ManobrasEspeciais: "Punch Defense, Kick Defense, Deflecting Punch, Jump, Flamingo Stance, Kippup, Maka Wara, Knife Hand Strike, Foot Sweep, Power Uppercut, Chi Kun Healing, Dim Mak",
+        ManobrasEspeciais: "Punch Defense, Kick Defense, Deflecting Punch, Jump, Flamingo Stance, Esquives, Kippup, Maka Wara, Knife Hand Strike, Foot Sweep, Power Uppercut, Chi Kun Healing, Dim Mak",
         Combos: "Bloqueio para Flamingo Roundhouse, Deflecting Punch para Knife Hand Strike (Dizzy), Kick Defense para Foot Sweep",
         Gloria: 4,
         Honra: 4,
@@ -119,7 +119,7 @@ function DanielLaRussoCobraKai() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Tradicional",
-        Posto: 7
+        Posto: 6
     };
 }
 

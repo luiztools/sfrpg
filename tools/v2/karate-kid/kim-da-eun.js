@@ -56,7 +56,7 @@ function KimDaEun() {
         ForcaVontade: 9,
         Saude: 13,
         Divisao: "Tradicional",
-        Posto: 7
+        Posto: 5
     };
 }
 

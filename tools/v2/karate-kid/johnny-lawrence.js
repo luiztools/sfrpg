@@ -43,11 +43,11 @@ function JohnnyLawrenceKarateKid() {
         Misterios: 0,
         Estilos: 1,
         Antecedentes: antecedentes,
-        Soco: 2,
-        Chute: 3,
+        Soco: 3,
+        Chute: 5,
         Bloqueio: 1,
         Apresamento: 0,
-        Esportes: 2,
+        Esportes: 4,
         Foco: 0,
         ManobrasEspeciais: "Jump, Haymaker, Foot Sweep, Double Hit Kick",
         Combos: "Foot Sweep para Double Hit Kick (Dizzy)",
@@ -55,7 +55,7 @@ function JohnnyLawrenceKarateKid() {
         Honra: 1,
         Chi: 3,
         ForcaVontade: 5,
-        Saude: 10,
+        Saude: 12,
         Divisao: "Tradicional",
         Posto: 2
     };
@@ -120,7 +120,7 @@ function JohnnyLawrenceCobraKai() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 7
+        Posto: 5
     };
 }
 

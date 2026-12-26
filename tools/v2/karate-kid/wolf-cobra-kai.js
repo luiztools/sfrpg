@@ -57,7 +57,7 @@ function WolfCobraKai() {
         ForcaVontade: 9,
         Saude: 14,
         Divisao: "Tradicional",
-        Posto: 7
+        Posto: 5
     };
 }
 

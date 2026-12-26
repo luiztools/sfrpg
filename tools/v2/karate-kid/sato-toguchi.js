@@ -43,10 +43,10 @@ function SatoToguchi() {
         Misterios: 2,
         Estilos: 4,
         Antecedentes: antecedentes,
-        Soco: 4,
+        Soco: 5,
         Chute: 4,
-        Bloqueio: 5,
-        Apresamento: 2,
+        Bloqueio: 4,
+        Apresamento: 3,
         Esportes: 5,
         Foco: 1,
         ManobrasEspeciais: "Jump, Foot Sweep, Power Uppercut, Knife Hand Strike, Throw, Maka Wara, Haymaker, Wounded Knee",
@@ -57,7 +57,7 @@ function SatoToguchi() {
         ForcaVontade: 9,
         Saude: 19,
         Divisao: "Tradicional",
-        Posto: 6
+        Posto: 5
     };
 }
 

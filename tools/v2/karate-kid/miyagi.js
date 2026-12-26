@@ -17,7 +17,7 @@ function Miyagi() {
         Forca: 2,
         Destreza: 5,
         Vigor: 4,
-        Carisma: 3,
+        Carisma: 4,
         Manipulacao: 2,
         Aparencia: 3,
         Percepcao: 3,
@@ -44,11 +44,11 @@ function Miyagi() {
         Antecedentes: antecedentes,
         Soco: 4,
         Chute: 5,
-        Bloqueio: 5,
+        Bloqueio: 6,
         Apresamento: 2,
         Esportes: 5,
         Foco: 4,
-        ManobrasEspeciais: "Jump, Punch Defense, Kick Defense, Deflecting Punch, Flamingo Stance, Kippup, Maka Wara, Knife Hand Strike, Chi Kun Healing, Foot Sweep, Power Uppercut, Throw, Back Roll Throw",
+        ManobrasEspeciais: "Jump, Punch Defense, Kick Defense, Deflecting Punch, Flamingo Stance, Esquives, Kippup, Maka Wara, Knife Hand Strike, Chi Kun Healing, Foot Sweep, Power Uppercut, Throw, Back Roll Throw",
         Combos: "Punch Defense para Flamingo Roundhouse, Deflecting Punch para Knife Hand Strike (Dizzy), Kick Defense para Foot Sweep",
         Gloria: 1,
         Honra: 8,
@@ -56,7 +56,7 @@ function Miyagi() {
         ForcaVontade: 10,
         Saude: 16,
         Divisao: "Tradicional",
-        Posto: 7
+        Posto: 6
     };
 }
 

@@ -56,7 +56,7 @@ function MrHan() {
         ForcaVontade: 10,
         Saude: 16,
         Divisao: "Tradicional",
-        Posto: 7
+        Posto: 6
     };
 }
 
