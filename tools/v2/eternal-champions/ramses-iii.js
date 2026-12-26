@@ -68,7 +68,7 @@ function RamsesIII() {
         ForcaVontade: 5,
         Saude: 14,
         Divisao: "Duelistas",
-        Posto: 5,
+        Posto: 4,
         Vitorias: 21,
         Derrotas: 4,
         Empates: 5,

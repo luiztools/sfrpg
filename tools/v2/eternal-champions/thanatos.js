@@ -64,7 +64,7 @@ function Thanatos() {
         ForcaVontade: 5,
         Saude: 15,
         Divisao: "Duelistas",
-        Posto: 6,
+        Posto: 4,
         Vitorias: 23,
         Derrotas: 2,
         Empates: 5,

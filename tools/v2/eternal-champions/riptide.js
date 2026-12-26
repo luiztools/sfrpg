@@ -67,7 +67,7 @@ function Riptide() {
         ForcaVontade: 4,
         Saude: 14,
         Divisao: "Duelistas",
-        Posto: 5,
+        Posto: 4,
         Vitorias: 23,
         Derrotas: 2,
         Empates: 5,

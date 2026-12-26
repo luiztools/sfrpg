@@ -62,7 +62,7 @@ function JonathanBlade() {
         ForcaVontade: 3,
         Saude: 12,
         Divisao: "Duelistas",
-        Posto: 3,
+        Posto: 4,
         Vitorias: 25,
         Derrotas: 2,
         Empates: 3,

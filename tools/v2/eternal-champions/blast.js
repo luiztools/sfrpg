@@ -59,7 +59,7 @@ function Blast() {
         ForcaVontade: 6,
         Saude: 14,
         Divisao: "Livre",
-        Posto: 5,
+        Posto: 4,
         Vitorias: 21,
         Derrotas: 3,
         Empates: 6,

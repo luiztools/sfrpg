@@ -68,7 +68,7 @@ function DawsonMcShane() {
         ForcaVontade: 4,
         Saude: 12,
         Divisao: "Duelistas",
-        Posto: 3,
+        Posto: 4,
         Vitorias: 26,
         Derrotas: 2,
         Empates: 2,

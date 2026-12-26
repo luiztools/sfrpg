@@ -55,7 +55,7 @@ function ShadowYamoto() {
         NovasPericias: pericias,
         Soco: 3,
         Chute: 5,
-        Bloqueio: 2,
+        Bloqueio: 4,
         Apresamento: 2,
         Esportes: 4,
         Foco: 0,
