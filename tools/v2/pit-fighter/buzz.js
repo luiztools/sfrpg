@@ -54,7 +54,7 @@ function Buzz() {
         ForcaVontade: 7,
         Saude: 10,
         Divisao: "Livre",
-        Posto: 2
+        Posto: 1
     };
 }
 
