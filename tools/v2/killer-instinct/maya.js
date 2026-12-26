@@ -61,7 +61,7 @@ function MayaKI() {
         NovasTecnicas: tecnicas,
         Armas: armas,
         DuasArmas: true,
-        ManobrasEspeciais: "Jump, Throw, Kippup, Power Uppercut, Hundred Hand Slap, Backflip Kick, Tumbling Attack, Deflecting Weapon, Slide Kick, Backflip",
+        ManobrasEspeciais: "Jump, Throw, Kippup, Power Uppercut, Hundred Hand Slap, Backflip Kick, Tumbling Attack, Weapon Defense, Deflecting Weapon, Slide Kick, Backflip",
         Combos: "Faca Jab para Power Uppercut (Dizzy); Tumbling Attack para Hundred Hand Slap; Slide Kick para Backflip Kick (Dizzy)",
         Gloria: 5,
         Honra: 7,

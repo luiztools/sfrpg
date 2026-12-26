@@ -57,7 +57,7 @@ function BlackOrchidKI() {
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Handstand Kick, Backflip Kick, Wheel Kick, Hyper Tackle, Sonic Boom, Energy Ball, Spinning Clothesline, Double Hit Kick, Foot Sweep, Slide Kick, Air Throw",
+        ManobrasEspeciais: "Jump, Throw, Handstand Kick, Backflip Kick, Wheel Kick, Hyper Tackle, Sonic Boom, Energy Ball, Spinning Clothesline, Double Hit Kick, Foot Sweep, Slide Kick, Air Throw",
         Combos: "Hyper Tackle para Double Hit Kick para Spinning Clothesline (Dizzy); Handstand Kick para Wheel Kick para Spinning Clothesline (Dizzy); Sonic Boom para Hyper Tackle",
         Gloria: 8,
         Honra: 7,

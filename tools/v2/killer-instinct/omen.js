@@ -47,7 +47,7 @@ function OmenKI() {
         Apresamento: 4,
         Esportes: 4,
         Foco: 5,
-        ManobrasEspeciais: "Jump, Throw, Claw, Horn, Fireball, Flying Fireball, Dragon Punch, Hurricane Kick, Flying Body Spear, Flight, Deaths Visage, Leech, Yoga Teleport, Mind Control",
+        ManobrasEspeciais: "Jump, Throw, Claw, Horn, Fireball, Flying Fireball, Power Uppercut, Dragon Punch, Hurricane Kick, Flying Body Spear, Flight, Deaths Visage, Leech, Yoga Teleport, Telepathy, Mind Reading, Psychic Vise, Mind Control",
         Combos: "Fireball para Dragon Punch (Dizzy); Flying Body Spear para Hurricane Kick (Dizzy); Deaths Visage para Leech",
         Gloria: 3,
         Honra: 0,

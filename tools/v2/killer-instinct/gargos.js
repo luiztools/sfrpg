@@ -49,7 +49,7 @@ function GargosKI() {
         Apresamento: 5,
         Esportes: 5,
         Foco: 8,
-        ManobrasEspeciais: "Jump, Throw, Flight, Claw, Horn, Tail Slash, Tearing Bite, Pounce, Dragons Tail, Tail Sweep, Portal Attack, Fireball, Improved Fireball, Flying Fireball, Yoga Flame, Shockwave, Toughskin, Regeneration, Telepathy, Mind Control, Energy Reflection",
+        ManobrasEspeciais: "Jump, Throw, Flight, Claw, Horn, Bite, Tail Slash, Tearing Bite, Pounce, Upper Tail Strike, Dragons Tail, Tail Sweep, Portal Attack, Fireball, Improved Fireball, Flying Fireball, Yoga Flame, Shockwave, Toughskin, Regeneration, Telepathy, Mind Reading, Psychic Vise, Mind Control, Missile Reflection, Energy Reflection",
         Combos: "Fireball para Pounce (Dizzy); Claw para Tearing Bite para Yoga Flame (Dizzy); Dragons Tail para Flying Fireball",
         Gloria: 8,
         Honra: 0,

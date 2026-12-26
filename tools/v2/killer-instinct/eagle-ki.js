@@ -6,6 +6,7 @@ function EagleKI() {
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Arco", 5);
+    tecnicas[1] = newCaracteristica("Arremesso", 3);
 
     const armas = [];
     armas[0] = "Arco Curto";

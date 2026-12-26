@@ -50,7 +50,7 @@ function RiptorKI() {
         Apresamento: 4,
         Esportes: 6,
         Foco: 0,
-        ManobrasEspeciais: "Jump, Acid Breath, Pounce, Tearing Bite, Ripping Bite, Wheel Kick, Tail Sweep, Typhoon Tail, Power Uppercut",
+        ManobrasEspeciais: "Jump, Acid Breath, Pounce, Tearing Bite, Ripping Bite, Wheel Kick, Upper Tail Strike, Tail Sweep, Typhoon Tail, Power Uppercut",
         Combos: "Pounce para Wheel Kick para Power Uppercut (Dizzy); Acid Breath para Pounce (Dizzy); Wheel Kick para Power Uppercut para Typhoon Tail (Dizzy), Bloqueio para Pounce",
         Gloria: 6,
         Honra: 2,
