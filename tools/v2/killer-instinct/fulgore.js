@@ -6,7 +6,7 @@ function FulgoreKI() {
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Garra", 5);
-    tecnicas[1] = newCaracteristica("Armas de Fogo", 4);
+    tecnicas[1] = newCaracteristica("Armas de Fogo", 5);
 
     const armas = [];
     armas[0] = "Garra";
@@ -23,15 +23,15 @@ function FulgoreKI() {
         Cronica: "Killer Instinct",
         Equipe: "Ultratech",
         Time: "Ultratech",
-        Forca: 6,
-        Destreza: 5,
-        Vigor: 6,
+        Forca: 5,
+        Destreza: 4,
+        Vigor: 5,
         Carisma: 1,
         Manipulacao: 1,
         Aparencia: 1,
-        Percepcao: 6,
-        Inteligencia: 6,
-        Raciocinio: 6,
+        Percepcao: 4,
+        Inteligencia: 4,
+        Raciocinio: 4,
         Prontidao: 5,
         Interrogacao: 0,
         Intimidacao: 6,
@@ -51,24 +51,24 @@ function FulgoreKI() {
         Misterios: 3,
         Estilos: 6,
         Antecedentes: antecedentes,
-        Soco: 5,
-        Chute: 5,
+        Soco: 3,
+        Chute: 2,
         Bloqueio: 5,
-        Apresamento: 4,
+        Apresamento: 0,
         Esportes: 4,
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
         DuasArmas: true,
-        ManobrasEspeciais: "Jump, Power Uppercut, Dragon Punch, Dashing Punch, Fireball, Foot Sweep, Missile Reflection, Energy Reflection, Repeating Fireball, Double Hit Kick, Yoga Teleport, Maka Wara, Slide Kick",
-        Combos: "Dashing Punch para Double Hit Kick para Dragon Punch (Dizzy); Fireball para Dashing Punch (Dizzy); Dashing Punch para Slide Kick para Dragon Punch (Dizzy)",
+        ManobrasEspeciais: "Jump, Power Uppercut, Dragon Punch, Dashing Blade, Fireball, Foot Sweep, Missile Reflection, Energy Reflection, Double Hit Kick, Yoga Teleport, Maka Wara, Slide Kick, Toughskin",
+        Combos: "Dashing Blade para Double Hit Kick para Dragon Punch (Dizzy); Fireball para Fireball para Fireball (Dizzy); Dashing Blade para Slide Kick para Dragon Punch (Dizzy)",
         Gloria: 8,
         Honra: 0,
         Chi: 10,
-        ForcaVontade: 10,
-        Saude: 20,
+        ForcaVontade: 6,
+        Saude: 19,
         Divisao: "Duelistas",
-        Posto: 10
+        Posto: 8
     };
     return fulgore;
 }

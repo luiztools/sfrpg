@@ -6,7 +6,7 @@ function AriaKI() {
     antecedentes[3] = newCaracteristica("Cibernético", 6);
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Garra", 3);
+    tecnicas[0] = newCaracteristica("Garra", 5);
 
     const armas = [];
     armas[0] = "Garra";
@@ -49,17 +49,17 @@ function AriaKI() {
         Misterios: 3,
         Estilos: 6,
         Antecedentes: antecedentes,
-        Soco: 4,
-        Chute: 4,
+        Soco: 5,
+        Chute: 5,
         Bloqueio: 5,
-        Apresamento: 4,
+        Apresamento: 5,
         Esportes: 5,
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
         DuasArmas: true,
         ManobrasEspeciais: "Jump, Throw, Fireball, Repeating Fireball, Sonic Boom, Dashing Punch, Flying Body Spear, Power Uppercut, Shockwave, Missile Reflection, Hundred Hand Slap",
-        Combos: "Dashing Punch para Power Uppercut (Dizzy); Sonic Boom para Flying Body Spear; Garra Jab para Hundred Hand Slap para Repeating Fireball (Dizzy)",
+        Combos: "Dashing Punch para Power Uppercut (Dizzy); Sonic Boom para Flying Body Spear; Garra Jab para Hundred Hand Slap para Repeating Fireball (Dizzy), Bloqueio para Hundred Hand Slap",
         Gloria: 7,
         Honra: 0,
         Chi: 10,

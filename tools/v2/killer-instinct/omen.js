@@ -53,7 +53,7 @@ function OmenKI() {
         Honra: 0,
         Chi: 8,
         ForcaVontade: 8,
-        Saude: 17,
+        Saude: 18,
         Divisao: "Duelistas",
         Posto: 8
     };

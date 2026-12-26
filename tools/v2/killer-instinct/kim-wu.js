@@ -52,7 +52,7 @@ function KimWuKI() {
         Soco: 5,
         Chute: 5,
         Bloqueio: 4,
-        Apresamento: 3,
+        Apresamento: 4,
         Esportes: 5,
         Foco: 4,
         NovasTecnicas: tecnicas,
@@ -61,9 +61,9 @@ function KimWuKI() {
         Combos: "Mangual Jab para Power Uppercut (Dizzy); Dive Kick para Hurricane Kick para Flash Kick (Dizzy); Fireball para Double Hit Kick",
         Gloria: 4,
         Honra: 7,
-        Chi: 6,
+        Chi: 8,
         ForcaVontade: 7,
-        Saude: 18,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };

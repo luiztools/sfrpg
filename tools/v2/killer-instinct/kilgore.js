@@ -4,7 +4,7 @@ function KilgoreKI() {
     antecedentes[1] = newCaracteristica("Cibernético", 6);
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Armas de Fogo", 4);
+    tecnicas[0] = newCaracteristica("Armas de Fogo", 5);
 
     const armas = [];
     armas[0] = "Metralhadora Pequena";
@@ -18,15 +18,15 @@ function KilgoreKI() {
         Conceito: "Androide de combate",
         Cronica: "Killer Instinct",
         Equipe: "A Aliança",
-        Forca: 6,
-        Destreza: 5,
-        Vigor: 6,
+        Forca: 5,
+        Destreza: 4,
+        Vigor: 5,
         Carisma: 1,
         Manipulacao: 1,
         Aparencia: 1,
-        Percepcao: 5,
-        Inteligencia: 5,
-        Raciocinio: 5,
+        Percepcao: 4,
+        Inteligencia: 4,
+        Raciocinio: 4,
         Prontidao: 5,
         Interrogacao: 0,
         Intimidacao: 6,
@@ -54,8 +54,8 @@ function KilgoreKI() {
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
-        ManobrasEspeciais: "Jump, Throw, Power Uppercut, Dashing Punch, Flying Body Spear, Repeating Fireball, Missile Reflection, Foot Sweep, Slide Kick, Maka Wara",
-        Combos: "Dashing Punch para Power Uppercut (Dizzy); Repeating Fireball para Dashing Punch; Slide Kick para Power Uppercut (Dizzy)",
+        ManobrasEspeciais: "Jump, Throw, Power Uppercut, Dashing Punch, Flying Body Spear, Fireball, Missile Reflection, Foot Sweep, Slide Kick, Maka Wara",
+        Combos: "Dashing Punch para Power Uppercut (Dizzy); Fireball para Fireball para Fireball (Dizzy); Slide Kick para Power Uppercut (Dizzy)",
         Gloria: 4,
         Honra: 3,
         Chi: 5,

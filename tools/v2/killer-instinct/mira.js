@@ -5,7 +5,7 @@ function MiraKI() {
     antecedentes[2] = newCaracteristica("Criatura Sobrenatural", 3);
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Garra", 4);
+    tecnicas[0] = newCaracteristica("Garra", 5);
 
     const armas = [];
     armas[0] = "Garra";

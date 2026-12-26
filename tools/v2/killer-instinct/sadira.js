@@ -62,8 +62,8 @@ function SadiraKI() {
         Gloria: 4,
         Honra: 1,
         Chi: 5,
-        ForcaVontade: 7,
-        Saude: 17,
+        ForcaVontade: 8,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };
