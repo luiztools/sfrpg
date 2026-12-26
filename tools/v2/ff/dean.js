@@ -58,7 +58,7 @@ function Dean() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Estilo Livre",
-        Posto: 7
+        Posto: 6
     };
     return calcPC(dean);
 }

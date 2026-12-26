@@ -78,7 +78,7 @@ function PoisonSF5() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
     return poison;
 }
@@ -163,7 +163,7 @@ function PoisonSF4() {
         ForcaVontade: 7,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 6
     };
     return poison;
 }
@@ -233,7 +233,7 @@ function PoisonFF() {
         ForcaVontade: 6,
         Saude: 10,
         Divisao: "Duelistas",
-        Posto: 4
+        Posto: 3
     };
     return personagem;
 }

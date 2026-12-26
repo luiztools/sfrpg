@@ -67,7 +67,7 @@ function Caine() {
         ForcaVontade: 6,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 6
     };
     return npc;
 }

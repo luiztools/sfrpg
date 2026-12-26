@@ -17,7 +17,7 @@ function HugoSF4() {
         Equipe: "Huge Wrestling Association",
         Time: "Nenhum",
         Forca: 7,
-        Destreza: 2,
+        Destreza: 3,
         Vigor: 7,
         Carisma: 2,
         Manipulacao: 3,
@@ -46,15 +46,15 @@ function HugoSF4() {
         Antecedentes: antecedentes,
         Soco: 5,
         Chute: 5,
-        Bloqueio: 4,
+        Bloqueio: 5,
         Apresamento: 7,
-        Esportes: 4,
-        Foco: 2,
+        Esportes: 5,
+        Foco: 5,
         ManobrasEspeciais: "Jump, Foot Sweep, Throw, Air Throw, Suplex, Air Suplex, Back Breaker, Siberian Bear Crusher, Haymaker, Ear Pop, Pile Driver, Spinning Pile Driver, Bear Hug, Flying Tackle, Air Smash, Face Slam, Hyper Tackle, Spinning Back Fist, Banishing Flat",
         Combos: "Throw para Air Throw, Throw para Air Suplex, Air Suplex para Back Breaker, Jab para Haymaker (Dizzy), Flying Tackle para Face Slam (Dizzy), Bloqueio para Spinning Pile Driver",
         Gloria: 6,
         Honra: 5,
-        Chi: 3,
+        Chi: 7,
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Tradicional",
@@ -121,7 +121,7 @@ function HugoFF() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Tradicional",
-        Posto: 7
+        Posto: 5
     };
     return hugo;
 }

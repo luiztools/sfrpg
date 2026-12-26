@@ -59,7 +59,7 @@ function DamnD() {
         ForcaVontade: 7,
         Saude: 15,
         Divisao: "Estilo Livre",
-        Posto: 4
+        Posto: 5
     };
     return npc;
 }

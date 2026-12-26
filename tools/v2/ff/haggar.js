@@ -70,7 +70,7 @@ function HaggarFF3() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 8
+        Posto: 6
     };
     return haggar;
 }
@@ -132,10 +132,10 @@ function Haggar() {
         NovosConhecimentos: conhecimentos,
         Antecedentes: antecedentes,
         Soco: 4,
-        Chute: 2,
-        Bloqueio: 1,
+        Chute: 4,
+        Bloqueio: 4,
         Apresamento: 4,
-        Esportes: 3,
+        Esportes: 4,
         Foco: 0,
         ManobrasEspeciais: "Pile Driver, Suplex, Jump, Spinning Clothesline, Head Butt, Throw, Haymaker, Head Butt Hold",
         Combos: "Jab para Suplex",
@@ -143,9 +143,9 @@ function Haggar() {
         Honra: 3,
         Chi: 1,
         ForcaVontade: 9,
-        Saude: 12,
+        Saude: 14,
         Divisao: "Tradicional",
-        Posto: 3
+        Posto: 4
     };
     return haggar;
 }

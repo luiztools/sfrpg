@@ -51,12 +51,12 @@ function Maki() {
         Misterios: 3,
         Estilos: 3,
         Antecedentes: antecedentes,
-        Soco: 4,
-        Chute: 5,
-        Bloqueio: 3,
+        Soco: 3,
+        Chute: 4,
+        Bloqueio: 2,
         Apresamento: 3,
-        Esportes: 5,
-        Foco: 1,
+        Esportes: 4,
+        Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Wall Spring, Throw, Air Smash, Handstand Kick, Flying Thrust Kick, Knee Basher, Slide Kick, Kippup",
@@ -64,10 +64,10 @@ function Maki() {
         Gloria: 5,
         Honra: 6,
         Chi: 5,
-        ForcaVontade: 7,
-        Saude: 17,
+        ForcaVontade: 3,
+        Saude: 13,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 4
     };
     return maki;
 }

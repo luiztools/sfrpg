@@ -46,10 +46,10 @@
         Misterios: 4,
         Estilos: 0,
         Antecedentes: antecedentes,
-        Soco: 3,
+        Soco: 5,
         Chute: 5,
         Bloqueio: 5,
-        Apresamento: 3,
+        Apresamento: 4,
         Esportes: 5,
         Foco: 0,
         NovasTecnicas: tecnicas,
@@ -60,10 +60,10 @@
         Gloria: 4,
         Honra: 6,
         Chi: 2,
-        ForcaVontade: 8,
+        ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
 }
 

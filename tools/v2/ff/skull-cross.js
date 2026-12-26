@@ -620,11 +620,11 @@ function Hunter() {
         Combos: "",
         Gloria: 1,
         Honra: 0,
-        Chi: 2,
+        Chi: 1,
         ForcaVontade: 5,
         Saude: 10,
         Divisao: "Duelistas",
-        Posto: 2
+        Posto: 1
     };
     return personagem;
 }
@@ -763,7 +763,7 @@ function May() {
         ForcaVontade: 2,
         Saude: 6,
         Divisao: "Duelistas",
-        Posto: 2
+        Posto: 1
     };
     return personagem;
 }

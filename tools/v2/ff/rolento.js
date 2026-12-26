@@ -90,8 +90,8 @@ function RolentoSF4() {
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Armas de Fogo", 5);
-    tecnicas[1] = newCaracteristica("Faca", 5);
-    tecnicas[2] = newCaracteristica("Arremesso", 5);
+    tecnicas[1] = newCaracteristica("Faca", 4);
+    tecnicas[2] = newCaracteristica("Arremesso", 4);
     tecnicas[3] = newCaracteristica("Bastão", 5);
 
     const armas = [];
@@ -141,11 +141,11 @@ function RolentoSF4() {
         Estilos: 4,
         Antecedentes: antecedentes,
         Soco: 3,
-        Chute: 5,
-        Bloqueio: 4,
-        Apresamento: 5,
+        Chute: 4,
+        Bloqueio: 3,
+        Apresamento: 4,
         Esportes: 4,
-        Foco: 2,
+        Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Foot Sweep, Throw, Air Throw, Power Uppercut, Hundred Hand Slap, Wall Spring, Air Smash",

@@ -141,7 +141,7 @@ function CodySF4() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
     return cody;
 }
@@ -155,7 +155,7 @@ function CodySF5() {
     antecedentes[4] = newCaracteristica("Recursos", 2);
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Faca", 3);
+    tecnicas[0] = newCaracteristica("Faca", 5);
     tecnicas[1] = newCaracteristica("Arremesso", 3);
     tecnicas[2] = newCaracteristica("Bastão", 1);
 

@@ -55,7 +55,7 @@ function GuyFF1() {
         ForcaVontade: 7,
         Saude: 12,
         Divisao: "Tradicional",
-        Posto: 3
+        Posto: 4
     };
     return guy;
 }

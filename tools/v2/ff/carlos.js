@@ -5,7 +5,7 @@ function CarlosFF2() {
     antecedentes[2] = newCaracteristica("Fama", 1);
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Espada", 4);
+    tecnicas[0] = newCaracteristica("Espada", 3);
 
     const armas = [];
     armas[0] = "Katana";
@@ -47,11 +47,11 @@ function CarlosFF2() {
         Misterios: 4,
         Estilos: 5,
         Antecedentes: antecedentes,
-        Soco: 4,
-        Chute: 4,
-        Bloqueio: 4,
-        Apresamento: 4,
-        Esportes: 4,
+        Soco: 3,
+        Chute: 3,
+        Bloqueio: 3,
+        Apresamento: 2,
+        Esportes: 3,
         Foco: 3,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -59,11 +59,11 @@ function CarlosFF2() {
         Combos: "Jab para Strong para Roundhouse (Dizzy); Jab para Strong para Back Roll Throw (Dizzy); Bloqueio para Spinning Clothesline (Dizzy)",
         Gloria: 6,
         Honra: 5,
-        Chi: 7,
-        ForcaVontade: 8,
-        Saude: 18,
+        Chi: 3,
+        ForcaVontade: 4,
+        Saude: 13,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 4
     };
     return carlos;
 }
@@ -133,7 +133,7 @@ function CarlosSF6() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
     return carlos;
 }

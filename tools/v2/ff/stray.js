@@ -64,7 +64,7 @@ function Stray() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 8
+        Posto: 6
     };
     return npc;
 }
