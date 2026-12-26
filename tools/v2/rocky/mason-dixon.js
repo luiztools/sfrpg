@@ -55,7 +55,7 @@ function MasonDixon() {
         ForcaVontade: 7,
         Saude: 13,
         Divisao: "Tradicional",
-        Posto: 4
+        Posto: 5
     };
     return lutador;
 }

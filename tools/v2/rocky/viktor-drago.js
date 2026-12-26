@@ -59,7 +59,7 @@ function ViktorDrago() {
         ForcaVontade: 9,
         Saude: 14,
         Divisao: "Tradicional",
-        Posto: 5
+        Posto: 4
     };
     return lutador;
 }
