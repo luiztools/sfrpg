@@ -65,7 +65,7 @@ function Slice() {
         ForcaVontade: 3,
         Saude: 15,
         Divisao: "Duelistas",
-        Posto: 5
+        Posto: 4
     };
 }
 
@@ -137,7 +137,7 @@ function Slissauro() {
         ForcaVontade: 7,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
 }
 

@@ -31,7 +31,7 @@ Complementa a skill `personagem-sfrpg`: o que estiver lá vale aqui, e estas reg
 
 ## Post do personagem
 
-- **Tag da franquia (obrigatória):** `cadillacs e dinossauros` (`term_taxonomy_id` 336). Capangas (inimigos das págs. 21-27 do ebook) também levam `capanga`.
+- **Tag da franquia (obrigatória):** `cadillacs e dinossauros` (`term_taxonomy_id` 336). Capangas (inimigos das págs. 21-27 do ebook) também levam `capanga`. **Lash Terhune não é capanga** (semichefe, decisão do usuário em 2026-12-26): o post dele não leva a tag `capanga` e o Posto sai do PC.
 - **Botão de planilha:** o genérico `planilha` (anexo 13516), `title="Planilha em Cadillacs &amp; Dinossauros"`, link `_character.php?name=cadillacs/<slug>` (capangas: `cadillacs/mercadores-negros&amp;age=<membro>`).
 - País "Desconhecido" e Nascimento "?" (o jogo e os quadrinhos não informam). Altura e peso só dos quatro heróis (do ebook).
 - Parágrafo `<strong>X em Cadillacs and Dinosaurs (1993):</strong>` com o papel no jogo (nível em que aparece).

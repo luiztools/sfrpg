@@ -482,7 +482,7 @@ function DinoTiranossauroRex() {
         ForcaVontade: 2,
         Saude: 16,
         Divisao: "Livre",
-        Posto: 2
+        Posto: 1
     };
 }
 
