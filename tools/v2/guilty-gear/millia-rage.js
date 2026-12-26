@@ -7,6 +7,69 @@ function MilliaRageGG() {
         Nome: "Millia Rage",
         Estilo: "Kabaddi",
         Escola: "Guilda dos Assassinos",
+        Equipe: "Assassins Guild",
+        Time: "Assassins Guild",
+        Jogador: "NPC",
+        Assinatura: "Isso sim é cabelo estiloso!",
+        Conceito: "Fugitiva",
+        Cronica: "Guilty Gear -Strive-",
+        Forca: 4,
+        Destreza: 7,
+        Vigor: 4,
+        Carisma: 5,
+        Manipulacao: 4,
+        Aparencia: 6,
+        Percepcao: 3,
+        Inteligencia: 3,
+        Raciocinio: 3,
+        Prontidao: 4,
+        Interrogacao: 1,
+        Intimidacao: 2,
+        Perspicacia: 2,
+        Manha: 3,
+        Labia: 3,
+        LutaCega: 2,
+        Conducao: 1,
+        Lideranca: 0,
+        Seguranca: 3,
+        Furtividade: 5,
+        Sobrevivencia: 2,
+        Arena: 3,
+        Computador: 1,
+        Investigacao: 3,
+        Medicina: 3,
+        Misterios: 1,
+        Estilos: 1,
+        Antecedentes: antecedentes,
+        Soco: 5,
+        Chute: 3,
+        Bloqueio: 4,
+        Apresamento: 4,
+        Esportes: 4,
+        Foco: 4,
+        ManobrasEspeciais: "Extendible Limbs, Jump, Power Uppercut, Fireball, Improved Fireball, Bear Hug, Triple Strike, Drunken Monkey Roll, Throw, Suplex, Power Up, Condensed Energy",
+        Combos: "Jab para Triple Strike para Bear Hug (Dizzy)",
+        Gloria: 2,
+        Honra: 6,
+        Chi: 8,
+        ForcaVontade: 8,
+        Saude: 19,
+        Divisao: "Livre",
+        Posto: 8
+    };
+}
+
+function MilliaRageGGGG1() {
+    const antecedentes = [];
+    antecedentes[0] = newCaracteristica("Recursos", 2);
+    antecedentes[1] = newCaracteristica("Contatos", 3);
+
+    return {
+        Nome: "Millia Rage",
+        Estilo: "Kabaddi",
+        Escola: "Guilda dos Assassinos",
+        Equipe: "Assassins Guild",
+        Time: "Assassins Guild",
         Jogador: "NPC",
         Assinatura: "Isso sim é cabelo estiloso!",
         Conceito: "Fugitiva",
@@ -53,8 +116,11 @@ function MilliaRageGG() {
         ForcaVontade: 7,
         Saude: 14,
         Divisao: "Livre",
-        Posto: 5
+        Posto: 7
     };
 }
 
-const npc = calcPC(MilliaRageGG());
+let npc;
+if (getParameterByName('age') === 'gg1') npc = MilliaRageGGGG1();
+else npc = MilliaRageGG();
+npc = calcPC(npc);

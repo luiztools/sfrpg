@@ -8,7 +8,9 @@ function PotemkinGG() {
         Jogador: "NPC",
         Assinatura: "Cara, ele é GRANDE",
         Conceito: "Soldado escravo de Zepp",
-        Cronica: "Guilty Gear",
+        Equipe: "Zepp",
+        Time: "Zepp",
+        Cronica: "Guilty Gear -Strive-",
         Forca: 8,
         Destreza: 3,
         Vigor: 8,
@@ -44,10 +46,10 @@ function PotemkinGG() {
         Esportes: 4,
         Foco: 4,
         ManobrasEspeciais: "Jump, Throw, Suplex, Back Breaker, Monkey Grab Punch, Shockwave, Foot Sweep, Head Butt, Pin, Power Uppercut, Power Up",
-        Combos: "Jab para Jab para Jab (Dizzy), Jab para Head Butt para Back Breaker (Dizzy), Jab para Shockwave, Jab para Foot Sweep para Suplex (Dizzy)",
+        Combos: "Jab para Jab para Jab (Dizzy), Jab para Head Butt para Back Breaker (Dizzy), Jab para Shockwave (Dizzy), Jab para Foot Sweep para Suplex (Dizzy)",
         Gloria: 4,
         Honra: 7,
-        Chi: 7,
+        Chi: 8,
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",
@@ -55,4 +57,66 @@ function PotemkinGG() {
     };
 }
 
-const npc = calcPC(PotemkinGG());
+function PotemkinGGGG1() {
+    const antecedentes = [];
+
+    return {
+        Nome: "Potemkin",
+        Estilo: "Forças Especiais",
+        Escola: "Academia militar de Zepp",
+        Jogador: "NPC",
+        Assinatura: "Cara, ele é GRANDE",
+        Conceito: "Soldado escravo de Zepp",
+        Equipe: "Zepp",
+        Time: "Zepp",
+        Cronica: "Guilty Gear",
+        Forca: 8,
+        Destreza: 3,
+        Vigor: 8,
+        Carisma: 6,
+        Manipulacao: 4,
+        Aparencia: 2,
+        Percepcao: 3,
+        Inteligencia: 4,
+        Raciocinio: 4,
+        Prontidao: 4,
+        Interrogacao: 2,
+        Intimidacao: 6,
+        Perspicacia: 2,
+        Manha: 1,
+        Labia: 1,
+        LutaCega: 1,
+        Conducao: 2,
+        Lideranca: 2,
+        Seguranca: 1,
+        Furtividade: 1,
+        Sobrevivencia: 4,
+        Arena: 3,
+        Computador: 3,
+        Investigacao: 1,
+        Medicina: 1,
+        Misterios: 0,
+        Estilos: 2,
+        Antecedentes: antecedentes,
+        Soco: 6,
+        Chute: 4,
+        Bloqueio: 4,
+        Apresamento: 6,
+        Esportes: 4,
+        Foco: 2,
+        ManobrasEspeciais: "Jump, Throw, Suplex, Back Breaker, Monkey Grab Punch, Shockwave, Foot Sweep, Head Butt, Pin, Power Uppercut, Power Up",
+        Combos: "Jab para Jab para Jab (Dizzy), Jab para Head Butt para Back Breaker (Dizzy), Jab para Shockwave, Jab para Foot Sweep para Suplex (Dizzy)",
+        Gloria: 4,
+        Honra: 7,
+        Chi: 7,
+        ForcaVontade: 9,
+        Saude: 19,
+        Divisao: "Livre",
+        Posto: 8
+    };
+}
+
+let npc;
+if (getParameterByName('age') === 'gg1') npc = PotemkinGGGG1();
+else npc = PotemkinGG();
+npc = calcPC(npc);

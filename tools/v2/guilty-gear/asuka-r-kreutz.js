@@ -1,0 +1,62 @@
+function AsukaKreutzGGS() {
+    const antecedentes = [];
+    antecedentes[0] = newCaracteristica("Fama", 5);
+    antecedentes[1] = newCaracteristica("Contatos", 4);
+    antecedentes[2] = newCaracteristica("Paranormal", 5);
+
+    return {
+        Nome: "Asuka R. Kreutz",
+        Estilo: "Soul Power",
+        Escola: "Autodidata",
+        Jogador: "NPC",
+        Assinatura: "O Tomo e os feitiços Metron",
+        Conceito: "Criador dos Gears",
+        Cronica: "Guilty Gear -Strive-",
+        Forca: 2,
+        Destreza: 4,
+        Vigor: 5,
+        Carisma: 4,
+        Manipulacao: 5,
+        Aparencia: 4,
+        Percepcao: 7,
+        Inteligencia: 10,
+        Raciocinio: 8,
+        Prontidao: 3,
+        Interrogacao: 1,
+        Intimidacao: 1,
+        Perspicacia: 6,
+        Manha: 0,
+        Labia: 3,
+        LutaCega: 2,
+        Conducao: 2,
+        Lideranca: 4,
+        Seguranca: 3,
+        Furtividade: 3,
+        Sobrevivencia: 1,
+        Arena: 0,
+        Computador: 7,
+        Investigacao: 5,
+        Medicina: 5,
+        Misterios: 9,
+        Estilos: 3,
+        Antecedentes: antecedentes,
+        NovosConhecimentos: [newCaracteristica("Ciências", 7)],
+        Soco: 2,
+        Chute: 2,
+        Bloqueio: 5,
+        Apresamento: 2,
+        Esportes: 3,
+        Foco: 9,
+        ManobrasEspeciais: "Jump, Levitation, Yoga Teleport, Fireball, Improved Fireball, Repeating Fireball, Flying Fireball, Ground Fireball, Shinkuu Hadouken, Ice Blast, Shock Treatment, Lightning Bolt, Thunderclap, Elemental Explosion, Chi Push, Telekinesis, Psycho Shield, Telepathy, Regeneration, Power Up, Condensed Energy",
+        Combos: "Fireball para Lightning Bolt (Dizzy), Ice Blast para Shinkuu Hadouken",
+        Gloria: 7,
+        Honra: 5,
+        Chi: 10,
+        ForcaVontade: 10,
+        Saude: 19,
+        Divisao: "Livre",
+        Posto: 10,
+    };
+}
+
+const npc = calcPC(AsukaKreutzGGS());

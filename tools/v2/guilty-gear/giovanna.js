@@ -1,0 +1,61 @@
+function GiovannaGGS() {
+    const antecedentes = [];
+    antecedentes[0] = newCaracteristica("Criatura Sobrenatural", 2);
+    antecedentes[1] = newCaracteristica("Contatos", 4);
+    antecedentes[2] = newCaracteristica("Aliados", 3);
+
+    return {
+        Nome: "Giovanna",
+        Estilo: "Capoeira",
+        Escola: "Serviço secreto dos Estados Unidos",
+        Jogador: "NPC",
+        Assinatura: "O espírito lobo Rei",
+        Conceito: "Agente do serviço secreto",
+        Cronica: "Guilty Gear -Strive-",
+        Forca: 4,
+        Destreza: 6,
+        Vigor: 5,
+        Carisma: 4,
+        Manipulacao: 2,
+        Aparencia: 5,
+        Percepcao: 5,
+        Inteligencia: 3,
+        Raciocinio: 5,
+        Prontidao: 4,
+        Interrogacao: 2,
+        Intimidacao: 2,
+        Perspicacia: 3,
+        Manha: 2,
+        Labia: 2,
+        LutaCega: 3,
+        Conducao: 3,
+        Lideranca: 1,
+        Seguranca: 4,
+        Furtividade: 3,
+        Sobrevivencia: 3,
+        Arena: 0,
+        Computador: 1,
+        Investigacao: 3,
+        Medicina: 1,
+        Misterios: 2,
+        Estilos: 3,
+        Antecedentes: antecedentes,
+        Soco: 3,
+        Chute: 6,
+        Bloqueio: 4,
+        Apresamento: 3,
+        Esportes: 5,
+        Foco: 4,
+        ManobrasEspeciais: "Jump, Kippup, Backflip, Double Hit Kick, Slide Kick, Handstand Kick, Cartwheel Kick, Reverse Frontal Kick, Wheel Kick, Backflip Kick, Flash Kick, Dive Kick, Hurricane Kick, Air Hurricane Kick, Throw, Air Throw, Power Uppercut, Power Up",
+        Combos: "Slide Kick para Flash Kick (Dizzy), Short para Forward",
+        Gloria: 3,
+        Honra: 6,
+        Chi: 8,
+        ForcaVontade: 8,
+        Saude: 18,
+        Divisao: "Duelistas",
+        Posto: 8,
+    };
+}
+
+const npc = calcPC(GiovannaGGS());

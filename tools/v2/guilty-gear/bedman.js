@@ -1,0 +1,62 @@
+function BedmanXrd() {
+    const antecedentes = [];
+    antecedentes[0] = newCaracteristica("Paranormal", 5);
+    antecedentes[1] = newCaracteristica("Artefato (Cama de Bedman)", 3);
+    antecedentes[2] = newCaracteristica("Aliados", 3);
+
+    return {
+        Nome: "Romeo \"Bedman\" Neumann",
+        Estilo: "Soul Power",
+        Escola: "Autodidata",
+        Jogador: "NPC",
+        Assinatura: "A cama mecânica e os selos de déjà vu",
+        Conceito: "Gênio que luta dormindo",
+        Cronica: "Guilty Gear Xrd",
+        Forca: 5,
+        Destreza: 5,
+        Vigor: 5,
+        Carisma: 2,
+        Manipulacao: 4,
+        Aparencia: 2,
+        Percepcao: 7,
+        Inteligencia: 8,
+        Raciocinio: 7,
+        Prontidao: 4,
+        Interrogacao: 3,
+        Intimidacao: 3,
+        Perspicacia: 5,
+        Manha: 2,
+        Labia: 3,
+        LutaCega: 3,
+        Conducao: 0,
+        Lideranca: 1,
+        Seguranca: 3,
+        Furtividade: 1,
+        Sobrevivencia: 0,
+        Arena: 0,
+        Computador: 3,
+        Investigacao: 4,
+        Medicina: 3,
+        Misterios: 5,
+        Estilos: 3,
+        Antecedentes: antecedentes,
+        Artefatos: { "Cama de Bedman": "Flight" },
+        Soco: 3,
+        Chute: 2,
+        Bloqueio: 3,
+        Apresamento: 2,
+        Esportes: 4,
+        Foco: 6,
+        ManobrasEspeciais: "Jump, Fireball, Improved Fireball, Flying Fireball, Flying Body Spear, Thunderstrike, Elemental Explosion, Shock Treatment, Record, Yoga Teleport, Telepathy, Mind Reading, Telekinesis, Psycho Shield, Psychic Vise, Mind Control, Chi Push, Power Up, Condensed Energy",
+        Combos: "Fireball para Thunderstrike (Dizzy), Record para Fireball",
+        Gloria: 5,
+        Honra: 0,
+        Chi: 10,
+        ForcaVontade: 8,
+        Saude: 18,
+        Divisao: "Duelistas",
+        Posto: 9,
+    };
+}
+
+const npc = calcPC(BedmanXrd());

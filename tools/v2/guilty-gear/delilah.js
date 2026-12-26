@@ -1,0 +1,62 @@
+function DelilahGGS() {
+    const antecedentes = [];
+    antecedentes[0] = newCaracteristica("Paranormal", 5);
+    antecedentes[1] = newCaracteristica("Artefato (Cama de Bedman)", 3);
+    antecedentes[2] = newCaracteristica("Aliados", 4);
+
+    return {
+        Nome: "Delilah",
+        Estilo: "Soul Power",
+        Escola: "Autodidata",
+        Jogador: "NPC",
+        Assinatura: "A cama de Bedman",
+        Conceito: "Irmã de Bedman",
+        Cronica: "Guilty Gear -Strive-",
+        Forca: 4,
+        Destreza: 4,
+        Vigor: 5,
+        Carisma: 3,
+        Manipulacao: 3,
+        Aparencia: 4,
+        Percepcao: 6,
+        Inteligencia: 8,
+        Raciocinio: 5,
+        Prontidao: 3,
+        Interrogacao: 1,
+        Intimidacao: 1,
+        Perspicacia: 3,
+        Manha: 1,
+        Labia: 2,
+        LutaCega: 2,
+        Conducao: 0,
+        Lideranca: 0,
+        Seguranca: 2,
+        Furtividade: 3,
+        Sobrevivencia: 1,
+        Arena: 0,
+        Computador: 3,
+        Investigacao: 3,
+        Medicina: 2,
+        Misterios: 4,
+        Estilos: 2,
+        Antecedentes: antecedentes,
+        Artefatos: { "Cama de Bedman": "Flight" },
+        Soco: 3,
+        Chute: 2,
+        Bloqueio: 5,
+        Apresamento: 2,
+        Esportes: 4,
+        Foco: 6,
+        ManobrasEspeciais: "Jump, Flying Body Spear, Thunderstrike, Fireball, Improved Fireball, Flying Fireball, Shinkuu Hadouken, Elemental Explosion, Shock Treatment, Record, Yoga Teleport, Telepathy, Telekinesis, Psycho Shield, Psychic Vise, Power Up, Condensed Energy",
+        Combos: "Fireball para Thunderstrike (Dizzy), Record para Fireball",
+        Gloria: 3,
+        Honra: 5,
+        Chi: 10,
+        ForcaVontade: 9,
+        Saude: 18,
+        Divisao: "Duelistas",
+        Posto: 9,
+    };
+}
+
+const npc = calcPC(DelilahGGS());
