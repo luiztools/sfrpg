@@ -52,7 +52,7 @@ function Crane() {
         Bloqueio: 5,
         Apresamento: 4,
         Esportes: 5,
-        Foco: 0,
+        Foco: 3,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Dragon Punch, Hair Throw, Haymaker, Jump, Kippup, Monkey Grab Punch, Power Uppercut, Rekka Ken, Throw, Whirlwind Kick",
@@ -61,7 +61,7 @@ function Crane() {
         Honra: 7,
         Chi: 6,
         ForcaVontade: 8,
-        Saude: 16,
+        Saude: 17,
         Divisao: "Duelistas",
         Posto: 7
     };

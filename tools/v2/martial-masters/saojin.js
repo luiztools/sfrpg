@@ -54,7 +54,7 @@ function Saojin() {
         Bloqueio: 4,
         Apresamento: 4,
         Esportes: 5,
-        Foco: 2,
+        Foco: 3,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Air Smash, Brain Cracker, Buffalo Punch, Deflecting Punch, Haymaker, Jump, Musical Accompaniment, Power Uppercut, Punch Defense, Spinning Back Fist, Spinning Knuckle, Throw",
@@ -63,7 +63,7 @@ function Saojin() {
         Honra: 8,
         Chi: 5,
         ForcaVontade: 7,
-        Saude: 16,
+        Saude: 20,
         Divisao: "Duelistas",
         Posto: 7
     };

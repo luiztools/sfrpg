@@ -53,12 +53,12 @@ function MonkeyBoy() {
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Backflip, Brain Cracker, Ducking Fierce, Elbow Smash, Flying Body Spear, Jump, Kippup, Lunging Punch, Slide Kick",
-        Combos: "Flying Body Spear para Elbow Smash para Ducking Fierce (Dizzy), Lunging Punch para Elbow Smash para Ducking Fierce (Dizzy)",
+        Combos: "Flying Body Spear para Elbow Smash para Ducking Fierce (Dizzy), Lunging Punch para Elbow Smash para Ducking Fierce (Dizzy), Backflip para Arremesso",
         Gloria: 6,
         Honra: 6,
         Chi: 4,
         ForcaVontade: 8,
-        Saude: 16,
+        Saude: 20,
         Divisao: "Livre",
         Posto: 7
     };

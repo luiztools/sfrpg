@@ -46,14 +46,14 @@ function Reika() {
         Bloqueio: 5,
         Apresamento: 4,
         Esportes: 5,
-        Foco: 3,
+        Foco: 5,
         ManobrasEspeciais: "Air Smash, Double Dread Kick, Double Hit Kick, Fireball, Jump, Kippup, Monkey Grab Punch, Rekka Ken, Scissor Kick, Throw",
         Combos: "Double Dread Kick para Scissor Kick (Dizzy), Rekka Ken para Throw para Air Smash (Dizzy)",
         Gloria: 6,
         Honra: 8,
-        Chi: 7,
-        ForcaVontade: 7,
-        Saude: 16,
+        Chi: 9,
+        ForcaVontade: 8,
+        Saude: 20,
         Divisao: "Livre",
         Posto: 7
     };

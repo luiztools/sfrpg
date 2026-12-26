@@ -49,14 +49,14 @@ function Scorpion() {
         Bloqueio: 4,
         Apresamento: 3,
         Esportes: 5,
-        Foco: 2,
+        Foco: 3,
         ManobrasEspeciais: "Backflip, Cobra Charm, Double Hit Kick, Foot Sweep, Handstand Kick, Jump, Kick Defense, Kippup, Lightning Leg, Spinning Back Fist, Spinning Foot Sweep, Throw, Tumbling Attack, Wall Spring",
         Combos: "Double Hit Kick para Handstand Kick para Lightning Leg (Dizzy), Wall Spring para Tumbling Attack para Spinning Foot Sweep (Dizzy)",
         Gloria: 7,
         Honra: 3,
         Chi: 5,
         ForcaVontade: 9,
-        Saude: 16,
+        Saude: 20,
         Divisao: "Livre",
         Posto: 7
     };

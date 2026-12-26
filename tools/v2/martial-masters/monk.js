@@ -51,9 +51,9 @@ function Monk() {
         Combos: "Air Smash para Haymaker para Shockwave (Dizzy), San He para Repeating Fireball (Dizzy)",
         Gloria: 8,
         Honra: 7,
-        Chi: 8,
-        ForcaVontade: 8,
-        Saude: 17,
+        Chi: 10,
+        ForcaVontade: 10,
+        Saude: 20,
         Divisao: "Livre",
         Posto: 8
     };
