@@ -50,7 +50,7 @@ function SasquatchDS() {
         Soco: 5,
         Chute: 4,
         Bloqueio: 4,
-        Apresamento: 4,
+        Apresamento: 5,
         Esportes: 4,
         Foco: 5,
         ManobrasEspeciais: "Drunken Monkey Roll, Ice Blast, Dankukyaku, Lightning Leg, Wall, Elemental Rage, Turn Punch, Improved Ice Blast, Ice Ground, Hyper Tackle, Jump, Throw, Back Breaker, Bite, Power Uppercut, Pile Driver, Toughskin, Stone, Aurora Execution",
@@ -59,7 +59,7 @@ function SasquatchDS() {
         Honra: 7,
         Chi: 8,
         ForcaVontade: 8,
-        Saude: 17,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };

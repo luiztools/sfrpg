@@ -50,7 +50,7 @@ function TalbainDS() {
         Antecedentes: antecedentes,
         Soco: 5,
         Chute: 5,
-        Bloqueio: 2,
+        Bloqueio: 4,
         Apresamento: 4,
         Esportes: 4,
         Foco: 5,
@@ -133,7 +133,7 @@ function TalbainHumano() {
         ForcaVontade: 7,
         Saude: 16,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 6
     };
 }
 

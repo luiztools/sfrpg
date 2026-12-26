@@ -114,8 +114,8 @@ function PhobosDS() {
         Misterios: 0,
         Estilos: 0,
         Antecedentes: antecedentes,
-        Soco: 1,
-        Chute: 1,
+        Soco: 0,
+        Chute: 0,
         Bloqueio: 2,
         Apresamento: 1,
         Esportes: 2,
@@ -130,7 +130,7 @@ function PhobosDS() {
         ForcaVontade: 5,
         Saude: 8,
         Divisao: "Livre",
-        Posto: 2
+        Posto: 1
     };
 }
 
