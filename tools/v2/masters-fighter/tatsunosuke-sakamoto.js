@@ -69,7 +69,7 @@ function TatsunosukeSakamoto() {
         ForcaVontade: 3,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 5
     };
 }
 

@@ -61,7 +61,7 @@ function TakuyaKitazawa() {
         ForcaVontade: 7,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 8
+        Posto: 7
     };
 }
 

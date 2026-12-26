@@ -68,7 +68,7 @@ function KainZahart() {
         ForcaVontade: 10,
         Saude: 19,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 7
     };
 }
 

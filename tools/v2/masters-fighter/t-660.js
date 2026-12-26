@@ -63,7 +63,7 @@ function T660() {
         ForcaVontade: 7,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 6
     };
 }
 
