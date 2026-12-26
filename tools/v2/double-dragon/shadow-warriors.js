@@ -123,7 +123,7 @@ function Roper() {
         Misterios: 0,
         Estilos: 0,
         Antecedentes: antecedentes,
-        Soco: 3,
+        Soco: 2,
         Chute: 1,
         Bloqueio: 1,
         Apresamento: 1,

@@ -66,7 +66,7 @@ function ChinSeimei() {
     antecedentes[2] = newCaracteristica("Aliados", 2);
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Garra", 4);
+    tecnicas[0] = newCaracteristica("Garra", 5);
 
     const armas = [];
     armas[0] = "Bagh Nakh";
@@ -112,7 +112,7 @@ function ChinSeimei() {
         Bloqueio: 4,
         Apresamento: 3,
         Esportes: 4,
-        Foco: 1,
+        Foco: 2,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Reaping Palm, Hurricane Kick, Foot Sweep, Throw, Jump",
@@ -196,7 +196,7 @@ function ChinTaimei() {
         ForcaVontade: 5,
         Saude: 14,
         Divisao: "Duelistas",
-        Posto: 5
+        Posto: 3
     };
 }
 

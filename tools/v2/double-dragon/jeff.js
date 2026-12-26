@@ -7,7 +7,7 @@ function Jeff() {
     antecedentes[4] = newCaracteristica("Recursos", 1);
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Faca", 2);
+    tecnicas[0] = newCaracteristica("Faca", 3);
 
     const armas = [];
     armas[0] = "Faca";
@@ -50,8 +50,8 @@ function Jeff() {
         Misterios: 0,
         Estilos: 4,
         Antecedentes: antecedentes,
-        Soco: 3,
-        Chute: 3,
+        Soco: 4,
+        Chute: 4,
         Bloqueio: 3,
         Apresamento: 1,
         Esportes: 4,
@@ -64,7 +64,7 @@ function Jeff() {
         Honra: 3,
         Chi: 3,
         ForcaVontade: 5,
-        Saude: 13,
+        Saude: 14,
         Divisao: "Duelistas",
         Posto: 4
     };

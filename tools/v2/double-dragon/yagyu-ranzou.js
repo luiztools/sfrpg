@@ -7,7 +7,7 @@ function YagyuRanzou() {
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 5);
-    tecnicas[1] = newCaracteristica("Arremesso", 4);
+    tecnicas[1] = newCaracteristica("Arremesso", 5);
 
     const armas = [];
     armas[0] = "Ninjato";
@@ -64,7 +64,7 @@ function YagyuRanzou() {
         Honra: 2,
         Chi: 6,
         ForcaVontade: 6,
-        Saude: 16,
+        Saude: 17,
         Divisao: "Duelistas",
         Posto: 7
     };

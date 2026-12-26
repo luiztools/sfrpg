@@ -44,7 +44,7 @@ function OyamaBrothers() {
         Chute: 5,
         Bloqueio: 5,
         Apresamento: 3,
-        Esportes: 4,
+        Esportes: 5,
         Foco: 0,
         ManobrasEspeciais: "Hurricane Kick, Flying Kick, Elbow Smash, Throw, Back Roll Throw, Foot Sweep, Jump",
         Combos: "Jump para Flying Kick, Elbow Smash para Foot Sweep, Back Roll Throw para Back Roll Throw",

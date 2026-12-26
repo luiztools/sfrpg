@@ -44,9 +44,9 @@ function TioMatin() {
         Misterios: 0,
         Estilos: 2,
         Antecedentes: antecedentes,
-        Soco: 4,
-        Chute: 2,
-        Bloqueio: 4,
+        Soco: 5,
+        Chute: 3,
+        Bloqueio: 5,
         Apresamento: 5,
         Esportes: 3,
         Foco: 0,
@@ -57,7 +57,7 @@ function TioMatin() {
         Honra: 7,
         Chi: 3,
         ForcaVontade: 7,
-        Saude: 14,
+        Saude: 16,
         Divisao: "Livre",
         Posto: 5
     };

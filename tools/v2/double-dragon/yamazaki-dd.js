@@ -42,11 +42,11 @@ function Yamazaki() {
         Misterios: 0,
         Estilos: 2,
         Antecedentes: antecedentes,
-        Soco: 3,
-        Chute: 3,
+        Soco: 2,
+        Chute: 2,
         Bloqueio: 2,
         Apresamento: 1,
-        Esportes: 4,
+        Esportes: 3,
         Foco: 0,
         ManobrasEspeciais: "Knife Hand Strike, Flying Kick, Jump",
         Combos: "Jump para Knife Hand Strike",
@@ -56,7 +56,7 @@ function Yamazaki() {
         ForcaVontade: 4,
         Saude: 9,
         Divisao: "Tradicional",
-        Posto: 2
+        Posto: 1
     };
 }
 

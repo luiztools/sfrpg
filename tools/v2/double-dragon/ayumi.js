@@ -5,7 +5,7 @@ function Ayumi() {
     antecedentes[2] = newCaracteristica("Contatos", 1);
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Arremesso", 2);
+    tecnicas[0] = newCaracteristica("Arremesso", 1);
 
     const armas = [];
     armas[0] = "Shuriken";
@@ -49,23 +49,23 @@ function Ayumi() {
         Misterios: 1,
         Estilos: 1,
         Antecedentes: antecedentes,
-        Soco: 2,
-        Chute: 2,
-        Bloqueio: 2,
+        Soco: 1,
+        Chute: 1,
+        Bloqueio: 1,
         Apresamento: 1,
-        Esportes: 3,
-        Foco: 2,
+        Esportes: 2,
+        Foco: 1,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Flying Kick, Jump",
         Combos: "",
         Gloria: 1,
         Honra: 1,
-        Chi: 5,
+        Chi: 3,
         ForcaVontade: 3,
         Saude: 9,
         Divisao: "Duelistas",
-        Posto: 2
+        Posto: 1
     };
 }
 

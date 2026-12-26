@@ -66,7 +66,7 @@ function LadyOkada() {
         ForcaVontade: 7,
         Saude: 15,
         Divisao: "Duelistas",
-        Posto: 6
+        Posto: 4
     };
 }
 

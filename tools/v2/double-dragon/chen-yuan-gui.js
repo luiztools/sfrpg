@@ -65,7 +65,7 @@ function ChenYuanGui() {
         ForcaVontade: 3,
         Saude: 9,
         Divisao: "Duelistas",
-        Posto: 2
+        Posto: 1
     };
 }
 

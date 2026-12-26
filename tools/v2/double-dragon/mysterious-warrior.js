@@ -44,10 +44,10 @@ function MysteriousWarrior() {
         Antecedentes: antecedentes,
         Soco: 5,
         Chute: 5,
-        Bloqueio: 4,
-        Apresamento: 2,
-        Esportes: 4,
-        Foco: 5,
+        Bloqueio: 5,
+        Apresamento: 4,
+        Esportes: 5,
+        Foco: 6,
         ManobrasEspeciais: "Ashura Senku, Soul Illusion, Fireball, Mind Control, Dragon Punch, Hurricane Kick, Flying Kick, Double Hit Kick, Elbow Smash, Foot Sweep, Jump",
         Combos: "Jump para Flying Kick, Double Hit Kick para Hurricane Kick, Fireball para Fireball",
         Gloria: 4,
@@ -113,7 +113,7 @@ function Doppelganger() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 5
     };
 }
 

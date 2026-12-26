@@ -62,7 +62,7 @@ function Casey() {
         Combos: "Jump para Flying Kick, Backflip para Reverse Frontal Kick",
         Gloria: 6,
         Honra: 2,
-        Chi: 5,
+        Chi: 6,
         ForcaVontade: 9,
         Saude: 19,
         Divisao: "Livre",

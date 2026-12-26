@@ -41,11 +41,11 @@ function Bolo() {
         Misterios: 0,
         Estilos: 0,
         Antecedentes: antecedentes,
-        Soco: 3,
-        Chute: 3,
-        Bloqueio: 3,
-        Apresamento: 2,
-        Esportes: 3,
+        Soco: 2,
+        Chute: 2,
+        Bloqueio: 1,
+        Apresamento: 1,
+        Esportes: 2,
         Foco: 0,
         ManobrasEspeciais: "Power Uppercut, Double Hit Kick, Throw, Jump",
         Combos: "Movimento para Power Uppercut",
@@ -53,9 +53,9 @@ function Bolo() {
         Honra: 0,
         Chi: 1,
         ForcaVontade: 4,
-        Saude: 10,
+        Saude: 9,
         Divisao: "Livre",
-        Posto: 2
+        Posto: 1
     };
 }
 

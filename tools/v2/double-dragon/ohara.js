@@ -4,7 +4,7 @@ function OHara() {
     antecedentes[1] = newCaracteristica("Aliados", 1);
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Arremesso", 2);
+    tecnicas[0] = newCaracteristica("Arremesso", 1);
 
     const armas = [];
     armas[0] = "Barril";
@@ -48,11 +48,11 @@ function OHara() {
         Misterios: 0,
         Estilos: 0,
         Antecedentes: antecedentes,
-        Soco: 4,
-        Chute: 2,
-        Bloqueio: 2,
-        Apresamento: 2,
-        Esportes: 2,
+        Soco: 3,
+        Chute: 1,
+        Bloqueio: 1,
+        Apresamento: 1,
+        Esportes: 1,
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -62,9 +62,9 @@ function OHara() {
         Honra: 0,
         Chi: 1,
         ForcaVontade: 4,
-        Saude: 10,
+        Saude: 9,
         Divisao: "Livre",
-        Posto: 2
+        Posto: 1
     };
 }
 

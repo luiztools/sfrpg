@@ -7,7 +7,7 @@ function Kikucho() {
     antecedentes[4] = newCaracteristica("Fama", 1);
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Espada", 4);
+    tecnicas[0] = newCaracteristica("Espada", 5);
 
     const armas = [];
     armas[0] = "Katana";

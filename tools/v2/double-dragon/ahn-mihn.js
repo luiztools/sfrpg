@@ -41,8 +41,8 @@ function Ahn() {
         Misterios: 0,
         Estilos: 2,
         Antecedentes: antecedentes,
-        Soco: 3,
-        Chute: 4,
+        Soco: 4,
+        Chute: 5,
         Bloqueio: 3,
         Apresamento: 1,
         Esportes: 5,
@@ -53,7 +53,7 @@ function Ahn() {
         Honra: 1,
         Chi: 4,
         ForcaVontade: 4,
-        Saude: 13,
+        Saude: 14,
         Divisao: "Livre",
         Posto: 4
     };
@@ -103,7 +103,7 @@ function Mihn() {
         Estilos: 2,
         Antecedentes: antecedentes,
         Soco: 3,
-        Chute: 4,
+        Chute: 5,
         Bloqueio: 3,
         Apresamento: 2,
         Esportes: 5,
@@ -114,7 +114,7 @@ function Mihn() {
         Honra: 0,
         Chi: 3,
         ForcaVontade: 4,
-        Saude: 13,
+        Saude: 14,
         Divisao: "Livre",
         Posto: 4
     };

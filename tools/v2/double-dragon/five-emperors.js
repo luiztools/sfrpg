@@ -179,7 +179,7 @@ function David() {
         Combos: "Jump para Flying Kick, Foot Sweep para Spinning Clothesline",
         Gloria: 3,
         Honra: 2,
-        Chi: 8,
+        Chi: 7,
         ForcaVontade: 8,
         Saude: 15,
         Divisao: "Livre",

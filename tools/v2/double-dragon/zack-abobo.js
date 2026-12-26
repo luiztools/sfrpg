@@ -44,7 +44,7 @@ function ZackAbobo() {
         Soco: 3,
         Chute: 2,
         Bloqueio: 3,
-        Apresamento: 4,
+        Apresamento: 5,
         Esportes: 3,
         Foco: 2,
         ManobrasEspeciais: "Buffalo Punch, Power Uppercut, Head Butt, Foot Sweep, Throw, Bear Hug, Suplex, Pile Driver, Jump, Air Smash, Grappling Defense",

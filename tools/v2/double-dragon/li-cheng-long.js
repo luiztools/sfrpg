@@ -5,7 +5,7 @@ function LiChengLong() {
     antecedentes[2] = newCaracteristica("Apoio", 1);
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Bastão", 2);
+    tecnicas[0] = newCaracteristica("Bastão", 3);
 
     const armas = [];
     armas[0] = "Tonfa";
@@ -48,9 +48,9 @@ function LiChengLong() {
         Antecedentes: antecedentes,
         Soco: 5,
         Chute: 5,
-        Bloqueio: 4,
+        Bloqueio: 5,
         Apresamento: 2,
-        Esportes: 4,
+        Esportes: 5,
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -58,9 +58,9 @@ function LiChengLong() {
         Combos: "Jump para Flying Kick, Double Hit Kick para Spinning Back Fist, Foot Sweep para Double Hit Kick",
         Gloria: 4,
         Honra: 5,
-        Chi: 5,
+        Chi: 6,
         ForcaVontade: 6,
-        Saude: 16,
+        Saude: 17,
         Divisao: "Duelistas",
         Posto: 6
     };

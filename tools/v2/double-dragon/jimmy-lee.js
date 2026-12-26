@@ -44,8 +44,8 @@ function JimmyLee() {
         Estilos: 5,
         Antecedentes: antecedentes,
         Soco: 5,
-        Chute: 5,
-        Bloqueio: 4,
+        Chute: 6,
+        Bloqueio: 5,
         Apresamento: 4,
         Esportes: 4,
         Foco: 5,
@@ -55,7 +55,7 @@ function JimmyLee() {
         Honra: 8,
         Chi: 9,
         ForcaVontade: 9,
-        Saude: 18,
+        Saude: 20,
         Divisao: "Livre",
         Posto: 9
     };
@@ -106,7 +106,7 @@ function JimmyLee87() {
         Soco: 4,
         Chute: 5,
         Bloqueio: 3,
-        Apresamento: 2,
+        Apresamento: 3,
         Esportes: 4,
         Foco: 0,
         ManobrasEspeciais: "Elbow Smash, Flying Kick, Hurricane Kick, Foot Sweep, Throw, Jump",

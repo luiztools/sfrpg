@@ -47,7 +47,7 @@ function Gibson() {
         Misterios: 0,
         Estilos: 0,
         Antecedentes: antecedentes,
-        Soco: 3,
+        Soco: 2,
         Chute: 3,
         Bloqueio: 1,
         Apresamento: 1,
@@ -132,7 +132,7 @@ function Robinson() {
         ForcaVontade: 3,
         Saude: 8,
         Divisao: "Duelistas",
-        Posto: 2
+        Posto: 1
     };
 }
 
@@ -186,7 +186,7 @@ function Daby() {
         Estilos: 0,
         Antecedentes: antecedentes,
         Soco: 2,
-        Chute: 3,
+        Chute: 2,
         Bloqueio: 2,
         Apresamento: 1,
         Esportes: 3,

@@ -42,7 +42,7 @@ function Soeno() {
         Misterios: 0,
         Estilos: 2,
         Antecedentes: antecedentes,
-        Soco: 4,
+        Soco: 3,
         Chute: 3,
         Bloqueio: 2,
         Apresamento: 1,
@@ -56,7 +56,7 @@ function Soeno() {
         ForcaVontade: 4,
         Saude: 9,
         Divisao: "Tradicional",
-        Posto: 2
+        Posto: 1
     };
 }
 

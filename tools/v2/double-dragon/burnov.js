@@ -56,7 +56,7 @@ function Burnov() {
         ForcaVontade: 7,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 
@@ -110,13 +110,13 @@ function Burnov88() {
         Chute: 2,
         Bloqueio: 3,
         Apresamento: 4,
-        Esportes: 2,
+        Esportes: 3,
         Foco: 0,
         ManobrasEspeciais: "Double Hit Punch, Head Butt, Head Butt Grab Attack, Power Uppercut, Throw, Bear Hug, Suplex, Jump, Air Smash",
         Combos: "Double Hit Punch para Head Butt Grab Attack, Bloqueio para Suplex",
         Gloria: 6,
         Honra: 1,
-        Chi: 2,
+        Chi: 3,
         ForcaVontade: 7,
         Saude: 17,
         Divisao: "Livre",

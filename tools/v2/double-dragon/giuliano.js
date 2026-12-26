@@ -63,7 +63,7 @@ function Giuliano() {
         ForcaVontade: 6,
         Saude: 19,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 6
     };
 }
 

@@ -46,17 +46,17 @@ function Duke() {
         Chute: 5,
         Bloqueio: 6,
         Apresamento: 4,
-        Esportes: 3,
+        Esportes: 4,
         Foco: 4,
-        ManobrasEspeciais: "Heart Punch, Reverse Frontal Kick, Forward Flip Knee, Scissor Kick, Ansatsuken, Double Hit Punch, Power Uppercut, Head Butt, Buffalo Punch, Rekka Ken, Dim Mak, Triple Strike, Double Hit Kick, Double Hit Knee, Foot Sweep, Spinning Foot Sweep, Maka Wara, Throw, Air Throw, Suplex, Grappling Defense, Drunken Monkey Roll, Jump, Kippup, Chi Kun Healing, Regeneration, Zen No Mind",
+        ManobrasEspeciais: "Heart Punch, Reverse Frontal Kick, Forward Flip Knee, Scissor Kick, Ansatsuken, Double Hit Punch, Power Uppercut, Head Butt, Buffalo Punch, Rekka Ken, Dim Mak, Triple Strike, Double Hit Kick, Double Hit Knee, Foot Sweep, Spinning Foot Sweep, Maka Wara, Throw, Air Throw, Suplex, Grappling Defense, Punch Defense, Kick Defense, Deflecting Punch, Drunken Monkey Roll, Jump, Kippup, Chi Kun Healing, Regeneration, Zen No Mind",
         Combos: "Deflecting Punch para Deflecting Punch para Deflecting Punch, Deflecting Punch para Triple Strike para Dim Mak (Dizzy), Rekka Ken para Dim Mak para Rekka Ken (Dizzy), Deflecting Punch para Suplex, Heart Punch para Scissor Kick, Double Hit Kick para Foot Sweep, Reverse Frontal Kick para Foot Sweep",
         Gloria: 9,
         Honra: 1,
         Chi: 7,
         ForcaVontade: 9,
-        Saude: 17,
+        Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 9
     };
 }
 
@@ -120,7 +120,7 @@ function DukeSDD() {
         ForcaVontade: 9,
         Saude: 17,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 

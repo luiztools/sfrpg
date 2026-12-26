@@ -41,7 +41,7 @@ function ChengFu() {
         Misterios: 5,
         Estilos: 5,
         Antecedentes: antecedentes,
-        Soco: 5,
+        Soco: 4,
         Chute: 5,
         Bloqueio: 4,
         Apresamento: 3,
@@ -55,7 +55,7 @@ function ChengFu() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 
