@@ -57,7 +57,7 @@ function LordRaptorDS() {
         NovosTalentos: talentos,
         Soco: 4,
         Chute: 4,
-        Bloqueio: 2,
+        Bloqueio: 3,
         Apresamento: 3,
         Esportes: 4,
         Foco: 5,

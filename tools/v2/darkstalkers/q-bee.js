@@ -11,7 +11,7 @@ function QBeeDS() {
     pericias[0] = newCaracteristica("Disfarce", 6);
     
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Garra", 4);
+    tecnicas[0] = newCaracteristica("Garra", 5);
 
     return {
         Nome: "Q-Bee",
@@ -53,7 +53,7 @@ function QBeeDS() {
         NovasPericias: pericias,
         Soco: 3,
         Chute: 4,
-        Bloqueio: 2,
+        Bloqueio: 3,
         Apresamento: 5,
         Esportes: 5,
         Foco: 4,

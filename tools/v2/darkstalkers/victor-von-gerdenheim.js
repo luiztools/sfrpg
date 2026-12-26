@@ -46,11 +46,11 @@ function VictorDS() {
         Estilos: 0,
         Antecedentes: antecedentes,
         NovosConhecimentos: conhecimentos,
-        Soco: 4,
+        Soco: 5,
         Chute: 4,
-        Bloqueio: 3,
+        Bloqueio: 4,
         Apresamento: 5,
-        Esportes: 3,
+        Esportes: 4,
         Foco: 0,
         ManobrasEspeciais: "Jump, Throw, Shock Treatment, Double Hit Kick, Dashing Punch, Air Throw, Power Uppercut, Spinning Back Fist, Wounded Knee, Foot Sweep, Psychokinetic Channeling, Power Up, Power Bomb, Spinning Clothesline, Flying Knee Thrust, Head Butt, Elemental Rage, Storm Hammer, Shockwave",
         Combos: "Forward para Fierce para Power Uppercut (Dizzy); Wounded Knee para Dashing Punch para Elemental Rage; Spinning Back Fist para Shock Treatment; Jab para Forward para Elemental Rage",
@@ -58,7 +58,7 @@ function VictorDS() {
         Honra: 8,
         Chi: 8,
         ForcaVontade: 8,
-        Saude: 17,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };
