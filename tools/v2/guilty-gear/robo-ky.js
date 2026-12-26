@@ -63,7 +63,7 @@ function RoboKyGGS() {
         ForcaVontade: 7,
         Saude: 17,
         Divisao: "Duelistas",
-        Posto: 8,
+        Posto: 7,
     };
 }
 

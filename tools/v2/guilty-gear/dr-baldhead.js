@@ -59,7 +59,7 @@ function DrBaldheadGG() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
 }
 
@@ -126,7 +126,7 @@ function FaustGGX() {
         ForcaVontade: 9,
         Saude: 19,
         Divisao: "Duelistas",
-        Posto: 9,
+        Posto: 7,
     };
 }
 

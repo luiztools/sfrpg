@@ -62,7 +62,7 @@ function MayGG() {
         ForcaVontade: 7,
         Saude: 17,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
 }
 
@@ -130,7 +130,7 @@ function MayGGGG1() {
         ForcaVontade: 7,
         Saude: 16,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 6
     };
 }
 

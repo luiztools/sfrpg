@@ -66,7 +66,7 @@ function SolBadguyGG() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 10
+        Posto: 9
     };
 }
 
@@ -121,11 +121,11 @@ function SolBadguyGGGG1() {
         Misterios: 4,
         Estilos: 5,
         Antecedentes: antecedentes,
-        Soco: 5,
-        Chute: 5,
-        Bloqueio: 2,
+        Soco: 6,
+        Chute: 6,
+        Bloqueio: 4,
         Apresamento: 4,
-        Esportes: 3,
+        Esportes: 4,
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,

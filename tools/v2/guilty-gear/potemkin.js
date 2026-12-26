@@ -53,7 +53,7 @@ function PotemkinGG() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
 }
 
@@ -112,7 +112,7 @@ function PotemkinGGGG1() {
         ForcaVontade: 9,
         Saude: 19,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 

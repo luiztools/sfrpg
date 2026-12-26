@@ -54,7 +54,7 @@ function JamKuradoberiGG() {
         ForcaVontade: 8,
         Saude: 17,
         Divisao: "Livre",
-        Posto: 8,
+        Posto: 7,
     };
 }
 
@@ -114,7 +114,7 @@ function JamKuradoberiGGGG1() {
         ForcaVontade: 7,
         Saude: 17,
         Divisao: "Livre",
-        Posto: 7,
+        Posto: 6,
     };
 }
 

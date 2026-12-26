@@ -55,7 +55,7 @@ function AsukaKreutzGGS() {
         ForcaVontade: 10,
         Saude: 19,
         Divisao: "Livre",
-        Posto: 10,
+        Posto: 9,
     };
 }
 

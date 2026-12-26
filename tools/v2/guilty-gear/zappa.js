@@ -62,7 +62,7 @@ function ZappaGGXX() {
         ForcaVontade: 7,
         Saude: 16,
         Divisao: "Duelistas",
-        Posto: 8,
+        Posto: 7,
     };
 }
 
@@ -130,7 +130,7 @@ function ZappaGGXXGG1() {
         ForcaVontade: 6,
         Saude: 16,
         Divisao: "Duelistas",
-        Posto: 7,
+        Posto: 6,
     };
 }
 

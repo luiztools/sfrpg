@@ -62,7 +62,7 @@ function JackOXrd() {
         ForcaVontade: 7,
         Saude: 16,
         Divisao: "Duelistas",
-        Posto: 9,
+        Posto: 8,
     };
 }
 

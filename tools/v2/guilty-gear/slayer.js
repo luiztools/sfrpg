@@ -61,7 +61,7 @@ function SlayerGGXX() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 10,
+        Posto: 9,
     };
 }
 
@@ -128,7 +128,7 @@ function SlayerGGXXGG1() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 9,
+        Posto: 8,
     };
 }
 

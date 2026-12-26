@@ -55,7 +55,7 @@ function MilliaRageGG() {
         ForcaVontade: 8,
         Saude: 19,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 
@@ -109,14 +109,14 @@ function MilliaRageGGGG1() {
         Esportes: 4,
         Foco: 4,
         ManobrasEspeciais: "Extendible Limbs, Jump, Power Uppercut, Fireball, Improved Fireball, Bear Hug, Triple Strike, Drunken Monkey Roll, Throw, Suplex, Power Up, Condensed Energy",
-        Combos: "Jab para Triple Strike para Bear Hug (Dizzy)",
+        Combos: "Jab para Triple Strike para Bear Hug (Dizzy), Bloqueio para Improved Fireball (Dizzy)",
         Gloria: 2,
         Honra: 6,
         Chi: 7,
         ForcaVontade: 7,
         Saude: 14,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 

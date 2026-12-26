@@ -57,7 +57,7 @@ function ZatoOneGG() {
         ForcaVontade: 6,
         Saude: 19,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
 }
 
@@ -117,7 +117,7 @@ function EddieGGXX() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
 }
 
@@ -180,7 +180,7 @@ function ZatoOneGGGG1() {
         ForcaVontade: 4,
         Saude: 17,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 6
     };
 }
 

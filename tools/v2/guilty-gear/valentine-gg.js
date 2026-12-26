@@ -53,7 +53,7 @@ function ValentineGG2() {
         ForcaVontade: 4,
         Saude: 19,
         Divisao: "Livre",
-        Posto: 9,
+        Posto: 8,
     };
 }
 

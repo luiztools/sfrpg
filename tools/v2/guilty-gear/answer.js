@@ -62,7 +62,7 @@ function AnswerXrd() {
         ForcaVontade: 8,
         Saude: 17,
         Divisao: "Duelistas",
-        Posto: 8,
+        Posto: 7,
     };
 }
 

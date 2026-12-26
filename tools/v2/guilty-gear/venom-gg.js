@@ -64,7 +64,7 @@ function VenomGG() {
         ForcaVontade: 8,
         Saude: 17,
         Divisao: "Duelistas",
-        Posto: 8,
+        Posto: 7,
     };
 }
 
@@ -134,7 +134,7 @@ function VenomGGGG1() {
         ForcaVontade: 6,
         Saude: 16,
         Divisao: "Duelistas",
-        Posto: 7,
+        Posto: 6,
     };
 }
 

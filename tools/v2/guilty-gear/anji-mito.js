@@ -63,7 +63,7 @@ function AnjiMitoGG() {
         ForcaVontade: 8,
         Saude: 17,
         Divisao: "Duelistas",
-        Posto: 8,
+        Posto: 7,
     };
 }
 
@@ -132,7 +132,7 @@ function AnjiMitoGGGG1() {
         ForcaVontade: 6,
         Saude: 17,
         Divisao: "Duelistas",
-        Posto: 7,
+        Posto: 6,
     };
 }
 

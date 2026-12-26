@@ -65,7 +65,7 @@ function RagnaGGS() {
         ForcaVontade: 10,
         Saude: 19,
         Divisao: "Duelistas",
-        Posto: 10,
+        Posto: 9,
     };
 }
 

@@ -58,7 +58,7 @@ function INoGGXX() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 10,
+        Posto: 9,
     };
 }
 
@@ -122,7 +122,7 @@ function INoGGXXGG1() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 9,
+        Posto: 8,
     };
 }
 

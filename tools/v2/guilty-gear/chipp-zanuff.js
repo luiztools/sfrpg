@@ -61,7 +61,7 @@ function ChippZanuffGG() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
 }
 
@@ -114,9 +114,9 @@ function ChippZanuffGGGG1() {
         Antecedentes: antecedentes,
         Soco: 4,
         Chute: 4,
-        Bloqueio: 3,
+        Bloqueio: 4,
         Apresamento: 4,
-        Esportes: 4,
+        Esportes: 6,
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,

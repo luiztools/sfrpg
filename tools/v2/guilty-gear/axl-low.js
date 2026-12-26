@@ -61,7 +61,7 @@ function AxlLowGG() {
         ForcaVontade: 6,
         Saude: 19,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
 }
 
@@ -128,7 +128,7 @@ function AxlLowGGGG1() {
         ForcaVontade: 6,
         Saude: 15,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 6
     };
 }
 
