@@ -121,9 +121,9 @@ function RoboAxel() {
 
 function AxelSoR4() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Aliados", 3);
-    antecedentes[1] = newCaracteristica("Apoio", 2);
-    antecedentes[2] = newCaracteristica("Contatos", 3);
+    antecedentes[0] = newCaracteristica("Aliados", 4);
+    antecedentes[1] = newCaracteristica("Apoio", 3);
+    antecedentes[2] = newCaracteristica("Contatos", 4);
 
     return {
         Nome: "Axel Stone",
@@ -134,15 +134,15 @@ function AxelSoR4() {
         Conceito: "Ex-policial que voltou do isolamento",
         Cronica: "Streets of Rage 4",
         Time: "Streets of Rage",
-        Forca: 5,
-        Destreza: 5,
-        Vigor: 5,
+        Forca: 4,
+        Destreza: 4,
+        Vigor: 4,
         Carisma: 4,
-        Manipulacao: 4,
-        Aparencia: 4,
-        Percepcao: 4,
-        Inteligencia: 3,
-        Raciocinio: 4,
+        Manipulacao: 3,
+        Aparencia: 3,
+        Percepcao: 3,
+        Inteligencia: 2,
+        Raciocinio: 3,
         Prontidao: 3,
         Interrogacao: 3,
         Intimidacao: 4,
@@ -159,24 +159,24 @@ function AxelSoR4() {
         Computador: 2,
         Investigacao: 3,
         Medicina: 2,
-        Misterios: 1,
-        Estilos: 1,
+        Misterios: 0,
+        Estilos: 0,
         Antecedentes: antecedentes,
         Soco: 4,
         Chute: 4,
-        Bloqueio: 4,
-        Apresamento: 4,
-        Esportes: 4,
-        Foco: 1,
+        Bloqueio: 3,
+        Apresamento: 3,
+        Esportes: 3,
+        Foco: 0,
         ManobrasEspeciais: "Flying Knee Thrust, Head Butt, Knee Basher, Tiger Knee, Triple Strike, Jump, Power Uppercut, Dragon Punch, Dashing Punch, Dashing Uppercut, Spinning Clothesline, Dive Kick",
         Combos: "Knee Basher para Head Butt (Dizzy), Bloqueio para Flying Knee Thrust, Jab para Dashing Uppercut para Dragon Punch",
-        Gloria: 3,
-        Honra: 2,
-        Chi: 2,
+        Gloria: 2,
+        Honra: 1,
+        Chi: 1,
         ForcaVontade: 10,
-        Saude: 14,
+        Saude: 12,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 5
     };
 }
 

@@ -62,7 +62,7 @@ function KWashi() {
         ForcaVontade: 7,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 3
+        Posto: 4
     };
 }
 

@@ -64,7 +64,7 @@ function Souther() {
         ForcaVontade: 5,
         Saude: 15,
         Divisao: "Duelistas",
-        Posto: 5
+        Posto: 3
     };
 }
 

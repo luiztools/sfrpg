@@ -61,9 +61,9 @@ function MaxThunder() {
 
 function MaxSoR4() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Aliados", 3);
-    antecedentes[1] = newCaracteristica("Fama", 2);
-    antecedentes[2] = newCaracteristica("Recursos", 2);
+    antecedentes[0] = newCaracteristica("Aliados", 5);
+    antecedentes[1] = newCaracteristica("Fama", 5);
+    antecedentes[2] = newCaracteristica("Recursos", 4);
 
     return {
         Nome: "Max Thunder",
@@ -74,49 +74,49 @@ function MaxSoR4() {
         Conceito: "Lutador aposentado, hipnotizado pelos gêmeos Y",
         Cronica: "Streets of Rage 4",
         Time: "Streets of Rage",
-        Forca: 6,
-        Destreza: 4,
-        Vigor: 5,
-        Carisma: 4,
-        Manipulacao: 3,
+        Forca: 5,
+        Destreza: 3,
+        Vigor: 4,
+        Carisma: 5,
+        Manipulacao: 4,
         Aparencia: 3,
-        Percepcao: 3,
-        Inteligencia: 3,
-        Raciocinio: 4,
-        Prontidao: 3,
-        Interrogacao: 1,
+        Percepcao: 2,
+        Inteligencia: 2,
+        Raciocinio: 3,
+        Prontidao: 4,
+        Interrogacao: 0,
         Intimidacao: 4,
         Perspicacia: 1,
         Manha: 1,
-        Labia: 3,
-        LutaCega: 2,
+        Labia: 4,
+        LutaCega: 1,
         Conducao: 1,
-        Lideranca: 1,
-        Seguranca: 2,
-        Furtividade: 2,
-        Sobrevivencia: 1,
-        Arena: 4,
-        Computador: 1,
-        Investigacao: 1,
+        Lideranca: 2,
+        Seguranca: 1,
+        Furtividade: 1,
+        Sobrevivencia: 0,
+        Arena: 5,
+        Computador: 0,
+        Investigacao: 0,
         Medicina: 2,
-        Misterios: 1,
-        Estilos: 3,
+        Misterios: 0,
+        Estilos: 4,
         Antecedentes: antecedentes,
         Soco: 5,
         Chute: 3,
         Bloqueio: 4,
         Apresamento: 5,
         Esportes: 3,
-        Foco: 1,
+        Foco: 0,
         ManobrasEspeciais: "Head Butt, Knee Basher, Suplex, Sleeper, Hyper Tackle, Throw, Spinning Clothesline, Bear Hug, Back Breaker, Grappling Defense, Jump, Dive Kick, Wall Spring",
         Combos: "Knee Basher para Head Butt, Bloqueio para Head Butt, Strong para Spinning Clothesline",
-        Gloria: 3,
-        Honra: 3,
-        Chi: 2,
-        ForcaVontade: 8,
-        Saude: 15,
+        Gloria: 2,
+        Honra: 2,
+        Chi: 1,
+        ForcaVontade: 9,
+        Saude: 16,
         Divisao: "Livre",
-        Posto: 6
+        Posto: 5
     };
 }
 

@@ -143,7 +143,7 @@ function MsY() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
 }
 

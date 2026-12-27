@@ -76,7 +76,7 @@ function Electra() {
         ForcaVontade: 5,
         Saude: 15,
         Divisao: "Duelistas",
-        Posto: 3
+        Posto: 4
     };
 }
 

@@ -66,7 +66,7 @@ function Yamato() {
         ForcaVontade: 6,
         Saude: 16,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 6
     };
 }
 

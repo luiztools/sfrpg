@@ -63,17 +63,17 @@ function Zamza() {
         ForcaVontade: 6,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 5
+        Posto: 4
     };
 }
 
 function ZamzaSoR4() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Apoio", 3);
-    antecedentes[1] = newCaracteristica("Contatos", 2);
+    antecedentes[0] = newCaracteristica("Apoio", 4);
+    antecedentes[1] = newCaracteristica("Contatos", 3);
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Garra", 6);
+    tecnicas[0] = newCaracteristica("Garra", 5);
 
     const armas = [];
     armas[0] = "Garra";
@@ -88,51 +88,51 @@ function ZamzaSoR4() {
         Cronica: "Streets of Rage 4",
         Equipe: "Sindicato",
         Time: "Sindicato",
-        Forca: 5,
-        Destreza: 6,
-        Vigor: 5,
-        Carisma: 2,
-        Manipulacao: 4,
-        Aparencia: 3,
-        Percepcao: 4,
-        Inteligencia: 3,
-        Raciocinio: 5,
+        Forca: 4,
+        Destreza: 5,
+        Vigor: 4,
+        Carisma: 1,
+        Manipulacao: 3,
+        Aparencia: 2,
+        Percepcao: 3,
+        Inteligencia: 2,
+        Raciocinio: 4,
         Prontidao: 4,
         Interrogacao: 3,
         Intimidacao: 4,
         Perspicacia: 1,
         Manha: 4,
-        Labia: 1,
+        Labia: 0,
         LutaCega: 3,
-        Conducao: 1,
-        Lideranca: 1,
+        Conducao: 0,
+        Lideranca: 0,
         Seguranca: 3,
         Furtividade: 4,
         Sobrevivencia: 3,
-        Arena: 1,
-        Computador: 1,
-        Investigacao: 1,
-        Medicina: 1,
-        Misterios: 2,
-        Estilos: 1,
+        Arena: 0,
+        Computador: 0,
+        Investigacao: 0,
+        Medicina: 0,
+        Misterios: 1,
+        Estilos: 0,
         Antecedentes: antecedentes,
-        Soco: 4,
+        Soco: 3,
         Chute: 3,
-        Bloqueio: 4,
-        Apresamento: 2,
-        Esportes: 5,
-        Foco: 1,
+        Bloqueio: 3,
+        Apresamento: 1,
+        Esportes: 4,
+        Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Tumbling Attack, Backflip, Wall Spring, Jump",
         Combos: "Jump para Garra Fierce, Tumbling Attack para Garra Strong, Bloqueio para Tumbling Attack",
-        Gloria: 2,
-        Honra: 1,
-        Chi: 2,
-        ForcaVontade: 7,
-        Saude: 20,
+        Gloria: 1,
+        Honra: 0,
+        Chi: 1,
+        ForcaVontade: 6,
+        Saude: 18,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 5
     };
 }
 

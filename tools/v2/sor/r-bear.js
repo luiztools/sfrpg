@@ -59,7 +59,7 @@ function RBear() {
         ForcaVontade: 7,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 4
+        Posto: 3
     };
 }
 

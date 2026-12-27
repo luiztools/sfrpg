@@ -61,7 +61,7 @@ function Jet() {
         ForcaVontade: 4,
         Saude: 14,
         Divisao: "Duelistas",
-        Posto: 4
+        Posto: 3
     };
 }
 

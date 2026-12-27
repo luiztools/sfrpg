@@ -244,8 +244,8 @@ function Nora() {
         Misterios: 0,
         Estilos: 0,
         Antecedentes: antecedentes,
-        Soco: 1,
-        Chute: 1,
+        Soco: 0,
+        Chute: 0,
         Bloqueio: 1,
         Apresamento: 1,
         Esportes: 2,
@@ -330,7 +330,7 @@ function Jack() {
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Faca", 3);
-    tecnicas[1] = newCaracteristica("Arremesso", 3);
+    tecnicas[1] = newCaracteristica("Arremesso", 1);
 
     const armas = [];
     armas[0] = "Faca";
@@ -374,9 +374,9 @@ function Jack() {
         Misterios: 0,
         Estilos: 0,
         Antecedentes: antecedentes,
-        Soco: 2,
+        Soco: 1,
         Chute: 1,
-        Bloqueio: 2,
+        Bloqueio: 1,
         Apresamento: 1,
         Esportes: 2,
         Foco: 0,
@@ -390,7 +390,7 @@ function Jack() {
         ForcaVontade: 4,
         Saude: 10,
         Divisao: "Duelistas",
-        Posto: 2
+        Posto: 1
     };
 }
 
@@ -522,7 +522,7 @@ function Kusanagi() {
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 3);
-    tecnicas[1] = newCaracteristica("Arremesso", 2);
+    tecnicas[1] = newCaracteristica("Arremesso", 1);
 
     const armas = [];
     armas[0] = "Katana";
@@ -566,12 +566,12 @@ function Kusanagi() {
         Misterios: 0,
         Estilos: 0,
         Antecedentes: antecedentes,
-        Soco: 2,
+        Soco: 0,
         Chute: 2,
-        Bloqueio: 2,
+        Bloqueio: 1,
         Apresamento: 1,
-        Esportes: 3,
-        Foco: 1,
+        Esportes: 2,
+        Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Heel Stamp, Kippup, Jump",
@@ -579,10 +579,10 @@ function Kusanagi() {
         Gloria: 1,
         Honra: 0,
         Chi: 2,
-        ForcaVontade: 3,
+        ForcaVontade: 2,
         Saude: 9,
         Divisao: "Duelistas",
-        Posto: 2
+        Posto: 1
     };
 }
 
@@ -634,7 +634,7 @@ function Particle() {
         Misterios: 0,
         Estilos: 0,
         Antecedentes: antecedentes,
-        Soco: 3,
+        Soco: 2,
         Chute: 0,
         Bloqueio: 2,
         Apresamento: 2,
@@ -650,7 +650,7 @@ function Particle() {
         ForcaVontade: 3,
         Saude: 10,
         Divisao: "Duelistas",
-        Posto: 2
+        Posto: 1
     };
 }
 
@@ -1019,11 +1019,11 @@ function Blade() {
         Misterios: 0,
         Estilos: 0,
         Antecedentes: antecedentes,
-        Soco: 3,
+        Soco: 0,
         Chute: 1,
-        Bloqueio: 2,
-        Apresamento: 2,
-        Esportes: 3,
+        Bloqueio: 1,
+        Apresamento: 1,
+        Esportes: 2,
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -1035,7 +1035,7 @@ function Blade() {
         ForcaVontade: 4,
         Saude: 10,
         Divisao: "Livre",
-        Posto: 2
+        Posto: 1
     };
 }
 
@@ -1147,12 +1147,12 @@ function NoraSoR4() {
         Misterios: 1,
         Estilos: 1,
         Antecedentes: antecedentes,
-        Soco: 2,
-        Chute: 2,
-        Bloqueio: 2,
-        Apresamento: 2,
-        Esportes: 3,
-        Foco: 1,
+        Soco: 0,
+        Chute: 0,
+        Bloqueio: 1,
+        Apresamento: 0,
+        Esportes: 2,
+        Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Kippup, Jump",
@@ -1163,7 +1163,7 @@ function NoraSoR4() {
         ForcaVontade: 3,
         Saude: 9,
         Divisao: "Duelistas",
-        Posto: 2
+        Posto: 1
     };
 }
 
@@ -1210,10 +1210,10 @@ function BigBenSoR4() {
         Misterios: 1,
         Estilos: 1,
         Antecedentes: antecedentes,
-        Soco: 3,
+        Soco: 0,
         Chute: 1,
-        Bloqueio: 3,
-        Apresamento: 3,
+        Bloqueio: 1,
+        Apresamento: 1,
         Esportes: 3,
         Foco: 2,
         ManobrasEspeciais: "Fire Strike, Flying Head Butt, Rolling Attack",
@@ -1222,9 +1222,9 @@ function BigBenSoR4() {
         Honra: 0,
         Chi: 2,
         ForcaVontade: 4,
-        Saude: 11,
+        Saude: 10,
         Divisao: "Livre",
-        Posto: 2
+        Posto: 1
     };
 }
 
@@ -1234,7 +1234,7 @@ function GalsiaSoR4() {
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Faca", 2);
-    tecnicas[1] = newCaracteristica("Arremesso", 2);
+    tecnicas[1] = newCaracteristica("Arremesso", 1);
 
     const armas = [];
     armas[0] = "Faca";
@@ -1278,12 +1278,12 @@ function GalsiaSoR4() {
         Misterios: 1,
         Estilos: 1,
         Antecedentes: antecedentes,
-        Soco: 2,
-        Chute: 2,
-        Bloqueio: 2,
-        Apresamento: 2,
-        Esportes: 3,
-        Foco: 1,
+        Soco: 0,
+        Chute: 1,
+        Bloqueio: 1,
+        Apresamento: 1,
+        Esportes: 2,
+        Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Elbow Smash, Jump",
@@ -1294,7 +1294,7 @@ function GalsiaSoR4() {
         ForcaVontade: 3,
         Saude: 9,
         Divisao: "Duelistas",
-        Posto: 2
+        Posto: 1
     };
 }
 
@@ -1346,12 +1346,12 @@ function DonovanSoR4() {
         Misterios: 1,
         Estilos: 1,
         Antecedentes: antecedentes,
-        Soco: 4,
+        Soco: 1,
         Chute: 1,
-        Bloqueio: 3,
-        Apresamento: 2,
-        Esportes: 3,
-        Foco: 1,
+        Bloqueio: 1,
+        Apresamento: 1,
+        Esportes: 2,
+        Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Power Uppercut, Double Hit Punch",
@@ -1362,7 +1362,7 @@ function DonovanSoR4() {
         ForcaVontade: 3,
         Saude: 9,
         Divisao: "Duelistas",
-        Posto: 2
+        Posto: 1
     };
 }
 
@@ -1409,11 +1409,11 @@ function SignalSoR4() {
         Estilos: 1,
         Antecedentes: antecedentes,
         Soco: 2,
-        Chute: 4,
-        Bloqueio: 2,
-        Apresamento: 3,
-        Esportes: 3,
-        Foco: 1,
+        Chute: 2,
+        Bloqueio: 1,
+        Apresamento: 1,
+        Esportes: 2,
+        Foco: 0,
         ManobrasEspeciais: "Slide Kick, Spinning Back Fist, Throw",
         Combos: "Throw para Slide Kick",
         Gloria: 1,
@@ -1422,7 +1422,7 @@ function SignalSoR4() {
         ForcaVontade: 3,
         Saude: 9,
         Divisao: "Livre",
-        Posto: 2
+        Posto: 1
     };
 }
 
@@ -1468,21 +1468,21 @@ function RavenSoR4() {
         Misterios: 1,
         Estilos: 1,
         Antecedentes: antecedentes,
-        Soco: 4,
-        Chute: 4,
-        Bloqueio: 3,
-        Apresamento: 3,
-        Esportes: 3,
-        Foco: 1,
+        Soco: 1,
+        Chute: 2,
+        Bloqueio: 0,
+        Apresamento: 2,
+        Esportes: 1,
+        Foco: 0,
         ManobrasEspeciais: "Knee Basher, Double Hit Kick, Elbow Smash, Throw, Flying Knee Thrust",
         Combos: "Double Hit Kick para Elbow Smash",
         Gloria: 1,
         Honra: 0,
         Chi: 1,
         ForcaVontade: 4,
-        Saude: 11,
+        Saude: 10,
         Divisao: "Livre",
-        Posto: 3
+        Posto: 1
     };
 }
 
@@ -1492,7 +1492,7 @@ function JackSoR4() {
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Faca", 4);
-    tecnicas[1] = newCaracteristica("Arremesso", 4);
+    tecnicas[1] = newCaracteristica("Arremesso", 1);
 
     const armas = [];
     armas[0] = "Faca";
@@ -1536,12 +1536,12 @@ function JackSoR4() {
         Misterios: 1,
         Estilos: 1,
         Antecedentes: antecedentes,
-        Soco: 3,
-        Chute: 2,
-        Bloqueio: 3,
-        Apresamento: 2,
-        Esportes: 3,
-        Foco: 1,
+        Soco: 0,
+        Chute: 0,
+        Bloqueio: 1,
+        Apresamento: 1,
+        Esportes: 2,
+        Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Power Uppercut, Jump",
@@ -1550,9 +1550,9 @@ function JackSoR4() {
         Honra: 0,
         Chi: 1,
         ForcaVontade: 4,
-        Saude: 11,
+        Saude: 10,
         Divisao: "Duelistas",
-        Posto: 3
+        Posto: 1
     };
 }
 
@@ -1599,7 +1599,7 @@ function Dylan() {
         Estilos: 1,
         Antecedentes: antecedentes,
         Soco: 2,
-        Chute: 3,
+        Chute: 2,
         Bloqueio: 2,
         Apresamento: 1,
         Esportes: 3,
@@ -1682,7 +1682,7 @@ function Feroccio() {
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Bastão", 2);
-    tecnicas[1] = newCaracteristica("Armas de Fogo", 2);
+    tecnicas[1] = newCaracteristica("Armas de Fogo", 1);
 
     const armas = [];
     armas[0] = "Cassetete";
@@ -1726,11 +1726,11 @@ function Feroccio() {
         Misterios: 1,
         Estilos: 1,
         Antecedentes: antecedentes,
-        Soco: 3,
-        Chute: 1,
-        Bloqueio: 2,
+        Soco: 0,
+        Chute: 0,
+        Bloqueio: 1,
         Apresamento: 3,
-        Esportes: 2,
+        Esportes: 1,
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -1742,7 +1742,7 @@ function Feroccio() {
         ForcaVontade: 3,
         Saude: 10,
         Divisao: "Duelistas",
-        Posto: 2
+        Posto: 1
     };
 }
 
@@ -1788,9 +1788,9 @@ function Sugar() {
         Misterios: 1,
         Estilos: 1,
         Antecedentes: antecedentes,
-        Soco: 2,
-        Chute: 3,
-        Bloqueio: 2,
+        Soco: 1,
+        Chute: 0,
+        Bloqueio: 1,
         Apresamento: 3,
         Esportes: 3,
         Foco: 0,
@@ -1800,9 +1800,9 @@ function Sugar() {
         Honra: 0,
         Chi: 1,
         ForcaVontade: 3,
-        Saude: 11,
+        Saude: 10,
         Divisao: "Livre",
-        Posto: 2
+        Posto: 1
     };
 }
 
@@ -1857,7 +1857,7 @@ function Victoria() {
         Misterios: 1,
         Estilos: 1,
         Antecedentes: antecedentes,
-        Soco: 1,
+        Soco: 0,
         Chute: 2,
         Bloqueio: 1,
         Apresamento: 1,
@@ -1925,11 +1925,11 @@ function Gold() {
         Misterios: 1,
         Estilos: 1,
         Antecedentes: antecedentes,
-        Soco: 1,
+        Soco: 0,
         Chute: 1,
-        Bloqueio: 2,
+        Bloqueio: 1,
         Apresamento: 1,
-        Esportes: 3,
+        Esportes: 2,
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -1993,7 +1993,7 @@ function ShadowSoR() {
         Misterios: 1,
         Estilos: 1,
         Antecedentes: antecedentes,
-        Soco: 1,
+        Soco: 0,
         Chute: 1,
         Bloqueio: 1,
         Apresamento: 1,
@@ -2006,7 +2006,7 @@ function ShadowSoR() {
         Gloria: 1,
         Honra: 0,
         Chi: 1,
-        ForcaVontade: 3,
+        ForcaVontade: 2,
         Saude: 8,
         Divisao: "Duelistas",
         Posto: 1

@@ -61,9 +61,9 @@ function BlazeFielding() {
 
 function BlazeSoR4() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Aliados", 3);
+    antecedentes[0] = newCaracteristica("Aliados", 4);
     antecedentes[1] = newCaracteristica("Apoio", 2);
-    antecedentes[2] = newCaracteristica("Contatos", 2);
+    antecedentes[2] = newCaracteristica("Contatos", 3);
 
     return {
         Nome: "Blaze Fielding",
@@ -74,49 +74,49 @@ function BlazeSoR4() {
         Conceito: "Professora de artes marciais",
         Cronica: "Streets of Rage 4",
         Time: "Streets of Rage",
-        Forca: 4,
-        Destreza: 6,
-        Vigor: 4,
-        Carisma: 5,
-        Manipulacao: 4,
-        Aparencia: 6,
-        Percepcao: 3,
-        Inteligencia: 4,
-        Raciocinio: 4,
+        Forca: 3,
+        Destreza: 5,
+        Vigor: 3,
+        Carisma: 4,
+        Manipulacao: 3,
+        Aparencia: 5,
+        Percepcao: 2,
+        Inteligencia: 3,
+        Raciocinio: 3,
         Prontidao: 3,
-        Interrogacao: 3,
-        Intimidacao: 2,
+        Interrogacao: 2,
+        Intimidacao: 1,
         Perspicacia: 3,
         Manha: 3,
         Labia: 4,
         LutaCega: 3,
-        Conducao: 3,
-        Lideranca: 2,
+        Conducao: 2,
+        Lideranca: 1,
         Seguranca: 2,
         Furtividade: 3,
-        Sobrevivencia: 1,
-        Arena: 2,
-        Computador: 2,
+        Sobrevivencia: 0,
+        Arena: 1,
+        Computador: 1,
         Investigacao: 4,
-        Medicina: 1,
-        Misterios: 1,
-        Estilos: 1,
+        Medicina: 0,
+        Misterios: 0,
+        Estilos: 0,
         Antecedentes: antecedentes,
-        Soco: 4,
-        Chute: 4,
+        Soco: 3,
+        Chute: 5,
         Bloqueio: 2,
         Apresamento: 4,
         Esportes: 5,
         Foco: 3,
         ManobrasEspeciais: "Knee Basher, Triple Strike, Backflip Kick, Suplex, Hair Throw, Back Roll Throw, Throw, Breakfall, Jump, Energy Ball, Cartwheel Kick, Dive Kick, Flying Thrust Kick",
         Combos: "Knee Basher para Back Roll Throw, Knee Basher para Backflip Kick, Bloqueio para Knee Basher, Short para Flying Thrust Kick",
-        Gloria: 3,
-        Honra: 2,
-        Chi: 4,
-        ForcaVontade: 5,
-        Saude: 14,
+        Gloria: 2,
+        Honra: 1,
+        Chi: 3,
+        ForcaVontade: 4,
+        Saude: 12,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 5
     };
 }
 

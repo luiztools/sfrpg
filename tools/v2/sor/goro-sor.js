@@ -56,7 +56,7 @@ function Goro() {
         ForcaVontade: 6,
         Saude: 14,
         Divisao: "Livre",
-        Posto: 3
+        Posto: 4
     };
 }
 

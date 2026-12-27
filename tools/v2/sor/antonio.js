@@ -64,7 +64,7 @@ function Antonio() {
         ForcaVontade: 6,
         Saude: 13,
         Divisao: "Duelistas",
-        Posto: 4
+        Posto: 3
     };
 }
 
