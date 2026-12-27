@@ -6,7 +6,7 @@ function NicotineCaffeine() {
     antecedentes[3] = newCaracteristica("Fama", 3);
     
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Bastão", 5);
+    tecnicas[0] = newCaracteristica("Bastão", 6);
     tecnicas[1] = newCaracteristica("Arremesso", 3);
     
     const armas = [];
@@ -52,20 +52,20 @@ function NicotineCaffeine() {
         Estilos: 6,
         Antecedentes: antecedentes,
         NovasPericias: novasPericias,
-        Soco: 4,
-        Chute: 4,
-        Bloqueio: 2,
-        Apresamento: 4,
-        Esportes: 3,
-        Foco: 5,
+        Soco: 3,
+        Chute: 3,
+        Bloqueio: 3,
+        Apresamento: 3,
+        Esportes: 4,
+        Foco: 6,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Double Hit Punch, Foot Sweep, Lunging Punch, Bushin Sempu Kyaku, Throw, Jump, Kippup, Accuracy, Lightning, Fireball, Psychic Vise, Acid Breath, Final Wave, Zen No Mind",
         Combos: "Fireball para Lunging Punch para Final Wave (Dizzy), Bastão Jumping Fierce para Double Hit Punch para Final Wave (Dizzy), Bastão Jumping Fierce para Double Hit Punch para Foot Sweep (Dizzy), Bushin Sempu Kyaku para Foot Sweep (Dizzy), Psychic Vise para Bushin Sempu Kyaku para Bastão Jab (Dizzy)",
         Gloria: 8,
         Honra: 10,
-        Chi: 6,
-        ForcaVontade: 6,
+        Chi: 9,
+        ForcaVontade: 7,
         Saude: 19,
         Divisao: "Duelistas",
         Posto: 8

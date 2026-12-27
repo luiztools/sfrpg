@@ -8,7 +8,7 @@ function MinaMajikina() {
     antecedentes[5] = newCaracteristica("Artefato (Chinsei Hachijō)", 5);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Arco", 6);
-    tecnicas[1] = newCaracteristica("Faca", 1);
+    tecnicas[1] = newCaracteristica("Faca", 4);
     const armas = [];
     armas[0] = "Yumi";
     armas[1] = "Faca";
@@ -23,15 +23,15 @@ function MinaMajikina() {
         Assinatura: "Mesura formal e silêncio",
         Conceito: "Caçadora de Monstros e exorcista",
         Cronica: "Samurai Shodown",
-        Forca: 2,
+        Forca: 4,
         Destreza: 6,
         Vigor: 4,
         Carisma: 4,
         Manipulacao: 2,
         Aparencia: 4,
-        Percepcao: 3,
+        Percepcao: 5,
         Inteligencia: 3,
-        Raciocinio: 4,
+        Raciocinio: 5,
         Prontidao: 5,
         Interrogacao: 0,
         Intimidacao: 1,
@@ -54,9 +54,9 @@ function MinaMajikina() {
         NovasPericias: novasPericias,
         Soco: 2,
         Chute: 3,
-        Bloqueio: 2,
+        Bloqueio: 3,
         Apresamento: 3,
-        Esportes: 3,
+        Esportes: 5,
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -65,8 +65,8 @@ function MinaMajikina() {
         Combos: "Arco Shot para Ice Blast para Arco Shot, Improved Fireball para Repeating Fireball (Dizzy), Flying Fireball para Esquives para Improved Fireball, Drunken Monkey Roll para Slide Kick para Flying Fireball, Esquives para Movimento para Repeating Fireball (Dizzy)",
         Gloria: 6,
         Honra: 8,
-        Chi: 6,
-        ForcaVontade: 5,
+        Chi: 10,
+        ForcaVontade: 7,
         Saude: 19,
         Divisao: "Duelistas",
         Posto: 9

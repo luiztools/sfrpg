@@ -7,7 +7,7 @@ function YashamaruKurama() {
     antecedentes[4] = newCaracteristica("Herança de Clã", 3);
     antecedentes[5] = newCaracteristica("Recursos", 1);
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Lança", 5);
+    tecnicas[0] = newCaracteristica("Lança", 6);
     const armas = [];
     armas[0] = "Nagamaki";
     const novasPericias = [];
@@ -52,9 +52,9 @@ function YashamaruKurama() {
         NovasPericias: novasPericias,
         Soco: 4,
         Chute: 4,
-        Bloqueio: 2,
+        Bloqueio: 4,
         Apresamento: 3,
-        Esportes: 4,
+        Esportes: 5,
         Foco: 4,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -62,8 +62,8 @@ function YashamaruKurama() {
         Combos: "Speed Of The Mongoose para Shoot Upper para Backflip Kick (Dizzy), Shrouded Moon para Flying Heel Stomp para Lança Fierce (Dizzy), Air Blast para Shrouded Moon para Double Hit Punch, Speed Of The Mongoose para Flying Heel Stomp para Lança Fierce, Lança Jumping Jab para Lunging Punch para Shoot Upper (Dizzy)",
         Gloria: 7,
         Honra: 6,
-        Chi: 6,
-        ForcaVontade: 6,
+        Chi: 8,
+        ForcaVontade: 9,
         Saude: 19,
         Divisao: "Duelistas",
         Posto: 8

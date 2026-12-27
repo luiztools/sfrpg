@@ -4,6 +4,7 @@ function SogetsuKazama() {
     antecedentes[1] = newCaracteristica("Elemental (Água)", 5);
     antecedentes[2] = newCaracteristica("Fúria Assassina (SS)", 3);
     antecedentes[3] = newCaracteristica("Herança de Clã", 4);
+    antecedentes[4] = newCaracteristica("Sensei", 3);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 5);
     const armas = [];
@@ -30,29 +31,29 @@ function SogetsuKazama() {
         Raciocinio: 5,
         Prontidao: 4,
         Interrogacao: 1,
-        Intimidacao: 1,
+        Intimidacao: 3,
         Perspicacia: 4,
         Manha: 2,
         Labia: 3,
         LutaCega: 4,
         Conducao: 0,
-        Lideranca: 2,
+        Lideranca: 4,
         Seguranca: 0,
-        Furtividade: 2,
-        Sobrevivencia: 4,
+        Furtividade: 4,
+        Sobrevivencia: 5,
         Arena: 3,
         Computador: 0,
-        Investigacao: 2,
+        Investigacao: 4,
         Medicina: 4,
         Misterios: 3,
         Estilos: 4,
         Antecedentes: antecedentes,
         NovasPericias: novasPericias,
-        Soco: 4,
-        Chute: 4,
+        Soco: 5,
+        Chute: 5,
         Bloqueio: 5,
-        Apresamento: 3,
-        Esportes: 4,
+        Apresamento: 5,
+        Esportes: 5,
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -60,11 +61,11 @@ function SogetsuKazama() {
         Combos: "Drench para Slide Kick para Shrouded Moon, Dislocate Limb para Backflip Kick para Drench, Entrancing Cobra para Slide Kick, Bloqueio para Backflip Kick",
         Gloria: 7,
         Honra: 6,
-        Chi: 9,
-        ForcaVontade: 9,
+        Chi: 10,
+        ForcaVontade: 7,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 10
+        Posto: 9
     };
 }
 

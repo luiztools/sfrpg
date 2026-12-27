@@ -6,7 +6,7 @@ function JubeiYagyu() {
     antecedentes[3] = newCaracteristica("Contatos", 4);
     antecedentes[4] = newCaracteristica("Recursos", 3);
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Espada", 5);
+    tecnicas[0] = newCaracteristica("Espada", 6);
     tecnicas[1] = newCaracteristica("Faca", 3);
     const armas = [];
     armas[0] = "Katana";
@@ -52,11 +52,11 @@ function JubeiYagyu() {
         Antecedentes: antecedentes,
         NovasPericias: novasPericias,
         Soco: 3,
-        Chute: 3,
-        Bloqueio: 4,
+        Chute: 4,
+        Bloqueio: 5,
         Apresamento: 3,
-        Esportes: 3,
-        Foco: 2,
+        Esportes: 4,
+        Foco: 4,
         NovasTecnicas: tecnicas,
         Armas: armas,
         DuasArmas: true,
@@ -65,7 +65,7 @@ function JubeiYagyu() {
         Gloria: 6,
         Honra: 6,
         Chi: 7,
-        ForcaVontade: 7,
+        ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
         Posto: 9

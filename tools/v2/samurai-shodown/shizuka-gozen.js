@@ -7,7 +7,7 @@ function ShizukaGozen() {
     antecedentes[4] = newCaracteristica("Criatura Sobrenatural", 5);
     
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Leque", 4);
+    tecnicas[0] = newCaracteristica("Leque", 5);
     
     const armas = [];
     armas[0] = "Leque";
@@ -24,13 +24,13 @@ function ShizukaGozen() {
         Conceito: "Fantasma Trágica",
         Cronica: "Samurai Shodown",
         Forca: 5,
-        Destreza: 3,
+        Destreza: 5,
         Vigor: 7,
         Carisma: 6,
         Manipulacao: 5,
         Aparencia: 6,
         Percepcao: 5,
-        Inteligencia: 5,
+        Inteligencia: 6,
         Raciocinio: 6,
         Prontidao: 5,
         Interrogacao: 0,
@@ -56,12 +56,12 @@ function ShizukaGozen() {
         Chute: 0,
         Bloqueio: 6,
         Apresamento: 3,
-        Esportes: 4,
+        Esportes: 5,
         Foco: 6,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Claw, Bite, Flight, Balance, Zen No Mind, Fireball, Improved Fireball, Flying Fireball, Repeating Fireball, Regeneration, Mind Reading, Telekinesis, Psycho Shield, Energy Reflection, Missile Reflection, Inferno Strike, Power Uppercut, Double Hit Punch",
-        Combos: "Movimento para Flying Fireball para Improved Fireball, Repeating Fireball para Inferno Strike (Dizzy), Psycho Shield para Improved Fireball, Bloqueio para Repeating Fireball",
+        Combos: "Movimento para Flying Fireball para Improved Fireball, Repeating Fireball para Inferno Strike (Dizzy), Psycho Shield para Improved Fireball, Bloqueio para Repeating Fireball, Bloqueio para Inferno Strike (Dizzy)",
         Gloria: 8,
         Honra: 5,
         Chi: 10,

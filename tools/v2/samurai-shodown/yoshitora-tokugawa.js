@@ -5,7 +5,7 @@ function YoshitoraTokugawa() {
     antecedentes[2] = newCaracteristica("Fama", 4);
     antecedentes[3] = newCaracteristica("Recursos", 5);
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Espada", 5);
+    tecnicas[0] = newCaracteristica("Espada", 6);
     const armas = [];
     armas[0] = "Katana";
     armas[1] = "Nodachi";
@@ -54,7 +54,7 @@ function YoshitoraTokugawa() {
         Bloqueio: 4,
         Apresamento: 3,
         Esportes: 4,
-        Foco: 3,
+        Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Throw, Back Roll Throw, Dragon Punch, Power Uppercut, Triple Strike, Psychokinetic Channeling, Hundred Hand Slap, Ducking Fierce, Shoot Upper",

@@ -5,7 +5,7 @@ function Rimururu() {
     antecedentes[2] = newCaracteristica("Mascote", 5);
     antecedentes[3] = newCaracteristica("Elemental (Gelo)", 2);
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Faca", 5);
+    tecnicas[0] = newCaracteristica("Faca", 4);
     const armas = [];
     armas[0] = "Wakizashi";
 
@@ -50,7 +50,7 @@ function Rimururu() {
         Bloqueio: 4,
         Apresamento: 4,
         Esportes: 5,
-        Foco: 4,
+        Foco: 6,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Throw, Back Roll Throw, Disengage, Slide Kick, Chi Kun Healing, Balance, Wall Spring, Ice Blast, Wall, Chill Touch, Stone, Missile Reflection, Stomach Pump",

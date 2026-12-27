@@ -47,12 +47,12 @@ function Haohmaru() {
         Estilos: 4,
         Antecedentes: antecedentes,
         NovasPericias: novasPericias,
-        Soco: 3,
+        Soco: 4,
         Chute: 3,
-        Bloqueio: 2,
+        Bloqueio: 4,
         Apresamento: 3,
         Esportes: 4,
-        Foco: 3,
+        Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Throw, Back Roll Throw, Dragon Punch, Flaming Dragon Punch, Criminal Upper, Power Uppercut, Triple Strike, Air Blast, Psychokinetic Channeling",
@@ -63,7 +63,7 @@ function Haohmaru() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 10
+        Posto: 9
     };
 }
 

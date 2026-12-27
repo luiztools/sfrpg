@@ -3,13 +3,16 @@ function TaizanMorozumi() {
     antecedentes[0] = newCaracteristica("Artefato (Lança-Pincel)", 2);
     antecedentes[1] = newCaracteristica("Contatos", 1);
     antecedentes[2] = newCaracteristica("Fúria Assassina (SS)", 5);
-    antecedentes[3] = newCaracteristica("Recursos", 1);
+    antecedentes[3] = newCaracteristica("Herança de Clã", 3);
+    antecedentes[4] = newCaracteristica("Recursos", 1);
+    antecedentes[5] = newCaracteristica("Sensei", 2);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Lança", 5);
     const armas = [];
     armas[0] = "Lança";
     const novasPericias = [];
     novasPericias[0] = newCaracteristica("Etiqueta", 2);
+    novasPericias[1] = newCaracteristica("Performance", 4);
 
     return {
         Nome: "Taizan",
@@ -50,9 +53,9 @@ function TaizanMorozumi() {
         NovasPericias: novasPericias,
         Soco: 3,
         Chute: 3,
-        Bloqueio: 2,
-        Apresamento: 3,
-        Esportes: 3,
+        Bloqueio: 5,
+        Apresamento: 4,
+        Esportes: 4,
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -61,7 +64,7 @@ function TaizanMorozumi() {
         Combos: "Bloqueio para Dim Mak para Yoga Flame, Lança Jab para Dim Mak para Lança Strong (Dizzy), Improved Fireball para Foot Sweep para Lança Fierce, Slide Kick para Cobra Charm para Chi Push, Lança Strong para Spinning Clothesline para Lança Fierce",
         Gloria: 5,
         Honra: 8,
-        Chi: 7,
+        Chi: 10,
         ForcaVontade: 6,
         Saude: 19,
         Divisao: "Duelistas",

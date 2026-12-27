@@ -6,7 +6,7 @@ function YumejiKurokouchi() {
     antecedentes[3] = newCaracteristica("Fúria Assassina (SS)", 5);
     antecedentes[4] = newCaracteristica("Sensei", 4);
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Espada", 5);
+    tecnicas[0] = newCaracteristica("Espada", 6);
     const armas = [];
     armas[0] = "Katana";
     const novasPericias = [];
@@ -51,18 +51,18 @@ function YumejiKurokouchi() {
         NovasPericias: novasPericias,
         Soco: 3,
         Chute: 3,
-        Bloqueio: 2,
+        Bloqueio: 3,
         Apresamento: 3,
-        Esportes: 4,
-        Foco: 4,
+        Esportes: 5,
+        Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Kippup, Foot Sweep, Throw, Dashing Blade, Power Uppercut, Fireball, Shoot Upper, Elbow Smash, Hundred Hand Slap, Zen No Mind, Light Feet, Balance, Battojutsu",
         Combos: "Espada Jumping Strong para Elbow Smash para Hundred Hand Slap, Espada Jumping Fierce para Espada Fierce (Dizzy), Espada Jumping Fierce para Hundred Hand Slap (Dizzy), Fireball para Espada Jumping Jab para Fireball",
         Gloria: 5,
         Honra: 8,
-        Chi: 6,
-        ForcaVontade: 7,
+        Chi: 8,
+        ForcaVontade: 9,
         Saude: 19,
         Divisao: "Duelistas",
         Posto: 8

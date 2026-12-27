@@ -6,7 +6,7 @@ function AndrewBell() {
     antecedentes[3] = newCaracteristica("Recursos", 2);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Lança", 5);
-    tecnicas[1] = newCaracteristica("Armas de Fogo", 3);
+    tecnicas[1] = newCaracteristica("Armas de Fogo", 5);
     const armas = [];
     armas[0] = "Baioneta";
     armas[1] = "Fuzil";
@@ -54,10 +54,10 @@ function AndrewBell() {
         NovasPericias: novasPericias,
         NovosConhecimentos: novosConhecimentos,
         Soco: 3,
-        Chute: 3,
-        Bloqueio: 2,
+        Chute: 4,
+        Bloqueio: 4,
         Apresamento: 3,
-        Esportes: 4,
+        Esportes: 5,
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,

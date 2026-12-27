@@ -6,7 +6,7 @@ function GenjuroKibagami() {
     antecedentes[3] = newCaracteristica("Fúria Assassina (SS)", 4);
     antecedentes[4] = newCaracteristica("Recursos", 3);
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Espada", 5);
+    tecnicas[0] = newCaracteristica("Espada", 6);
     const armas = [];
     armas[0] = "Katana";
 
@@ -50,8 +50,8 @@ function GenjuroKibagami() {
         Chute: 4,
         Bloqueio: 3,
         Apresamento: 3,
-        Esportes: 4,
-        Foco: 3,
+        Esportes: 5,
+        Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Buffalo Punch, Power Uppercut, Dragon Punch, Flaming Dragon Punch, Double Hit Kick, Foot Sweep, Dashing Blade, Throw, Jump, Kippup, Psychokinetic Channeling, Sonic Boom, Fireball",

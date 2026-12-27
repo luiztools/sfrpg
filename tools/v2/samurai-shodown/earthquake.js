@@ -51,7 +51,7 @@ function Earthquake() {
         Bloqueio: 4,
         Apresamento: 4,
         Esportes: 5,
-        Foco: 4,
+        Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Air Smash, Tumbling Attack, Throw, Foot Sweep, Power Uppercut, Face Slam, Neck Choke, Toughskin, Yoga Flame, Acid Breath, Dislocate Limb, Weapon Choke",

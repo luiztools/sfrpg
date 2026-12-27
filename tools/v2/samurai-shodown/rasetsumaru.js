@@ -2,7 +2,7 @@ function Rasetsumaru() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Criatura Sobrenatural", 5);
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Espada", 5);
+    tecnicas[0] = newCaracteristica("Espada", 6);
     const armas = [];
     armas[0] = "Katana";
 
@@ -46,7 +46,7 @@ function Rasetsumaru() {
         Chute: 3,
         Bloqueio: 3,
         Apresamento: 3,
-        Esportes: 4,
+        Esportes: 5,
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -54,7 +54,7 @@ function Rasetsumaru() {
         Combos: "Espada Strong para Espada Fierce para Criminal Upper (Dizzy), Foot Sweep para Espada Fierce (Dizzy), Espada Fierce para Dragon Punch (Dizzy), Buffalo Punch para Espada Jab para Dragon Punch (Dizzy)",
         Gloria: 7,
         Honra: 2,
-        Chi: 8,
+        Chi: 9,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",

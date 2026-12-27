@@ -4,7 +4,7 @@ function UkyoTachibana() {
     antecedentes[1] = newCaracteristica("Arena", 3);
     antecedentes[2] = newCaracteristica("Fama", 3);
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Espada", 5);
+    tecnicas[0] = newCaracteristica("Espada", 6);
     const armas = [];
     armas[0] = "Katana";
     const novasPericias = [];
@@ -48,10 +48,10 @@ function UkyoTachibana() {
         Antecedentes: antecedentes,
         NovasPericias: novasPericias,
         Soco: 3,
-        Chute: 3,
+        Chute: 4,
         Bloqueio: 4,
         Apresamento: 3,
-        Esportes: 3,
+        Esportes: 4,
         Foco: 4,
         NovasTecnicas: tecnicas,
         Armas: armas,

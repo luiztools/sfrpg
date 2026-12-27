@@ -112,7 +112,7 @@ function Gandara() {
         Gloria: 3,
         Honra: 0,
         Chi: 4,
-        ForcaVontade: 6,
+        ForcaVontade: 5,
         Saude: 15,
         Divisao: "Duelistas",
         Posto: 5

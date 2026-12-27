@@ -49,7 +49,7 @@ function Mizuki() {
         Estilos: 6,
         Antecedentes: antecedentes,
         NovasPericias: novasPericias,
-        Soco: 3,
+        Soco: 4,
         Chute: 4,
         Bloqueio: 5,
         Apresamento: 4,

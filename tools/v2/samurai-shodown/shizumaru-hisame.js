@@ -1,7 +1,7 @@
 function ShizumaruHisame() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Arena", 3);
-    antecedentes[1] = newCaracteristica("Contatos", 5);
+    antecedentes[1] = newCaracteristica("Contatos", 3);
     antecedentes[2] = newCaracteristica("Sensei", 3);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 6);
@@ -19,14 +19,14 @@ function ShizumaruHisame() {
         Conceito: "Jovem com Amnésia",
         Cronica: "Samurai Shodown",
         Forca: 4,
-        Destreza: 6,
+        Destreza: 7,
         Vigor: 5,
         Carisma: 4,
         Manipulacao: 4,
         Aparencia: 4,
-        Percepcao: 5,
-        Inteligencia: 4,
-        Raciocinio: 5,
+        Percepcao: 7,
+        Inteligencia: 5,
+        Raciocinio: 6,
         Prontidao: 5,
         Interrogacao: 0,
         Intimidacao: 2,
@@ -43,22 +43,22 @@ function ShizumaruHisame() {
         Computador: 0,
         Investigacao: 4,
         Medicina: 3,
-        Misterios: 3,
+        Misterios: 4,
         Estilos: 4,
         Antecedentes: antecedentes,
-        Soco: 3,
-        Chute: 3,
-        Bloqueio: 4,
-        Apresamento: 3,
-        Esportes: 3,
-        Foco: 4,
+        Soco: 4,
+        Chute: 4,
+        Bloqueio: 5,
+        Apresamento: 4,
+        Esportes: 5,
+        Foco: 7,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Kippup, Slide Kick, Throw, Foot Sweep, Wall Spring, Power Uppercut, Hundred Hand Slap, Missile Reflection, Energy Reflection, Dashing Blade, Telekinesis, Dragon Punch, Alacer Wrist, Ducking Fierce",
         Combos: "Espada Jumping Fierce para Dragon Punch para Hundred Hand Slap, Espada Jumping Fierce para Espada Fierce (Dizzy), Espada Jumping Fierce para Ducking Fierce para Movimento para Hundred Hand Slap (Dizzy), Bloqueio para Hundred Hand Slap (Dizzy)",
         Gloria: 6,
         Honra: 7,
-        Chi: 6,
+        Chi: 10,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
