@@ -108,7 +108,7 @@ function VanessaLewisVF4() {
         Antecedentes: antecedentes,
         Soco: 3,
         Chute: 3,
-        Bloqueio: 2,
+        Bloqueio: 3,
         Apresamento: 3,
         Esportes: 2,
         Foco: 0,

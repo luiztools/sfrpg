@@ -56,7 +56,7 @@ function LauChan() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 
@@ -115,10 +115,10 @@ function LauChanVF4() {
         Gloria: 3,
         Honra: 5,
         Chi: 4,
-        ForcaVontade: 9,
-        Saude: 18,
+        ForcaVontade: 8,
+        Saude: 17,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 
@@ -177,10 +177,10 @@ function LauChanVF3() {
         Gloria: 2,
         Honra: 4,
         Chi: 4,
-        ForcaVontade: 8,
+        ForcaVontade: 6,
         Saude: 16,
         Divisao: "Livre",
-        Posto: 6
+        Posto: 5
     };
 }
 

@@ -162,7 +162,7 @@ function KageMaruVF3() {
         Antecedentes: antecedentes,
         Soco: 4,
         Chute: 4,
-        Bloqueio: 0,
+        Bloqueio: 1,
         Apresamento: 2,
         Esportes: 4,
         Foco: 0,

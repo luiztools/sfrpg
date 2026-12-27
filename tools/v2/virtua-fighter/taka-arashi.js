@@ -59,7 +59,7 @@ function TakaArashi() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 
@@ -121,10 +121,10 @@ function TakaArashiVF3() {
         Gloria: 5,
         Honra: 2,
         Chi: 2,
-        ForcaVontade: 9,
-        Saude: 17,
+        ForcaVontade: 8,
+        Saude: 16,
         Divisao: "Livre",
-        Posto: 6
+        Posto: 5
     };
 }
 

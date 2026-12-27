@@ -48,14 +48,14 @@ function JeffryMcWild() {
         Esportes: 3,
         Foco: 0,
         ManobrasEspeciais: "Jump, Throw, Buffalo Punch, Back Breaker, Suplex, Neck Choke, Power Uppercut, Fist Sweep, Pile Driver, Haymaker, Air Smash, Head Butt, Face Slam, Flying Tackle, Esquives",
-        Combos: "Bloqueio para Buffalo Punch para Buffalo Punch (Dizzy), Strong para Head Butt para Suplex (Dizzy), Short para Roundhouse para Pile Driver (Dizzy), Head Butt para Fist Sweep para Back Breaker, Esquives para Flying Tackle para Throw",
+        Combos: "Bloqueio para Buffalo Punch para Buffalo Punch (Dizzy), Strong para Head Butt para Suplex (Dizzy), Short para Roundhouse para Pile Driver (Dizzy), Head Butt para Fist Sweep para Back Breaker, Esquives para Flying Tackle para Throw, Haymaker para Face Slam (Dizzy)",
         Gloria: 6,
         Honra: 3,
         Chi: 1,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 
@@ -116,7 +116,7 @@ function JeffryMcWildVF4() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 6
+        Posto: 5
     };
 }
 
@@ -174,10 +174,10 @@ function JeffryMcWildVF3() {
         Gloria: 4,
         Honra: 1,
         Chi: 1,
-        ForcaVontade: 8,
+        ForcaVontade: 7,
         Saude: 16,
         Divisao: "Livre",
-        Posto: 5
+        Posto: 4
     };
 }
 

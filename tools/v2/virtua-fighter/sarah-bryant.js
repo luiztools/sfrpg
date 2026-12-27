@@ -103,7 +103,7 @@ function SarahBryantVF4() {
         Soco: 3,
         Chute: 4,
         Bloqueio: 2,
-        Apresamento: 2,
+        Apresamento: 3,
         Esportes: 3,
         Foco: 0,
         ManobrasEspeciais: "Jump, Throw, Flying Knee Thrust, Backflip Kick, Lightning Leg, Double Hit Kick, Spinning Back Fist, Double Hit Knee, Kick Defense, Forward Backflip Kick, Thigh Press, Foot Sweep, Displacement, Knee Basher, Suplex, Esquives",

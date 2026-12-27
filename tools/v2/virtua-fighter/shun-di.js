@@ -58,7 +58,7 @@ function ShunDi() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 
@@ -108,21 +108,21 @@ function ShunDiVF4() {
         Estilos: 5,
         NovosConhecimentos: conhecimentos,
         Antecedentes: antecedentes,
-        Soco: 4,
-        Chute: 4,
+        Soco: 3,
+        Chute: 3,
         Bloqueio: 3,
         Apresamento: 3,
         Esportes: 5,
-        Foco: 3,
+        Foco: 2,
         ManobrasEspeciais: "Jump, Suplex, Ground Fighting, Head Butt, Kippup, Musical Accompaniment, Foot Sweep, Handstand Kick, Flying Head Butt, Ducking Fierce, Thigh Press, Drunken Monkey Roll, Ax Kick, Brain Cracker, Esquives",
         Combos: "Movimento para Flying Head Butt para Foot Sweep, Jab para Strong para Fierce (Dizzy), Short para Ducking Fierce para Handstand Kick, Esquives para Suplex para Ax Kick",
         Gloria: 2,
         Honra: 5,
         Chi: 4,
         ForcaVontade: 8,
-        Saude: 18,
+        Saude: 17,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 
@@ -183,10 +183,10 @@ function ShunDiVF3() {
         Gloria: 1,
         Honra: 4,
         Chi: 4,
-        ForcaVontade: 7,
+        ForcaVontade: 6,
         Saude: 16,
         Divisao: "Livre",
-        Posto: 6
+        Posto: 5
     };
 }
 

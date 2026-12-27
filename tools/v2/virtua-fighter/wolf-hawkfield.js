@@ -103,7 +103,7 @@ function WolfHawkfieldVF4() {
         Estilos: 2,
         Antecedentes: antecedentes,
         Soco: 3,
-        Chute: 3,
+        Chute: 4,
         Bloqueio: 3,
         Apresamento: 4,
         Esportes: 3,

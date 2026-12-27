@@ -56,7 +56,7 @@ function AkiraYuki() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 
@@ -109,16 +109,16 @@ function AkiraYukiVF4() {
         Bloqueio: 3,
         Apresamento: 4,
         Esportes: 4,
-        Foco: 3,
+        Foco: 2,
         ManobrasEspeciais: "Jump, Kippup, Throw, Power Uppercut, Double Hit Punch, Jumping Shoulder Butt, Lunging Punch, Back Roll Throw, Elbow Smash, Flying Knee Thrust, Double Dread Kick, Foot Sweep, Punch Defense, Stunning Shout",
         Combos: "Double Hit Punch para Jumping Shoulder Butt (Dizzy), Bloqueio para Back Roll Throw, Lunging Punch para Fierce para Fierce (Dizzy)",
         Gloria: 4,
         Honra: 5,
         Chi: 3,
         ForcaVontade: 9,
-        Saude: 18,
+        Saude: 17,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 
@@ -177,10 +177,10 @@ function AkiraYukiVF3() {
         Gloria: 3,
         Honra: 4,
         Chi: 3,
-        ForcaVontade: 8,
+        ForcaVontade: 7,
         Saude: 16,
         Divisao: "Livre",
-        Posto: 6
+        Posto: 5
     };
 }
 
