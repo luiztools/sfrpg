@@ -54,8 +54,8 @@ function IbukiSF5() {
         NovosConhecimentos: [],
         Antecedentes: antecedentes,
         Soco: 4,
-        Chute: 6,
-        Bloqueio: 5,
+        Chute: 5,
+        Bloqueio: 4,
         Apresamento: 5,
         Esportes: 6,
         Foco: 4,
@@ -65,9 +65,9 @@ function IbukiSF5() {
         Combos: "Kunai para Kunai (dizzy), Slide Kick para Flying Thrust Kick, Spin Kick para Energy Ball (dizzy), Missile Reflection para Kunai (dizzy), Shrouded Moon para Thigh Press",
         Gloria: 6,
         Honra: 7,
-        Chi: 5,
-        ForcaVontade: 8,
-        Saude: 20,
+        Chi: 4,
+        ForcaVontade: 7,
+        Saude: 18,
         Divisao: "Duelistas",
         Posto: 9
     };

@@ -17,7 +17,7 @@ function Akira() {
         Forca: 4,
         Destreza: 5,
         Vigor: 4,
-        Carisma: 5,
+        Carisma: 4,
         Manipulacao: 4,
         Aparencia: 3,
         Percepcao: 4,

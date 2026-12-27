@@ -20,9 +20,9 @@ function RMikaZ3() {
         Vigor: 5,
         Carisma: 4,
         Manipulacao: 3,
-        Aparencia: 7,
+        Aparencia: 6,
         Percepcao: 2,
-        Inteligencia: 3,
+        Inteligencia: 2,
         Raciocinio: 3,
         Prontidao: 2,
         Intimidacao: 3,
@@ -42,16 +42,16 @@ function RMikaZ3() {
         Bloqueio: 4,
         Apresamento: 5,
         Esportes: 4,
-        Foco: 1,
+        Foco: 0,
         ManobrasEspeciais: "Jump, Foot Sweep, Back Breaker, Suplex, Air Throw, Air Suplex, Head Butt, Air Smash, Thigh Press, Breakfall, Grappling Defense, Pin",
         Combos: "Jump + Roundhouse para Back Breaker para Pin (Dizzy), Jab para Short para Air Smash (dizzy), Air Smash para Head Butt (Dizzy)",
         Gloria: 7,
         Honra: 3,
         Chi: 2,
-        ForcaVontade: 9,
-        Saude: 18,
+        ForcaVontade: 8,
+        Saude: 16,
         Divisao: "Tradicional",
-        Posto: 7
+        Posto: 5
     };
     return mika;
 }
@@ -79,9 +79,9 @@ function RMikaSF5() {
         Vigor: 5,
         Carisma: 5,
         Manipulacao: 3,
-        Aparencia: 7,
-        Percepcao: 2,
-        Inteligencia: 3,
+        Aparencia: 6,
+        Percepcao: 3,
+        Inteligencia: 2,
         Raciocinio: 3,
         Prontidao: 2,
         Intimidacao: 3,
@@ -100,17 +100,17 @@ function RMikaSF5() {
         Chute: 3,
         Bloqueio: 4,
         Apresamento: 5,
-        Esportes: 5,
-        Foco: 1,
+        Esportes: 4,
+        Foco: 2,
         ManobrasEspeciais: "Jump, Foot Sweep, Back Breaker, Suplex, Air Throw, Air Suplex, Head Butt, Air Smash, Thigh Press, Breakfall, Grappling Defense, Pin, Power Up",
         Combos: "Jump + Roundhouse para Back Breaker para Pin (Dizzy), Jab para Short para Air Smash (dizzy), Air Smash para Head Butt (Dizzy)",
         Gloria: 8,
         Honra: 4,
-        Chi: 3,
-        ForcaVontade: 10,
+        Chi: 2,
+        ForcaVontade: 9,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 7
+        Posto: 6
     };
     return mika;
 }

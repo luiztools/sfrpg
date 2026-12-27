@@ -102,21 +102,21 @@ function YangZ3() {
         Misterios: 2,
         Estilos: 2,
         Antecedentes: antecedentes,
-        Soco: 4,
-        Chute: 5,
-        Bloqueio: 5,
-        Apresamento: 3,
-        Esportes: 5,
-        Foco: 2,
+        Soco: 5,
+        Chute: 6,
+        Bloqueio: 6,
+        Apresamento: 4,
+        Esportes: 6,
+        Foco: 3,
         ManobrasEspeciais: "Jump, Tameshiwari, Foot Sweep, Senkju Tai, Knee Basher, Dive Kick, Back Roll Throw, Throw, Flying Heel Stomp, Drunken Monkey Roll, Gekiro, Rekka Ken, Kippup",
         Combos: "Drunkey Monkey Roll para Gekiro; Senkju Tai para Tameshiwari (Dizzy); Bloqueio para Knee Basher (Dizzy);",
         Gloria: 5,
         Honra: 7,
-        Chi: 5,
-        ForcaVontade: 7,
+        Chi: 6,
+        ForcaVontade: 8,
         Saude: 18,
         Divisao: "Tradicional",
-        Posto: 7
+        Posto: 8
     };
     return yang;
 }

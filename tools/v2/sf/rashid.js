@@ -22,7 +22,7 @@ function Rashid() {
         Manipulacao: 3,
         Aparencia: 4,
         Percepcao: 4,
-        Inteligencia: 5,
+        Inteligencia: 4,
         Raciocinio: 5,
         Prontidao: 5,
         Interrogacao: 2,
@@ -56,7 +56,7 @@ function Rashid() {
         ForcaVontade: 7,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 9
+        Posto: 8
     };
     return rashid;
 }
@@ -105,18 +105,18 @@ function RashidSF6() {
         Misterios: 3,
         Estilos: 4,
         Antecedentes: antecedentes,
-        Soco: 4,
+        Soco: 5,
         Chute: 5,
         Bloqueio: 5,
-        Apresamento: 3,
+        Apresamento: 5,
         Esportes: 6,
         Foco: 5,
         ManobrasEspeciais: "Jump, Foot Sweep, Spinning Foot Sweep, Dive Kick, Wall Spring, Drunken Monkey Roll, Criminal Upper, Spinning Back Fist, Spinning Clothesline, Turbo Spinning Clothesline, Flying Thrust Kick, Air Blast, Sense Element, Jumping Shoulder Butt, Backflip Kick, Flying Heel Stomp, Elemental Stride, Light Feet, Balance",
         Combos: "Dive Kick para Flying Thrust Kick (Dizzy); Wall Spring + Short para Flying Thrust Kick (Dizzy); Turbo Spinning Clothesline para Fierce (Dizzy); Bloqueio para Flying Thrust Kick; Bloqueio para Air Blast; Bloqueio para Criminal Upper",
         Gloria: 6,
         Honra: 7,
-        Chi: 9,
-        ForcaVontade: 7,
+        Chi: 10,
+        ForcaVontade: 10,
         Saude: 20,
         Divisao: "Estilo Livre",
         Posto: 9

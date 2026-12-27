@@ -56,7 +56,7 @@ function AlexSF5() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 9
+        Posto: 8
     };
     return alex;
 }
@@ -109,7 +109,7 @@ function AlexSF6() {
         Chute: 5,
         Bloqueio: 5,
         Apresamento: 7,
-        Esportes: 4,
+        Esportes: 5,
         Foco: 4,
         ManobrasEspeciais: "Jump, Air Throw, Head Butt, Foot Sweep, Jumping Shoulder Butt, Flying Body Spear, Haymaker, Throw, Air Smash, Suplex, Power Bomb, Back Breaker",
         Combos: "Flying Body Spear para Power Bomb (Dizzy); Jumping Shoulder Butt para Flying Body Spear (Dizzy); Power Uppercut para Haymaker (Dizzy); Bloqueio para Air Throw; Bloqueio para Power Bomb; Bloqueio para Flying Body Spear",
@@ -119,7 +119,7 @@ function AlexSF6() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 9
+        Posto: 8
     };
     return alex;
 }

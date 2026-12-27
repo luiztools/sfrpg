@@ -109,7 +109,7 @@ function SagatZ3() {
         Misterios: 5,
         Estilos: 5,
         Antecedentes: antecedentes,
-        Soco: 5,
+        Soco: 6,
         Chute: 5,
         Bloqueio: 5,
         Apresamento: 4,
@@ -119,8 +119,8 @@ function SagatZ3() {
         Combos: "Fireball para Dragon Punch; Tiger Knee para Elbow Smash; Jump + Roundhouse para Double Hit Kick (Dizzy);",
         Gloria: 8,
         Honra: 0,
-        Chi: 9,
-        ForcaVontade: 8,
+        Chi: 10,
+        ForcaVontade: 9,
         Saude: 18,
         Divisao: "Estilo Livre",
         Posto: 8
@@ -176,7 +176,7 @@ function SagatSF5() {
         Estilos: 6,
         Antecedentes: antecedentes,
         Soco: 6,
-        Chute: 6,
+        Chute: 5,
         Bloqueio: 5,
         Apresamento: 4,
         Esportes: 4,
@@ -186,7 +186,7 @@ function SagatSF5() {
         Gloria: 10,
         Honra: 2,
         Chi: 10,
-        ForcaVontade: 10,
+        ForcaVontade: 9,
         Saude: 20,
         Divisao: "Estilo Livre",
         Posto: 9
@@ -242,10 +242,10 @@ function SagatSF6() {
         Estilos: 6,
         Antecedentes: antecedentes,
         Soco: 6,
-        Chute: 6,
-        Bloqueio: 6,
-        Apresamento: 4,
-        Esportes: 4,
+        Chute: 5,
+        Bloqueio: 5,
+        Apresamento: 5,
+        Esportes: 5,
         Foco: 5,
         ManobrasEspeciais: "Power Uppercut, Tiger Knee, Dragon Punch, Elbow Smash, Double Hit Kick, Double Hit Knee, Foot Sweep, Wounded Knee, Maka Wara, Throw, Jump, Fireball, Knee Basher, Brain Cracker, Reverse Frontal Kick",
         Combos: "Fireball para Dragon Punch; Tiger Knee para Elbow Smash; Jump + Roundhouse para Double Hit Kick (Dizzy); Jump + Roundhouse para Foot Sweep;",
@@ -255,7 +255,7 @@ function SagatSF6() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 10
+        Posto: 9
     };
     return sagat;
 }

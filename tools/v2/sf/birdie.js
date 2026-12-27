@@ -49,10 +49,10 @@ function BirdieZ3() {
         Estilos: 2,
         Antecedentes: antecedentes,
         Soco: 5,
-        Chute: 3,
-        Bloqueio: 4,
+        Chute: 4,
+        Bloqueio: 5,
         Apresamento: 5,
-        Esportes: 2,
+        Esportes: 3,
         Foco: 2,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -61,10 +61,10 @@ function BirdieZ3() {
         Gloria: 7,
         Honra: 3,
         Chi: 2,
-        ForcaVontade: 9,
+        ForcaVontade: 10,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
     return birdie;
 }
@@ -121,7 +121,7 @@ function BirdieSF5() {
         Estilos: 3,
         Antecedentes: antecedentes,
         Soco: 5,
-        Chute: 3,
+        Chute: 4,
         Bloqueio: 5,
         Apresamento: 5,
         Esportes: 3,
@@ -134,7 +134,7 @@ function BirdieSF5() {
         Honra: 3,
         Chi: 2,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 18,
         Divisao: "Duelistas",
         Posto: 8
     };

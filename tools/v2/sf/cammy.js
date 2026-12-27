@@ -4,7 +4,7 @@ function CammySFZ3() {
     antecedentes[1] = newCaracteristica("Paranormal", 2);
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Armas de Fogo", 3);
+    tecnicas[0] = newCaracteristica("Armas de Fogo", 5);
 
     const cammy = {
         Nome: "Killer Bee",
@@ -42,19 +42,19 @@ function CammySFZ3() {
         Medicina: 1,
         Estilos: 4,
         Antecedentes: antecedentes,
-        Soco: 4,
-        Chute: 5,
-        Bloqueio: 4,
-        Apresamento: 3,
-        Esportes: 4,
-        Foco: 1,
+        Soco: 5,
+        Chute: 6,
+        Bloqueio: 5,
+        Apresamento: 4,
+        Esportes: 5,
+        Foco: 2,
         NovasTecnicas: tecnicas,
         ManobrasEspeciais: "Spinning Back Fist, Spinning Knuckle, Power Uppercut, Flying Thrust Kick, Foot Sweep, Handstand Kick, Spinning Foot Sweep, Air Throw, Suplex, Thigh Press, Kippup, Throw, Jump, Cannon Drill",
         Combos: "Jump + Fierce para Strong para Cannon Drill (Dizzy); Jump + Roundhouse para Strong para Flying Thrust Kick (dizzy);",
         Gloria: 7,
         Honra: 2,
-        Chi: 4,
-        ForcaVontade: 7,
+        Chi: 5,
+        ForcaVontade: 8,
         Saude: 18,
         Divisao: "Tradicional",
         Posto: 8
@@ -170,15 +170,15 @@ function CammySF5() {
         Soco: 5,
         Chute: 6,
         Bloqueio: 5,
-        Apresamento: 5,
+        Apresamento: 4,
         Esportes: 5,
         Foco: 2,
         ManobrasEspeciais: "Spinning Back Fist, Spinning Knuckle, Power Uppercut, Flying Thrust Kick, Foot Sweep, Handstand Kick, Spinning Foot Sweep, Air Throw, Suplex, Thigh Press, Kippup, Throw, Jump, Cannon Drill, Choke Throw, Dive Kick",
         Combos: "Jump + Fierce para Strong para Cannon Drill (Dizzy); Jump + Roundhouse para Strong para Flying Thrust Kick (dizzy); Spinning Knuckle para Foot Sweep para Flying Thrust Kick (Dizzy);",
         Gloria: 9,
         Honra: 7,
-        Chi: 6,
-        ForcaVontade: 9,
+        Chi: 5,
+        ForcaVontade: 8,
         Saude: 20,
         Divisao: "Tradicional",
         Posto: 9
@@ -233,17 +233,17 @@ function CammySF6() {
         Chute: 6,
         Bloqueio: 5,
         Apresamento: 5,
-        Esportes: 6,
+        Esportes: 5,
         Foco: 2,
         ManobrasEspeciais: "Spinning Back Fist, Spinning Knuckle, Power Uppercut, Flying Thrust Kick, Foot Sweep, Handstand Kick, Spinning Foot Sweep, Air Throw, Suplex, Thigh Press, Kippup, Throw, Jump, Cannon Drill, Choke Throw, Dive Kick, Hair Throw",
         Combos: "Jump + Fierce para Strong para Cannon Drill (Dizzy); Jump + Roundhouse para Strong para Flying Thrust Kick (dizzy); Spinning Knuckle para Foot Sweep para Flying Thrust Kick (Dizzy);",
         Gloria: 10,
         Honra: 8,
-        Chi: 7,
+        Chi: 5,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 10
+        Posto: 9
     };
     return cammy;
 }

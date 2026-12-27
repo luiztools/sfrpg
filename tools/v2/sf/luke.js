@@ -108,8 +108,8 @@ function LukeSF5() {
         Estilos: 3,
         Antecedentes: antecedentes,
         Soco: 5,
-        Chute: 4,
-        Bloqueio: 3,
+        Chute: 5,
+        Bloqueio: 4,
         Apresamento: 4,
         Esportes: 4,
         Foco: 3,
@@ -117,11 +117,11 @@ function LukeSF5() {
         Combos: "Fireball para Fireball para Fireball (Dizzy); Jab para Strong para Fierce (Dizzy); Spinning Back Fist para Psycho + Fierce (Dizzy); Roundhouse para Strong para Dragon Punch",
         Gloria: 5,
         Honra: 4,
-        Chi: 6,
-        ForcaVontade: 7,
-        Saude: 18,
+        Chi: 7,
+        ForcaVontade: 8,
+        Saude: 19,
         Divisao: "Estilo Livre",
-        Posto: 9
+        Posto: 8
     };
     return personagem;
 }

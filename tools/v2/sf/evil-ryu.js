@@ -53,7 +53,7 @@ function RyuSF4() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 10
+        Posto: 9
     };
     return ryu;
 }
@@ -172,7 +172,7 @@ function RyuSF5() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 10
+        Posto: 9
     };
     return ryu;
 }

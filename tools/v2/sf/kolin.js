@@ -17,10 +17,10 @@ function Kolin() {
         Time: "Illuminati",
         Forca: 4,
         Destreza: 6,
-        Vigor: 4,
+        Vigor: 5,
         Carisma: 3,
-        Manipulacao: 4,
-        Aparencia: 5,
+        Manipulacao: 5,
+        Aparencia: 4,
         Percepcao: 3,
         Inteligencia: 4,
         Raciocinio: 4,
@@ -50,11 +50,11 @@ function Kolin() {
         Combos: "Esquives para Fierce com Chill Touch; Kick defense para Throw para Roundhouse Kick (dizzy); Jab para Foward para Hyper Fist (dizzy)",
         Gloria: 1,
         Honra: 6,
-        Chi: 10,
-        ForcaVontade: 10,
+        Chi: 8,
+        ForcaVontade: 8,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 9
+        Posto: 8
     };
     return calcPC(kolin);
 }

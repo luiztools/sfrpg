@@ -55,7 +55,7 @@ function YunSF4() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 9
+        Posto: 8
     };
     return yun;
 }
@@ -102,17 +102,17 @@ function YunZ3() {
         Misterios: 0,
         Estilos: 2,
         Antecedentes: antecedentes,
-        Soco: 4,
-        Chute: 5,
-        Bloqueio: 5,
-        Apresamento: 3,
-        Esportes: 5,
-        Foco: 2,
+        Soco: 5,
+        Chute: 6,
+        Bloqueio: 6,
+        Apresamento: 4,
+        Esportes: 6,
+        Foco: 0,
         ManobrasEspeciais: "Jump, Tameshiwari, Foot Sweep, Senkju Tai, Knee Basher, Dive Kick, Back Roll Throw, Throw, Flying Heel Stomp, Drunken Monkey Roll,  Gekiro, Rekka Ken, Kippup",
         Combos: "Drunken Monkey Roll para Gekiro; Senkju Tai para Tameshiwari (Dizzy); Bloqueio para Knee Basher (dizzy);",
         Gloria: 7,
         Honra: 5,
-        Chi: 6,
+        Chi: 7,
         ForcaVontade: 7,
         Saude: 18,
         Divisao: "Tradicional",

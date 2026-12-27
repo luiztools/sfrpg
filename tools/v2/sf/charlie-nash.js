@@ -69,7 +69,7 @@ function CharlieZ3() {
         ForcaVontade: 10,
         Saude: 18,
         Divisao: "Estilo Livre",
-        Posto: 9
+        Posto: 8
     };
     return charlie;
 }
@@ -141,7 +141,7 @@ function CharlieSF5() {
         Combos: "Bloqueio para Flash Kick; Bloqueio para Foot Sweep; Bloqueio para Knee Basher (Dizzy); Flying Knee Thrust para Spinning Back Fist",
         Gloria: 6,
         Honra: 7,
-        Chi: 9,
+        Chi: 8,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Estilo Livre",

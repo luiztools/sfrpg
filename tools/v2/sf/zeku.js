@@ -17,8 +17,8 @@ function ZekuOld() {
         Conceito: "Ninja",
         Cronica: "Street Fighter 5",
         Time: "",
-        Forca: 5,
-        Destreza: 5,
+        Forca: 4,
+        Destreza: 6,
         Vigor: 5,
         Carisma: 3,
         Manipulacao: 4,
@@ -45,9 +45,9 @@ function ZekuOld() {
         Misterios: 6,
         Estilos: 5,
         Antecedentes: antecedentes,
-        Soco: 6,
+        Soco: 5,
         Chute: 6,
-        Bloqueio: 4,
+        Bloqueio: 5,
         Apresamento: 4,
         Esportes: 5,
         Foco: 5,
@@ -59,7 +59,7 @@ function ZekuOld() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 10
+        Posto: 9
     };
     return guy;
 }
@@ -125,7 +125,7 @@ function ZekuYoung() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 10
+        Posto: 9
     };
     return guy;
 }

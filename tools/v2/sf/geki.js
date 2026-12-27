@@ -51,7 +51,7 @@ function Geki() {
         Antecedentes: antecedentes,
         Soco: 4,
         Chute: 5,
-        Bloqueio: 5,
+        Bloqueio: 4,
         Apresamento: 3,
         Esportes: 5,
         Foco: 5,
@@ -61,11 +61,11 @@ function Geki() {
         Combos: "Shuto para Jab para Shikan Ken (Dizzy); Shrouded Moon para Boshi Ken; Jump + Forward para Reverse Frontal Kick (Dizzy)",
         Gloria: 5,
         Honra: 1,
-        Chi: 10,
-        ForcaVontade: 8,
+        Chi: 9,
+        ForcaVontade: 7,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
     return calcPC(npc);
 }

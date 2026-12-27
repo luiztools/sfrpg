@@ -48,7 +48,7 @@ function RoseSF5() {
         Estilos: 3,
         Antecedentes: antecedentes,
         Soco: 4,
-        Chute: 5,
+        Chute: 4,
         Bloqueio: 4,
         Apresamento: 4,
         Esportes: 4,
@@ -59,8 +59,8 @@ function RoseSF5() {
         Gloria: 4,
         Honra: 10,
         Chi: 10,
-        ForcaVontade: 8,
-        Saude: 20,
+        ForcaVontade: 7,
+        Saude: 18,
         Divisao: "Duelistas",
         Posto: 9
     };
@@ -127,11 +127,11 @@ function RoseSF4() {
         Combos: "Energy Reflection para Fireball (dizzy), Slide Kick para Ducking Fierce (dizzy), Short para Soul Throw",
         Gloria: 3,
         Honra: 9,
-        Chi: 10,
+        Chi: 9,
         ForcaVontade: 7,
-        Saude: 18,
+        Saude: 19,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
     return rose;
 }
@@ -184,22 +184,22 @@ function RoseZ3() {
         Misterios: 5,
         Estilos: 2,
         Antecedentes: antecedentes,
-        Soco: 4,
-        Chute: 4,
+        Soco: 3,
+        Chute: 3,
         Bloqueio: 4,
         Apresamento: 3,
-        Esportes: 4,
+        Esportes: 3,
         Foco: 6,
         ManobrasEspeciais: "Telekinesis, Jump, Soul Throw, Throw, Air Throw, Ducking Fierce, Slide Kick, Fireball, Missile Reflection, Energy Reflection, Power Uppercut, Telepathy, Mind Reading, Psychic Vise, Psychokinetic Channeling, Soul Spiral, Soul Illusion, Ashura Senku, Zen No Mind",
         Artefatos: { "Echarpe": "Extendible Limbs" },
         Combos: "Energy Reflection para Fireball (dizzy), Slide Kick para Ducking Fierce (dizzy), Short para Soul Throw",
         Gloria: 2,
         Honra: 8,
-        Chi: 9,
+        Chi: 8,
         ForcaVontade: 6,
-        Saude: 15,
+        Saude: 18,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
     return rose;
 }

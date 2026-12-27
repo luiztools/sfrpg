@@ -46,18 +46,18 @@ function EneroSFZ3() {
         Estilos: 1,
         Antecedentes: antecedentes,
         Soco: 3,
-        Chute: 1,
+        Chute: 2,
         Bloqueio: 3,
-        Apresamento: 1,
-        Esportes: 1,
+        Apresamento: 2,
+        Esportes: 2,
         Foco: 0,
         ManobrasEspeciais: "Jump, Head Butt, Throw",
         Combos: "",
         Gloria: 1,
         Honra: 0,
-        Chi: 1,
-        ForcaVontade: 6,
-        Saude: 10,
+        Chi: 2,
+        ForcaVontade: 7,
+        Saude: 12,
         Divisao: "Tradicional",
         Posto: 1
     };
@@ -125,7 +125,7 @@ function EneroSF5() {
         ForcaVontade: 7,
         Saude: 12,
         Divisao: "Tradicional",
-        Posto: 2
+        Posto: 1
     };
     return enero;
 }

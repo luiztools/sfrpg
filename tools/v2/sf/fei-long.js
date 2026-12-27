@@ -101,7 +101,7 @@ function FeiLongZ3() {
         Antecedentes: antecedentes,
         Soco: 5,
         Chute: 5,
-        Bloqueio: 6,
+        Bloqueio: 5,
         Apresamento: 4,
         Esportes: 5,
         Foco: 4,
@@ -110,7 +110,7 @@ function FeiLongZ3() {
         Gloria: 8,
         Honra: 6,
         Chi: 8,
-        ForcaVontade: 7,
+        ForcaVontade: 8,
         Saude: 18,
         Divisao: "Tradicional",
         Posto: 8

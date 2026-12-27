@@ -42,21 +42,21 @@ function AdonZ3() {
         Misterios: 1,
         Estilos: 3,
         Antecedentes: antecedentes,
-        Soco: 4,
+        Soco: 5,
         Chute: 5,
         Bloqueio: 4,
         Apresamento: 4,
-        Esportes: 4,
-        Foco: 3,
+        Esportes: 5,
+        Foco: 0,
         ManobrasEspeciais: "Jump, Foot Sweep, Wheel Kick, Elbow Smash, Throw, Tiger Knee, Double Hit Knee, Back Roll Throw, Wall Spring, Air Throw, Flying Body Spear",
         Combos: "Elbow Smash 3x (Dizzy); Elbow Smash 2x para Tiger Knee (Dizzy)",
         Gloria: 6,
         Honra: 3,
         Chi: 4,
-        ForcaVontade: 6,
+        ForcaVontade: 8,
         Saude: 17,
         Divisao: "Tradicional",
-        Posto: 7
+        Posto: 6
     };
     return adon;
 }
@@ -119,7 +119,7 @@ function AdonSF4() {
         ForcaVontade: 7,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 8
+        Posto: 7
     };
     return adon;
 }

@@ -43,20 +43,20 @@ function RyuSFZ3() {
         Estilos: 4,
         Antecedentes: antecedentes,
         Soco: 5,
-        Chute: 5,
-        Bloqueio: 4,
-        Apresamento: 3,
-        Esportes: 3,
+        Chute: 6,
+        Bloqueio: 5,
+        Apresamento: 4,
+        Esportes: 4,
         Foco: 5,
         ManobrasEspeciais: "Dragon Punch, Power Uppercut, Foot Sweep, Back Roll Throw, Throw, Hurricane Kick, Air Hurricane Kick, Fireball, Improved Fireball, Jump, Kippup",
         Combos: "Hurricane Kick para Foot Sweep, Jab para Improved Fireball (Dizzy), Short para Short para Short (Dizzy)",
         Gloria: 7,
         Honra: 9,
-        Chi: 9,
+        Chi: 7,
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Estilo Livre",
-        Posto: 9
+        Posto: 8
     };
     return ryu;
 }
@@ -232,7 +232,7 @@ function RyuSF6() {
         Antecedentes: antecedentes,
         Soco: 6,
         Chute: 6,
-        Bloqueio: 6,
+        Bloqueio: 5,
         Apresamento: 5,
         Esportes: 5,
         Foco: 6,

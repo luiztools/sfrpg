@@ -39,21 +39,21 @@ function ElenaSF4() {
         Misterios: 4,
         Estilos: 1,
         Antecedentes: antecedentes,
-        Soco: 2,
-        Chute: 6,
-        Bloqueio: 4,
+        Soco: 3,
+        Chute: 4,
+        Bloqueio: 5,
         Apresamento: 3,
         Esportes: 5,
-        Foco: 2,
+        Foco: 3,
         ManobrasEspeciais: "Jump, Air Throw, Ax Kick, Regeneration, Double Hit Kick, Handstand Kick, Flash Kick, Foot Sweep, Throw, Wheel Kick, Musical Accompaniment, Back Roll Throw, Backflip, Tumbling Attack, Spinning Foot Sweep",
         Combos: "Short para Forward para Flash Kick (dizzy), Throw para Regeneration, Foot Sweep para Wheel Kick (dizzy), Forward para Flash Kick (dizzy), Wheel Kick para Forward (dizzy)",
         Gloria: 4,
         Honra: 6,
-        Chi: 6,
-        ForcaVontade: 7,
-        Saude: 18,
+        Chi: 4,
+        ForcaVontade: 8,
+        Saude: 17,
         Divisao: "Tradicional",
-        Posto: 8
+        Posto: 6
     };
     return elena;
 }
@@ -109,11 +109,11 @@ function ElenaSF5() {
         Combos: "Short para Forward para Flash Kick (dizzy), Throw para Regeneration, Foot Sweep para Wheel Kick (dizzy), Forward para Flash Kick (dizzy), Wheel Kick para Forward (dizzy)",
         Gloria: 5,
         Honra: 7,
-        Chi: 7,
-        ForcaVontade: 8,
-        Saude: 20,
+        Chi: 5,
+        ForcaVontade: 9,
+        Saude: 18,
         Divisao: "Tradicional",
-        Posto: 8
+        Posto: 7
     };
     return elena;
 }
@@ -173,7 +173,7 @@ function ElenaSF6() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 9
+        Posto: 8
     };
     return elena;
 }

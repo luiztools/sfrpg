@@ -104,9 +104,9 @@ function SethSF5() {
         Misterios: 5,
         Estilos: 6,
         Antecedentes: antecedentes,
-        Soco: 7,
+        Soco: 6,
         Chute: 6,
-        Bloqueio: 4,
+        Bloqueio: 5,
         Apresamento: 6,
         Esportes: 5,
         Foco: 0,
@@ -116,7 +116,7 @@ function SethSF5() {
         Honra: 1,
         Chi: 10,
         ForcaVontade: 10,
-        Saude: 18,
+        Saude: 20,
         Divisao: "Estilo Livre",
         Posto: 10
     };

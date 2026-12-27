@@ -52,18 +52,18 @@ function ChunLiSF6() {
         Soco: 5,
         Chute: 7,
         Bloqueio: 5,
-        Apresamento: 4,
-        Esportes: 7,
+        Apresamento: 5,
+        Esportes: 6,
         Foco: 5,
         ManobrasEspeciais: "Backflip Kick, Forward Flip Knee, Lightning Leg, Whirlwind Kick, Throw, Air Throw, Flying Heel Stomp, Jump, Wall Spring, Fireball, Balance, Ax Kick, Gekiro, Energy Ball",
         Combos: "Strong para Fierce (Dizzy); Fireball para Jump + Roundhouse para Strong; Jump + Forward para Lightning Leg (Dizzy); Lightning Leg para Lightning Leg (Dizzy);",
         Gloria: 10,
         Honra: 10,
-        Chi: 9,
+        Chi: 10,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 10
+        Posto: 9
     };
     return chunLi;
 }
@@ -122,18 +122,18 @@ function ChunLiSF5() {
         Soco: 5,
         Chute: 7,
         Bloqueio: 5,
-        Apresamento: 4,
+        Apresamento: 5,
         Esportes: 6,
         Foco: 5,
         ManobrasEspeciais: "Backflip Kick, Forward Flip Knee, Lightning Leg, Whirlwind Kick, Throw, Air Throw, Flying Heel Stomp, Jump, Wall Spring, Fireball, Balance, Ax Kick, Gekiro, Energy Ball",
         Combos: "Strong para Fierce (Dizzy); Fireball para Jump + Roundhouse para Strong; Jump + Forward para Lightning Leg (Dizzy); Lightning Leg para Lightning Leg (Dizzy);",
         Gloria: 9,
         Honra: 10,
-        Chi: 8,
-        ForcaVontade: 9,
+        Chi: 10,
+        ForcaVontade: 10,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 10
+        Posto: 9
     };
     return chunLi;
 }
@@ -251,18 +251,18 @@ function ChunLiZ3() {
         Misterios: 1,
         Estilos: 3,
         Antecedentes: antecedentes,
-        Soco: 4,
-        Chute: 6,
-        Bloqueio: 4,
-        Apresamento: 3,
-        Esportes: 5,
-        Foco: 3,
+        Soco: 5,
+        Chute: 7,
+        Bloqueio: 5,
+        Apresamento: 4,
+        Esportes: 6,
+        Foco: 4,
         ManobrasEspeciais: "Backflip Kick, Forward Flip Knee, Lightning Leg, Whirlwind Kick, Throw, Air Throw, Flying Heel Stomp, Jump, Wall Spring, Fireball",
         Combos: "Strong para Fierce (Dizzy); Fireball para Jump + Roundhouse para Strong; Jump + Forward para Lightning Leg (Dizzy);",
         Gloria: 7,
         Honra: 8,
-        Chi: 6,
-        ForcaVontade: 7,
+        Chi: 7,
+        ForcaVontade: 8,
         Saude: 18,
         Divisao: "Tradicional",
         Posto: 8

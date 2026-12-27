@@ -5,7 +5,7 @@ function NoembeluSFZ3() {
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Faca", 5);
-    tecnicas[1] = newCaracteristica("Arremesso", 5);
+    tecnicas[1] = newCaracteristica("Arremesso", 4);
 
     const armas = [];
     armas[0] = "Machadinha";
@@ -49,12 +49,12 @@ function NoembeluSFZ3() {
         Misterios: 3,
         Estilos: 4,
         Antecedentes: antecedentes,
-        Soco: 4,
-        Chute: 2,
-        Bloqueio: 2,
+        Soco: 3,
+        Chute: 3,
+        Bloqueio: 3,
         Apresamento: 3,
         Esportes: 4,
-        Foco: 1,
+        Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
         DuasArmas: true,
@@ -64,9 +64,9 @@ function NoembeluSFZ3() {
         Honra: 0,
         Chi: 4,
         ForcaVontade: 6,
-        Saude: 13,
+        Saude: 15,
         Divisao: "Duelistas",
-        Posto: 6
+        Posto: 5
     };
     return personagem;
 }
@@ -137,7 +137,7 @@ function NoembeluSF5() {
         ForcaVontade: 7,
         Saude: 15,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 6
     };
     return personagem;
 }

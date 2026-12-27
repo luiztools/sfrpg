@@ -41,21 +41,21 @@ function SakuraSFZ3() {
         Misterios: 1,
         Estilos: 2,
         Antecedentes: antecedentes,
-        Soco: 4,
-        Chute: 3,
-        Bloqueio: 4,
-        Apresamento: 3,
-        Esportes: 3,
+        Soco: 5,
+        Chute: 5,
+        Bloqueio: 5,
+        Apresamento: 5,
+        Esportes: 4,
         Foco: 3,
         ManobrasEspeciais: "Jump, Foot Sweep, Power Uppercut, Dragon Punch, Hurricane Kick, Air Hurricane Kick, Energy Ball, Fireball, Haymaker, Widowmaker, Neck Choke, Spinning Foot Sweep",
         Combos: "Widowmaker para Dragon Punch (Dizzy); Short para Hurricane Kick (dizzy); Energy Ball para Haymaker (Dizzy); Jab para Dragon Punch",
         Gloria: 3,
         Honra: 6,
-        Chi: 4,
-        ForcaVontade: 9,
-        Saude: 18,
+        Chi: 5,
+        ForcaVontade: 7,
+        Saude: 17,
         Divisao: "Estilo Livre",
-        Posto: 7
+        Posto: 6
     };
     return sakura;
 }
@@ -118,7 +118,7 @@ function SakuraSF4() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 8
+        Posto: 7
     };
     return sakura;
 }
@@ -170,18 +170,18 @@ function SakuraSF5() {
         Soco: 5,
         Chute: 5,
         Bloqueio: 5,
-        Apresamento: 4,
+        Apresamento: 5,
         Esportes: 5,
-        Foco: 5,
+        Foco: 3,
         ManobrasEspeciais: "Jump, Foot Sweep, Power Uppercut, Dragon Punch, Hurricane Kick, Air Hurricane Kick, Energy Ball, Fireball, Haymaker, Widowmaker, Neck Choke, Spinning Foot Sweep, Flying Knee Thrust",
         Combos: "Widowmaker para Dragon Punch (Dizzy); Short para Hurricane Kick (dizzy); Energy Ball para Haymaker (Dizzy); Jab para Dragon Punch; Fireball para Hurricane Kick para Dragon Punch (Dizzy); Widowmaker para Widowmaker; Flying Knee Thrust para Dragon Punch (Dizzy)",
         Gloria: 5,
         Honra: 8,
-        Chi: 6,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 7,
+        ForcaVontade: 9,
+        Saude: 19,
         Divisao: "Estilo Livre",
-        Posto: 9
+        Posto: 8
     };
     return sakura;
 }

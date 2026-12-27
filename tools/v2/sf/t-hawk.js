@@ -38,21 +38,21 @@ function THawkSFZ3() {
         Misterios: 5,
         Estilos: 1,
         Antecedentes: antecedentes,
-        Soco: 4,
-        Chute: 4,
+        Soco: 5,
+        Chute: 5,
         Bloqueio: 5,
-        Apresamento: 5,
-        Esportes: 4,
+        Apresamento: 6,
+        Esportes: 5,
         Foco: 3,
         ManobrasEspeciais: "Buffalo Punch, Brain Cracker, Grappling Defense, Storm Hammer, Throw, Diving Hawk, Jump, Thunderstrike, Thunderclap",
         Combos: "Diving Hawk para Thunderstrike (Dizzy); Diving Hawk para Storm Hammer;",
         Gloria: 7,
         Honra: 8,
-        Chi: 5,
-        ForcaVontade: 8,
+        Chi: 6,
+        ForcaVontade: 9,
         Saude: 18,
         Divisao: "Tradicional",
-        Posto: 7
+        Posto: 8
     };
     return hawk;
 }

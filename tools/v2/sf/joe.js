@@ -18,11 +18,11 @@ function JoeSF1() {
         Destreza: 5,
         Vigor: 5,
         Carisma: 3,
-        Manipulacao: 4,
+        Manipulacao: 5,
         Aparencia: 3,
         Percepcao: 3,
-        Inteligencia: 2,
-        Raciocinio: 5,
+        Inteligencia: 3,
+        Raciocinio: 4,
         Prontidao: 3,
         Interrogacao: 2,
         Intimidacao: 5,
@@ -49,10 +49,10 @@ function JoeSF1() {
         Gloria: 4,
         Honra: 1,
         Chi: 3,
-        ForcaVontade: 10,
+        ForcaVontade: 9,
         Saude: 18,
         Divisao: "Tradicional",
-        Posto: 7
+        Posto: 6
     };
     return calcPC(joe);
 }

@@ -102,13 +102,13 @@ function DhalsimSFZ3() {
         Bloqueio: 4,
         Apresamento: 4,
         Esportes: 3,
-        Foco: 5,
+        Foco: 6,
         ManobrasEspeciais: "Head Butt, Slide Kick, Brain Cracker, Throw, Flying Body Spear, Jump, Extendible Limbs, Fireball, Improved Fireball, Telepathy, Yoga Flame, Yoga Teleport",
         Combos: "Jab para Jab para Slide Kick (Dizzy); Slide Kick para Forward para Yoga Flame (Dizzy); Yoga Teleport para Yoga Flame para Brain Cracker (Dizzy); Flying Body Spear para Throw (Dizzy);",
         Gloria: 5,
         Honra: 8,
-        Chi: 9,
-        ForcaVontade: 9,
+        Chi: 10,
+        ForcaVontade: 10,
         Saude: 18,
         Divisao: "Estilo Livre",
         Posto: 8
@@ -160,10 +160,10 @@ function DhalsimSF5() {
         Antecedentes: antecedentes,
         Soco: 5,
         Chute: 5,
-        Bloqueio: 4,
-        Apresamento: 4,
-        Esportes: 4,
-        Foco: 7,
+        Bloqueio: 5,
+        Apresamento: 5,
+        Esportes: 5,
+        Foco: 6,
         ManobrasEspeciais: "Head Butt, Slide Kick, Brain Cracker, Throw, Flying Body Spear, Jump, Extendible Limbs, Fireball, Improved Fireball, Telepathy, Yoga Flame, Yoga Teleport, Suplex, Air Suplex, Zen No Mind",
         Combos: "Jab para Jab para Slide Kick (Dizzy); Slide Kick para Forward para Yoga Flame (Dizzy); Yoga Teleport para Yoga Flame para Brain Cracker (Dizzy); Flying Body Spear para Throw (Dizzy);",
         Gloria: 7,
@@ -172,7 +172,7 @@ function DhalsimSF5() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 10
+        Posto: 9
     };
     return dhalsim;
 }
@@ -222,9 +222,9 @@ function DhalsimSF6() {
         Soco: 5,
         Chute: 5,
         Bloqueio: 5,
-        Apresamento: 4,
-        Esportes: 4,
-        Foco: 7,
+        Apresamento: 5,
+        Esportes: 5,
+        Foco: 6,
         ManobrasEspeciais: "Head Butt, Slide Kick, Brain Cracker, Throw, Flying Body Spear, Jump, Extendible Limbs, Fireball, Improved Fireball, Telepathy, Yoga Flame, Yoga Teleport, Suplex, Air Suplex, Flying Fireball, Zen No Mind",
         Combos: "Jab para Jab para Slide Kick (Dizzy); Slide Kick para Forward para Yoga Flame (Dizzy); Yoga Teleport para Yoga Flame para Brain Cracker (Dizzy); Flying Body Spear para Throw (Dizzy);",
         Gloria: 8,
@@ -233,7 +233,7 @@ function DhalsimSF6() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 10
+        Posto: 9
     };
     return dhalsim;
 }

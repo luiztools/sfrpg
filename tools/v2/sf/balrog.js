@@ -1,12 +1,15 @@
 function BalrogZ3() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Arena", 4);
-    antecedentes[1] = newCaracteristica("Apoio", 4);
-    antecedentes[2] = newCaracteristica("Contatos", 3);
-    antecedentes[3] = newCaracteristica("Fama", 4);
-    antecedentes[4] = newCaracteristica("Empresário", 3);
-    antecedentes[5] = newCaracteristica("Recursos", 4);
-    antecedentes[6] = newCaracteristica("Staff", 3);
+    antecedentes[0] = newCaracteristica("Arena", 5);
+    antecedentes[1] = newCaracteristica("Apoio", 5);
+    antecedentes[2] = newCaracteristica("Contatos", 4);
+    antecedentes[3] = newCaracteristica("Fama", 5);
+    antecedentes[4] = newCaracteristica("Empresário", 4);
+    antecedentes[5] = newCaracteristica("Recursos", 5);
+    antecedentes[6] = newCaracteristica("Staff", 4);
+
+    const talentos = [];
+    talentos[0] = newCaracteristica("Instrução", 3);
 
     const balrog = {
         Nome: "Balrog",
@@ -30,33 +33,34 @@ function BalrogZ3() {
         Prontidao: 2,
         Interrogacao: 3,
         Intimidacao: 5,
-        Manha: 4,
+        Manha: 5,
         Labia: 1,
+        NovosTalentos: talentos,
         LutaCega: 1,
-        Conducao: 2,
+        Conducao: 3,
         Lideranca: 2,
         Seguranca: 1,
         Furtividade: 1,
         Sobrevivencia: 1,
-        Arena: 3,
+        Arena: 4,
         Medicina: 1,
-        Estilos: 3,
+        Estilos: 4,
         Antecedentes: antecedentes,
         Soco: 7,
         Chute: 0,
         Bloqueio: 5,
-        Apresamento: 3,
+        Apresamento: 4,
         Esportes: 2,
-        Foco: 0,
+        Foco: 1,
         ManobrasEspeciais: "Fist Sweep, Dashing Punch, Dashing Uppercut, Head Butt, Turn Punch, Power Uppercut, Punch Defense, Head Butt Hold, Jump, Jumping Shoulder Butt",
-        Combos: "Jab para Strong para Fierce (Dizzy); Jump + Fierce para Jab para Dashing Uppercut (Dizzy); Bloqueio para Dashing Punch;",
-        Gloria: 9,
-        Honra: 0,
-        Chi: 4,
-        ForcaVontade: 8,
+        Combos: "Jab para Strong para Fierce (Dizzy); Jump + Fierce para Jab para Dashing Uppercut (Dizzy); Bloqueio para Dashing Punch; Jab para Turn Punch para Head Butt Hold (Dizzy)",
+        Gloria: 10,
+        Honra: 1,
+        Chi: 5,
+        ForcaVontade: 9,
         Saude: 18,
         Divisao: "Tradicional",
-        Posto: 7
+        Posto: 6
     };
     return balrog;
 }
@@ -179,15 +183,15 @@ function BalrogSF5() {
         Soco: 7,
         Chute: 0,
         Bloqueio: 5,
-        Apresamento: 5,
-        Esportes: 4,
+        Apresamento: 4,
+        Esportes: 2,
         Foco: 1,
         ManobrasEspeciais: "Fist Sweep, Dashing Punch, Dashing Uppercut, Head Butt, Turn Punch, Power Uppercut, Punch Defense, Head Butt Hold, Jump, Jumping Shoulder Butt, Lunging Punch, Rekka Ken, Boxing Punches",
         Combos: "Jab para Strong para Fierce (Dizzy); Jump + Fierce para Jab para Dashing Uppercut (Dizzy); Bloqueio para Dashing Punch; Jab para Turn Punch para Head Butt Hold (Dizzy)",
         Gloria: 10,
         Honra: 1,
         Chi: 5,
-        ForcaVontade: 10,
+        ForcaVontade: 9,
         Saude: 20,
         Divisao: "Tradicional",
         Posto: 9

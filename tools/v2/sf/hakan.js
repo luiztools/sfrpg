@@ -58,7 +58,7 @@ function HakanSF4() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 8
+        Posto: 7
     };
     return calcPC(hakan);
 }

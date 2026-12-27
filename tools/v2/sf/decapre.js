@@ -8,7 +8,7 @@ function DecapreSF5() {
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Faca", 6);
-    tecnicas[1] = newCaracteristica("Armas de Fogo", 4);
+    tecnicas[1] = newCaracteristica("Armas de Fogo", 5);
 
     const armas = [];
     armas[0] = "Adaga Psíquica";
@@ -54,7 +54,7 @@ function DecapreSF5() {
         Soco: 5,
         Chute: 5,
         Bloqueio: 5,
-        Apresamento: 4,
+        Apresamento: 5,
         Esportes: 5,
         Foco: 5,
         NovasTecnicas: tecnicas,
@@ -64,8 +64,8 @@ function DecapreSF5() {
         Combos: "Movimento para Slide Kick; Jab para Strong para Fierce (Dizzy); ",
         Gloria: 6,
         Honra: 0,
-        Chi: 7,
-        ForcaVontade: 8,
+        Chi: 10,
+        ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
         Posto: 9
@@ -206,7 +206,7 @@ function DecapreSFZ3() {
         Bloqueio: 5,
         Apresamento: 4,
         Esportes: 5,
-        Foco: 4,
+        Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
         DuasArmas: true,
@@ -214,8 +214,8 @@ function DecapreSFZ3() {
         Combos: "Movimento para Slide Kick; Jab para Strong para Fierce (Dizzy); ",
         Gloria: 4,
         Honra: 0,
-        Chi: 5,
-        ForcaVontade: 6,
+        Chi: 6,
+        ForcaVontade: 7,
         Saude: 18,
         Divisao: "Duelistas",
         Posto: 8

@@ -45,18 +45,18 @@ function KenZ3() {
         Estilos: 3,
         Antecedentes: antecedentes,
         Soco: 6,
-        Chute: 5,
+        Chute: 6,
         Bloqueio: 5,
         Apresamento: 4,
-        Esportes: 3,
+        Esportes: 4,
         Foco: 5,
         ManobrasEspeciais: "Dragon Punch, Flaming Dragon Punch, Power Uppercut, Foot Sweep, Back Roll Throw, Throw, Hurricane Kick, Air Hurricane Kick, Fireball, Jump, Kippup",
         Combos: "Fireball para Flaming Dragon Punch; Jump + Fierce para Strong para Flaming Dragon Punch (Dizzy); Dragon Punch (Dizzy);",
         Gloria: 9,
         Honra: 7,
-        Chi: 8,
-        ForcaVontade: 8,
-        Saude: 17,
+        Chi: 9,
+        ForcaVontade: 9,
+        Saude: 18,
         Divisao: "Estilo Livre",
         Posto: 8
     };
@@ -182,7 +182,7 @@ function KenSF5() {
         Soco: 6,
         Chute: 6,
         Bloqueio: 5,
-        Apresamento: 4,
+        Apresamento: 5,
         Esportes: 5,
         Foco: 5,
         ManobrasEspeciais: "Dragon Punch, Flaming Dragon Punch, Power Uppercut, Foot Sweep, Back Roll Throw, Throw, Hurricane Kick, Air Hurricane Kick, Fireball, Jump, Kippup, Knee Basher, Double Hit Kick, Light Feet, Flaming Heel, Ax Kick",
@@ -193,7 +193,7 @@ function KenSF5() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 10
+        Posto: 9
     };
     return ken;
 }
@@ -263,7 +263,7 @@ function KenSF6() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Estilo Livre",
-        Posto: 10
+        Posto: 9
     };
     return ken;
 }
