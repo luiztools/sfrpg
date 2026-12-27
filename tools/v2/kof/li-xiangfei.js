@@ -55,7 +55,7 @@ function LiXiangfei() {
         ForcaVontade: 5,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 6
+        Posto: 5
     };
     return personagem;
 }
@@ -118,7 +118,7 @@ function LiXiangfeiKof() {
         ForcaVontade: 6,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
     return personagem;
 }

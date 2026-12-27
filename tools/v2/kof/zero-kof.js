@@ -42,7 +42,7 @@ function ZeroClone() {
         Misterios: 0,
         Estilos: 3,
         Antecedentes: antecedentes,
-        Soco: 6,
+        Soco: 5,
         Chute: 4,
         Bloqueio: 4,
         Apresamento: 4,
@@ -52,11 +52,11 @@ function ZeroClone() {
         Combos: "",
         Gloria: 7,
         Honra: 1,
-        Chi: 7,
+        Chi: 6,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
     return personagem;
 }
@@ -107,20 +107,20 @@ function ZeroOriginal() {
         Estilos: 3,
         Antecedentes: antecedentes,
         Soco: 6,
-        Chute: 4,
-        Bloqueio: 4,
+        Chute: 5,
+        Bloqueio: 5,
         Apresamento: 4,
-        Esportes: 4,
+        Esportes: 5,
         Foco: 5,
         ManobrasEspeciais: "Jump, Throw, Power Uppercut, Elemental Rage, Shock Treatment, Rekka Ken, Flash Kick, Face Slam, Maka Wara, Energy Reflection, Missile Reflection, Haymaker, Repeating Fireball, Fireball, Levitation",
         Combos: "",
         Gloria: 7,
         Honra: 6,
-        Chi: 7,
+        Chi: 8,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 10
+        Posto: 9
     };
     return personagem;
 }

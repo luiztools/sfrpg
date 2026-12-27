@@ -47,16 +47,16 @@ function GeeseKoF() {
         Antecedentes: antecedentes,
         Soco: 5,
         Chute: 5,
-        Bloqueio: 3,
+        Bloqueio: 6,
         Apresamento: 5,
-        Esportes: 3,
-        Foco: 5,
+        Esportes: 4,
+        Foco: 6,
         ManobrasEspeciais: "Power Uppercut, Jump, Kippup, Throw, Double Hit Kick, Foot Sweep, Face Slam, Flying Fireball, Fireball, Punch Defense, Kick Defense,Throw, Shock Treatment, San He, Breakfall, Burn Knuckle, Grappling Defense, Air Throw, Spinning Back Fist, Improved Fireball",
         Combos: "Punch Defense para Throw; Kick Defense para Throw; Bloqueio para Throw; Jump + Jab para Fierce para Fireball; Jump + Jab para Roundhouse para Burn Knuckle; Fierce para Flying Fireball para Shock Treatment; Bloqueio para Improved Fireball; Bloqueio para Air Throw; Bloqueio para Burn Knuckle",
         Gloria: 10,
         Honra: 0,
-        Chi: 8,
-        ForcaVontade: 9,
+        Chi: 10,
+        ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
         Posto: 9
@@ -125,7 +125,7 @@ function GeeseFF() {
         ForcaVontade: 7,
         Saude: 19,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
     return personagem;
 }

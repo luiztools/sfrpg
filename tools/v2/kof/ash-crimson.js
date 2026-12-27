@@ -43,9 +43,9 @@ function AshCrimson() {
         Misterios: 4,
         Estilos: 3,
         Antecedentes: antecedentes,
-        Soco: 5,
+        Soco: 4,
         Chute: 6,
-        Bloqueio: 5,
+        Bloqueio: 4,
         Apresamento: 4,
         Esportes: 5,
         Foco: 6,
@@ -57,7 +57,7 @@ function AshCrimson() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 10
+        Posto: 8
     };
     return personagem;
 }
@@ -121,7 +121,7 @@ function DarkAsh() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 10
+        Posto: 9
     };
     return personagem;
 }

@@ -51,9 +51,9 @@ function KasumiTodoh() {
         Antecedentes: antecedentes,
         Soco: 4,
         Chute: 3,
-        Bloqueio: 5,
+        Bloqueio: 4,
         Apresamento: 3,
-        Esportes: 4,
+        Esportes: 3,
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -62,10 +62,10 @@ function KasumiTodoh() {
         Gloria: 1,
         Honra: 2,
         Chi: 5,
-        ForcaVontade: 8,
+        ForcaVontade: 5,
         Saude: 17,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
     return personagem;
 }
@@ -78,9 +78,11 @@ function KasumiKoF() {
     personagem.Combos += "; Bloqueio para Elbow Smash; Bloqueio para Power Uppercut; Bloqueio para Fireball";
     personagem.Gloria = Math.min(personagem.Gloria + 1, 9);
     personagem.Honra = Math.min(personagem.Honra + 1, 9);
-    personagem.Chi = Math.min(personagem.Chi + 1, 10);
+    personagem.Chi = 7;
     personagem.ForcaVontade = Math.min(personagem.ForcaVontade + 1, 10);
-    personagem.Posto = 8;
+    personagem.Posto = 7;
+    personagem.Chute = 4;
+    personagem.Apresamento = 4;
     return personagem;
 }
 

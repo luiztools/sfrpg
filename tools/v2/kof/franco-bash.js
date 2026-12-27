@@ -60,7 +60,7 @@ function FrancoFF() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
     return personagem;
 }

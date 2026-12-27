@@ -37,9 +37,9 @@ function Rick() {
         Misterios: 4,
         Estilos: 3,
         Antecedentes: antecedentes,
-        Soco: 7,
+        Soco: 6,
         Chute: 0,
-        Bloqueio: 6,
+        Bloqueio: 5,
         Apresamento: 3,
         Esportes: 4,
         Foco: 3,
@@ -51,7 +51,7 @@ function Rick() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }
@@ -109,7 +109,7 @@ function RickKof() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
     return personagem;
 }

@@ -65,7 +65,7 @@ function BillyKane() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }
@@ -133,8 +133,8 @@ function BillyKaneKoF() {
         Combos: "Bastão Strong para Bastão Fierce; Handstand Kick para Jumping para Bastão Fierce (Dizzy); Hundred Hand Slap para Fireball (dizzy); Bloqueio para Slide Kick; Bloqueio para Fireball; Bloqueio para Throw",
         Gloria: 9,
         Honra: 2,
-        Chi: 6,
-        ForcaVontade: 10,
+        Chi: 5,
+        ForcaVontade: 9,
         Saude: 20,
         Divisao: "Duelistas",
         Posto: 8

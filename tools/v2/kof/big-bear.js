@@ -43,21 +43,21 @@ function BigBearFF() {
         Misterios: 1,
         Estilos: 3,
         Antecedentes: antecedentes,
-        Soco: 4,
+        Soco: 3,
         Chute: 4,
         Bloqueio: 4,
-        Apresamento: 6,
+        Apresamento: 4,
         Esportes: 3,
         Foco: 3,
         ManobrasEspeciais: "Jump, Foot Sweep, Throw, Back Breaker, Neck Choke, Hyper Tackle, Acid Breath, Air Suplex, Face Slam, Air Smash, Pile Driver, Buffalo Punch, Turn Punch, Bear Hug",
         Combos: "Neck Choke para Pile Driver (Dizzy); Strong para Strong para Buffalo Punch; Bloqueio para Bear Hug (Dizzy)",
         Gloria: 4,
         Honra: 4,
-        Chi: 4,
+        Chi: 3,
         ForcaVontade: 7,
-        Saude: 18,
+        Saude: 16,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 5
     };
     return personagem;
 }
@@ -117,11 +117,11 @@ function BigBearKoF() {
         Combos: "Neck Choke para Pile Driver (Dizzy); Strong para Strong para Buffalo Punch; Bloqueio para Bear Hug (Dizzy); Bloqueio para Hyper Tackle; Bloqueio para Neck Choke; Bloqueio para Back Breaker",
         Gloria: 5,
         Honra: 5,
-        Chi: 5,
-        ForcaVontade: 8,
+        Chi: 4,
+        ForcaVontade: 7,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
     return personagem;
 }

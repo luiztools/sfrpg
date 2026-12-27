@@ -68,7 +68,7 @@ function Diana() {
         ForcaVontade: 9,
         Saude: 19,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }

@@ -40,21 +40,21 @@ function Alfred() {
         Misterios: 2,
         Estilos: 3,
         Antecedentes: antecedentes,
-        Soco: 4,
+        Soco: 3,
         Chute: 4,
         Bloqueio: 3,
         Apresamento: 2,
         Esportes: 5,
-        Foco: 1,
+        Foco: 0,
         ManobrasEspeciais: "Widowmaker, Jump, Throw, Flying Body Spear, Flying Thrust Kick, Spinning Back Fist, Buffalo Punch, Flash Kick, Somersault Kick",
         Combos: "Flying Body Spear para Flying Thrust Kick (Dizzy); Jab para Widowmaker (Dizzy); Buffalo Punch para Spinning Back Fist (Dizzy)",
         Gloria: 6,
         Honra: 5,
         Chi: 2,
         ForcaVontade: 8,
-        Saude: 18,
+        Saude: 16,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 5
     };
     return personagem;
 }
@@ -115,7 +115,7 @@ function AlfredKoF() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
     return personagem;
 }

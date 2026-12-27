@@ -42,21 +42,21 @@ function YuriSakazaki() {
         Misterios: 0,
         Estilos: 4,
         Antecedentes: antecedentes,
-        Soco: 5,
-        Chute: 5,
+        Soco: 4,
+        Chute: 4,
         Bloqueio: 4,
-        Apresamento: 4,
-        Esportes: 5,
+        Apresamento: 3,
+        Esportes: 4,
         Foco: 5,
         ManobrasEspeciais: "Jump, Power Uppercut, Fireball, Improved Fireball, Flying Fireball, Air Suplex, Kippup, Lightning Leg, Throw, Back Roll Throw, Brain Cracker, Energy Ball, Energy Reflection, Wall Spring, Dragon Punch",
         Combos: "Jab para Forward para Roundhouse; Dragon Punch para Dragon Punch; Short para Lightning Leg (Dizzy)",
         Gloria: 3,
         Honra: 7,
-        Chi: 7,
+        Chi: 6,
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }
@@ -67,8 +67,8 @@ function YuriKoF() {
     personagem.Combos += "; Bloqueio para Improved Fireball; Bloqueio para Lightning Leg; Bloqueio para Back Roll Throw";
     personagem.Gloria += 1;
     personagem.Honra += 1;
-    personagem.Chi += 1;
-    personagem.ForcaVontade += 1;
+    personagem.Chi = 7;
+    personagem.ForcaVontade = 8;
     personagem.Saude = 20;
     personagem.Posto += 1;
     return personagem;

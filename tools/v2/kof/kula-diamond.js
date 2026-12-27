@@ -42,21 +42,21 @@ function KulaDiamond() {
         Misterios: 3,
         Estilos: 1,
         Antecedentes: antecedentes,
-        Soco: 5,
+        Soco: 6,
         Chute: 6,
         Bloqueio: 6,
-        Apresamento: 3,
-        Esportes: 5,
+        Apresamento: 5,
+        Esportes: 6,
         Foco: 7,
         ManobrasEspeciais: "Jump, Throw, Power Uppercut, Elemental Rage, Levitation, Dragon Punch, Ice Blast, Missile Reflection, Energy Reflection, San He, Hurricane Kick, Slide Kick, Wall, Stone",
-        Combos: "Slide Kick para Dragon Punch; Roundhouse para Stone (Dizzy); Hurricane Kick para Hurricane Kick (Dizzy); Hurricane Kick para Roundhouse (Dizzy); Bloqueio para Wall",
+        Combos: "Slide Kick para Dragon Punch; Roundhouse para Stone (Dizzy); Hurricane Kick para Hurricane Kick (Dizzy); Hurricane Kick para Roundhouse (Dizzy); Bloqueio para Wall; Bloqueio para Hurricane Kick (Dizzy)",
         Gloria: 6,
         Honra: 4,
         Chi: 10,
-        ForcaVontade: 10,
+        ForcaVontade: 8,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 10
+        Posto: 9
     };
     return personagem;
 }

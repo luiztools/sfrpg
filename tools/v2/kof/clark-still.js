@@ -9,6 +9,7 @@ function ClarkStill() {
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Armas de Fogo", 5);
     tecnicas[1] = newCaracteristica("Arremesso", 3);
+    tecnicas[2] = newCaracteristica("Faca", 3);
 
     const pericias = [];
     pericias[0] = newCaracteristica("Demolições", 4);
@@ -57,12 +58,12 @@ function ClarkStill() {
         Misterios: 0,
         Estilos: 3,
         Antecedentes: antecedentes,
-        Soco: 4,
+        Soco: 5,
         Chute: 4,
-        Bloqueio: 3,
+        Bloqueio: 4,
         Apresamento: 6,
         Esportes: 5,
-        Foco: 0,
+        Foco: 3,
         NovasTecnicas: tecnicas,
         NovasPericias: pericias,
         NovosConhecimentos: conhecimentos,

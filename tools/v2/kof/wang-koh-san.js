@@ -53,7 +53,7 @@ function WangKohSan() {
         ForcaVontade: 9,
         Saude: 15,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
     return personagem;
 }

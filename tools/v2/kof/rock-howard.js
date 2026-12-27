@@ -60,8 +60,8 @@ function RockGarou() {
         Soco: 5,
         Chute: 5,
         Bloqueio: 5,
-        Apresamento: 3,
-        Esportes: 6,
+        Apresamento: 4,
+        Esportes: 5,
         Foco: 5,
         NovosTalentos: talentos,
         NovasPericias: pericias,
@@ -70,9 +70,9 @@ function RockGarou() {
         Combos: "Hyper Tackle para Burn Knuckle (Dizzy); Bloqueio para Wheel Kick (Dizzy); Burn Knuckle para Gekiro para Jumping Fierce (Dizzy); Triple Strike para Energy Ball",
         Gloria: 4,
         Honra: 6,
-        Chi: 8,
-        ForcaVontade: 8,
-        Saude: 18,
+        Chi: 9,
+        ForcaVontade: 9,
+        Saude: 20,
         Divisao: "Livre",
         Posto: 9
     };

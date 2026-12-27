@@ -41,9 +41,9 @@ function KingAoF() {
         Misterios: 0,
         Estilos: 4,
         Antecedentes: antecedentes,
-        Soco: 4,
-        Chute: 6,
-        Bloqueio: 4,
+        Soco: 3,
+        Chute: 5,
+        Bloqueio: 3,
         Apresamento: 3,
         Esportes: 4,
         Foco: 4,
@@ -52,10 +52,10 @@ function KingAoF() {
         Gloria: 3,
         Honra: 2,
         Chi: 4,
-        ForcaVontade: 6,
-        Saude: 18,
+        ForcaVontade: 5,
+        Saude: 16,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }
@@ -69,6 +69,7 @@ function KingKoF() {
     personagem.Chi = Math.min(personagem.Chi + 1, 10);
     personagem.ForcaVontade = Math.min(personagem.ForcaVontade + 1, 10);
     personagem.Saude = Math.min(personagem.Saude + 2, 20);
+    personagem.Saude = 19;
     personagem.Posto = Math.min(personagem.Posto + 1, 9);
     return personagem;
 }

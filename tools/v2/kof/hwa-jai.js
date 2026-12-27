@@ -43,20 +43,20 @@ function HwaJai() {
         Estilos: 3,
         Antecedentes: antecedentes,
         Soco: 4,
-        Chute: 6,
+        Chute: 4,
         Bloqueio: 4,
         Apresamento: 3,
-        Esportes: 5,
-        Foco: 4,
+        Esportes: 4,
+        Foco: 3,
         ManobrasEspeciais: "Jump, Foot Sweep, Elbow Smash, Throw, Flying Knee Thrust, Triple Strike, Regeneration, Maka Wara, Slash Kick, Wheel Kick, Tiger Knee, Dive Kick, Kick Defense",
         Combos: "Triple Strike para Power Uppercut (dizzy); Tiger Knee para Triple Strike para Wheel Kick;",
         Gloria: 6,
         Honra: 0,
         Chi: 5,
         ForcaVontade: 7,
-        Saude: 18,
+        Saude: 17,
         Divisao: "Tradicional",
-        Posto: 7
+        Posto: 6
     };
     return personagem;
 }
@@ -115,11 +115,11 @@ function HwaJaiKoF() {
         Combos: "Triple Strike para Power Uppercut (dizzy); Tiger Knee para Triple Strike para Wheel Kick; Bloqueio para Slash Kick; Bloqueio para Elbow Smash; Bloqueio para Flying Knee Thrust",
         Gloria: 7,
         Honra: 1,
-        Chi: 6,
-        ForcaVontade: 8,
+        Chi: 5,
+        ForcaVontade: 7,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }

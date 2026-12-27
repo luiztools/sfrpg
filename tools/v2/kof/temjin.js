@@ -54,7 +54,7 @@ function Temjin() {
         ForcaVontade: 7,
         Saude: 17,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
     return personagem;
 }

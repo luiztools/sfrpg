@@ -50,11 +50,11 @@ function Shermie() {
         Misterios: 3,
         Estilos: 0,
         Antecedentes: antecedentes,
-        Soco: 5,
-        Chute: 5,
-        Bloqueio: 5,
-        Apresamento: 7,
-        Esportes: 7,
+        Soco: 4,
+        Chute: 4,
+        Bloqueio: 4,
+        Apresamento: 6,
+        Esportes: 5,
         Foco: 4,
         NovasPericias: pericias,
         NovosConhecimentos: conhecimentos,
@@ -62,11 +62,11 @@ function Shermie() {
         Combos: "Throw para Flying Body Spear (Dizzy); Jump para Thigh Press; Bloqueio para Elemental Rage (Dizzy); Forward para Short para Foot Sweep (Dizzy)",
         Gloria: 7,
         Honra: 2,
-        Chi: 8,
-        ForcaVontade: 8,
+        Chi: 7,
+        ForcaVontade: 7,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 7
     };
     return personagem;
 }

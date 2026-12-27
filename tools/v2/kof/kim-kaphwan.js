@@ -48,16 +48,16 @@ function KimFF() {
         Bloqueio: 5,
         Apresamento: 3,
         Esportes: 5,
-        Foco: 4,
+        Foco: 2,
         ManobrasEspeciais: "Double Hit Kick, Foot Sweep, Jump, Kippup, Throw, Flash Kick, Ax Kick, Flying Heel Stomp, Multiple Stomp, Kick Defense, Lightning Leg, Hurricane Kick",
         Combos: "Jumping Short para Combo Strike (Dizzy); Short para Short para Short; Multiple Stomp para Foot Sweep; Roundhouse para Flash Kick para Jumping Roundhouse (Dizzy); Movimento para Lightning Leg para Flash Kick (Dizzy)",
         Gloria: 4,
         Honra: 6,
-        Chi: 7,
+        Chi: 5,
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }
@@ -118,11 +118,11 @@ function KimKoF() {
         Combos: "Jumping Short para Combo Strike (Dizzy); Short para Short para Short; Multiple Stomp para Foot Sweep; Roundhouse para Flash Kick para Jumping Roundhouse (Dizzy); Movimento para Lightning Leg para Flash Kick (Dizzy); Bloqueio para Multiple Stomp; Bloqueio para Lightning Leg; Bloqueio para Flying Heel Stomp",
         Gloria: 5,
         Honra: 7,
-        Chi: 8,
-        ForcaVontade: 10,
+        Chi: 7,
+        ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
     return personagem;
 }

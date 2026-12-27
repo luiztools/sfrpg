@@ -46,7 +46,7 @@ function JackTurner() {
         Chute: 3,
         Bloqueio: 4,
         Apresamento: 5,
-        Esportes: 2,
+        Esportes: 3,
         Foco: 3,
         ManobrasEspeciais: "Jump, Grappling Defense, Foot Sweep, Throw, Neck Choke, Flying Kick, Spinning Back Fist, Slide Kick, Slash Kick",
         Combos: "",
@@ -56,7 +56,7 @@ function JackTurner() {
         ForcaVontade: 7,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
     return personagem;
 }

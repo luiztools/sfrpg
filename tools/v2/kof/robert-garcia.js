@@ -52,7 +52,7 @@ function RobertKoF() {
         Combos: "Roundhouse para Fireball; Short para Forward para Roundhouse (Dizzy); Double Hit Kick para Dragon Punch para Foot Sweep; Movimento para Lightning Leg para Dragon Punch (Dizzy); Short para Forward para Double Hit Kick (Dizzy); Slide Kick para Foot Sweep (Dizzy); Bloqueio para Improved Fireball; Bloqueio para Lightning Leg; Bloqueio para Dragon Punch",
         Gloria: 10,
         Honra: 6,
-        Chi: 9,
+        Chi: 7,
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",

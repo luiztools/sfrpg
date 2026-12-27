@@ -88,7 +88,7 @@ function BlueMaryKoF() {
         Cronica: "The King of Fighters",
         Equipe: "Ikari Warriors",
         Time: "Agents Team",
-        Forca: 5,
+        Forca: 4,
         Destreza: 6,
         Vigor: 4,
         Carisma: 4,
@@ -116,7 +116,7 @@ function BlueMaryKoF() {
         Misterios: 0,
         Estilos: 3,
         Antecedentes: antecedentes,
-        Soco: 5,
+        Soco: 4,
         Chute: 4,
         Bloqueio: 5,
         Apresamento: 5,
@@ -127,11 +127,11 @@ function BlueMaryKoF() {
         Combos: "Short para Short para Jumping Roundhouse; Thigh Press para Dislocate Limb para Back Roll Throw (Dizzy); Jab para Strong para Forward; Thigh Press para Dislocate Limb para Thigh Press (Dizzy); Short para Slide Kick; Bloqueio para Air Throw; Bloqueio para Back Roll Throw; Bloqueio para Spinning Pile Driver",
         Gloria: 4,
         Honra: 5,
-        Chi: 5,
+        Chi: 4,
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
     return personagem;
 }

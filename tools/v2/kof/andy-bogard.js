@@ -47,16 +47,16 @@ function AndyFF() {
         Bloqueio: 5,
         Apresamento: 4,
         Esportes: 6,
-        Foco: 4,
+        Foco: 3,
         ManobrasEspeciais: "Flying Body Spear, Jump, Throw, Fireball, Energy Ball, Power Uppercut, Hundred Shots, Foot Sweep, Handstand Kick, Hyper Tackle, Breakfall",
         Combos: "Hyper Tackle para Power Uppercut para Energy Ball (Dizzy); Short para Foot Sweep para Flying Body Spear; Jumping Forward para Strong para Hundred Shots (Dizzy); Jumping Forward para Handstand Kick para Hyper Tackle",
         Gloria: 5,
         Honra: 7,
-        Chi: 9,
-        ForcaVontade: 8,
+        Chi: 8,
+        ForcaVontade: 6,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }
@@ -116,10 +116,10 @@ function AndyKoF() {
         Gloria: 6,
         Honra: 8,
         Chi: 10,
-        ForcaVontade: 9,
+        ForcaVontade: 8,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
     return personagem;
 }

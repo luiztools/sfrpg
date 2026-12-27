@@ -9,6 +9,7 @@ function RalfJones() {
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Armas de Fogo", 5);
     tecnicas[1] = newCaracteristica("Arremesso", 3);
+    tecnicas[2] = newCaracteristica("Faca", 3);
 
     const pericias = [];
     pericias[0] = newCaracteristica("Demolições", 2);
@@ -56,7 +57,7 @@ function RalfJones() {
         Antecedentes: antecedentes,
         Soco: 6,
         Chute: 4,
-        Bloqueio: 4,
+        Bloqueio: 5,
         Apresamento: 4,
         Esportes: 4,
         Foco: 5,

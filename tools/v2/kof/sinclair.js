@@ -57,11 +57,11 @@ function Sinclair() {
         Combos: "Cimitarra Jab para Hundred Hand Slap para Hundred Hand Slap (Dizzy); Aparar para Power Uppercut",
         Gloria: 6,
         Honra: 3,
-        Chi: 3,
+        Chi: 2,
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }

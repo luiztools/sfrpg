@@ -9,6 +9,7 @@ function KevinGarou() {
 
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Armas de Fogo", 4);
+    tecnicas[1] = newCaracteristica("Faca", 3);
 
     const talentos = [];
     talentos[0] = newCaracteristica("Instrução", 3);

@@ -48,7 +48,7 @@ function EijiKisaragi() {
         Estilos: 0,
         Antecedentes: antecedentes,
         Soco: 3,
-        Chute: 5,
+        Chute: 4,
         Bloqueio: 4,
         Apresamento: 3,
         Esportes: 5,
@@ -64,7 +64,7 @@ function EijiKisaragi() {
         ForcaVontade: 5,
         Saude: 16,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }

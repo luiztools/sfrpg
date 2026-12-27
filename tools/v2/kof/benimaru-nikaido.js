@@ -44,21 +44,21 @@ function BenimaruNikaido() {
         Misterios: 2,
         Estilos: 3,
         Antecedentes: antecedentes,
-        Soco: 5,
-        Chute: 7,
-        Bloqueio: 7,
-        Apresamento: 6,
-        Esportes: 7,
+        Soco: 4,
+        Chute: 6,
+        Bloqueio: 5,
+        Apresamento: 5,
+        Esportes: 5,
         Foco: 4,
         ManobrasEspeciais: "Jump, Kippup, Throw, Suplex, Foot Sweep, Spinning Foot Sweep, Sonic Scythe, Double Hit Kick, Flying Body Spear, Shock Treatment, Elemental Rage, Flash Kick, Lightning Bolt",
         Combos: "Sonic Scythe para Flying Body Spear (Dizzy); Jumping Forward para Lightning Bolt; Double Hit Kick para Flash Kick (Dizzy)",
         Gloria: 7,
         Honra: 6,
-        Chi: 7,
+        Chi: 8,
         ForcaVontade: 7,
         Saude: 19,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }

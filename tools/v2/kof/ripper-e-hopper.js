@@ -67,7 +67,7 @@ function Ripper() {
         ForcaVontade: 4,
         Saude: 8,
         Divisao: "Duelistas",
-        Posto: 2
+        Posto: 1
     };
     return personagem;
 }

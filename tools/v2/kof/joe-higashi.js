@@ -48,16 +48,16 @@ function JoeFF() {
         Bloqueio: 4,
         Apresamento: 4,
         Esportes: 6,
-        Foco: 5,
+        Foco: 3,
         ManobrasEspeciais: "Flying Knee Thrust, Criminal Upper, Tiger Knee, Slash Kick, Triple Strike, Elbow Smash, Jump, Throw, Foot Sweep, Wounded Knee, Wheel Kick, Air Blast",
         Combos: "Elbow Smash para Triple Strike; Triple Strike para Criminal Upper para Tiger Knee (Dizzy); Wounded Knee para Knee Basher (Dizzy); Throw para Criminal Upper para Tiger Knee",
         Gloria: 9,
         Honra: 5,
-        Chi: 7,
+        Chi: 5,
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }
@@ -117,11 +117,11 @@ function JoeKoF() {
         Combos: "Elbow Smash para Triple Strike; Triple Strike para Criminal Upper para Tiger Knee (Dizzy); Wounded Knee para Knee Basher (Dizzy); Throw para Criminal Upper para Tiger Knee; Bloqueio para Slash Kick; Bloqueio para Air Blast; Bloqueio para Flying Knee Thrust",
         Gloria: 10,
         Honra: 6,
-        Chi: 8,
-        ForcaVontade: 10,
+        Chi: 7,
+        ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
     return personagem;
 }

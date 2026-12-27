@@ -50,22 +50,22 @@ function Rugal() {
         Estilos: 5,
         Antecedentes: antecedentes,
         Soco: 5,
-        Chute: 5,
-        Bloqueio: 4,
+        Chute: 6,
+        Bloqueio: 5,
         Apresamento: 5,
-        Esportes: 4,
-        Foco: 5,
+        Esportes: 5,
+        Foco: 6,
         NovosTalentos: talentos,
         NovosConhecimentos: conhecimentos,
         ManobrasEspeciais: "Jump, Foot Sweep, Kippup, Fireball, Throw, Grappling Defense, Flash Kick, Wheel Kick, Suplex, Somersault Kick, Air Suplex, Flying Tackle, Knife Hand Strike, Sense Orochi, Face Slam, Iron Claw, Missile Reflection, Energy Reflection, Maka Wara, Improved Fireball, Buffalo Punch",
         Combos: "Strong para Forward para Fireball; Flying Tackle para Face Slam (Dizzy); Forward para Buffalo Punch (Dizzy); Somersault Kick para Wheel Kick (Dizzy)",
         Gloria: 9,
         Honra: 0,
-        Chi: 7,
-        ForcaVontade: 8,
+        Chi: 10,
+        ForcaVontade: 10,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 10
+        Posto: 9
     };
     return personagem;
 }

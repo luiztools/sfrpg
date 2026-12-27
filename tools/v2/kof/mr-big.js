@@ -27,11 +27,11 @@ function MrBig() {
         Destreza: 4,
         Vigor: 6,
         Carisma: 4,
-        Manipulacao: 2,
-        Aparencia: 4,
+        Manipulacao: 4,
+        Aparencia: 3,
         Percepcao: 4,
-        Inteligencia: 4,
-        Raciocinio: 3,
+        Inteligencia: 2,
+        Raciocinio: 4,
         Prontidao: 2,
         Interrogacao: 0,
         Intimidacao: 5,
@@ -68,7 +68,7 @@ function MrBig() {
         ForcaVontade: 7,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }
@@ -143,7 +143,7 @@ function BigAoF() {
         ForcaVontade: 6,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 6
     };
     return personagem;
 }

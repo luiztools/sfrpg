@@ -50,7 +50,7 @@ function DuckKingFF() {
         Bloqueio: 3,
         Apresamento: 4,
         Esportes: 5,
-        Foco: 3,
+        Foco: 2,
         ManobrasEspeciais: "Jump, Kippup, Rolling Attack, Foot Sweep, Spinning Foot Sweep, Gekiro, Triple Strike, Flying Knee Thrust, Slide Kick, Throw, Musical Accompaniment, Flying Body Spear, Tumbling Attack, Backflip",
         Combos: "Jab para Jab para Flying Body Spear (Dizzy); Tumbling Attack para Gekiro (Dizzy)",
         Gloria: 6,
@@ -59,7 +59,7 @@ function DuckKingFF() {
         ForcaVontade: 8,
         Saude: 16,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
     return personagem;
 }
@@ -121,11 +121,11 @@ function DuckKingKoF() {
         Combos: "Jab para Jab para Flying Body Spear (Dizzy); Tumbling Attack para Gekiro (Dizzy); Bloqueio para Rolling Attack; Bloqueio para Gekiro; Bloqueio para Flying Knee Thrust",
         Gloria: 7,
         Honra: 3,
-        Chi: 4,
-        ForcaVontade: 9,
+        Chi: 3,
+        ForcaVontade: 8,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }

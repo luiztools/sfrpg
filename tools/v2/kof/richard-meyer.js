@@ -56,7 +56,7 @@ function RichardMeyer() {
         ForcaVontade: 6,
         Saude: 15,
         Divisao: "Tradicional",
-        Posto: 6
+        Posto: 5
     };
     return personagem;
 }
@@ -115,11 +115,11 @@ function RichardMeyerKoF() {
         Combos: "Handstand Kick para Handstand Kick para Handstand Kick (Dizzy); Bloqueio para Ax Kick; Bloqueio para Handstand Kick; Bloqueio para Throw",
         Gloria: 4,
         Honra: 3,
-        Chi: 3,
-        ForcaVontade: 7,
+        Chi: 2,
+        ForcaVontade: 6,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 7
+        Posto: 6
     };
     return personagem;
 }

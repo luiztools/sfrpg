@@ -43,7 +43,7 @@ function Saiki() {
         Misterios: 5,
         Estilos: 3,
         Antecedentes: antecedentes,
-        Soco: 7,
+        Soco: 5,
         Chute: 5,
         Bloqueio: 5,
         Apresamento: 5,
@@ -53,11 +53,11 @@ function Saiki() {
         Combos: "Flash Kick para Yoga Teleport para Haymaker; Flash Kick para Yoga Teleport para Hurricane Kick (Dizzy); Power Kick para Yoga Teleport; Jump para Yoga Teleport para Roundhouse",
         Gloria: 7,
         Honra: 0,
-        Chi: 9,
+        Chi: 10,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 10
+        Posto: 9
     };
     return personagem;
 }

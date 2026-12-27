@@ -52,7 +52,7 @@ function ElisabethBlanctorche() {
         Soco: 4,
         Chute: 4,
         Bloqueio: 5,
-        Apresamento: 1,
+        Apresamento: 0,
         Esportes: 5,
         Foco: 5,
         NovasTecnicas: tecnicas,
@@ -65,7 +65,7 @@ function ElisabethBlanctorche() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }

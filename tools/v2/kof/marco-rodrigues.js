@@ -62,7 +62,7 @@ function MarcoGarou() {
         Estilos: 2,
         Antecedentes: antecedentes,
         Soco: 6,
-        Chute: 4,
+        Chute: 5,
         Bloqueio: 5,
         Apresamento: 3,
         Esportes: 4,

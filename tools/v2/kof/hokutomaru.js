@@ -6,7 +6,7 @@ function HokutomaruGarou() {
     antecedentes[3] = newCaracteristica("Elemental (Fogo)", 3);
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Espada", 3);
+    tecnicas[0] = newCaracteristica("Espada", 4);
     tecnicas[1] = newCaracteristica("Arremesso", 3);
 
     const armas = [];
@@ -61,10 +61,10 @@ function HokutomaruGarou() {
         Antecedentes: antecedentes,
         Soco: 3,
         Chute: 3,
-        Bloqueio: 1,
+        Bloqueio: 3,
         Apresamento: 3,
-        Esportes: 3,
-        Foco: 2,
+        Esportes: 5,
+        Foco: 3,
         NovasTecnicas: tecnicas,
         Armas: armas,
         NovosTalentos: talentos,
@@ -74,7 +74,7 @@ function HokutomaruGarou() {
         Gloria: 5,
         Honra: 5,
         Chi: 6,
-        ForcaVontade: 6,
+        ForcaVontade: 7,
         Saude: 14,
         Divisao: "Duelistas",
         Posto: 6

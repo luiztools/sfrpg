@@ -63,7 +63,7 @@ function KrauserFF() {
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
     return personagem;
 }
@@ -120,16 +120,16 @@ function KrauserKoF() {
         Antecedentes: antecedentes,
         Soco: 4,
         Chute: 4,
-        Bloqueio: 4,
+        Bloqueio: 5,
         Apresamento: 4,
         Esportes: 4,
-        Foco: 5,
+        Foco: 6,
         NovasPericias: pericias,
         ManobrasEspeciais: "Jump, Foot Sweep, Throw, Buffalo Punch, Power Uppercut, Haymaker, Stomach Pump, Fireball, Improved Fireball, Wheel Kick, Gekiro, Missile Reflection, Energy Reflection, San He, Air Smash, Grappling Defense, Wounded Knee, Musical Accompaniment",
         Combos: "Wounded Knee para Buffalo Punch para Wheel Kick (Dizzy); Haymaker para Wheel Kick; Throw para Improved Fireball (Dizzy); Forward para Roundhouse (Dizzy); Bloqueio para Improved Fireball; Bloqueio para Stomach Pump; Bloqueio para Gekiro",
         Gloria: 8,
         Honra: 3,
-        Chi: 9,
+        Chi: 10,
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",

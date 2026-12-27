@@ -49,11 +49,11 @@ function MaiFF() {
         Misterios: 3,
         Estilos: 0,
         Antecedentes: antecedentes,
-        Soco: 5,
-        Chute: 5,
-        Bloqueio: 4,
+        Soco: 4,
+        Chute: 4,
+        Bloqueio: 3,
         Apresamento: 3,
-        Esportes: 6,
+        Esportes: 5,
         Foco: 4,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -61,11 +61,11 @@ function MaiFF() {
         Combos: "Cartwheel Kick para Hyper Tackle; Fierce para Elemental Explosion; Wall Spring para Flying Body Spear para Flying Body Spear (Dizzy); Leque Arremessado para Leque Arremessado (Dizzy)",
         Gloria: 5,
         Honra: 5,
-        Chi: 9,
-        ForcaVontade: 7,
+        Chi: 8,
+        ForcaVontade: 6,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }
@@ -121,12 +121,12 @@ function MaiSF6() {
         Misterios: 5,
         Estilos: 0,
         Antecedentes: antecedentes,
-        Soco: 4,
+        Soco: 5,
         Chute: 5,
-        Bloqueio: 5,
-        Apresamento: 4,
+        Bloqueio: 4,
+        Apresamento: 3,
         Esportes: 6,
-        Foco: 5,
+        Foco: 4,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ManobrasEspeciais: "Jump, Foot Sweep, Wall Spring, Throw, Energy Ball, Flaming Fist, Fire Strike, Cartwheel Kick, Air Throw, Flying Body Spear, Hyper Tackle, Double Hit Kick, Thigh Press, Hair Throw, Flash Kick, Heel Stamp, Handstand Kick",
@@ -135,9 +135,9 @@ function MaiSF6() {
         Honra: 5,
         Chi: 9,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
     return personagem;
 }

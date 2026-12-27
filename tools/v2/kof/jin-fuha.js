@@ -51,7 +51,7 @@ function JinFuha() {
         ForcaVontade: 7,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
     return personagem;
 }
