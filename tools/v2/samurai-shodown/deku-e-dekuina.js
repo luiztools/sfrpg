@@ -4,7 +4,7 @@ function DekuEDekuina() {
     antecedentes[1] = newCaracteristica("Criatura Sobrenatural", 4);
     antecedentes[2] = newCaracteristica("Artefato (Cimitarra de Yuga)", 5);
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Espada", 4);
+    tecnicas[0] = newCaracteristica("Espada", 5);
     const armas = [];
     armas[0] = "Cimitarra";
 
@@ -44,10 +44,10 @@ function DekuEDekuina() {
         Misterios: 2,
         Estilos: 2,
         Antecedentes: antecedentes,
-        Soco: 3,
-        Chute: 3,
+        Soco: 4,
+        Chute: 4,
         Bloqueio: 4,
-        Apresamento: 3,
+        Apresamento: 4,
         Esportes: 3,
         Foco: 3,
         NovasTecnicas: tecnicas,
@@ -57,9 +57,9 @@ function DekuEDekuina() {
         Combos: "Espada Strong para Espada Fierce para Ground Fireball (Dizzy), Lunging Punch para Dragon Punch (Dizzy)",
         Gloria: 5,
         Honra: 3,
-        Chi: 4,
+        Chi: 8,
         ForcaVontade: 7,
-        Saude: 18,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };
@@ -71,7 +71,7 @@ function Dekuina() {
     antecedentes[1] = newCaracteristica("Criatura Sobrenatural", 4);
     antecedentes[2] = newCaracteristica("Artefato (Lâminas de Yuga)", 5);
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Espada", 4);
+    tecnicas[0] = newCaracteristica("Espada", 5);
     const armas = [];
     armas[0] = "Katana";
     armas[1] = "Kodachi";
@@ -112,8 +112,8 @@ function Dekuina() {
         Misterios: 2,
         Estilos: 2,
         Antecedentes: antecedentes,
-        Soco: 3,
-        Chute: 3,
+        Soco: 4,
+        Chute: 4,
         Bloqueio: 3,
         Apresamento: 3,
         Esportes: 4,

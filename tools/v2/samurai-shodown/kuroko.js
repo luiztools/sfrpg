@@ -7,7 +7,7 @@ function Kuroko() {
     antecedentes[4] = newCaracteristica("Sensei", 4);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Bastão", 6);
-    tecnicas[1] = newCaracteristica("Arremesso", 3);
+    tecnicas[1] = newCaracteristica("Arremesso", 2);
     const armas = [];
     armas[0] = "Bastão Curto";
     armas[1] = "Shuriken";
@@ -51,10 +51,10 @@ function Kuroko() {
         Estilos: 5,
         Antecedentes: antecedentes,
         NovasPericias: novasPericias,
-        Soco: 3,
+        Soco: 2,
         Chute: 4,
         Bloqueio: 2,
-        Apresamento: 3,
+        Apresamento: 2,
         Esportes: 4,
         Foco: 5,
         NovasTecnicas: tecnicas,
@@ -64,8 +64,8 @@ function Kuroko() {
         Combos: "Dashing Punch para Backflip Kick, Improved Fireball para Foot Sweep para Bastão Fierce, Aparar para Hundred Hand Slap para Throw, Improved Fireball para Dashing Punch para Flying Thrust Kick",
         Gloria: 8,
         Honra: 8,
-        Chi: 6,
-        ForcaVontade: 7,
+        Chi: 4,
+        ForcaVontade: 6,
         Saude: 17,
         Divisao: "Duelistas",
         Posto: 8

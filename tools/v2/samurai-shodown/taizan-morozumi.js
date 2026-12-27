@@ -53,7 +53,7 @@ function TaizanMorozumi() {
         NovasPericias: novasPericias,
         Soco: 3,
         Chute: 3,
-        Bloqueio: 5,
+        Bloqueio: 3,
         Apresamento: 4,
         Esportes: 4,
         Foco: 5,

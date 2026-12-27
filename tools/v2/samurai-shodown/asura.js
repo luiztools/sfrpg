@@ -7,10 +7,10 @@ function Asura() {
     antecedentes[4] = newCaracteristica("Artefato (Arma Mutante)", 7);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Espada", 5);
-    tecnicas[1] = newCaracteristica("Lança", 5);
-    tecnicas[2] = newCaracteristica("Arco", 5);
-    tecnicas[3] = newCaracteristica("Bastão", 5);
-    tecnicas[4] = newCaracteristica("Machado", 5);
+    tecnicas[1] = newCaracteristica("Lança", 3);
+    tecnicas[2] = newCaracteristica("Arco", 3);
+    tecnicas[3] = newCaracteristica("Bastão", 3);
+    tecnicas[4] = newCaracteristica("Machado", 3);
     const armas = [];
     armas[0] = "Katana";
     armas[1] = "Arco Longo";
@@ -56,12 +56,12 @@ function Asura() {
         Misterios: 5,
         Estilos: 5,
         Antecedentes: antecedentes,
-        Soco: 4,
-        Chute: 4,
-        Bloqueio: 5,
+        Soco: 3,
+        Chute: 3,
+        Bloqueio: 2,
         Apresamento: 4,
-        Esportes: 5,
-        Foco: 5,
+        Esportes: 4,
+        Foco: 3,
         NovasTecnicas: tecnicas,
         Armas: armas,
         ArmasAlternadas: ["Escudo"],
@@ -69,8 +69,8 @@ function Asura() {
         Combos: "Improved Fireball para Ax Kick para Dragon Punch (Dizzy), Aparar para Espada Fierce para Leech (Dizzy), Lunging Punch para Espada Fierce",
         Gloria: 8,
         Honra: 6,
-        Chi: 10,
-        ForcaVontade: 10,
+        Chi: 8,
+        ForcaVontade: 8,
         Saude: 20,
         Divisao: "Duelistas",
         Posto: 10
@@ -97,15 +97,15 @@ function ShadowAsura() {
         Assinatura: "Sua sombra com 4 asas avança sobre a área em seu entorno",
         Conceito: "Servo de Yuga",
         Cronica: "Samurai Shodown",
-        Forca: 5,
-        Destreza: 5,
-        Vigor: 6,
+        Forca: 6,
+        Destreza: 7,
+        Vigor: 7,
         Carisma: 4,
         Manipulacao: 4,
         Aparencia: 4,
-        Percepcao: 5,
-        Inteligencia: 5,
-        Raciocinio: 5,
+        Percepcao: 6,
+        Inteligencia: 7,
+        Raciocinio: 7,
         Prontidao: 4,
         Interrogacao: 0,
         Intimidacao: 5,
@@ -125,8 +125,8 @@ function ShadowAsura() {
         Misterios: 5,
         Estilos: 5,
         Antecedentes: antecedentes,
-        Soco: 4,
-        Chute: 4,
+        Soco: 5,
+        Chute: 5,
         Bloqueio: 5,
         Apresamento: 4,
         Esportes: 5,
