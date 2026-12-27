@@ -11,7 +11,7 @@ for(const n of nomes){
     const ctx=vm.createContext({getParameterByName:p=>p==='age'&&age||null,newCaracteristica:(Nome,Valor)=>({Nome,Valor}),calcPC:x=>x,calcXP:x=>x,console});
     const r=vm.runInContext(code+"\n;(typeof npc!=='undefined'?npc:null)",ctx);
     const c=Array.isArray(r)?r[0]:r;
-    out[n]=c?{Nome:c.Nome,Estilo:c.Estilo,Posto:c.Posto,Divisao:c.Divisao,Todos:[].concat(r).map(x=>[x.Nome||'',x.Posto,x.Divisao||'']),Ofc:oficial(n)}:null;
+    out[n]=c?{Nome:c.Nome,Estilo:c.Estilo,Posto:c.Posto,Divisao:c.Divisao,Todos:[].concat(r).map(x=>({Nome:x.Nome||'',Estilo:x.Estilo,Posto:x.Posto,Divisao:x.Divisao||''})),Ofc:oficial(n)}:null;
   }catch(e){out[n]={erro:String(e).slice(0,80)}}
 }
 console.log(JSON.stringify(out));

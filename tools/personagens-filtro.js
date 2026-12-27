@@ -40,10 +40,11 @@
         var c = linha.cells;
         if (c.length === 1 && c[0].colSpan === 4) {
             secoes.push(secao = { titulo: linha, linhas: [], outras: [], esquerda: [], direita: [], geradas: [] });
-        } else if (secao && c.length === 4) {
+        } else if (secao && (c.length === 4 || c.length === 2) && c[0].colSpan === 1) {
+            // a última linha de uma seção pode ter só o par da esquerda
             secao.linhas.push(linha);
             if (slugDoLink(c[0])) secao.esquerda.push({ slug: slugDoLink(c[0]), nome: c[0], estilo: c[1] });
-            if (slugDoLink(c[2])) {
+            if (c[2] && slugDoLink(c[2])) {
                 secao.direita.push({ slug: slugDoLink(c[2]), nome: c[2], estilo: c[3] });
                 estiloDireita = estiloDireita || c[2].getAttribute('style') || '';
             }
