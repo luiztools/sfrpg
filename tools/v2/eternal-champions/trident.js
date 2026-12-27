@@ -6,7 +6,7 @@ function Trident() {
     antecedentes[3] = newCaracteristica("Híbrido Animal (Peixe)", 3);
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Faca", 3);
+    tecnicas[0] = newCaracteristica("Faca", 4);
 
     const armas = [];
     armas[0] = "Katar";
@@ -63,7 +63,7 @@ function Trident() {
         ForcaVontade: 5,
         Saude: 14,
         Divisao: "Duelistas",
-        Posto: 3,
+        Posto: 4,
         Vitorias: 22,
         Derrotas: 4,
         Empates: 5,

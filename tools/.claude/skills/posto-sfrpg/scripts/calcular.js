@@ -9,7 +9,9 @@ const vm = require("vm"), fs = require("fs"), path = require("path");
 const { agesProtegidas, lerCapangas, chaveFicha, ehPatente } = require("./protegidas");
 
 // Tabela calibrada em 2026-12-23 (médias de PC por Posto das fichas de v2/rpg e v2/sf). Só recalibre quando o usuário pedir (ver SKILL.md).
-const MEDIAS = { 1: 168.4, 2: 216.5, 3: 246.6, 4: 255.8, 5: 271.1, 6: 271.2, 7: 293.6, 8: 333.6, 9: 334.8, 10: 362.0 };
+//Faixas fixas de PC (decisão do usuário em 2026-12-26; pisos de 5 a 9 baixados em 2026-12-27): o Posto é o maior cujo piso o PC alcança; as médias abaixo são só referência
+const PISOS = { 1: 0, 2: 215, 3: 233, 4: 251, 5: 262, 6: 275, 7: 295, 8: 315, 9: 335, 10: 375 };
+const MEDIAS = {1: 171.9, 2: 211.0, 3: 239.5, 4: 248.3, 5: 266.1, 6: 266.2, 7: 289.0, 8: 323.3, 9: 326.9, 10: 353.7};
 
 const base = fs.readFileSync("manobras.js", "utf8") + ";" + fs.readFileSync("scripts.js", "utf8");
 function carregar(arquivo, age) {
@@ -25,7 +27,7 @@ const { RAZAO: RAZAO_XP_LIVRE } = require("./xplivre");//XP livre de referência
 function postoSugerido(pc, xp) {
     if (xp <= 0) return 1;
     let melhor = 1;
-    for (const k of Object.keys(MEDIAS)) if (Math.abs(MEDIAS[k] - pc) < Math.abs(MEDIAS[melhor] - pc)) melhor = +k;
+    for (const k of Object.keys(PISOS)) if (pc >= PISOS[k]) melhor = +k;
     return melhor;
 }
 
@@ -38,9 +40,8 @@ for (const a of args.filter(x => !x.startsWith("--"))) {
 (async () => {
 const capangas = await lerCapangas();
 if (!capangas) console.error("!! sem acesso ao blog: capangas NÃO identificados, confira a tag `capanga` de cada um");
-//teto dos capangas (decisão do usuário em 2026-12-23): PC do Genin Matador, o capanga oficial mais forte, e XP do
-//Guerreiro (capangas.js), o segundo
-const teto = { PC: carregar("v2/rpg/genin-matador.js", "-").PC, XPTotal: carregar("v2/rpg/capangas.js", "guerreiro").XPTotal };
+//teto dos capangas: PC do Genin Matador, o capanga oficial mais forte; sem limite de XP (decisão do usuário em 2026-12-26)
+const teto = { PC: carregar("v2/rpg/genin-matador.js", "-").PC };
 for (const arq of arquivos) {
     const src = fs.readFileSync(arq, "utf8");
     const protegidas = agesProtegidas(arq, src, a => carregar(arq, a));
@@ -54,12 +55,12 @@ for (const arq of arquivos) {
         if (vistos.has(chave)) continue;
         vistos.add(chave);
         const patente = ehPatente(arq, age), capanga = !patente && !!capangas && capangas.has(chaveFicha(arq, age)), oficial = protegidas.includes(age);
-        //oficial protegida fica como está; capanga é sempre Posto 1, com PC até o do Genin Matador e XP até o do Guerreiro
+        //oficial protegida fica como está; capanga é sempre Posto 1, com PC até o do Genin Matador
         const sug = oficial || patente ? +n.Posto : capanga ? 1 : postoSugerido(n.PC, n.XPTotal);
         //XP que o PC mede (Técnicas, Físicos, Mentais, Manobras, Combos, Saúde) e XP que ele ignora (Sociais, Habilidades, Antecedentes)
         const xpCombate = n.XPTecnicas + n.XPFisicos + n.XPMentais + n.XPManobras + n.XPCombos + n.XPSaude, xpLivre = n.XPTotal - xpCombate;
-        const erroCapanga = capanga && (+n.Posto !== 1 || n.PC > teto.PC || n.XPTotal > teto.XPTotal);
-        const marcas = (oficial ? " [oficial: não alterar sem permissão]" : "") + (capanga ? " [capanga]" : "") + (erroCapanga ? ` !! capanga: Posto 1, PC até ${teto.PC} e XP até ${teto.XPTotal}` : "");
+        const erroCapanga = capanga && (+n.Posto !== 1 || n.PC > teto.PC);
+        const marcas = (oficial ? " [oficial: não alterar sem permissão]" : "") + (capanga ? " [capanga]" : "") + (erroCapanga ? ` !! capanga: Posto 1 e PC até ${teto.PC}` : "");
         if (so && sug === +n.Posto && !erroCapanga) continue;
         const pasta = path.basename(path.dirname(arq)), nome = path.basename(arq);
         if (tsv) console.log([pasta, nome, age, n.Nome, n.Cronica || "", n.PC, n.Posto, sug, n.XPTotal, marcas.trim(), xpCombate, xpLivre].join("\t"));

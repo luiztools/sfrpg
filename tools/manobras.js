@@ -2472,6 +2472,9 @@ function getManobrasComArmas(npc) {
 				Dano: basica.Dano === undefined ? undefined : valorModificador(basica.Dano) + valorModificador(a.Dano),
 				Mov: semMov ? undefined : valorModificador(basica.Mov) + valorModificador(a.Mov),
 				Alc: a.Alc,
+				//modificadores da básica sem os da arma: o PC da arma já entra uma vez (pcArmasFicha), então no PC da ficha
+				//as básicas com arma valem só o que a básica vale (PCBasico, em calcPC)
+				Base: { Vel: valorModificador(basica.Vel), Dano: basica.Dano === undefined ? undefined : valorModificador(basica.Dano), Mov: basica.Mov === undefined || semModificador(basica.Mov) ? undefined : valorModificador(basica.Mov), Escudo: !!a.Escudo },
 				FdV: basica.FdV,
 				Vant: basica.Vant || [], Desv: [],
 				Defesa: nomeBasica === "Aparar",//bloqueio feito com arma: não perde PC por não causar dano

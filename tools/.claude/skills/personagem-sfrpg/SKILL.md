@@ -34,6 +34,7 @@ Para gerar, extrair, converter e publicar imagens, use a skill `imagem-sfrpg`.
     source .claude/skills/personagem-sfrpg/scripts/wp.sh; wp_db_open
     python3 .claude/skills/personagem-sfrpg/scripts/personagens_meta.py "$WP_CNF"; wp_db_close
     wp_ftp_put personagens-meta.js public/tools/personagens-meta.js
+    wp_ftp_put personagens-filtro-dados.js public/tools/personagens-filtro-dados.js; wp_cache_purge /personagens
     ```
     O script lê só posts **publicados** com a tag `personagem` e com link de planilha (`_character.php?name=`); post sem planilha (grupo, genérico) não entra (rascunho também não): se o post ainda é rascunho, rode de novo quando o usuário publicar e avise-o disso no fim. Não edite o `personagens-meta.js` à mão. Estilo e Posto vêm da versão padrão da ficha; `Ofc` (oficial) vem da lista das fichas protegidas (`posto-sfrpg/scripts/protegidas.js`).
 12. **Informar ao usuário** o link de edição `https://www.sfrpg.com.br/wp-admin/post.php?post=<ID>&action=edit` e todas as dúvidas de uma vez no final.

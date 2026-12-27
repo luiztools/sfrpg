@@ -45,23 +45,23 @@ function Chelnov() {
         Misterios: 5,
         Estilos: 1,
         Antecedentes: antecedentes,
-        Soco: 5,
-        Chute: 5,
-        Bloqueio: 5,
+        Soco: 4,
+        Chute: 4,
+        Bloqueio: 4,
         Apresamento: 5,
         Esportes: 5,
-        Foco: 6,
+        Foco: 5,
         NovasPericias: pericias,
         NovosConhecimentos: conhecimentos,
         ManobrasEspeciais: "Accuracy, Condensed Energy, Daikyou Burning, Extendible Limbs, Face Slam, Fireball, Flying Fireball, Improved Fireball, Jump, Kippup, Power Uppercut, Throw",
         Combos: "Daikyou Burning para Throw (Dizzy), Fireball para Improved Fireball (Dizzy), Strong para Fireball (Dizzy)",
         Gloria: 6,
         Honra: 3,
-        Chi: 10,
+        Chi: 7,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Duelistas",
-        Posto: 9
+        Posto: 8
     };
 }
 

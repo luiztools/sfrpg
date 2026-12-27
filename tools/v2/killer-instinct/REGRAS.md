@@ -46,6 +46,8 @@ Posts de time no modelo da Seita do Lótus Branco (tags `time`, `equipe`, `kille
 - O antecedente **Espectro** (só Hisako; Spinal virou Criatura Sobrenatural) é explicado na seção "Espectros" do post `netherrealm` (`netherrealm#espectros`); na ficha, o link vai para lá pelo mapa `secoes` de `GeraLinkValido`. Banner e tag seguem a regra de Espectro do `v2/mk/REGRAS.md`.
 - As manobras novas do ebook (Wind Kick, Tiger Attack, Elemental Embrace, Invisible Fire, Ground Uppercut, Energy Absorption) estão em `manobras.js` e são descritas no post do personagem que as apresenta, sem post próprio; o slug de cada uma redireciona para esse post por `_wp_old_slug`. O Iaijutsu do ebook não foi cadastrado: no site ele é o [Battojutsu](https://www.sfrpg.com.br/post/battojutsu) (`/post/iaijutsu` redireciona para ele).
 
+- **Fichas do ebook protegidas** (decisão do usuário em 2026-12-27): Jago, Orchid, Cinder, Glacius, T.J. Combo, Sabrewulf, Riptor, Fulgore, Spinal, Chief Thunder e Eyedol, os personagens com ficha no ebook de Killer Instinct, **não têm a ficha ajustada sem permissão do usuário**. Ao sugerir uma mudança em qualquer um deles, confira antes a lore do personagem no post dele, para ver se a mudança faz sentido, e só então proponha.
+
 ## Post do personagem
 
 - **Tag da franquia (obrigatória em todo personagem desta pasta):** `killer instinct` (`term_taxonomy_id` 329).

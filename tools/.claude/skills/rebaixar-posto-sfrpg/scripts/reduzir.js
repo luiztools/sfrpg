@@ -7,14 +7,14 @@
 // --manter Chi,FdV,Saude mantém esses campos como estão (decisão do usuário; pode passar do teto do Posto). Sem --gravar só simula. --max N troca o teto de PC da faixa (ex.: herói de Posto 10 no piso: --max 351).
 // Ordem dos cortes (dos que menos descaracterizam aos que mais): técnicas acima de 3, Chi/FdV acima de 5, Saúde até 9 + Posto,
 // técnicas acima de 2, Chi/FdV acima de 3, e por fim tudo até o mínimo (a técnica principal por último). Quem luta com arma (técnica de arma na ficha) pode ficar com Bloqueio 2 já no primeiro corte: a manobra Aparar usa a técnica da arma
-// no lugar do Bloqueio (decisão do usuário em 2026-12-25). Só a versão padrão da ficha.
+// no lugar do Bloqueio (decisão do usuário em 2026-12-25). Versão padrão ou, com "<ficha>.js?age=<age>", a versão indicada (posto-sfrpg/scripts/versao.js).
 const vm=require("vm"),fs=require("fs");
 const xpl=require("../../posto-sfrpg/scripts/xplivre");
 const base=fs.readFileSync("manobras.js","utf8")+";"+fs.readFileSync("scripts.js","utf8");
-const MEDIAS=eval("("+/const MEDIAS = (\{.*?\});/.exec(fs.readFileSync(".claude/skills/posto-sfrpg/scripts/calcular.js","utf8"))[1]+")");
-const faixa=p=>[Math.floor((MEDIAS[p-1]+MEDIAS[p])/2)+1,Math.floor((MEDIAS[p]+MEDIAS[p+1])/2)];
+const PISOS=eval("("+/const PISOS = (\{.*?\});/.exec(fs.readFileSync(".claude/skills/posto-sfrpg/scripts/calcular.js","utf8"))[1]+")");
+const faixa=p=>[PISOS[p],p>=10?999:PISOS[p+1]-1];
 const TEC=["Soco","Chute","Apresamento","Bloqueio","Esportes","Foco"];
-function carregar(src){const loc={href:"http://x/_character.php",search:""};const c={window:{location:loc},location:loc,document:{addEventListener(){},getElementById(){return null}},console:{log(){},warn(){},error(){}}};vm.createContext(c);vm.runInContext(base+";"+src.replace(/^\uFEFF/,"")+";this.n=npc",c);return c}
+function carregar(src,age){const q=age?"?age="+age:"";const loc={href:"http://x/_character.php"+q,search:q};const c={window:{location:loc},location:loc,document:{addEventListener(){},getElementById(){return null}},console:{log(){},warn(){},error(){}}};vm.createContext(c);vm.runInContext(base+";"+src.replace(/^\uFEFF/,"")+";this.n=npc",c);return c}
 const lista=s=>(s||"").split(/[,;]/).map(m=>m.trim()).filter(Boolean);
 const todas=n=>[...lista(n.ManobrasEspeciais),...Object.values(n.Artefatos||{}).flatMap(lista)];
 function desc(c,npc){c.alvo=JSON.parse(JSON.stringify(npc));c.nomes=todas(npc);return vm.runInContext(`(()=>{const p=prepareNpc(alvo);p.Foco=focoEfetivo(p);const tem=nomes.map(n=>n.toLowerCase());return nomes.flatMap(n=>{const m=manobras[chaveManobra(n)];return [].concat((m&&m.PR)||[]).filter(r=>!cumprePreRequisito(p,tem,r)).map(r=>n+" "+JSON.stringify(r))})})()`,c)}
@@ -23,10 +23,12 @@ const setT=(n,nome,v)=>{const x=(n.NovasTecnicas||[]).find(t=>t.Nome===nome);if(
 const getT=(n,nome)=>Object.fromEntries(tecs(n))[nome];
 const pcOf=(c,n)=>{c.alvo=JSON.parse(JSON.stringify(n));return vm.runInContext("calcPC(alvo).PC",c)};
 function custos(c,npc){c.nomes=todas(npc);return vm.runInContext(`nomes.reduce((r,n)=>{const m=manobras[chaveManobra(n)]||{};r.Chi=Math.max(r.Chi,parseInt(m.Chi)||0);r.FdV=Math.max(r.FdV,parseInt(m.FdV)||0);return r},{Chi:0,FdV:0})`,c)}
-const args=process.argv.slice(2),gravar=args.includes("--gravar"),P=+args[0],files=args.slice(1).filter(a=>a.endsWith(".js"));
+const args=process.argv.slice(2),gravar=args.includes("--gravar"),P=+args[0],files=args.slice(1).filter(a=>/\.js(\?age=.+)?$/.test(a));
 const pf=args.indexOf("--piso");const pisos=pf>=0?Object.fromEntries(args[pf+1].split(",").map(x=>x.split("="))):{};const mt=args.indexOf("--manter");const manter=mt>=0?args[mt+1].split(","):[];const mi=args.indexOf("--max");const fmaxArg=mi>=0?+args[mi+1]:null;const faixaP=P>=10?[349,999]:faixa(P);const fmin=faixaP[0],fmax=fmaxArg||faixaP[1];
-for(const f of files){
-  let src=fs.readFileSync(f,"utf8");const c=carregar(src),n=JSON.parse(JSON.stringify(c.n));const orig=JSON.parse(JSON.stringify(n));
+const versao=require("../../posto-sfrpg/scripts/versao");
+for(const f0 of files){
+  const [f,ageArg]=f0.split("?age="),age=ageArg&&ageArg!=="-"?ageArg:"";
+  let src=fs.readFileSync(f,"utf8");const c=carregar(src,age),n=JSON.parse(JSON.stringify(c.n));const orig=JSON.parse(JSON.stringify(n));
   const hoje=desc(c,n),custo=custos(c,n);c.alvo=n;
   const est=vm.runInContext("chiFdVEstilos[alvo.Estilo]||chiFdVEstilos[alvo.Estilo.replace(/\\s*\\(.*\\)$/,'')]",c)||{Chi:0,FdV:0};
   const minChi=Math.max(custo.Chi,est.Chi),minFdV=Math.max(custo.FdV,est.FdV);
@@ -61,15 +63,7 @@ for(const f of files){
   for(const [t,v] of tecs(n))if(v!==antes[t]||(t==="Foco"&&v!==orig.Foco))mud.push(`${t} ${t==="Foco"?orig.Foco:(tecs(orig).find(x=>x[0]===t)||[])[1]}→${v}`);
   const mud2=[];for(const [t,v] of tecs(n)){const o=(tecs(orig).find(x=>x[0]===t)||[])[1];if(o!==v)mud2.push(`${t} ${o}→${v}`)}
   if(n.Chi!==orig.Chi)mud2.push(`Chi ${orig.Chi}→${n.Chi}`);if(n.ForcaVontade!==orig.ForcaVontade)mud2.push(`FdV ${orig.ForcaVontade}→${n.ForcaVontade}`);if(n.Saude!==orig.Saude)mud2.push(`Saúde ${orig.Saude}→${n.Saude}`);
-  console.log(`${f} ${n.Nome} [${n.Estilo}] PC ${orig.PC}→${pc} (faixa ${fmin}-${fmax}) ${pc>fmax?"!! NÃO CHEGOU":"ok"} | ${mud2.join(", ")}`);
+  console.log(`${f0} ${n.Nome} [${n.Estilo}] PC ${orig.PC}→${pc} (faixa ${fmin}-${fmax}) ${pc>fmax?"!! NÃO CHEGOU":"ok"} | ${mud2.join(", ")}`);
   for(const l of xpl.relatorio(c,orig,n))console.log("  "+l);
-  if(gravar){
-    let s=src;const rep=(re,novo)=>{if(!re.test(s))throw new Error(f+" campo não achado "+re);s=s.replace(re,novo)};
-    for(const [t,v] of tecs(n)){const o=(tecs(orig).find(x=>x[0]===t)||[])[1];if(o===v)continue;
-      if((n.NovasTecnicas||[]).some(x=>x.Nome===t))rep(new RegExp(`(newCaracteristica\\("${t}", )${o}\\)`),`$1${v})`);else rep(new RegExp(`(\\n\\s+${t}: )${o}(,)`),`$1${v}$2`)}
-    if(n.Chi!==orig.Chi)rep(new RegExp(`(\\n\\s+Chi: )${orig.Chi}(,)`),`$1${n.Chi}$2`);
-    if(n.ForcaVontade!==orig.ForcaVontade)rep(new RegExp(`(\\n\\s+ForcaVontade: )${orig.ForcaVontade}(,)`),`$1${n.ForcaVontade}$2`);
-    if(n.Saude!==orig.Saude)rep(new RegExp(`(\\n\\s+Saude: )${orig.Saude}(,)`),`$1${n.Saude}$2`);
-    fs.writeFileSync(f,s);
-  }
+  if(gravar)fs.writeFileSync(f,versao.reescrever(f0,src,age,n,orig,tecs,""));
 }

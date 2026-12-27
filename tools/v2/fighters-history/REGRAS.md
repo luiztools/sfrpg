@@ -27,6 +27,11 @@ Complementa a skill `personagem-sfrpg`: o que estiver lá vale aqui, e estas reg
 - **Posto** sem teto: Posto pela média de PC (skill `posto-sfrpg`), subindo ou descendo, inclusive 9; **Posto 10 só para bosses ou personagens explicitamente super poderosos** (decisão do usuário em 2026-11-30).
 - Leão Branco e Urso Polar ficam em `v2/rpg/` (`Cronica: "Animais"`), **genéricos**: não associar a Fighter's History (sem tag, banner ou link da franquia), como os mascotes canídeos e símios. Entram na "Lista de Mascotes" do post `mascote`.
 
+## Fichas protegidas (decisão do usuário)
+
+- Os personagens com ficha no suplemento **não têm a ficha ajustada sem permissão do usuário** (atributos, técnicas, Chi, FdV, Saúde, Posto, manobras, antecedentes etc.; vale também para revisões em lote, como calibrar Posto ou PC): Chelnov, Clown, Jean Pierre, Karnov, Lee Diendou, Liu Feilin, Liu Yungmie, Makoto Mizoguchi, Marstorius, Matlok Jade, Ray McDougal, Ryoko Kano, Samchay Tomyamgun, Zazie Muhaba, Boris Maksim (Coronel Aço Negro no PDF), Kassia Svetlana (Sombra Noturna), Alexei Smirnov (Dr. Malícia), Deathoriano, Leão Branco e Urso Polar.
+- Ao **sugerir** um ajuste a uma dessas fichas, conferir antes a lore do personagem no post dele (história, aparência, interpretação) para ver se a mudança faz sentido, e só então apresentar a sugestão ao usuário.
+
 ## Post do personagem
 
 - **Fontes do cânone:** manual americano do Super NES (`~/Downloads/manual.pdf`, 1994): nacionalidade, status, altura, peso, idade, tipo sanguíneo, ponto fraco e golpes dos 11 lutadores do primeiro jogo (é a história oficial: prevalece sobre o Wikipedia, sobre o suplemento e sobre dados passados antes; ex.: Marstorius húngaro, Samchay com 48 anos, Ray com 25). Complementos do Wikipedia para Dynamite e Mizoguchi Kiki Ippatsu!!.

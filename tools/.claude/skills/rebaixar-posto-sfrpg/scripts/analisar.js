@@ -7,11 +7,11 @@
 const vm = require("vm"), fs = require("fs"), path = require("path"), cp = require("child_process");
 const { agesProtegidas } = require("../../posto-sfrpg/scripts/protegidas");
 const base = fs.readFileSync("manobras.js", "utf8") + ";" + fs.readFileSync("scripts.js", "utf8");
-// faixas de PC por Posto: as mesmas médias da skill posto-sfrpg
-const MEDIAS = eval("(" + /const MEDIAS = (\{.*?\});/.exec(fs.readFileSync(".claude/skills/posto-sfrpg/scripts/calcular.js", "utf8"))[1] + ")");
+// faixas de PC por Posto: os mesmos pisos fixos da skill posto-sfrpg
+const PISOS = eval("(" + /const PISOS = (\{.*?\});/.exec(fs.readFileSync(".claude/skills/posto-sfrpg/scripts/calcular.js", "utf8"))[1] + ")");
 function faixa(posto) {
-    const min = posto <= 1 ? 0 : Math.floor((MEDIAS[posto - 1] + MEDIAS[posto]) / 2) + 1;
-    const max = posto >= 10 ? 999 : Math.floor((MEDIAS[posto] + MEDIAS[posto + 1]) / 2);
+    const min = posto <= 1 ? 0 : PISOS[posto];
+    const max = posto >= 10 ? 999 : PISOS[posto + 1] - 1;
     return [min, max];
 }
 const TECNICAS = ["Soco", "Chute", "Apresamento", "Bloqueio", "Esportes", "Foco"];

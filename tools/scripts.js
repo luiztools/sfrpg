@@ -112,7 +112,7 @@ function calcXPManobra(x) {
     return x * 4;
 }
 
-//XP para comprar um Combo (ex.: "Jab para Fireball (Dizzy)"): número de manobras no combo x 4XP, +4XP se for Dizzy
+//XP para comprar um Combo (ex.: "Jab para Fireball (Dizzy)"): 4XP por ligação entre manobras (3 manobras = 2 ligações = 8XP), +4XP se for Dizzy
 //manobras repetidas com "2x"/"3x" contam 2/3 vezes (ex.: "Elbow Smash 2x para Tiger Knee" = 3 manobras)
 function calcXPCombo(combo) {
     if (!combo || !combo.trim()) return 0;
@@ -122,7 +122,7 @@ function calcXPCombo(combo) {
         return total + (repeticoes ? parseInt(repeticoes[1]) : 1);
     }, 0);
     const dizzy = /\(dizzy\)/i.test(texto) ? 4 : 0;
-    return (manobras * 4) + dizzy;
+    return (Math.max(manobras, 1) - 1) * 4 + dizzy;
 }
 
 //XP total para comprar todos os combos de uma ficha (campo Combos, separados por vírgula ou ponto e vírgula)
@@ -332,9 +332,10 @@ function calcXP(char) {
     char.BonusTecnica = melhor.tec;
     char.BonusAtributo -= melhor.tec;//o que sobrou para atributos
 
-    char.XPTalentos = calcXPTalentos(char);
-    char.XPPericias = calcXPPericias(char);
-    char.XPConhecimentos = calcXPConhecimentos(char);
+    const habilidades = calcXPHabilidadesCriacao(char);
+    char.XPTalentos = habilidades.XPTalentos;
+    char.XPPericias = habilidades.XPPericias;
+    char.XPConhecimentos = habilidades.XPConhecimentos;
 
     //Antecedentes começam em 0 (Híbrido Animal ganha 2 pontos grátis em Mascote). Primeiro se gastam os 5 pontos da criação,
     //depois os pontos bônus que sobraram (BonusAntecedente) e só então o XP; em cada fase, como nas habilidades (1º ponto
@@ -577,19 +578,38 @@ function calcXPHabilidadesFicha(char, campos, novas, pontosCriacao) {
     return calcXPGrupo(valores, minimos, pontosCriacao, custos, true, tetos);
 }
 
-//XP gasto em Talentos: começam em 0 e a criação dá 9 pontos (7 nos estilos de estilosMentais)
-function calcXPTalentos(char) {
-    return calcXPHabilidadesFicha(char, ["Prontidao", "Perspicacia", "Interrogacao", "Intimidacao", "Manha", "Labia"], char.NovosTalentos, priorizaMentais(char) ? 7 : 9);
+//Pontos de criação das Habilidades: 9/7/4 para distribuir entre Talentos, Perícias e Conhecimentos (7/7/9 nos estilos de
+//estilosMentais), em qualquer ordem: o jogador escolhe qual grupo recebe cada quantidade (calcXP usa a ordem de menor XP)
+function pontosCriacaoHabilidades(char) {
+    return priorizaMentais(char) ? [7, 7, 9] : [9, 7, 4];
 }
 
-//XP gasto em Perícias: começam em 0 e a criação dá 7 pontos
-function calcXPPericias(char) {
-    return calcXPHabilidadesFicha(char, ["LutaCega", "Conducao", "Lideranca", "Seguranca", "Furtividade", "Sobrevivencia"], char.NovasPericias, 7);
+//XP gasto em Talentos: começam em 0 (pontos da criação: um dos valores de pontosCriacaoHabilidades)
+function calcXPTalentos(char, pontos) {
+    return calcXPHabilidadesFicha(char, ["Prontidao", "Perspicacia", "Interrogacao", "Intimidacao", "Manha", "Labia"], char.NovosTalentos, pontos);
 }
 
-//XP gasto em Conhecimentos: começam em 0 e a criação dá 4 pontos (9 nos estilos de estilosMentais)
-function calcXPConhecimentos(char) {
-    return calcXPHabilidadesFicha(char, ["Arena", "Computador", "Investigacao", "Medicina", "Misterios", "Estilos"], char.NovosConhecimentos, priorizaMentais(char) ? 9 : 4);
+//XP gasto em Perícias: começam em 0 (pontos da criação: um dos valores de pontosCriacaoHabilidades)
+function calcXPPericias(char, pontos) {
+    return calcXPHabilidadesFicha(char, ["LutaCega", "Conducao", "Lideranca", "Seguranca", "Furtividade", "Sobrevivencia"], char.NovasPericias, pontos);
+}
+
+//XP gasto em Conhecimentos: começam em 0 (pontos da criação: um dos valores de pontosCriacaoHabilidades)
+function calcXPConhecimentos(char, pontos) {
+    return calcXPHabilidadesFicha(char, ["Arena", "Computador", "Investigacao", "Medicina", "Misterios", "Estilos"], char.NovosConhecimentos, pontos);
+}
+
+//distribui os pontos de criação das Habilidades entre Talentos, Perícias e Conhecimentos na ordem de menor XP total
+//(no empate, a primeira ordem testada: Talentos > Perícias > Conhecimentos)
+function calcXPHabilidadesCriacao(char) {
+    const [x, y, z] = pontosCriacaoHabilidades(char);
+    let melhor = null;
+    for (const [t, p, c] of [[x, y, z], [x, z, y], [y, x, z], [y, z, x], [z, x, y], [z, y, x]]) {
+        const xp = { XPTalentos: calcXPTalentos(char, t), XPPericias: calcXPPericias(char, p), XPConhecimentos: calcXPConhecimentos(char, c) };
+        const total = xp.XPTalentos + xp.XPPericias + xp.XPConhecimentos;
+        if (!melhor || total < melhor.total) melhor = { ...xp, total };
+    }
+    return melhor;
 }
 
 //Combos: cada um vale 1 por 'para' e por '2x', 2 por '3x' e 1 pelo dizzy. Como nas manobras (só as 10 maiores), só contam
@@ -616,19 +636,42 @@ function estiloMental(char) {
     return /^(Kabaddi|Soul Power)\b/i.test((char && char.Estilo) || "");
 }
 
+//As 10 manobras de maior PC (um combate tem 10 turnos), com no máximo 10 de Chi e 9 de FdV gastos somando todas elas:
+//o conjunto de maior PC dentro desses limites (programação dinâmica por quantidade, Chi e FdV)
+const MAX_MANOBRAS_PC = 10, MAX_CHI_MANOBRAS = 10, MAX_FDV_MANOBRAS = 9;
+//Buffs e passivas somam o PC sempre, mas o Chi e a FdV delas contam no total (chiBuffs, fdvBuffs): o que sobra vai para as 10
+function melhorConjuntoManobras(itens, chiBuffs = 0, fdvBuffs = 0) {
+    const maxChi = Math.max(0, MAX_CHI_MANOBRAS - chiBuffs), maxFdv = Math.max(0, MAX_FDV_MANOBRAS - fdvBuffs);
+    //dp[n][c][f] = maior PC com n manobras, c de Chi e f de FdV (-1 = impossível)
+    const dp = Array.from({ length: MAX_MANOBRAS_PC + 1 }, () => Array.from({ length: maxChi + 1 }, () => new Array(maxFdv + 1).fill(-1)));
+    dp[0][0][0] = 0;
+    itens.forEach(it => {
+        for (let n = MAX_MANOBRAS_PC - 1; n >= 0; n--)
+            for (let c = maxChi - it.chi; c >= 0; c--)
+                for (let f = maxFdv - it.fdv; f >= 0; f--) {
+                    if (dp[n][c][f] < 0) continue;
+                    const v = dp[n][c][f] + it.pc;
+                    if (v > dp[n + 1][c + it.chi][f + it.fdv]) dp[n + 1][c + it.chi][f + it.fdv] = v;
+                }
+    });
+    return Math.max(0, ...dp.flat(2));
+}
+
 function calcPC(char) {
     /**
      * Atributos = Força, Destreza e Vigor peso 3, Inteligência e Raciocínio peso 2, Percepção peso 1;
      *             estilos mentais (Kabaddi, Soul Power): Destreza, Vigor, Inteligência e Raciocínio peso 3, Força 2, Percepção 1
-     * Técnicas = peso 3: as três maiores de ataque (Soco, Chute, Apresamento, Foco e Novas Técnicas) + Bloqueio + Esportes
+     * Técnicas = peso 3: as três maiores de ataque (Soco, Chute, Apresamento, Foco e Novas Técnicas) + Bloqueio + Esportes;
+     *            as demais técnicas de ataque, peso 2
      *            (Elemental ou Cibernético substituem o Foco se forem maiores;
      *            Híbrido Animal ou Criatura Sobrenatural substituem o menor entre Apresamento e Esportes se forem maiores)
      * Manobras = PC de cada manobra especial e de cada manobra básica, desarmada ou com arma (getPCManobra);
-     *            só as 10 maiores contam (um combate tem 10 turnos); as demais são ignoradas
-     *            Buffs e passivas (isBuffPassiva) somam sempre, fora desse limite
+     *            só as 10 de maior PC contam (um combate tem 10 turnos), com no máximo 10 de Chi e 9 de FdV gastos
+     *            somando as 10 e as buffs/passivas (melhorConjuntoManobras); as demais são ignoradas
+     *            Buffs e passivas (isBuffPassiva) somam o PC sempre, fora do limite de 10, mas o Chi e a FdV delas entram no total
      * Combos = soma os 'para', '2x', '3x' (vale 2) e os dizzy (maiúsculo ou minúsculo) dos combos de maior PC
      *          até 10 manobras executadas (11 aceito); os demais são ignorados (calcComboPC)
-     * FdV e Chi = soma x2 (peso 2)
+     * FdV e Chi = soma x1 (peso 1)
      * Artefato = 1 por ponto de cada item (as manobras que só o item dá não contam)
      * Armas = cada arma da ficha (Armas) soma Vel + Dano + Mov (ABS no lugar do Dano em armaduras e escudos), mínimo 1 PC (pcArmasFicha)
      * Saúde = soma x2 (peso 2)
@@ -654,9 +697,10 @@ function calcPC(char) {
     //técnicas (peso 3): as três maiores de ataque (Soco, Chute, Apresamento, Foco e cada Nova Técnica, como Espada ou Garra),
     //mais Bloqueio e Esportes; técnica omitida na ficha vale 0
     const novas = (char.NovasTecnicas || []).map(nt => Number(nt.Valor) || 0);
-    const ataque = [char.Soco || 0, char.Chute || 0, apresamento, foco, ...novas].sort((a, b) => b - a).slice(0, 3);
-    const techniques = ataque.concat([char.Bloqueio || 0, esportes]);
-    const techPC = techniques.reduce((a, b) => a + (Number(b) || 0), 0) * 3;
+    //as três maiores de ataque pesam 3; as demais técnicas de ataque pesam 2
+    const ataque = [char.Soco || 0, char.Chute || 0, apresamento, foco, ...novas].map(v => Number(v) || 0).sort((a, b) => b - a);
+    const soma = lista => lista.reduce((a, b) => a + b, 0);
+    const techPC = (soma(ataque.slice(0, 3)) + (Number(char.Bloqueio) || 0) + (Number(esportes) || 0)) * 3 + soma(ataque.slice(3)) * 2;
 
     const especiais = (char.ManobrasEspeciais || "").split(/[,;]/g).filter(m => m && m.trim()).map(m => normalizarNomeManobra(m));
     //básicas desarmadas, como aparecem na tabela (as que já estão nas especiais não contam duas vezes)
@@ -666,20 +710,25 @@ function calcPC(char) {
     //buffs e passivas não consomem o turno: somam sempre, fora do limite de 10; nas de PCPassiva numérico, só essa parcela
     //(parcelaPassivaPC), e o resto disputa as 10 vagas
     const nomes = especiais.concat(basicas);
-    let buffPC = 0;
+    let buffPC = 0, chiBuffs = 0, fdvBuffs = 0;
     const disputam = [];
     nomes.forEach(nome => {
         const pc = getPCManobra(nome, char);
         const passiva = typeof parcelaPassivaPC === "function" && manobras[nome] ? parcelaPassivaPC(manobras[nome], pc) : 0;
         buffPC += passiva;
-        if (pc > passiva) disputam.push(pc - passiva);
+        const chi = parseInt(manobras[nome] && manobras[nome].Chi) || 0, fdv = parseInt(manobras[nome] && manobras[nome].FdV) || 0;
+        if (pc > passiva) disputam.push({ pc: pc - passiva, chi, fdv });//parcial: o custo fica na parte que disputa
+        else if (passiva > 0) { chiBuffs += chi; fdvBuffs += fdv; }
     });
-    const pcManobras = disputam
-        .concat(manobrasComArmas.map(m => calculaPCManobra(m, char)))
-        .sort((a, b) => b - a);
-    const manPC = buffPC + pcManobras.reduce((total, pc, i) => total + (i < 10 ? pc : 0), 0);
+    //básicas com arma: o PC da arma já entra uma vez (armasPC), então valem só os modificadores da própria básica
+    //(Base); o escudo também já tem o bônus de Aparar no armasPC
+    manobrasComArmas.forEach(m => {
+        const sem = m.Base ? { ...m, Vel: m.Base.Vel, Dano: m.Base.Dano, Mov: m.Base.Mov, Abs: m.Base.Escudo ? 0 : m.Abs } : m;
+        disputam.push({ pc: calculaPCManobra(sem, char), chi: parseInt(m.Chi) || 0, fdv: parseInt(m.FdV) || 0 });
+    });
+    const manPC = buffPC + melhorConjuntoManobras(disputam, chiBuffs, fdvBuffs);
     const comboPC = calcComboPC(char.Combos);
-    const fdvChiPC = ((char.ForcaVontade || 0) + (char.Chi || 0)) * 2;//peso 2
+    const fdvChiPC = (char.ForcaVontade || 0) + (char.Chi || 0);//peso 1
     const saudePC = (char.Saude || 0) * 2;//peso 2
 
     //só Fúria Assassina soma (1 PC); Elemental, Cibernético, Criatura Sobrenatural e Híbrido Animal entram no lugar
@@ -952,7 +1001,7 @@ function GerarHtmlManobrasEspeciais(manobras) {
         retorno += "<br />";
     }
 
-    return retorno.replace("#", "").replace(",,", ",");;
+    return retorno.replace(",,", ",");
 }
 
 function GeraLinkValido(titulo) {

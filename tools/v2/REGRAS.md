@@ -51,7 +51,7 @@ npc = calcPC(npc);
 
 ## Capangas
 
-Capangas (tag `capanga`) são sempre **Posto 1** e não seguem as regras de criação de personagem: podem ficar abaixo dos mínimos, com Saúde de 6 a 10. O teto de PC é o do **Genin Matador**, o capanga oficial mais forte do jogo, e o de XP é o do **Guerreiro** (`capangas.js`, o segundo, 14 XP): quem passar pode ser rebaixado até eles, e quem estiver abaixo está na faixa. As patentes ninja acima do Genin (Chunin e Jonin) ficam fora do teto, e o Chunin fica entre o Genin e o Jonin do mesmo arquivo (decisões do usuário em 2026-12-23).
+Capangas (tag `capanga`) são sempre **Posto 1** e não seguem as regras de criação de personagem: podem ficar abaixo dos mínimos, com Saúde de 6 a 10. O teto de PC é o do **Genin Matador**, o capanga oficial mais forte do jogo; **não há limite de XP** (decisão do usuário em 2026-12-26): quem passar do PC pode ser rebaixado até o teto, e quem estiver abaixo está na faixa. As patentes ninja acima do Genin (Chunin e Jonin) ficam fora do teto, e o Chunin fica entre o Genin e o Jonin do mesmo arquivo (decisões do usuário em 2026-12-23).
 
 ## Oficiais dos livros
 

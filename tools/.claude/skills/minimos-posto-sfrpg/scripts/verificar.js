@@ -18,8 +18,8 @@ function carregar(arquivo, age) {
     return { n: c.n, api: c.api };
 }
 
-//teto dos capangas: PC do Genin Matador (capanga oficial mais forte) e XP do Guerreiro (o segundo)
-const teto = { PC: carregar("v2/rpg/genin-matador.js", "-").n.PC, XPTotal: carregar("v2/rpg/capangas.js", "guerreiro").n.XPTotal };
+//teto dos capangas: PC do Genin Matador (capanga oficial mais forte); sem limite de XP (decisão do usuário em 2026-12-26)
+const teto = { PC: carregar("v2/rpg/genin-matador.js", "-").n.PC };
 const args = process.argv.slice(2);
 const soFalhas = args.includes("--so-falhas"), semCapangas = args.includes("--exceto-capangas");
 const arquivos = [];
@@ -54,16 +54,19 @@ function verificar(n, api, temTag) {
     // técnicas
     const tecnicas = soma(n, ["Soco", "Chute", "Bloqueio", "Apresamento", "Esportes", "Foco"]) + (n.NovasTecnicas || []).reduce((t, x) => t + (Number(x.Valor) || 0), 0);
     if (!capanga && tecnicas < 8) erros.push(`Técnicas somam ${tecnicas} (mínimo 8)`);
-    // habilidades (criação: talentos 9/7, perícias 7, conhecimentos 4/9)
+    // habilidades (criação: 9/7/4 pontos para Talentos, Perícias e Conhecimentos, em qualquer ordem; 7/7/9 nos estilos mentais)
     const m = api.priorizaMentais(n);
     const ha = (campos, novos) => soma(n, campos) + (novos || []).reduce((t, x) => t + (Number(x.Valor) || 0), 0);
     const tal = ha(["Prontidao", "Perspicacia", "Interrogacao", "Intimidacao", "Manha", "Labia"], n.NovosTalentos);
     const per = ha(["LutaCega", "Conducao", "Lideranca", "Seguranca", "Furtividade", "Sobrevivencia"], n.NovasPericias);
     const con = ha(["Arena", "Computador", "Investigacao", "Medicina", "Misterios", "Estilos"], n.NovosConhecimentos);
     if (!capanga) {
-        if (tal < (m ? 7 : 9)) avisos.push(`Talentos somam ${tal} (criação dá ${m ? 7 : 9})`);
-        if (per < 7) avisos.push(`Perícias somam ${per} (criação dá 7)`);
-        if (con < (m ? 9 : 4)) avisos.push(`Conhecimentos somam ${con} (criação dá ${m ? 9 : 4})`);
+        const pool = m ? [7, 7, 9] : [9, 7, 4], grupos = [tal, per, con];
+        const perm = [[0, 1, 2], [0, 2, 1], [1, 0, 2], [1, 2, 0], [2, 0, 1], [2, 1, 0]];
+        // melhor ordem: a que gasta mais pontos da criação (cada grupo gasta até o seu valor)
+        const gasto = Math.max(...perm.map(o => o.reduce((t, g, i) => t + Math.min(grupos[i], pool[g]), 0)));
+        const total = pool.reduce((t, v) => t + v, 0);
+        if (gasto < total) avisos.push(`Habilidades: Talentos ${tal}, Perícias ${per}, Conhecimentos ${con}; criação dá ${pool.join("/")} em qualquer ordem (gasta ${gasto} de ${total})`);
     }
     // antecedentes: 5 pontos da criação (+ bônus que sobrou)
     const ant = (n.Antecedentes || []).reduce((t, a) => t + (Number(a.Valor) || 0), 0);
@@ -86,7 +89,7 @@ function verificar(n, api, temTag) {
     if (capanga && !temTag && n.Saude < 10) avisos.push(`Saúde ${n.Saude} < 10: só vale se for capanga (tag capanga)`);
     if (!capanga && (Number(n.Honra) || 0) + (Number(n.Gloria) || 0) < 3) erros.push(`Honra + Glória somam ${(Number(n.Honra) || 0) + (Number(n.Gloria) || 0)} (mínimo 3)`);
     // XP e PC
-    if (temTag && (posto !== 1 || n.PC > teto.PC || n.XPTotal > teto.XPTotal)) erros.push(`capanga é Posto 1, com PC até ${teto.PC} e XP até ${teto.XPTotal}(Genin Matador e Guerreiro; está com Posto ${posto}, PC ${n.PC} e XP ${n.XPTotal})`);
+    if (temTag && (posto !== 1 || n.PC > teto.PC)) erros.push(`capanga é Posto 1, com PC até ${teto.PC} (Genin Matador; está com Posto ${posto} e PC ${n.PC})`);
     if (n.XPTotal < 0) erros.push(`XP total negativo (${n.XPTotal})`);
     if (!capanga && posto === 1 && n.XPTotal > 0 && n.PC > 192) avisos.push(`Posto 1, mas PC ${n.PC} passa da faixa (até 192)`);
     if (posto > 1) avisos.push(`Posto ${posto}: não é uma ficha de Posto 1`);

@@ -5,26 +5,34 @@ description: Calcula e revisa o Posto das fichas de personagem do sfrpg.com.br p
 
 # Cálculo de Posto (SF RPG Brasil)
 
-O Posto mede o status do lutador no circuito. Quando a fonte não define o Posto, ou quando o usuário pede uma revisão, veja **primeiro o XP da ficha** (`calcXP`, `XPTotal`): **XP zero é Posto 1 com certeza**, qualquer que seja o PC (decisão do usuário em 2026-12-23). Só com XP maior que zero o Posto sai do **PC da ficha** (`calcPC` em `scripts.js`, que mede a eficiência em combate; o XP não define o Posto, mas orienta quanto gastar fora do PC: seção "XP livre"): fica o Posto cuja média de PC na tabela abaixo está mais perto do PC do personagem. Depois aplique as regras de teto e as exceções da franquia.
+O Posto mede o status do lutador no circuito. Quando a fonte não define o Posto, ou quando o usuário pede uma revisão, veja **primeiro o XP da ficha** (`calcXP`, `XPTotal`): **XP zero é Posto 1 com certeza**, qualquer que seja o PC (decisão do usuário em 2026-12-23). Só com XP maior que zero o Posto sai do **PC da ficha** (`calcPC` em `scripts.js`, que mede a eficiência em combate; o XP não define o Posto, mas orienta quanto gastar fora do PC: seção "XP livre"): fica o maior Posto cujo piso de PC (faixas fixas da tabela abaixo) o personagem alcança. Depois aplique as regras de teto e as exceções da franquia.
 
 ## Tabela de referência (fixa)
 
-Calibrada em 2026-12-23 **só com personagens oficiais dos livros** (decisão do usuário): as versões protegidas de `scripts/protegidas.js`, sem capangas. Recalibrada no mesmo dia depois da mudança na fórmula do PC das manobras. As médias saíram crescentes, sem precisar de ajuste (5 e 6 quase iguais). Os números ficam fixos: não recalcule a cada uso.
+Calibrada em 2026-12-23 **só com personagens oficiais dos livros** (decisão do usuário): as versões protegidas de `scripts/protegidas.js`, sem capangas. Recalibrada em 2026-12-26 depois da mudança nos pesos do PC (técnicas de ataque extras peso 2, Chi e FdV peso 1, limite de 10 Chi e 9 FdV nas 10 manobras, buffs e passivas contam no custo). As médias de 6 e 9 saíram invertidas (264,9 e 324,8) e foram ajustadas para o Posto anterior + 0,1 (266,2 e 327,7). Como 5/6 e 8/9 ficaram quase colados, o usuário decidiu em 2026-12-26 **trocar o ponto médio entre as médias por faixas fixas** (`PISOS`, no `calcular.js`): as médias viram só referência. Decisões do usuário em 2026-12-26: o **Posto 1 vai até 214, logo abaixo do PC do Korlov SF1** (215, o oficial de 0 XP mais forte do Posto 1, que fica no Posto 2); o **Posto 10 começa em 375, o PC do M. Bison** (o lutador oficial mais forte do jogo); o **Posto 9 em 344**; e os Postos 2 a 8 dividem igualmente o que sobra (215 a 343, 129 pontos em 7 faixas: 18 pontos cada, e 19 nos Postos 6, 7 e 8).
 
-| Posto | PC médio | Faixa de PC que dá esse Posto |
+**Carta Branca (`agente-especial.js?age=carta-branca`) também fica fora da média** (decisão do usuário em 2026-12-27): é Posto 2 do livro com PC de Posto 3 (234), e o `calibrar.js` a ignora; o Posto 2 dela não muda pelo PC.
+
+**Pisos dos Postos 5 a 9 baixados em 2026-12-27** (decisão do usuário, a pedido de mais oficiais dentro da própria faixa): 5 em 262, 6 em 275, 7 em 295, 8 em 315 e 9 em 335; os Postos 1 a 4 e 10 não mudam, e os Postos 4 e 5 passam a ter faixas de 11 e 13 pontos. A divisão "igual" de 18 a 19 pontos acima vale só para os Postos 2 a 4.
+
+**Médias atualizadas em 2026-12-27** (depois dos ajustes de Posto do Genin, Jonin e Carta Branca e da exceção do Balrog): a de 6 continua em 266,2 (a calibragem deu 263,7, abaixo da de 5) e as demais são as da calibragem; as faixas fixas não mudam.
+
+**Balrog (SF2) conta como Posto 8 na calibragem** (decisão do usuário em 2026-12-27, no lugar da exclusão de 2026-12-26): na ficha e no livro ele é Posto 9 e não muda, mas o PC dele (293) é muito mais fraco que os demais Postos 9, então o `calibrar.js` o põe na média do Posto 8. Números de referência: recalibre só quando o usuário pedir.
+
+| Posto | PC médio (referência) | Faixa de PC que dá esse Posto (fixa) |
 |---|---|---|
-| 1 | 168,4 | até 192 |
-| 2 | 216,5 | 193 a 231 |
-| 3 | 246,6 | 232 a 251 |
-| 4 | 255,8 | 252 a 263 |
-| 5 | 271,1 | 264 a 271 |
-| 6 | 271,2 | 272 a 282 |
-| 7 | 293,6 | 283 a 313 |
-| 8 | 333,6 | 314 a 334 |
-| 9 | 334,8 | 335 a 348 |
-| 10 | 362,0 | 349 ou mais |
+| 1 | 171,9 | até 214 |
+| 2 | 211,0 | 215 a 232 |
+| 3 | 239,5 | 233 a 250 |
+| 4 | 248,3 | 251 a 261 |
+| 5 | 266,1 | 262 a 274 |
+| 6 | 266,2 | 275 a 294 |
+| 7 | 289,0 | 295 a 314 |
+| 8 | 323,3 | 315 a 334 |
+| 9 | 326,9 | 335 a 374 |
+| 10 | 353,7 | 375 ou mais |
 
-Os mesmos números estão em `MEDIAS`, no script `calcular.js`. **Recalibrar** só quando o usuário pedir (ou quando as regras de PC mudarem): rode `node .claude/skills/posto-sfrpg/scripts/calibrar.js` (só oficiais, nunca fichas não oficiais nem capangas), mostre as médias ao usuário, corrija com ele as inversões (um Posto com média menor que a do Posto anterior) e atualize esta tabela e o `MEDIAS` juntos.
+As faixas estão em `PISOS` (piso de cada Posto) e as médias em `MEDIAS`, no script `calcular.js`; `elevar.js`, `reduzir.js` e `analisar.js` leem o `PISOS` de lá. **Recalibrar** só quando o usuário pedir (ou quando as regras de PC mudarem): rode `node .claude/skills/posto-sfrpg/scripts/calibrar.js` (só oficiais, nunca fichas não oficiais nem capangas), mostre as médias ao usuário, mostre as médias ao usuário e atualize esta tabela e o `MEDIAS`; os `PISOS` só mudam por decisão dele (aponte inversões das médias, mas elas não afetam as faixas).
 
 ## XP livre (referência de gasto fora do PC)
 
@@ -54,12 +62,12 @@ O XP livre oscila por Posto (Posto 10 tem só 3 fichas; 1 > 2, 5 > 6 e 8 > 9), e
 
 ## Antes de tudo: capangas e oficiais dos livros (decisão do usuário em 2026-12-23)
 
-- **Capanga (tag `capanga`) é sempre Posto 1**, com PC até o do **Genin Matador** (`v2/rpg/genin-matador.js`), o capanga oficial mais forte do jogo, e XP até o do **Guerreiro** (`capangas.js?age=guerreiro`, o segundo mais forte, 14 XP). Quem passar pode ser rebaixado até esses valores; quem estiver abaixo está na faixa e não precisa mudar. Exceção: as patentes ninja (Chunin e Jonin Matador, de `genin-matador.js`, são mais fortes que o Genin pela lore; o Chunin de `ninjas.js`, não oficial, fica entre o Genin e o Jonin do mesmo arquivo). A faixa de PC por Posto da tabela não vale para capanga, que não entra em recalibração. O `calcular.js` identifica os capangas pelas planilhas ligadas nos posts com a tag e avisa (`!!`) quem não está com Posto 1 ou passa do PC ou do XP do Genin Matador.
+- **Capanga (tag `capanga`) é sempre Posto 1**, com PC até o do **Genin Matador** (`v2/rpg/genin-matador.js`), o capanga oficial mais forte do jogo. **Não há limite de XP** (decisão do usuário em 2026-12-26: estando no Posto 1, está certo). Quem passar do PC pode ser rebaixado até esse valor; quem estiver abaixo está na faixa e não precisa mudar. Exceção: as patentes ninja (Chunin e Jonin Matador, de `genin-matador.js`, são mais fortes que o Genin pela lore; o Chunin de `ninjas.js`, não oficial, fica entre o Genin e o Jonin do mesmo arquivo). A faixa de PC por Posto da tabela não vale para capanga, que não entra em recalibração. O `calcular.js` identifica os capangas pelas planilhas ligadas nos posts com a tag e avisa (`!!`) quem não está com Posto 1 ou passa do PC do Genin Matador.
 - **Personagens oficiais dos livros, capangas ou não, não podem ser alterados sem permissão** (nada na ficha, não só o Posto) na versão SF2 ou, se só têm uma, nessa versão. Arquivos com vários personagens contam como vários. A lista está em `scripts/protegidas.js`:
   - os 16 lutadores de Street Fighter 2 (`v2/sf/`), na versão SF2;
   - em `v2/rpg/`: capangas, a-coisa, agente-especial, aka-zahn, alexander, arslan, arthur-parkington, asseclas-shadaloo, brett-e-natalie-hanson, castor-mitaxis, chimu-nihon, criatura-de-visoes, crusher, dhakmar, diablo, dragon-rising, drakis, dulcinea, dunatis, excalibur-producoes, extreme, forca-excessiva, gamal-qebesenef, genin-matador, gibson-girl, jackie-quace, jacques-desroche, jaq, jason-carahan, jean-lemonte, kai, karen-corr, kiritan, kraken, lady-kahn, massacre-anel-triplo, matrix, mercadores-negros, mestre-takashi, mestre-xaudo, meteora, midnight, mr-ray, ninjas, o-molusco, os-corvos, os-pressagios, paco-juarez, phoenix-bright, policial, praetorian, punhos-de-relampago, ravana, rix, robo-de-elite, rolling-thunder, rosa-radioativa, sai, samson-jr, sarah-lewis, shade, shadow-fist, shan-lung, soldados, ssslussthukha, venice, war-house, yuki-takada;
-  - só a ficha de SF1: `edu`, `kiet`, `korlov` e `raj`;
-  - só a versão SF2: `naldo`, `ravi` e `ybytu`.
+  - só a ficha de SF1: `edu`, `kiet`, `korlov` e `raj`; Edu SF1 (Vigor 3), Raj SF1 (Força 1, Percepção 1) Kiet SF1 (Vigor 3, Chi 2, FdV 5, Bloqueio 1) e Korlov SF1 (Soco 2, Bloqueio 1, sem combo) são **Posto 1 fixo**, com XP 0 (decisão do usuário em 2026-12-26);
+  - só a versão SF2: `naldo` e `ravi`, **Posto 1 fixo** (decisão do usuário em 2026-12-26), nunca mexa neles. O Ybytu deixou de ser fixo em 2026-12-26 (Posto 2, pode ser revisado).
 - **Não são oficiais**, apesar de estarem nesses arquivos: Chunin e Jonin Matador; o Chunin e o Ninja (Shuriken) de `ninjas.js`; o Martial Artist e o Motoqueiro de `capangas.js`; o Roger McRee (criado pelo usuário).
 - A proteção vale acima das regras abaixo. Se uma delas pedir mudança numa ficha protegida, **pergunte antes**; com a permissão, use `--autorizado` no `aplicar.js` e no `analisar.js`.
 
@@ -90,5 +98,5 @@ O XP livre oscila por Posto (Posto 10 tem só 3 fichas; 1 > 2, 5 > 6 e 8 > 9), e
    curl -s "https://www.sfrpg.com.br/tools/v2/<pasta>/<ficha>.js?x=$RANDOM" | cmp - v2/<pasta>/<ficha>.js && echo OK
    ```
    O post do personagem não mostra o Posto (ele está só na ficha), então o post não muda.
-5. **Página Personagens** (`/personagens`, página ID 12): a tabela tem quatro faixas, Lutadores de Elite (só Posto 10), Poderosos (7 a 9), Medianos (4 a 6) e Iniciantes (1 a 3), em duas colunas preenchidas por coluna (a esquerda com a primeira metade, em ordem alfabética). Se um personagem **já listado** mudou de faixa, mova-o para a faixa nova, na ordem alfabética, e redistribua as colunas; a faixa de cada listado vem da ficha apontada pelo link de planilha do post dele (o primeiro `_character.php?name=...`). **Só acrescente** personagem à tabela com autorização do usuário (em dez/2026 ele mandou listar todos os de `sf/`, pelo Posto da versão SF2, ou da versão mais recente se não houver SF2; o banner Guerreiros Mundiais passou para o primeiro lugar da grade de banners depois da tabela). **Banners de franquia no fim da tabela:** só para franquias que **não** têm personagens listados nela (decisão do usuário em 2026-11-30); ao listar personagens de uma franquia, não acrescente o banner dela. Edite com `wp_post_get` → Python (`newline=""`) → conferir que a lista de personagens continua a mesma → `wp_post_put 12`, e limpe o cache com `wp_cache_purge /personagens`. Abra a conexão (`wp_db_open`) depois de um `source` novo de `wp.sh`: o `wp_db_close` apaga o diretório temporário.
+5. **Página Personagens** (`/personagens`, página ID 12): a tabela tem quatro faixas, Lutadores de Elite (só Posto 10), Poderosos (7 a 9), Medianos (4 a 6) e Iniciantes (1 a 3), em duas colunas preenchidas por coluna (a esquerda com a primeira metade, em ordem alfabética). Se um personagem **já listado** mudou de faixa, mova-o para a faixa nova, na ordem alfabética, e redistribua as colunas; a faixa de cada listado vem da ficha apontada pelo link de planilha do post dele (o primeiro `_character.php?name=...`). **Só acrescente** personagem à tabela com autorização do usuário (em dez/2026 ele mandou listar todos os de `sf/`, pelo Posto da versão SF2, ou da versão mais recente se não houver SF2; o banner Guerreiros Mundiais passou para o primeiro lugar da grade de banners depois da tabela). **Banners de franquia no fim da tabela:** só para franquias que **não** têm personagens listados nela (decisão do usuário em 2026-11-30); ao listar personagens de uma franquia, não acrescente o banner dela. Edite com `wp_post_get` → Python (`newline=""`) → conferir que a lista de personagens continua a mesma → `wp_post_put 12`, e limpe o cache com `wp_cache_purge /personagens`. Os filtros da página usam `personagens-filtro-dados.js`: regenere e suba (passo do `personagens_meta.py` na `personagem-sfrpg`). Abra a conexão (`wp_db_open`) depois de um `source` novo de `wp.sh`: o `wp_db_close` apaga o diretório temporário.
 6. Se a regra for nova ou o usuário decidir algo sobre uma franquia, registre no `REGRAS.md` dela o critério (**sem Postos literais de personagens**, salvo exceção que o usuário pedir para registrar), e nesta skill se valer para todas.

@@ -12,7 +12,7 @@ const OFICIAIS_RPG = ("capangas a-coisa agente-especial aka-zahn alexander arsla
     + "ravana rix robo-de-elite rolling-thunder rosa-radioativa sai samson-jr sarah-lewis shade shadow-fist shan-lung soldados "
     + "ssslussthukha venice war-house yuki-takada").split(" ");
 const FIXAS_SF1 = "edu kiet korlov raj".split(" ");//só a ficha de SF1
-const FIXAS_SF2 = "naldo ravi ybytu".split(" ");//só a versão SF2
+const FIXAS_SF2 = "naldo ravi".split(" ");//só a versão SF2
 
 //versões de arquivos oficiais que o usuário disse não serem oficiais (podem ser revisadas)
 const NAO_OFICIAIS = { "genin-matador": ["chunin", "jonin"], "ninjas": ["chunin", "shuriken"], "capangas": ["artista-marcial", "motoqueiro"], "rolling-thunder": ["-", "roger-mcree"] };
