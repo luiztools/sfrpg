@@ -57,7 +57,7 @@ function Ryofu() {
         Honra: 2,
         Chi: 4,
         ForcaVontade: 5,
-        Saude: 14,
+        Saude: 17,
         Divisao: "Duelistas",
         Posto: 6
     };

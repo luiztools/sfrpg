@@ -51,7 +51,7 @@ function Zeus() {
         Honra: 0,
         Chi: 5,
         ForcaVontade: 9,
-        Saude: 16,
+        Saude: 18,
         Divisao: "Livre",
         Posto: 7
     };

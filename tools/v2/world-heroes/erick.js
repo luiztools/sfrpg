@@ -24,7 +24,7 @@ function Erick() {
         Aparencia: 2,
         Percepcao: 2,
         Inteligencia: 2,
-        Raciocinio: 3,
+        Raciocinio: 4,
         Prontidao: 3,
         Interrogacao: 2,
         Intimidacao: 4,
@@ -58,7 +58,7 @@ function Erick() {
         Honra: 6,
         Chi: 2,
         ForcaVontade: 6,
-        Saude: 14,
+        Saude: 17,
         Divisao: "Duelistas",
         Posto: 6
     };

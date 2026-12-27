@@ -51,9 +51,9 @@ function Geegus() {
         Honra: 0,
         Chi: 6,
         ForcaVontade: 6,
-        Saude: 15,
+        Saude: 18,
         Divisao: "Duelistas",
-        Posto: 6
+        Posto: 7
     };
 }
 
@@ -110,9 +110,9 @@ function NeoGeegus() {
         Honra: 0,
         Chi: 7,
         ForcaVontade: 7,
-        Saude: 16,
+        Saude: 19,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 8
     };
 }
 

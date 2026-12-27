@@ -6,7 +6,7 @@ function Fuuma() {
     antecedentes[3] = newCaracteristica("Recursos", 3);
     antecedentes[4] = newCaracteristica("Sensei", 4);
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Arremesso", 3);
+    tecnicas[0] = newCaracteristica("Arremesso", 4);
     tecnicas[1] = newCaracteristica("Espada", 4);
     tecnicas[2] = newCaracteristica("Faca", 3);
     
@@ -23,13 +23,13 @@ function Fuuma() {
         Conceito: "Jovem líder ninja do clã Fuuma",
         Cronica: "World Heroes",
         Forca: 4,
-        Destreza: 4,
+        Destreza: 5,
         Vigor: 4,
         Carisma: 4,
         Manipulacao: 3,
         Aparencia: 3,
         Percepcao: 4,
-        Inteligencia: 3,
+        Inteligencia: 4,
         Raciocinio: 3,
         Prontidao: 3,
         Interrogacao: 3,
@@ -50,11 +50,11 @@ function Fuuma() {
         Misterios: 2,
         Estilos: 4,
         Antecedentes: antecedentes,
-        Soco: 4,
-        Chute: 3,
-        Bloqueio: 2,
+        Soco: 5,
+        Chute: 4,
+        Bloqueio: 4,
         Apresamento: 3,
-        Esportes: 3,
+        Esportes: 4,
         Foco: 5,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -62,11 +62,11 @@ function Fuuma() {
         Combos: "Faca Arremessada para Dashing Blade (Dizzy), Jumping Fierce para Strong para Dragon Punch (Dizzy)",
         Gloria: 7,
         Honra: 5,
-        Chi: 5,
-        ForcaVontade: 3,
-        Saude: 13,
+        Chi: 6,
+        ForcaVontade: 7,
+        Saude: 19,
         Divisao: "Duelistas",
-        Posto: 6
+        Posto: 8
     };
 }
 

@@ -52,7 +52,7 @@ function JohnnyMaximum() {
         Honra: 4,
         Chi: 2,
         ForcaVontade: 8,
-        Saude: 15,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

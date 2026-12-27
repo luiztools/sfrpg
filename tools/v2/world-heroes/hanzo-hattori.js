@@ -6,8 +6,9 @@ function Hanzo() {
     antecedentes[3] = newCaracteristica("Recursos", 2);
     antecedentes[4] = newCaracteristica("Sensei", 5);
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Arremesso", 3);
+    tecnicas[0] = newCaracteristica("Arremesso", 5);
     tecnicas[1] = newCaracteristica("Espada", 5);
+    tecnicas[2] = newCaracteristica("Faca", 5);
     const armas = [];
     armas[0] = "Ninjato";
     armas[1] = "Shuriken";
@@ -21,13 +22,13 @@ function Hanzo() {
         Cronica: "World Heroes",
         Forca: 4,
         Destreza: 4,
-        Vigor: 4,
+        Vigor: 5,
         Carisma: 3,
         Manipulacao: 3,
         Aparencia: 4,
-        Percepcao: 2,
-        Inteligencia: 3,
-        Raciocinio: 3,
+        Percepcao: 3,
+        Inteligencia: 4,
+        Raciocinio: 4,
         Prontidao: 4,
         Interrogacao: 2,
         Intimidacao: 3,
@@ -47,11 +48,11 @@ function Hanzo() {
         Misterios: 2,
         Estilos: 4,
         Antecedentes: antecedentes,
-        Soco: 4,
-        Chute: 3,
-        Bloqueio: 2,
+        Soco: 5,
+        Chute: 4,
+        Bloqueio: 3,
         Apresamento: 3,
-        Esportes: 3,
+        Esportes: 4,
         Foco: 2,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -59,11 +60,11 @@ function Hanzo() {
         Combos: "Jumping Strong para Power Uppercut para Dragon Punch, Shuriken para Hurricane Kick (Dizzy), Bloqueio para Strong para Throw (Dizzy)",
         Gloria: 5,
         Honra: 7,
-        Chi: 5,
-        ForcaVontade: 3,
-        Saude: 13,
+        Chi: 7,
+        ForcaVontade: 6,
+        Saude: 19,
         Divisao: "Duelistas",
-        Posto: 6
+        Posto: 8
     };
 }
 

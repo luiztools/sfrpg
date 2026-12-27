@@ -53,7 +53,7 @@ function RyokoIzumo() {
         Honra: 6,
         Chi: 4,
         ForcaVontade: 5,
-        Saude: 14,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

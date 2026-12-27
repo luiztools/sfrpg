@@ -42,7 +42,7 @@ function Brocken() {
         Antecedentes: antecedentes,
         Soco: 4,
         Chute: 3,
-        Bloqueio: 3,
+        Bloqueio: 4,
         Apresamento: 4,
         Esportes: 4,
         Foco: 2,
@@ -50,11 +50,11 @@ function Brocken() {
         Combos: "Jumping Fierce para Flying Body Spear para Shock Treatment, Short para Forward para Foot Sweep (Dizzy), Jab para Jab para Shock Treatment (Dizzy)",
         Gloria: 6,
         Honra: 3,
-        Chi: 4,
+        Chi: 6,
         ForcaVontade: 6,
-        Saude: 14,
+        Saude: 17,
         Divisao: "Duelistas",
-        Posto: 5
+        Posto: 6
     };
 }
 

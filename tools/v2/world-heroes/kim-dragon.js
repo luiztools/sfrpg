@@ -19,8 +19,8 @@ function KimDragon() {
         Carisma: 3,
         Manipulacao: 3,
         Aparencia: 3,
-        Percepcao: 3,
-        Inteligencia: 2,
+        Percepcao: 4,
+        Inteligencia: 3,
         Raciocinio: 3,
         Prontidao: 4,
         Interrogacao: 2,
@@ -43,19 +43,19 @@ function KimDragon() {
         Antecedentes: antecedentes,
         Soco: 4,
         Chute: 5,
-        Bloqueio: 2,
+        Bloqueio: 4,
         Apresamento: 3,
-        Esportes: 3,
+        Esportes: 4,
         Foco: 4,
         ManobrasEspeciais: "Power Uppercut, Double Hit Kick, Triple Strike, Dragon Kick, Foot Sweep, Hyper Fist, Jump, Gekiro, Lightning Leg, Split Punch",
         Combos: "Jumping Fierce para Triple Strike para Hyper Fist, Jumping Forward para Foot Sweep para Dragon Kick (Dizzy)",
         Gloria: 6,
         Honra: 4,
-        Chi: 4,
-        ForcaVontade: 4,
-        Saude: 13,
+        Chi: 7,
+        ForcaVontade: 7,
+        Saude: 18,
         Divisao: "Livre",
-        Posto: 5
+        Posto: 7
     };
 }
 

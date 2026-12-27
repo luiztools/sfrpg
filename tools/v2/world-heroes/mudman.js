@@ -50,9 +50,9 @@ function Mudman() {
         Honra: 7,
         Chi: 5,
         ForcaVontade: 5,
-        Saude: 14,
+        Saude: 18,
         Divisao: "Livre",
-        Posto: 5
+        Posto: 7
     };
 }
 

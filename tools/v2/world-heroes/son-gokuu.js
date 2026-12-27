@@ -60,7 +60,7 @@ function SonGokuu() {
         Honra: 4,
         Chi: 4,
         ForcaVontade: 4,
-        Saude: 14,
+        Saude: 17,
         Divisao: "Duelistas",
         Posto: 6
     };

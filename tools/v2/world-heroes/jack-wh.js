@@ -58,7 +58,7 @@ function JackWH() {
         Honra: 0,
         Chi: 3,
         ForcaVontade: 6,
-        Saude: 14,
+        Saude: 17,
         Divisao: "Duelistas",
         Posto: 6
     };

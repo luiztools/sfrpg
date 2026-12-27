@@ -52,7 +52,7 @@ function Shura() {
         Honra: 6,
         Chi: 3,
         ForcaVontade: 7,
-        Saude: 14,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

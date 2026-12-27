@@ -51,9 +51,9 @@ function Dio() {
         Honra: 0,
         Chi: 5,
         ForcaVontade: 7,
-        Saude: 16,
+        Saude: 19,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 8
     };
 }
 
@@ -110,7 +110,7 @@ function NeoDio() {
         Honra: 0,
         Chi: 5,
         ForcaVontade: 7,
-        Saude: 16,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };

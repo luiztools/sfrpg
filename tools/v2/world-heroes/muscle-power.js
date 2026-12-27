@@ -47,16 +47,16 @@ function MusclePower() {
         Bloqueio: 3,
         Apresamento: 5,
         Esportes: 4,
-        Foco: 0,
+        Foco: 2,
         ManobrasEspeciais: "Air Smash, Air Throw, Back Breaker, Buffalo Punch, Foot Sweep, Grappling Defense, Handstand Kick, Jump, Neck Choke, Siberian Bear Crusher, Spinning Back Fist, Throw, Wounded Knee",
         Combos: "Bloqueio para Back Breaker para Buffalo Punch (Dizzy), Air Smash para Wounded Knee para Siberian Bear Crusher (Dizzy), Jumping Fierce para Fierce para Neck Choke",
         Gloria: 8,
         Honra: 6,
         Chi: 6,
-        ForcaVontade: 8,
-        Saude: 16,
+        ForcaVontade: 6,
+        Saude: 17,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 
