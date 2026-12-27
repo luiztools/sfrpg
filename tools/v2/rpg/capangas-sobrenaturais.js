@@ -122,7 +122,7 @@ function Mummy() {
     antecedentes[1] = newCaracteristica("Aliados", 2);
 
     return {
-        Nome: "Mummy",
+        Nome: "Múmia",
         Estilo: "Briga",
         Escola: "Tumba",
         Jogador: "NPC",
@@ -171,7 +171,7 @@ function Mummy() {
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 6
     };
 }
 

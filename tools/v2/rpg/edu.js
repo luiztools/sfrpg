@@ -14,7 +14,7 @@
         Time: "Dream Team",
         Forca: 5,
         Destreza: 5,
-        Vigor: 4,
+        Vigor: 3,
         Carisma: 3,
         Manipulacao: 1,
         Aparencia: 2,
@@ -58,7 +58,7 @@
         ForcaVontade: 5,
         Saude: 10,
         Divisao: "Tradicional",
-        Posto: 2
+        Posto: 1
     };
     return personagem;
 }

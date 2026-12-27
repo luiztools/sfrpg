@@ -130,7 +130,7 @@ function KassiaSvetlana() {
         ForcaVontade: 10,
         Saude: 10,
         Divisao: "Duelistas",
-        Posto: 5
+        Posto: 4
     };
 }
 
@@ -203,7 +203,7 @@ function AlexeiSmirnov() {
         ForcaVontade: 10,
         Saude: 10,
         Divisao: "Livre",
-        Posto: 4
+        Posto: 5
     };
 }
 

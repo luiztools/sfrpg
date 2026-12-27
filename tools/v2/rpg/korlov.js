@@ -45,22 +45,22 @@
         Estilos: 3,
         NovosConhecimentos: [],
         Antecedentes: antecedentes,
-        Soco: 3,
+        Soco: 2,
         Chute: 0,
-        Bloqueio: 2,
+        Bloqueio: 1,
         Apresamento: 4,
         Esportes: 2,
         Foco: 0,
         NovasTecnicas: [],
         ManobrasEspeciais: "Head Bite, Kick Defense, Punch Defense, Throw, Suplex, Brain Cracker",
-        Combos: "Bloqueio para Head Bite",
+        Combos: "",
         Gloria: 3,
         Honra: 0,
         Chi: 1,
         ForcaVontade: 6,
         Saude: 10,
         Divisao: "Tradicional",
-        Posto: 2
+        Posto: 1
     };
     return personagem;
 }

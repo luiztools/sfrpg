@@ -361,8 +361,8 @@ function AgenteDoXogunato() {
         Antecedentes: antecedentes,
         NovasPericias: novasPericias,
         Soco: 0,
-        Chute: 2,
-        Bloqueio: 2,
+        Chute: 1,
+        Bloqueio: 1,
         Apresamento: 1,
         Esportes: 2,
         Foco: 0,
@@ -373,10 +373,10 @@ function AgenteDoXogunato() {
         Gloria: 0,
         Honra: 0,
         Chi: 2,
-        ForcaVontade: 6,
+        ForcaVontade: 4,
         Saude: 10,
         Divisao: "Duelistas",
-        Posto: 2
+        Posto: 1
     };
 }
 
@@ -428,9 +428,9 @@ function Samurai() {
         NovasPericias: novasPericias,
         Soco: 1,
         Chute: 0,
-        Bloqueio: 1,
+        Bloqueio: 0,
         Apresamento: 2,
-        Esportes: 2,
+        Esportes: 0,
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -439,10 +439,10 @@ function Samurai() {
         Gloria: 0,
         Honra: 0,
         Chi: 2,
-        ForcaVontade: 6,
+        ForcaVontade: 4,
         Saude: 9,
         Divisao: "Duelistas",
-        Posto: 2
+        Posto: 1
     };
 }
 
@@ -507,17 +507,17 @@ function SamuraiArqueiro() {
         Gloria: 0,
         Honra: 0,
         Chi: 2,
-        ForcaVontade: 6,
+        ForcaVontade: 2,
         Saude: 9,
         Divisao: "Duelistas",
-        Posto: 2
+        Posto: 1
     };
 }
 
 function SamuraiNobre() {
     const antecedentes = [];
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Espada", 3);
+    tecnicas[0] = newCaracteristica("Espada", 2);
     const armas = [];
     armas[0] = "Katana";
     armas[1] = "Wakizashi";
@@ -563,9 +563,9 @@ function SamuraiNobre() {
         NovasPericias: novasPericias,
         Soco: 0,
         Chute: 2,
-        Bloqueio: 2,
+        Bloqueio: 0,
         Apresamento: 0,
-        Esportes: 3,
+        Esportes: 1,
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -574,10 +574,10 @@ function SamuraiNobre() {
         Gloria: 0,
         Honra: 0,
         Chi: 2,
-        ForcaVontade: 7,
+        ForcaVontade: 4,
         Saude: 10,
         Divisao: "Duelistas",
-        Posto: 3
+        Posto: 1
     };
 }
 
@@ -585,7 +585,7 @@ function Assassino() {
     const antecedentes = [];
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Arco", 3);
-    tecnicas[1] = newCaracteristica("Chicote", 3);
+    tecnicas[1] = newCaracteristica("Chicote", 1);
     const armas = [];
     armas[0] = "Arco Curto";
     armas[1] = "Kusari";
@@ -629,7 +629,7 @@ function Assassino() {
         Chute: 0,
         Bloqueio: 0,
         Apresamento: 2,
-        Esportes: 3,
+        Esportes: 2,
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -638,10 +638,10 @@ function Assassino() {
         Gloria: 0,
         Honra: 0,
         Chi: 2,
-        ForcaVontade: 7,
+        ForcaVontade: 2,
         Saude: 10,
         Divisao: "Duelistas",
-        Posto: 3
+        Posto: 1
     };
 }
 
@@ -649,7 +649,7 @@ function Infiltrado() {
     const antecedentes = [];
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Faca", 4);
-    tecnicas[1] = newCaracteristica("Arremesso", 3);
+    tecnicas[1] = newCaracteristica("Arremesso", 1);
     const armas = [];
     armas[0] = "Kunai";
     armas[1] = "Kunai Arremessada";
@@ -694,7 +694,7 @@ function Infiltrado() {
         NovasPericias: novasPericias,
         Soco: 0,
         Chute: 0,
-        Bloqueio: 2,
+        Bloqueio: 0,
         Apresamento: 3,
         Esportes: 3,
         Foco: 0,
@@ -705,10 +705,10 @@ function Infiltrado() {
         Gloria: 0,
         Honra: 0,
         Chi: 2,
-        ForcaVontade: 7,
+        ForcaVontade: 2,
         Saude: 7,
         Divisao: "Duelistas",
-        Posto: 2
+        Posto: 1
     };
 }
 
@@ -716,7 +716,7 @@ function Espiao() {
     const antecedentes = [];
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Arremesso", 3);
-    tecnicas[1] = newCaracteristica("Faca", 3);
+    tecnicas[1] = newCaracteristica("Faca", 2);
     const armas = [];
     armas[0] = "Faca";
     armas[1] = "Zarabatana";
@@ -759,9 +759,9 @@ function Espiao() {
         Misterios: 0,
         Estilos: 0,
         Antecedentes: antecedentes,
-        Soco: 2,
+        Soco: 1,
         Chute: 0,
-        Bloqueio: 3,
+        Bloqueio: 2,
         Apresamento: 0,
         Esportes: 2,
         Foco: 0,
@@ -772,17 +772,17 @@ function Espiao() {
         Gloria: 0,
         Honra: 0,
         Chi: 1,
-        ForcaVontade: 6,
+        ForcaVontade: 2,
         Saude: 6,
         Divisao: "Duelistas",
-        Posto: 2
+        Posto: 1
     };
 }
 
 function Ronin() {
     const antecedentes = [];
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Espada", 3);
+    tecnicas[0] = newCaracteristica("Espada", 2);
     const armas = [];
     armas[0] = "Katana";
     const novasPericias = [];
@@ -837,10 +837,10 @@ function Ronin() {
         Gloria: 0,
         Honra: 0,
         Chi: 2,
-        ForcaVontade: 6,
-        Saude: 10,
+        ForcaVontade: 4,
+        Saude: 8,
         Divisao: "Duelistas",
-        Posto: 3
+        Posto: 1
     };
 }
 
@@ -888,10 +888,10 @@ function RoninZanbatou() {
         Estilos: 0,
         Antecedentes: antecedentes,
         Soco: 0,
-        Chute: 2,
-        Bloqueio: 1,
+        Chute: 1,
+        Bloqueio: 0,
         Apresamento: 0,
-        Esportes: 3,
+        Esportes: 1,
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -900,10 +900,10 @@ function RoninZanbatou() {
         Gloria: 0,
         Honra: 0,
         Chi: 2,
-        ForcaVontade: 6,
+        ForcaVontade: 4,
         Saude: 10,
         Divisao: "Duelistas",
-        Posto: 3
+        Posto: 1
     };
 }
 
@@ -953,11 +953,11 @@ function RoninNaginata() {
         Estilos: 0,
         Antecedentes: antecedentes,
         NovasPericias: novasPericias,
-        Soco: 1,
+        Soco: 0,
         Chute: 0,
-        Bloqueio: 3,
+        Bloqueio: 2,
         Apresamento: 0,
-        Esportes: 2,
+        Esportes: 1,
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -966,10 +966,10 @@ function RoninNaginata() {
         Gloria: 0,
         Honra: 0,
         Chi: 2,
-        ForcaVontade: 6,
-        Saude: 10,
+        ForcaVontade: 5,
+        Saude: 7,
         Divisao: "Duelistas",
-        Posto: 3
+        Posto: 1
     };
 }
 
@@ -1016,10 +1016,10 @@ function Brutamonte() {
         Misterios: 0,
         Estilos: 0,
         Antecedentes: antecedentes,
-        Soco: 1,
+        Soco: 0,
         Chute: 0,
         Bloqueio: 0,
-        Apresamento: 3,
+        Apresamento: 2,
         Esportes: 1,
         Foco: 0,
         NovasTecnicas: tecnicas,
@@ -1099,7 +1099,7 @@ function Genin() {
         ForcaVontade: 7,
         Saude: 7,
         Divisao: "Duelistas",
-        Posto: 2
+        Posto: 1
     };
 }
 
@@ -1166,7 +1166,7 @@ function Jonin() {
         ForcaVontade: 6,
         Saude: 10,
         Divisao: "Duelistas",
-        Posto: 3
+        Posto: 2
     };
 }
 

@@ -62,7 +62,7 @@ function Ravi() {
         ForcaVontade: 10,
         Saude: 10,
         Divisao: "Livre",
-        Posto: 2
+        Posto: 1
     };
     return personagem;
 }

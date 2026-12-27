@@ -55,7 +55,7 @@ function Sultana() {
         ForcaVontade: 6,
         Saude: 18,
         Divisao: "Estilo Livre",
-        Posto: 8
+        Posto: 7
     };
     return personagem;
 }

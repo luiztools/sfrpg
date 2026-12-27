@@ -56,14 +56,14 @@ function Naldo() {
         Foco: 0,
         NovasTecnicas: [],
         ManobrasEspeciais: "Throw, Breakfall, Suplex, Jump, Pin, Improved Pin, Hair Throw",
-        Combos: "Bloqueio para Ripping Bite para Head Bite",
+        Combos: "",
         Gloria: 0,
         Honra: 3,
         Chi: 5,
         ForcaVontade: 10,
         Saude: 10,
         Divisao: "Livre",
-        Posto: 2
+        Posto: 1
     };
     return personagem;
 }

@@ -18,7 +18,7 @@
         Time: "Dream Team",
         Forca: 5,
         Destreza: 5,
-        Vigor: 4,
+        Vigor: 3,
         Carisma: 3,
         Manipulacao: 2,
         Aparencia: 1,
@@ -49,7 +49,7 @@
         Antecedentes: antecedentes,
         Soco: 1,
         Chute: 3,
-        Bloqueio: 2,
+        Bloqueio: 1,
         Apresamento: 0,
         Esportes: 3,
         Foco: 0,
@@ -59,10 +59,10 @@
         Gloria: 0,
         Honra: 3,
         Chi: 2,
-        ForcaVontade: 7,
+        ForcaVontade: 5,
         Saude: 10,
         Divisao: "Tradicional",
-        Posto: 2
+        Posto: 1
     };
     return personagem;
 }

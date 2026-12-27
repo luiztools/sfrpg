@@ -168,8 +168,8 @@ function AgenteDaCoroa() {
         Antecedentes: antecedentes,
         NovasPericias: novasPericias,
         Soco: 0,
-        Chute: 2,
-        Bloqueio: 2,
+        Chute: 1,
+        Bloqueio: 1,
         Apresamento: 1,
         Esportes: 2,
         Foco: 0,
@@ -180,10 +180,10 @@ function AgenteDaCoroa() {
         Gloria: 0,
         Honra: 0,
         Chi: 2,
-        ForcaVontade: 6,
+        ForcaVontade: 4,
         Saude: 10,
         Divisao: "Duelistas",
-        Posto: 2
+        Posto: 1
     };
 }
 
@@ -191,7 +191,7 @@ function Assassino() {
     const antecedentes = [];
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Arco", 3);
-    tecnicas[1] = newCaracteristica("Chicote", 3);
+    tecnicas[1] = newCaracteristica("Chicote", 1);
     const armas = [];
     armas[0] = "Arco Curto";
     armas[1] = "Corrente";
@@ -234,8 +234,8 @@ function Assassino() {
         Soco: 0,
         Chute: 0,
         Bloqueio: 0,
-        Apresamento: 2,
-        Esportes: 3,
+        Apresamento: 1,
+        Esportes: 2,
         Foco: 0,
         NovasTecnicas: tecnicas,
         Armas: armas,
@@ -243,11 +243,11 @@ function Assassino() {
         Combos: "",
         Gloria: 0,
         Honra: 0,
-        Chi: 2,
-        ForcaVontade: 7,
+        Chi: 1,
+        ForcaVontade: 6,
         Saude: 10,
         Divisao: "Duelistas",
-        Posto: 3
+        Posto: 1
     };
 }
 
@@ -255,7 +255,7 @@ function Infiltrado() {
     const antecedentes = [];
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Faca", 4);
-    tecnicas[1] = newCaracteristica("Arremesso", 3);
+    tecnicas[1] = newCaracteristica("Arremesso", 1);
     const armas = [];
     armas[0] = "Faca";
     armas[1] = "Faca Arremessada";
@@ -300,7 +300,7 @@ function Infiltrado() {
         NovasPericias: novasPericias,
         Soco: 0,
         Chute: 0,
-        Bloqueio: 2,
+        Bloqueio: 0,
         Apresamento: 3,
         Esportes: 3,
         Foco: 0,
@@ -310,11 +310,11 @@ function Infiltrado() {
         Combos: "Bloqueio para Jumping Kunai",
         Gloria: 0,
         Honra: 0,
-        Chi: 2,
-        ForcaVontade: 7,
+        Chi: 1,
+        ForcaVontade: 6,
         Saude: 7,
         Divisao: "Duelistas",
-        Posto: 2
+        Posto: 1
     };
 }
 
@@ -322,7 +322,7 @@ function Espiao() {
     const antecedentes = [];
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Arremesso", 3);
-    tecnicas[1] = newCaracteristica("Faca", 3);
+    tecnicas[1] = newCaracteristica("Faca", 1);
     const armas = [];
     armas[0] = "Faca";
     armas[1] = "Zarabatana";
@@ -365,9 +365,9 @@ function Espiao() {
         Misterios: 0,
         Estilos: 0,
         Antecedentes: antecedentes,
-        Soco: 2,
+        Soco: 1,
         Chute: 0,
-        Bloqueio: 3,
+        Bloqueio: 1,
         Apresamento: 0,
         Esportes: 2,
         Foco: 0,
@@ -381,7 +381,7 @@ function Espiao() {
         ForcaVontade: 6,
         Saude: 6,
         Divisao: "Duelistas",
-        Posto: 2
+        Posto: 1
     };
 }
 
@@ -495,7 +495,7 @@ function Arqueiro() {
         Misterios: 0,
         Estilos: 1,
         Antecedentes: antecedentes,
-        Soco: 3,
+        Soco: 1,
         Chute: 2,
         Bloqueio: 1,
         Apresamento: 1,
@@ -508,10 +508,10 @@ function Arqueiro() {
         Gloria: 1,
         Honra: 1,
         Chi: 1,
-        ForcaVontade: 3,
+        ForcaVontade: 2,
         Saude: 9,
         Divisao: "Duelistas",
-        Posto: 2
+        Posto: 1
     };
 }
 
@@ -564,7 +564,7 @@ function Lanceiro() {
         Misterios: 0,
         Estilos: 1,
         Antecedentes: antecedentes,
-        Soco: 3,
+        Soco: 1,
         Chute: 2,
         Bloqueio: 1,
         Apresamento: 1,
@@ -580,7 +580,7 @@ function Lanceiro() {
         ForcaVontade: 3,
         Saude: 9,
         Divisao: "Duelistas",
-        Posto: 2
+        Posto: 1
     };
 }
 

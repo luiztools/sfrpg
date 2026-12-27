@@ -64,7 +64,7 @@
         ForcaVontade: 8,
         Saude: 20,
         Divisao: "Tradicional",
-        Posto: 3
+        Posto: 4
     };
     return vladmir;
 }

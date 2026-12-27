@@ -15,13 +15,13 @@
         Cronica: "1987",
         Equipe: "",
         Time: "Dream Team",
-        Forca: 2,
+        Forca: 1,
         Destreza: 2,
         Vigor: 5,
         Carisma: 2,
         Manipulacao: 1,
         Aparencia: 3,
-        Percepcao: 2,
+        Percepcao: 1,
         Inteligencia: 4,
         Raciocinio: 5,
         Prontidao: 3,
@@ -61,7 +61,7 @@
         ForcaVontade: 2,
         Saude: 10,
         Divisao: "Livre",
-        Posto: 2
+        Posto: 1
     };
     return personagem;
 }

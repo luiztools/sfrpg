@@ -56,7 +56,7 @@ function QuinzeKiet() {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Estilo Livre",
-        Posto: 9
+        Posto: 8
     };
     return ryu;
 }

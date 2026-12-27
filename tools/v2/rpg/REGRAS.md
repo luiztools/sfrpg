@@ -12,6 +12,7 @@ NPCs originais e de campanhas, aventuras e suplementos de RPG (White Wolf, Shoto
 - **Postos do livro que não mudam pelo PC** (postos oficiais nunca mudam, mesmo que o PC diga o contrário; decisões do usuário em 2026-11-30 e 2026-12-03). Não recalibre pelo PC:
   - A Coisa Que Não Devia Existir (`a-coisa.js`): 6;
   - Samson Jr. (`samson-jr.js`): 2 (oficial; decisão do usuário em 2026-12-23);
+  - Carta Branca (`agente-especial.js?age=carta-branca`): 2 (oficial; o PC pede 3, mas o livro manda; exceção fora da média da calibragem, decisão do usuário em 2026-12-27);
   - Os Corvos (`os-corvos.js`): Dehrik Savitch e Pantara 1 (oficiais; decisão do usuário em 2026-12-23);
   - Praetorian (`praetorian.js`): 9;
   - Shadow Fist (`shadow-fist.js`): Lady Death 8, Itoketip 8, Hu 9;

@@ -50,7 +50,7 @@
         ForcaVontade: 7,
         Saude: 15,
         Divisao: "Estilo Livre",
-        Posto: 6
+        Posto: 5
     };
     return sagat;
 }

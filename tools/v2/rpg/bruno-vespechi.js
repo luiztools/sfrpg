@@ -60,7 +60,7 @@
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 8
     };
     return bruno;
 }
