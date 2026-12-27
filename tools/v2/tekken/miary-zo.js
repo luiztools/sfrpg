@@ -62,7 +62,7 @@ function MiaryZoTk8() {
         ForcaVontade: 7,
         Saude: 16,
         Divisao: "Duelistas",
-        Posto: 7
+        Posto: 6
     };
 }
 

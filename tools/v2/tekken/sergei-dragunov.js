@@ -74,6 +74,7 @@ function DragunovTk8() {
     personagem.Gloria = 6;
     personagem.Saude = 18;
     personagem.Posto = 8;
+    personagem.NovasTecnicas.find(t => t.Nome === "Armas de Fogo").Valor = 4;
     return personagem;
 }
 

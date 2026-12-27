@@ -9,7 +9,7 @@ function YoshimitsuTk1() {
     antecedentes[6] = newCaracteristica("Sensei", 3);
 
     const tecnicas = [];
-    tecnicas[0] = newCaracteristica("Espada", 4);
+    tecnicas[0] = newCaracteristica("Espada", 5);
 
     const armas = [];
     armas[0] = "Katana";
@@ -52,7 +52,7 @@ function YoshimitsuTk1() {
         Antecedentes: antecedentes,
         Soco: 3,
         Chute: 3,
-        Bloqueio: 2,
+        Bloqueio: 3,
         Apresamento: 3,
         Esportes: 3,
         Foco: 4,
@@ -85,6 +85,7 @@ function YoshimitsuTk3() {
     personagem.Honra = 5;
     personagem.ForcaVontade = 6;
     personagem.Saude = 16;
+    personagem.Bloqueio = 2;
     personagem.Posto = 7;
     return personagem;
 }
@@ -93,13 +94,15 @@ function YoshimitsuTk4() {
     const personagem = YoshimitsuTk3();
     personagem.Cronica = "Tekken 4";
     personagem.Chute = 5;
-    personagem.Bloqueio = 3;
+    personagem.Bloqueio = 4;
     personagem.NovasTecnicas[0] = newCaracteristica("Espada", 6);
     personagem.Gloria = 6;
     personagem.Honra = 6;
     personagem.Chi = 8;
     personagem.ForcaVontade = 8;
-    personagem.Saude = 17;
+    personagem.Saude = 19;
+    personagem.Esportes = 4;
+    personagem.Foco = 5;
     personagem.Posto = 8;
     return personagem;
 }
@@ -107,13 +110,14 @@ function YoshimitsuTk4() {
 function YoshimitsuTk8() {
     const personagem = YoshimitsuTk4();
     personagem.Cronica = "Tekken 8";
-    personagem.Bloqueio = 4;
-    personagem.Esportes = 4;
+    personagem.Bloqueio = 5;
+    personagem.Esportes = 5;
     personagem.Gloria = 7;
     personagem.Honra = 7;
     personagem.Chi = 9;
     personagem.ForcaVontade = 9;
     personagem.Saude = 20;
+    personagem.Soco = 5;
     personagem.Posto = 9;
     personagem.Antecedentes = [newCaracteristica("Aliados", 3), newCaracteristica("Contatos", 2), newCaracteristica("Herança de Clã", 4), newCaracteristica("Fama", 3), newCaracteristica("Recursos", 1), newCaracteristica("Staff", 4), newCaracteristica("Sensei", 3)];
     return personagem;

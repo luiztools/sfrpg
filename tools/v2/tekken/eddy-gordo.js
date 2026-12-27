@@ -42,7 +42,7 @@ function EddyTk3() {
         Antecedentes: antecedentes,
         Soco: 3,
         Chute: 6,
-        Bloqueio: 3,
+        Bloqueio: 4,
         Apresamento: 3,
         Esportes: 4,
         Foco: 2,
@@ -52,7 +52,7 @@ function EddyTk3() {
         Honra: 5,
         Chi: 3,
         ForcaVontade: 7,
-        Saude: 16,
+        Saude: 17,
         Divisao: "Tradicional",
         Posto: 7
     };
@@ -69,7 +69,7 @@ function EddyTk4() {
     personagem.Honra = 6;
     personagem.Chi = 4;
     personagem.ForcaVontade = 9;
-    personagem.Saude = 17;
+    personagem.Saude = 19;
     personagem.Posto = 8;
     personagem.Equipe = "Tekken Force";
     personagem.Time = "Tekken Force";
@@ -87,8 +87,8 @@ function EddyTk8() {
     personagem.Honra = 7;
     personagem.Chi = 5;
     personagem.ForcaVontade = 10;
-    personagem.Saude = 20;
-    personagem.Posto = 9;
+    personagem.Saude = 19;
+    personagem.Posto = 8;
     personagem.Antecedentes = [newCaracteristica("Contatos", 3), newCaracteristica("Recursos", 5), newCaracteristica("Sensei", 3), newCaracteristica("Aliados", 3)];
     delete personagem.NovosTalentos;
     personagem.Lideranca = 2;

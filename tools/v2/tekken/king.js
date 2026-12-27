@@ -57,7 +57,7 @@ function KingITk1() {
         ForcaVontade: 8,
         Saude: 16,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 
@@ -106,7 +106,7 @@ function KingTk3() {
         Misterios: 2,
         Estilos: 4,
         Antecedentes: antecedentes,
-        Soco: 3,
+        Soco: 4,
         Chute: 4,
         Bloqueio: 3,
         Apresamento: 6,
@@ -132,14 +132,14 @@ function KingTk4() {
     personagem.Soco = 4;
     personagem.Bloqueio = 4;
     personagem.Apresamento = 7;
-    personagem.Foco = 2;
+    personagem.Foco = 3;
     personagem.ManobrasEspeciais = "Buffalo Punch, Jumping Shoulder Butt, Power Uppercut, Double Hit Punch, Wounded Knee, Rhino Horn, Foot Sweep, Slide Kick, Block And Grab, Back Breaker, Dislocate Limb, Grappling Defense, Flying Tackle, Pin, Improved Pin, Pile Driver, Siberian Suplex, Suplex, Thigh Press, Jump, Kippup, Hyper Tackle, Throw, Dream Cancel";
     personagem.Combos += ", Movimento para Hyper Tackle, Dream Cancel: C1 + C2";
     personagem.Gloria = 9;
     personagem.Honra = 6;
-    personagem.Chi = 3;
-    personagem.ForcaVontade = 9;
-    personagem.Saude = 18;
+    personagem.Chi = 4;
+    personagem.ForcaVontade = 10;
+    personagem.Saude = 19;
     personagem.Posto = 8;
     personagem.Antecedentes = [newCaracteristica("Contatos", 4), newCaracteristica("Arena", 3), newCaracteristica("Empresário", 3), newCaracteristica("Fama", 3), newCaracteristica("Recursos", 5), newCaracteristica("Staff", 5)];
     return personagem;
@@ -154,6 +154,8 @@ function KingTk8() {
     personagem.Chi = 5;
     personagem.ForcaVontade = 10;
     personagem.Saude = 20;
+    personagem.Soco = 5;
+    personagem.Chute = 5;
     personagem.Posto = 9;
     personagem.Antecedentes = [newCaracteristica("Contatos", 4), newCaracteristica("Arena", 3), newCaracteristica("Empresário", 3), newCaracteristica("Fama", 3), newCaracteristica("Recursos", 5), newCaracteristica("Staff", 5), newCaracteristica("Apoio", 2)];
     personagem.Lideranca = 4;

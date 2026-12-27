@@ -41,9 +41,9 @@ function PandaTk3() {
         Misterios: 1,
         Estilos: 4,
         Antecedentes: antecedentes,
-        Soco: 2,
-        Chute: 3,
-        Bloqueio: 3,
+        Soco: 3,
+        Chute: 4,
+        Bloqueio: 4,
         Apresamento: 4,
         Esportes: 4,
         Foco: 0,
@@ -62,10 +62,11 @@ function PandaTk3() {
 function PandaTk4() {
     const personagem = PandaTk3();
     personagem.Cronica = "Tekken 4";
-    personagem.Soco = 3;
+    personagem.Soco = 4;
     personagem.Bloqueio = 4;
     personagem.Gloria = 4;
-    personagem.Saude = 18;
+    personagem.Saude = 16;
+    personagem.Chute = 4;
     personagem.Posto = 5;
     return personagem;
 }
@@ -73,12 +74,14 @@ function PandaTk4() {
 function PandaTk8() {
     const personagem = PandaTk4();
     personagem.Cronica = "Tekken 8";
-    personagem.Soco = 4;
-    personagem.Chute = 4;
+    personagem.Soco = 5;
+    personagem.Chute = 5;
     personagem.Gloria = 5;
     personagem.Honra = 5;
     personagem.ForcaVontade = 5;
-    personagem.Saude = 20;
+    personagem.Saude = 17;
+    personagem.Apresamento = 5;
+    personagem.Bloqueio = 5;
     personagem.Posto = 6;
     return personagem;
 }

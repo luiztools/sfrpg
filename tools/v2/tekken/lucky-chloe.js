@@ -68,7 +68,7 @@ function LuckyChloeTk4() {
         ForcaVontade: 7,
         Saude: 16,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 

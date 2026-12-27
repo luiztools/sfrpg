@@ -88,7 +88,9 @@ function PaulTk4() {
     personagem.Honra = 7;
     personagem.Chi = 6;
     personagem.ForcaVontade = 9;
-    personagem.Saude = 17;
+    personagem.Saude = 19;
+    personagem.Chute = 5;
+    personagem.Foco = 4;
     personagem.Posto = 8;
     personagem.Antecedentes = [newCaracteristica("Aliados", 1), newCaracteristica("Contatos", 2), newCaracteristica("Fama", 3), newCaracteristica("Recursos", 1), newCaracteristica("Sensei", 3)];
     return personagem;

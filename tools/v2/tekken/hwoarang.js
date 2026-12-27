@@ -65,12 +65,13 @@ function HwoarangTk4() {
     personagem.Cronica = "Tekken 4";
     personagem.Chute = 7;
     personagem.Bloqueio = 4;
-    personagem.Esportes = 4;
+    personagem.Esportes = 5;
     personagem.Gloria = 6;
     personagem.Honra = 6;
     personagem.Chi = 3;
     personagem.ForcaVontade = 8;
-    personagem.Saude = 16;
+    personagem.Saude = 18;
+    personagem.Apresamento = 4;
     personagem.Posto = 7;
     personagem.Antecedentes = [newCaracteristica("Apoio", 3), newCaracteristica("Contatos", 3), newCaracteristica("Recursos", 3), newCaracteristica("Sensei", 3)];
     personagem.Manha = 2;
@@ -89,7 +90,7 @@ function HwoarangTk8() {
     personagem.Honra = 7;
     personagem.Chi = 4;
     personagem.ForcaVontade = 9;
-    personagem.Saude = 20;
+    personagem.Saude = 19;
     personagem.Posto = 8;
     personagem.Antecedentes = [newCaracteristica("Apoio", 1), newCaracteristica("Contatos", 3), newCaracteristica("Recursos", 3), newCaracteristica("Sensei", 3), newCaracteristica("Aliados", 3), newCaracteristica("Fama", 2)];
     delete personagem.Equipe;

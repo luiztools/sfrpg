@@ -79,14 +79,14 @@ function LawTk4() {
     personagem.Medicina = 2;
     personagem.Estilos = 5;
     personagem.Soco = 6;
-    personagem.Foco = 3;
+    personagem.Foco = 4;
     personagem.ManobrasEspeciais = "Jump, Kippup, Foot Sweep, Power Uppercut, Throw, Flash Kick, Kick Defense, Punch Defense, Deflecting Punch, Brain Cracker, Knee Basher, Psychokinetic Channeling, Double Hit Punch, Double Hit Kick";
     personagem.Combos = "Double Hit Punch para Double Hit Punch para Fierce, Double Hit Kick para Double Hit Kick para Roundhouse, Bloqueio para Brain Cracker para Foot Sweep, Bloqueio para Psychokinetic Channeling, Flash Kick para Flash Kick para Flash Kick";
     personagem.Gloria = 8;
     personagem.Honra = 8;
     personagem.Chi = 9;
-    personagem.ForcaVontade = 7;
-    personagem.Saude = 17;
+    personagem.ForcaVontade = 9;
+    personagem.Saude = 19;
     personagem.Posto = 8;
     personagem.NovasPericias = [newCaracteristica("Performance", 4)];
     personagem.Antecedentes = [newCaracteristica("Aliados", 2), newCaracteristica("Contatos", 2), newCaracteristica("Fama", 3), newCaracteristica("Recursos", 1)];

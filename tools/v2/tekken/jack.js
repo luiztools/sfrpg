@@ -12,8 +12,10 @@ function Jack1() {
     personagem.Combos = "Machine Gun Blow para Power Uppercut, Ducking Fierce para Fist Sweep, Bloqueio para Turn Punch";
     personagem.Gloria = 4;
     personagem.Saude = 11;
-    personagem.Posto = 6;
-    personagem.Bloqueio = 5;
+    personagem.Apresamento = 3;
+    personagem.Chute = 2;
+    personagem.Posto = 5;
+    personagem.Bloqueio = 3;
     personagem.ForcaVontade = 7;
     return personagem;
 }
@@ -32,8 +34,10 @@ function PJack() {
     personagem.Combos = "Machine Gun Blow para Power Uppercut, Bloqueio para Turn Punch, Jump para Air Smash";
     personagem.Honra = 2;
     personagem.Saude = 11;
-    personagem.Posto = 6;
-    personagem.Bloqueio = 5;
+    personagem.Apresamento = 3;
+    personagem.Chute = 2;
+    personagem.Posto = 5;
+    personagem.Bloqueio = 3;
     personagem.ForcaVontade = 7;
     return personagem;
 }
@@ -82,8 +86,8 @@ function JackTk1() {
         Estilos: 3,
         Antecedentes: antecedentes,
         Soco: 5,
-        Chute: 2,
-        Bloqueio: 4,
+        Chute: 1,
+        Bloqueio: 1,
         Apresamento: 4,
         Esportes: 3,
         Foco: 0,
@@ -95,7 +99,7 @@ function JackTk1() {
         ForcaVontade: 6,
         Saude: 12,
         Divisao: "Duelistas",
-        Posto: 6
+        Posto: 5
     };
 }
 
@@ -266,7 +270,7 @@ function Jack5() {
         ForcaVontade: 6,
         Saude: 14,
         Divisao: "Duelistas",
-        Posto: 6
+        Posto: 7
     };
 }
 

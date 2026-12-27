@@ -53,9 +53,9 @@ function KatarinaTk4() {
         Honra: 4,
         Chi: 4,
         ForcaVontade: 8,
-        Saude: 18,
+        Saude: 17,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 

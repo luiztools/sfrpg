@@ -58,7 +58,7 @@ function BaekTk1() {
         ForcaVontade: 7,
         Saude: 15,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 6
     };
 }
 

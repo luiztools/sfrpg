@@ -56,11 +56,11 @@ function KazuyaTk1() {
         Combos: "Double Hit Punch para Double Hit Punch para Head Butt Grab Attack, Double Hit Punch para Double Hit Punch para Spinning Back Fist, Double Hit Punch para Double Hit Kick para Dragon Punch, Double Hit Punch para Double Hit Kick para Roundhouse, Bloqueio para Throw para Foot Sweep",
         Gloria: 8,
         Honra: 5,
-        Chi: 8,
+        Chi: 6,
         ForcaVontade: 8,
         Saude: 17,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 
@@ -72,8 +72,9 @@ function KazuyaTk4() {
     personagem.Honra = 6;
     personagem.Chi = 10;
     personagem.ForcaVontade = 10;
-    personagem.Saude = 20;
-    personagem.Posto = 9;
+    personagem.Saude = 19;
+    personagem.Foco = 5;
+    personagem.Posto = 8;
     personagem.Time = "G Corporation";
     personagem.Antecedentes = [newCaracteristica("Aliados", 2), newCaracteristica("Contatos", 2), newCaracteristica("Fúria Assassina (Devil)", 5), newCaracteristica("Recursos", 2), newCaracteristica("Sensei", 5), newCaracteristica("Apoio", 3)];
     personagem.Lideranca = 3;
@@ -91,7 +92,7 @@ function KazuyaTk8() {
     personagem.Bloqueio = 6;
     personagem.Esportes = 6;
     personagem.Gloria = 10;
-    personagem.Posto = 10;
+    personagem.Posto = 9;
     personagem.Antecedentes = [newCaracteristica("Aliados", 2), newCaracteristica("Contatos", 5), newCaracteristica("Fúria Assassina (Devil)", 5), newCaracteristica("Recursos", 5), newCaracteristica("Staff", 5), newCaracteristica("Sensei", 5), newCaracteristica("Apoio", 5), newCaracteristica("Fama", 5)];
     personagem.Lideranca = 5;
     return personagem;
@@ -100,10 +101,15 @@ function KazuyaTk8() {
 function DevilKazuya() {
     const personagem = KazuyaTk4();
     personagem.Nome = "Devil Kazuya";
-    personagem.ManobrasEspeciais += ", Flight, Bite, Claw";
+    personagem.Forca = 6;
+    personagem.Destreza = 6;
+    personagem.Vigor = 6;
+    personagem.Esportes = 5;
+    personagem.Posto = 9;
+    personagem.ManobrasEspeciais += ", Flight, Bite, Claw, Lightning";
     personagem.Divisao = "Duelistas";
-    personagem.Armas = ["Laser"];
     personagem.Antecedentes = [newCaracteristica("Aliados", 2), newCaracteristica("Contatos", 2), newCaracteristica("Recursos", 2), newCaracteristica("Sensei", 5), newCaracteristica("Criatura Sobrenatural", 5), newCaracteristica("Apoio", 3)];
+    personagem.Apresamento = 5;
     return personagem;
 }
 

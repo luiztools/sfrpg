@@ -40,9 +40,9 @@ function RogerTk1() {
         Misterios: 1,
         Estilos: 2,
         Antecedentes: antecedentes,
-        Soco: 4,
+        Soco: 3,
         Chute: 4,
-        Bloqueio: 4,
+        Bloqueio: 3,
         Apresamento: 4,
         Esportes: 4,
         Foco: 0,
@@ -52,9 +52,9 @@ function RogerTk1() {
         Honra: 3,
         Chi: 1,
         ForcaVontade: 3,
-        Saude: 18,
+        Saude: 13,
         Divisao: "Duelistas",
-        Posto: 6
+        Posto: 4
     };
 }
 
@@ -63,6 +63,10 @@ function RogerJrTk4() {
     personagem.Nome = "Roger Jr.";
     personagem.Conceito = "Mãe canguru com o filhote na bolsa";
     personagem.Cronica = "Tekken Tag Tournament 2";
+    personagem.Saude = 16;
+    personagem.Soco = 4;
+    personagem.Bloqueio = 4;
+    personagem.Posto = 5;
     return personagem;
 }
 
@@ -73,9 +77,11 @@ function RogerJrTk8() {
     personagem.Gloria = 4;
     personagem.Honra = 4;
     personagem.Chi = 3;
-    personagem.ForcaVontade = 5;
-    personagem.Saude = 20;
-    personagem.Posto = 7;
+    personagem.ForcaVontade = 10;
+    personagem.Saude = 17;
+    personagem.Soco = 5;
+    personagem.Bloqueio = 4;
+    personagem.Posto = 6;
     return personagem;
 }
 

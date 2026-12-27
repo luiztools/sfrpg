@@ -71,8 +71,8 @@ function JinTk4() {
     personagem.Gloria = 7;
     personagem.Honra = 9;
     personagem.Chi = 8;
-    personagem.ForcaVontade = 8;
-    personagem.Saude = 17;
+    personagem.ForcaVontade = 10;
+    personagem.Saude = 19;
     personagem.Posto = 8;
     personagem.Antecedentes = [newCaracteristica("Aliados", 1), newCaracteristica("Contatos", 2), newCaracteristica("Fúria Assassina (Devil)", 5), newCaracteristica("Recursos", 2), newCaracteristica("Sensei", 5)];
     return personagem;
@@ -95,12 +95,18 @@ function JinTk8() {
 function DevilJin() {
     const personagem = JinTk4();
     personagem.Nome = "Devil Jin";
-    personagem.ManobrasEspeciais += ", Flight, Claw, Bite";
+    personagem.ManobrasEspeciais += ", Flight, Claw, Bite, Lightning";
     personagem.ForcaVontade = 10;
     personagem.Saude = 20;
     personagem.Divisao = "Duelistas";
+    personagem.Apresamento = 5;
+    personagem.Bloqueio = 5;
+    personagem.Chi = 10;
+    personagem.Forca = 6;
+    personagem.Destreza = 6;
+    personagem.Vigor = 6;
+    personagem.Esportes = 5;
     personagem.Posto = 9;
-    personagem.Armas = ["Laser"];
     personagem.Antecedentes = [newCaracteristica("Aliados", 1), newCaracteristica("Contatos", 2), newCaracteristica("Recursos", 2), newCaracteristica("Sensei", 5), newCaracteristica("Criatura Sobrenatural", 5)];
     return personagem;
 }

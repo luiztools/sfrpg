@@ -45,7 +45,7 @@ function LeeChaolanTk1() {
         Misterios: 2,
         Estilos: 2,
         Antecedentes: antecedentes,
-        Soco: 3,
+        Soco: 4,
         Chute: 6,
         Bloqueio: 3,
         Apresamento: 3,
@@ -76,7 +76,8 @@ function VioletTk4() {
     personagem.Honra = 6;
     personagem.Chi = 6;
     personagem.ForcaVontade = 6;
-    personagem.Saude = 16;
+    personagem.Saude = 18;
+    personagem.Foco = 3;
     personagem.Posto = 7;
     personagem.Antecedentes = [newCaracteristica("Arena", 2), newCaracteristica("Contatos", 4), newCaracteristica("Fama", 3), newCaracteristica("Recursos", 5), newCaracteristica("Apoio", 3), newCaracteristica("Staff", 3)];
     personagem.NovosConhecimentos = [newCaracteristica("Ciências", 4)];
@@ -91,9 +92,12 @@ function VioletTk8() {
     personagem.Gloria = 7;
     personagem.Honra = 7;
     personagem.Chi = 7;
-    personagem.ForcaVontade = 7;
-    personagem.Saude = 20;
-    personagem.Posto = 8;
+    personagem.ForcaVontade = 9;
+    personagem.Saude = 18;
+    personagem.Soco = 5;
+    personagem.Apresamento = 5;
+    personagem.Bloqueio = 5;
+    personagem.Posto = 7;
     personagem.Antecedentes = [newCaracteristica("Arena", 2), newCaracteristica("Contatos", 4), newCaracteristica("Fama", 3), newCaracteristica("Recursos", 5), newCaracteristica("Apoio", 3), newCaracteristica("Staff", 3), newCaracteristica("Aliados", 3)];
     return personagem;
 }

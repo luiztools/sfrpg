@@ -67,8 +67,10 @@ function FengTk8() {
     personagem.Gloria = 7;
     personagem.Chi = 7;
     personagem.ForcaVontade = 10;
-    personagem.Saude = 20;
-    personagem.Posto = 8;
+    personagem.Saude = 18;
+    personagem.Chute = 5;
+    personagem.Apresamento = 4;
+    personagem.Posto = 7;
     personagem.Antecedentes = [newCaracteristica("Contatos", 2), newCaracteristica("Fama", 2), newCaracteristica("Recursos", 1), newCaracteristica("Apoio", 2)];
     return personagem;
 }

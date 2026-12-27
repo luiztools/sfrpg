@@ -67,12 +67,12 @@ function XiaoyuTk4() {
     personagem.Soco = 5;
     personagem.Bloqueio = 4;
     personagem.Apresamento = 4;
-    personagem.Esportes = 5;
+    personagem.Esportes = 6;
     personagem.Gloria = 6;
     personagem.Honra = 6;
     personagem.Chi = 6;
     personagem.ForcaVontade = 8;
-    personagem.Saude = 17;
+    personagem.Saude = 18;
     personagem.Posto = 8;
     return personagem;
 }
@@ -83,9 +83,11 @@ function XiaoyuTk8() {
     personagem.Esportes = 7;
     personagem.Gloria = 7;
     personagem.Honra = 7;
-    personagem.Chi = 7;
+    personagem.Chi = 9;
     personagem.ForcaVontade = 9;
     personagem.Saude = 20;
+    personagem.Apresamento = 5;
+    personagem.Bloqueio = 5;
     personagem.Posto = 9;
     personagem.Antecedentes = [newCaracteristica("Aliados", 5), newCaracteristica("Contatos", 2), newCaracteristica("Fama", 1), newCaracteristica("Recursos", 2), newCaracteristica("Mascote", 5), newCaracteristica("Sensei", 3)];
     return personagem;

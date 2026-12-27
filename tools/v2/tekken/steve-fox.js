@@ -44,9 +44,9 @@ function SteveTk4() {
         Antecedentes: antecedentes,
         Soco: 6,
         Chute: 2,
-        Bloqueio: 3,
-        Apresamento: 3,
-        Esportes: 3,
+        Bloqueio: 4,
+        Apresamento: 4,
+        Esportes: 4,
         Foco: 3,
         ManobrasEspeciais: "Jump, Kippup, Power Uppercut, Double Hit Punch, Spinning Back Fist, Dashing Punch, Turn Punch, Ducking Fierce, Buffalo Punch, Head Butt, Elbow Smash, Foot Sweep, Throw, Brain Cracker, Head Butt Grab Attack, Psychokinetic Channeling, Hyper Tackle",
         Combos: "Double Hit Punch para Double Hit Punch para Dashing Punch, Bloqueio para Head Butt Grab Attack para Foot Sweep, Ducking Fierce para Double Hit Punch para Buffalo Punch, Movimento para Hyper Tackle para Turn Punch",
@@ -54,7 +54,7 @@ function SteveTk4() {
         Honra: 5,
         Chi: 3,
         ForcaVontade: 7,
-        Saude: 14,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };
@@ -66,12 +66,14 @@ function SteveTk8() {
     personagem.Antecedentes[0] = newCaracteristica("Aliados", 3);
     personagem.Antecedentes[1] = newCaracteristica("Contatos", 3);
     personagem.Antecedentes[3] = newCaracteristica("Recursos", 3);
-    personagem.Bloqueio = 4;
+    personagem.Bloqueio = 5;
     personagem.Apresamento = 4;
-    personagem.Esportes = 4;
+    personagem.Esportes = 5;
     personagem.Gloria = 2;
     personagem.Honra = 6;
     personagem.Saude = 18;
+    personagem.Chi = 8;
+    personagem.ForcaVontade = 8;
     personagem.Posto = 7;
     return personagem;
 }

@@ -79,7 +79,7 @@ function GanryuTk4() {
     personagem.ManobrasEspeciais = "Hundred Hand Slap, Head Butt, Buffalo Punch, Double Hit Punch, Push Body, Throw, Bear Hug, Face Slam, Hyper Tackle, Air Smash, Jumping Shoulder Butt, Thigh Press, Toughskin, Foot Sweep, Jump";
     personagem.Combos = "Double Hit Punch para Hundred Hand Slap, Hundred Hand Slap para Hyper Tackle, Jump para Air Smash, Face Slam para Jumping Shoulder Butt, Bloqueio para Bear Hug (Dizzy)";
     personagem.Gloria = 4;
-    personagem.Saude = 18;
+    personagem.Saude = 17;
     personagem.Posto = 6;
     return personagem;
 }

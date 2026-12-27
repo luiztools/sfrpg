@@ -43,7 +43,7 @@ function CombotTk4() {
         Antecedentes: antecedentes,
         Soco: 5,
         Chute: 5,
-        Bloqueio: 4,
+        Bloqueio: 5,
         Apresamento: 5,
         Esportes: 5,
         Foco: 0,
@@ -56,7 +56,7 @@ function CombotTk4() {
         ForcaVontade: 10,
         Saude: 10,
         Divisao: "Duelistas",
-        Posto: 3
+        Posto: 6
     };
 }
 

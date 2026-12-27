@@ -53,7 +53,7 @@ function GonTk3() {
         ForcaVontade: 3,
         Saude: 14,
         Divisao: "Duelistas",
-        Posto: 5
+        Posto: 4
     };
 }
 

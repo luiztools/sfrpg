@@ -22,7 +22,7 @@ function LeiTk1() {
         Aparencia: 3,
         Percepcao: 5,
         Inteligencia: 4,
-        Raciocinio: 6,
+        Raciocinio: 5,
         Prontidao: 4,
         Interrogacao: 4,
         Intimidacao: 2,
@@ -45,7 +45,7 @@ function LeiTk1() {
         Soco: 4,
         Chute: 4,
         Bloqueio: 3,
-        Apresamento: 2,
+        Apresamento: 1,
         Esportes: 4,
         Foco: 1,
         ManobrasEspeciais: "Jump, Kippup, Breakfall, Ground Fighting, Backflip, Kick Roll, Drunken Monkey Roll, Flamingo Stance, Hundred Shots, Lunging Punch, Reaping Palm, Rekka Ken, Spin Kick, Spinning Back Fist, Double Hit Kick, Handstand Kick, Foot Sweep, Throw, Punch Defense, Kick Defense, Deflecting Punch",
@@ -53,7 +53,7 @@ function LeiTk1() {
         Gloria: 4,
         Honra: 6,
         Chi: 4,
-        ForcaVontade: 5,
+        ForcaVontade: 7,
         Saude: 15,
         Divisao: "Livre",
         Posto: 6
@@ -86,10 +86,10 @@ function LeiTk4() {
     const personagem = LeiTk3();
     personagem.Cronica = "Tekken 4";
     personagem.Investigacao = 5;
-    personagem.Soco = 6;
+    personagem.Soco = 5;
     personagem.Chute = 5;
     personagem.Bloqueio = 5;
-    personagem.Esportes = 6;
+    personagem.Esportes = 5;
     personagem.Foco = 3;
     personagem.ManobrasEspeciais += ", Psychokinetic Channeling";
     personagem.Gloria = 6;

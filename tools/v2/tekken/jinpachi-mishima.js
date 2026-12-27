@@ -60,7 +60,7 @@ function JinpachiTk5() {
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",
-        Posto: 10
+        Posto: 9
     };
     return personagem;
 }
@@ -92,8 +92,8 @@ function DevilJinpachi() {
         Manipulacao: 3,
         Aparencia: 1,
         Percepcao: 5,
-        Inteligencia: 4,
-        Raciocinio: 5,
+        Inteligencia: 6,
+        Raciocinio: 6,
         Prontidao: 4,
         Interrogacao: 2,
         Intimidacao: 5,
@@ -118,7 +118,7 @@ function DevilJinpachi() {
         Bloqueio: 6,
         Apresamento: 5,
         Esportes: 5,
-        Foco: 6,
+        Foco: 7,
         ManobrasEspeciais: "Buffalo Punch, Double Hit Punch, Ducking Fierce, Hurricane Kick, Power Uppercut, Dragon Punch, Head Butt, Spinning Back Fist, Double Hit Kick, Foot Sweep, Throw, Head Butt Grab Attack, Take Down, Brain Cracker, Pile Driver, Suplex, Jump, Kippup, Fireball, Improved Fireball, Yoga Teleport, Psychokinetic Channeling, Block And Grab, Cross Counter, Punch Defense, Kick Defense, Deflecting Punch, Zen No Mind",
         Combos: "Double Hit Punch para Power Uppercut para Power Uppercut; Double Hit Punch para Double Hit Punch para Buffalo Punch; Jump Foward para Foot Sweep para Dragon Punch; Fierce para Hurricane Kick para Foot Sweep; Power Uppercut para Fireball; Yoga Teleport para Improved Fireball; Bloqueio para Pile Driver para Foot Sweep",
         Gloria: 8,

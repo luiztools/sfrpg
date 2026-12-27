@@ -55,7 +55,7 @@ function JuliaChangTk3() {
         ForcaVontade: 6,
         Saude: 15,
         Divisao: "Livre",
-        Posto: 6
+        Posto: 5
     };
 }
 
@@ -89,7 +89,7 @@ function JuliaChangTk4() {
     personagem.ManobrasEspeciais = "Power Uppercut, Elbow Smash, Hyper Tackle, Spinning Back Fist, Knee Basher, Foot Sweep, Double Hit Kick, Backflip Kick, Throw, Suplex, Back Roll Throw, Dislocate Limb, Deflecting Punch, Jump, Kippup";
     personagem.Combos = "Jab para Power Uppercut (Dizzy), Elbow Smash para Hyper Tackle (Dizzy), Double Hit Kick para Spinning Back Fist (Dizzy), Short para Foot Sweep, Deflecting Punch para Dislocate Limb";
     personagem.Saude = 16;
-    personagem.Posto = 7;
+    personagem.Posto = 6;
     personagem.NovosConhecimentos = [newCaracteristica("Ciências", 4)];
     return personagem;
 }

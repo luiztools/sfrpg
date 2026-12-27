@@ -49,7 +49,7 @@ function KazumiBase(nome, antecedentes, manobras) {
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 8
+        Posto: 7
     };
 }
 
@@ -77,6 +77,11 @@ function DevilKazumi() {
     const personagem = KazumiBase("Devil Kazumi", antecedentes, manobrasKazumi + ", Flight, Claw, Bite");
     personagem.Armas = ["Laser"];
     personagem.Divisao = "Duelistas";
+    personagem.Bloqueio = 5;
+    personagem.Esportes = 5;
+    personagem.Chi = 10;
+    personagem.ForcaVontade = 10;
+    personagem.Saude = 20;
     personagem.Posto = 8;
     return personagem;
 }

@@ -59,7 +59,7 @@ function SebastianTk4() {
         ForcaVontade: 8,
         Saude: 15,
         Divisao: "Livre",
-        Posto: 6
+        Posto: 5
     };
 }
 

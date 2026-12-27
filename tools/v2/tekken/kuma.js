@@ -54,9 +54,9 @@ function KumaTk1() {
         Honra: 3,
         Chi: 3,
         ForcaVontade: 4,
-        Saude: 16,
+        Saude: 14,
         Divisao: "Livre",
-        Posto: 5
+        Posto: 4
     };
 }
 
@@ -64,6 +64,8 @@ function KumaTk3() {
     const personagem = KumaTk1();
     personagem.Nome = "Kuma (filho)";
     personagem.Cronica = "Tekken 3";
+    personagem.Saude = 16;
+    personagem.Posto = 5;
     return personagem;
 }
 
@@ -75,7 +77,7 @@ function KumaTk4() {
     personagem.Bloqueio = 4;
     personagem.Gloria = 4;
     personagem.Honra = 4;
-    personagem.Saude = 18;
+    personagem.Saude = 17;
     personagem.Posto = 6;
     personagem.Antecedentes = [newCaracteristica("Apoio", 3), newCaracteristica("Empresário", 3), newCaracteristica("Híbrido Animal", 5), newCaracteristica("Sensei", 5), newCaracteristica("Aliados", 1)];
     personagem.Sobrevivencia = 4;
@@ -90,8 +92,11 @@ function KumaTk8() {
     personagem.Honra = 5;
     personagem.Chi = 4;
     personagem.ForcaVontade = 5;
-    personagem.Saude = 20;
-    personagem.Posto = 7;
+    personagem.Saude = 17;
+    personagem.Chute = 5;
+    personagem.Apresamento = 5;
+    personagem.Bloqueio = 5;
+    personagem.Posto = 6;
     return personagem;
 }
 

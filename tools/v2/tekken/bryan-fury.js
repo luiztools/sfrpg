@@ -85,7 +85,8 @@ function BryanTk8() {
     personagem.ManobrasEspeciais = "Jump, Kippup, Dashing Punch, Jet Uppercut, Machine Gun Blow, Elbow Smash, Foot Sweep, Stepping Front Kick, Ax Kick, Double Hit Knee, Flying Knee Thrust, Clinch, Knee Basher, Throw, Toughskin, San He, Cross Counter";
     personagem.Combos = "Elbow Smash para Dashing Punch, Foot Sweep para Jet Uppercut (Dizzy), Machine Gun Blow para Jet Uppercut (Dizzy), Clinch para Knee Basher (Dizzy), Double Hit Knee para Elbow Smash, Bloqueio para Cross Counter";
     personagem.Gloria = 6;
-    personagem.Saude = 18;
+    personagem.Saude = 17;
+    personagem.ForcaVontade = 7;
     personagem.Posto = 8;
     personagem.NovasTecnicas = [newCaracteristica("Armas de Fogo", 3)];
     personagem.Armas = ["Escopeta","Submetralhadora","Bazuca"];

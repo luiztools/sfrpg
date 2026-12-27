@@ -48,9 +48,9 @@ function HeihachiTk1() {
         Antecedentes: antecedentes,
         Soco: 4,
         Chute: 4,
-        Bloqueio: 3,
-        Apresamento: 3,
-        Esportes: 3,
+        Bloqueio: 4,
+        Apresamento: 4,
+        Esportes: 4,
         Foco: 3,
         ManobrasEspeciais: "Buffalo Punch, Double Hit Punch, Ducking Fierce, Hurricane Kick, Power Uppercut, Dragon Punch, Head Butt, Spinning Back Fist, Double Hit Kick, Foot Sweep, Throw, Head Butt Grab Attack, Take Down, Brain Cracker, Pile Driver, Air Suplex, Suplex, Jump, Kippup, Hyper Tackle, Psychokinetic Channeling, Block And Grab, Cross Counter, Punch Defense, Kick Defense, Deflecting Punch, Zen No Mind",
         Combos: "Double Hit Punch para Power Uppercut para Power Uppercut; Double Hit Punch para Double Hit Punch para Buffalo Punch; Jump Foward para Foot Sweep para Dragon Punch; Fierce para Hurricane Kick para Foot Sweep; Bloqueio para Pile Driver para Foot Sweep; Movimento para Hyper Tackle",
@@ -58,9 +58,9 @@ function HeihachiTk1() {
         Honra: 2,
         Chi: 6,
         ForcaVontade: 6,
-        Saude: 16,
+        Saude: 17,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 8
     };
 }
 
@@ -74,10 +74,11 @@ function HeihachiTk3() {
     personagem.Esportes = 4;
     personagem.Gloria = 8;
     personagem.Honra = 3;
-    personagem.Chi = 7;
-    personagem.ForcaVontade = 7;
-    personagem.Saude = 17;
-    personagem.Posto = 8;
+    personagem.Chi = 9;
+    personagem.ForcaVontade = 9;
+    personagem.Saude = 20;
+    personagem.Chute = 5;
+    personagem.Posto = 9;
     personagem.Time = "Tekken Force";
     personagem.Antecedentes = [newCaracteristica("Aliados", 2), newCaracteristica("Apoio", 5), newCaracteristica("Contatos", 5), newCaracteristica("Arena", 4), newCaracteristica("Empresário", 5), newCaracteristica("Recursos", 5), newCaracteristica("Fama", 4), newCaracteristica("Staff", 5)];
     personagem.Lideranca = 3;
@@ -93,9 +94,10 @@ function HeihachiTekken4() {
     personagem.Esportes = 5;
     personagem.Gloria = 9;
     personagem.Honra = 4;
-    personagem.Chi = 9;
-    personagem.ForcaVontade = 9;
-    personagem.Saude = 18;
+    personagem.Chi = 10;
+    personagem.ForcaVontade = 10;
+    personagem.Saude = 20;
+    personagem.Foco = 5;
     personagem.Posto = 9;
     personagem.Antecedentes = [newCaracteristica("Aliados", 2), newCaracteristica("Apoio", 5), newCaracteristica("Contatos", 5), newCaracteristica("Arena", 4), newCaracteristica("Empresário", 5), newCaracteristica("Recursos", 5), newCaracteristica("Fama", 5), newCaracteristica("Staff", 5)];
     return personagem;
@@ -108,7 +110,7 @@ function HeihachiTk8() {
     personagem.Chi = 10;
     personagem.ForcaVontade = 10;
     personagem.Saude = 20;
-    personagem.Posto = 10;
+    personagem.Posto = 9;
     personagem.Antecedentes = [newCaracteristica("Aliados", 1), newCaracteristica("Apoio", 1), newCaracteristica("Contatos", 3), newCaracteristica("Arena", 4), newCaracteristica("Recursos", 2), newCaracteristica("Fama", 5)];
     return personagem;
 }

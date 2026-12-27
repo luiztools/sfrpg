@@ -53,11 +53,11 @@ function KunimitsuITk1() {
         Misterios: 2,
         Estilos: 3,
         Antecedentes: antecedentes,
-        Soco: 4,
-        Chute: 5,
-        Bloqueio: 4,
-        Apresamento: 4,
-        Esportes: 5,
+        Soco: 3,
+        Chute: 4,
+        Bloqueio: 2,
+        Apresamento: 3,
+        Esportes: 4,
         Foco: 4,
         NovasTecnicas: tecnicas,
         NovasPericias: pericias,
@@ -70,7 +70,7 @@ function KunimitsuITk1() {
         ForcaVontade: 6,
         Saude: 18,
         Divisao: "Duelistas",
-        Posto: 8
+        Posto: 7
     };
 }
 
@@ -80,6 +80,12 @@ function KunimitsuIITk4() {
     personagem.Assinatura = "Junta as mãos num selo ninja e some numa nuvem de pétalas.";
     personagem.Conceito = "Kunoichi";
     personagem.Cronica = "Tekken 7";
+    personagem.Posto = 8;
+    personagem.Soco = 4;
+    personagem.Chute = 5;
+    personagem.Bloqueio = 4;
+    personagem.Apresamento = 4;
+    personagem.Esportes = 5;
     return personagem;
 }
 
@@ -98,6 +104,11 @@ function KunimitsuIITk8() {
     personagem.Chi = 8;
     personagem.ForcaVontade = 8;
     personagem.Saude = 20;
+    personagem.Soco = 4;
+    personagem.Chute = 5;
+    personagem.Bloqueio = 4;
+    personagem.Apresamento = 4;
+    personagem.Esportes = 5;
     personagem.Posto = 9;
     personagem.DuasArmas = true;
     personagem.Antecedentes = [newCaracteristica("Aliados", 1), newCaracteristica("Contatos", 2), newCaracteristica("Herança de Clã", 3), newCaracteristica("Recursos", 1), newCaracteristica("Fama", 2), newCaracteristica("Apoio", 2)];

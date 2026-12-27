@@ -56,7 +56,7 @@ function BruceTk1() {
         ForcaVontade: 6,
         Saude: 15,
         Divisao: "Livre",
-        Posto: 6
+        Posto: 5
     };
 }
 
@@ -83,8 +83,8 @@ function BruceTk4() {
     personagem.ManobrasEspeciais = "Jump, Kippup, Triple Strike, Elbow Smash, Power Uppercut, Double Hit Kick, Stepping Front Kick, Wheel Kick, Foot Sweep, Wounded Knee, Tiger Knee, Double Hit Knee, Flying Knee Thrust, Throw, Clinch, Knee Basher, Kick Defense, Maka Wara";
     personagem.Combos = "Triple Strike para Elbow Smash; Elbow Smash 2x para Tiger Knee (Dizzy); Wounded Knee para Stepping Front Kick; Clinch para Knee Basher (Dizzy); Bloqueio para Flying Knee Thrust";
     personagem.Gloria = 5;
-    personagem.Saude = 18;
-    personagem.Posto = 7;
+    personagem.Saude = 17;
+    personagem.Posto = 6;
     personagem.Time = "G Corporation";
     personagem.NovosTalentos = [newCaracteristica("Instrução", 3)];
     return personagem;

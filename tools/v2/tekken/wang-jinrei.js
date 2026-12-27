@@ -45,7 +45,7 @@ function WangTk1() {
         Estilos: 5,
         Antecedentes: antecedentes,
         NovosTalentos: talentos,
-        Soco: 5,
+        Soco: 4,
         Chute: 3,
         Bloqueio: 4,
         Apresamento: 4,
@@ -74,6 +74,7 @@ function WangTk4() {
     personagem.Honra = 7;
     personagem.ForcaVontade = 9;
     personagem.Saude = 18;
+    personagem.Soco = 5;
     personagem.Posto = 7;
     return personagem;
 }

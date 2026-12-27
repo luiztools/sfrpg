@@ -61,7 +61,7 @@ function TigerTk3() {
         ForcaVontade: 7,
         Saude: 16,
         Divisao: "Tradicional",
-        Posto: 7
+        Posto: 6
     };
 }
 

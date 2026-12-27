@@ -116,6 +116,7 @@ function AnnaTk8() {
     personagem.Posto = 9;
     personagem.Armas = ["Bazuca"];
     personagem.Antecedentes = [newCaracteristica("Aliados", 2), newCaracteristica("Apoio", 1), newCaracteristica("Contatos", 3), newCaracteristica("Recursos", 4)];
+    personagem.NovasTecnicas.find(t => t.Nome === "Armas de Fogo").Valor = 5;
     return personagem;
 }
 

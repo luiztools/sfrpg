@@ -42,12 +42,12 @@ function ArmorKingTk1() {
         Misterios: 2,
         Estilos: 4,
         Antecedentes: antecedentes,
-        Soco: 5,
+        Soco: 4,
         Chute: 4,
         Bloqueio: 4,
         Apresamento: 6,
         Esportes: 4,
-        Foco: 3,
+        Foco: 0,
         ManobrasEspeciais: "Buffalo Punch, Jumping Shoulder Butt, Power Uppercut, Double Hit Punch, Elbow Smash, Head Butt, Hyper Tackle, Wounded Knee, Foot Sweep, Slide Kick, Knee Basher, Block And Grab, Back Breaker, Dislocate Limb, Grappling Defense, Pin, Pile Driver, Power Bomb, Suplex, Jump, Multiple Stomp, Flying Body Spear, Kippup",
         Combos: "Power Uppercut para Hyper Tackle, Elbow Smash para Power Bomb, Bloqueio para Block And Grab para Pile Driver, Jump para Multiple Stomp, Dislocate Limb para Back Breaker",
         Gloria: 6,
@@ -56,7 +56,7 @@ function ArmorKingTk1() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 7
     };
 }
 
@@ -118,13 +118,14 @@ function ArmorKingIITk4() {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 9
+        Posto: 8
     };
 }
 
 function ArmorKingIITk8() {
     const personagem = ArmorKingIITk4();
     personagem.Cronica = "Tekken 8";
+    personagem.Posto = 9;
     personagem.Vigor = 6;
     personagem.Investigacao = 3;
     personagem.Antecedentes[0] = newCaracteristica("Contatos", 2);

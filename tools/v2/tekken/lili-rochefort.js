@@ -58,7 +58,7 @@ function LiliTk4() {
         ForcaVontade: 8,
         Saude: 14,
         Divisao: "Livre",
-        Posto: 6
+        Posto: 5
     };
 }
 
@@ -70,8 +70,8 @@ function LiliTk8() {
     personagem.Bloqueio = 3;
     personagem.Esportes = 5;
     personagem.Gloria = 3;
-    personagem.Saude = 18;
-    personagem.Posto = 7;
+    personagem.Saude = 17;
+    personagem.Posto = 6;
     return personagem;
 }
 

@@ -59,7 +59,7 @@ function JunBase(cronica, conceito) {
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Livre",
-        Posto: 7
+        Posto: 8
     };
 }
 
@@ -70,7 +70,7 @@ function JunTk1() {
     jun.Honra = 8;
     jun.ForcaVontade = 5;
     jun.Saude = 15;
-    jun.Posto = 6;
+    jun.Posto = 7;
     jun.Antecedentes.push(newCaracteristica("Apoio", 2));
     return jun;
 }
@@ -100,8 +100,8 @@ function Unknown() {
     jun.Assinatura = "Flutua em silêncio, de olhos vazios, enquanto a escuridão escorre à sua volta";
     jun.Antecedentes = antecedentes;
     jun.NovosConhecimentos = [];
-    jun.Forca = 4;
-    jun.Vigor = 5;
+    jun.Forca = 5;
+    jun.Vigor = 6;
     jun.Carisma = 2;
     jun.Manipulacao = 4;
     jun.Aparencia = 4;
@@ -113,18 +113,22 @@ function Unknown() {
     jun.Computador = 0;
     jun.Medicina = 0;
     jun.Soco = 5;
-    jun.Esportes = 4;
-    jun.Foco = 5;
+    jun.Esportes = 5;
+    jun.Foco = 6;
     jun.ManobrasEspeciais = "Jump, Kippup, Throw, Knife Hand Strike, Double Hit Kick, Stepping Front Kick, Lightning Leg, Foot Sweep, Deflecting Punch, Punch Defense, Kick Defense, Block And Grab, Grappling Defense, Esquives, Zen No Mind, Empty Step, Regeneration, Fireball, Ground Fireball";
     jun.Combos += ", Foot Sweep para Ground Fireball (Dizzy), Lightning Leg para Fireball";
     jun.Gloria = 6;
     jun.Honra = 0;
-    jun.Chi = 9;
-    jun.ForcaVontade = 9;
-    jun.Saude = 19;
+    jun.Chi = 10;
+    jun.ForcaVontade = 10;
+    jun.Saude = 20;
     jun.Divisao = "Duelistas";
-    jun.Bloqueio = 4;
-    jun.Posto = 8;
+    jun.Bloqueio = 5;
+    jun.Apresamento = 5;
+    jun.Percepcao = 6;
+    jun.Inteligencia = 6;
+    jun.Raciocinio = 6;
+    jun.Posto = 9;
     return jun;
 }
 

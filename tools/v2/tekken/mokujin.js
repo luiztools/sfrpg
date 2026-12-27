@@ -59,7 +59,7 @@ function MokujinTk3() {
         ForcaVontade: 7,
         Saude: 14,
         Divisao: "Duelistas",
-        Posto: 5
+        Posto: 6
     };
 }
 
@@ -69,7 +69,7 @@ function MokujinTk4() {
     personagem.Chi = 9;
     personagem.ForcaVontade = 9;
     personagem.Saude = 18;
-    personagem.Posto = 6;
+    personagem.Posto = 7;
     return personagem;
 }
 

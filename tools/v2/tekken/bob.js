@@ -66,8 +66,9 @@ function BobTk8() {
     personagem.Honra = 7;
     personagem.Chi = 4;
     personagem.ForcaVontade = 9;
-    personagem.Saude = 20;
-    personagem.Posto = 8;
+    personagem.Saude = 18;
+    personagem.Apresamento = 4;
+    personagem.Posto = 7;
     personagem.Antecedentes = [newCaracteristica("Contatos", 3), newCaracteristica("Fama", 4), newCaracteristica("Recursos", 4), newCaracteristica("Apoio", 2)];
     return personagem;
 }
