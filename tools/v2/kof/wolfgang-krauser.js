@@ -59,9 +59,9 @@ function KrauserFF() {
         Combos: "Wounded Knee para Buffalo Punch para Wheel Kick (Dizzy); Haymaker para Wheel Kick; Throw para Improved Fireball (Dizzy); Forward para Roundhouse (Dizzy)",
         Gloria: 7,
         Honra: 2,
-        Chi: 9,
+        Chi: 7,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Livre",
         Posto: 8
     };
@@ -129,7 +129,7 @@ function KrauserKoF() {
         Combos: "Wounded Knee para Buffalo Punch para Wheel Kick (Dizzy); Haymaker para Wheel Kick; Throw para Improved Fireball (Dizzy); Forward para Roundhouse (Dizzy); Bloqueio para Improved Fireball; Bloqueio para Stomach Pump; Bloqueio para Gekiro",
         Gloria: 8,
         Honra: 3,
-        Chi: 10,
+        Chi: 9,
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",

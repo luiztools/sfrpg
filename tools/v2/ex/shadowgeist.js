@@ -51,8 +51,8 @@ function ShadowgeistEX() {
         Combos: "Backflip para Hyper Tackle; Criminal Upper para Hyper Tackle (Dizzy); Forward Backflip Kick para Flying Body Spear (Dizzy)",
         Gloria: 5,
         Honra: 0,
-        Chi: 7,
-        ForcaVontade: 9,
+        Chi: 5,
+        ForcaVontade: 7,
         Saude: 17,
         Divisao: "Duelistas",
         Posto: 6

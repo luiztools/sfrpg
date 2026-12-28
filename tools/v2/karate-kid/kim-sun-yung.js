@@ -53,8 +53,8 @@ function KimSunYung() {
         Combos: "Double Hit Kick para Double Dread Kick, Double Hit Kick para Ax Kick (Dizzy), Foot Sweep para Reverse Frontal Kick",
         Gloria: 5,
         Honra: 5,
-        Chi: 5,
-        ForcaVontade: 10,
+        Chi: 3,
+        ForcaVontade: 7,
         Saude: 15,
         Divisao: "Tradicional",
         Posto: 5

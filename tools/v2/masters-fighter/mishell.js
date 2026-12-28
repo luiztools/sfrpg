@@ -58,9 +58,9 @@ function Mishell() {
         Combos: "Slide Kick para Slide Kick, Flying Knee Thrust para Slide Kick para Flying Thrust Kick (Dizzy), Bloqueio para Improved Fireball (Dizzy)",
         Gloria: 5,
         Honra: 7,
-        Chi: 9,
-        ForcaVontade: 9,
-        Saude: 10,
+        Chi: 5,
+        ForcaVontade: 7,
+        Saude: 11,
         Divisao: "Livre",
         Posto: 6
     };

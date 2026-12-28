@@ -56,9 +56,9 @@ function BalrogZ3() {
         Combos: "Jab para Strong para Fierce (Dizzy); Jump + Fierce para Jab para Dashing Uppercut (Dizzy); Bloqueio para Dashing Punch; Jab para Turn Punch para Head Butt Hold (Dizzy)",
         Gloria: 10,
         Honra: 1,
-        Chi: 5,
+        Chi: 3,
         ForcaVontade: 9,
-        Saude: 18,
+        Saude: 17,
         Divisao: "Tradicional",
         Posto: 6
     };

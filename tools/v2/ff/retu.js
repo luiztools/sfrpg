@@ -57,8 +57,8 @@ function Retu() {
         Gloria: 5,
         Honra: 1,
         Chi: 7,
-        ForcaVontade: 10,
-        Saude: 20,
+        ForcaVontade: 9,
+        Saude: 19,
         Divisao: "Livre",
         Posto: 8
     };

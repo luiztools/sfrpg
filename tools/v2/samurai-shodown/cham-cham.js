@@ -62,9 +62,9 @@ function ChamCham() {
         Combos: "Jumping Fierce para Brain Cracker para Buffalo Punch (Dizzy), Arremesso Jumping Fierce para Ducking Fierce para Power Uppercut (Dizzy), Movimento para Slide Kick, Bloqueio para Hyper Tackle, Telekinesis para Movimento para Telekinesis",
         Gloria: 4,
         Honra: 6,
-        Chi: 9,
+        Chi: 8,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };

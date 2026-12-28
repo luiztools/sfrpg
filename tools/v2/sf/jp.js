@@ -62,9 +62,9 @@ function JPSF6() {
         Combos: "Telekinesis para Fireball; Fireball para Fireball (Dizzy); Jumping Forward para Bengala Strong para Bengala Fierce (Dizzy)",
         Gloria: 7,
         Honra: 1,
-        Chi: 10,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 9,
+        ForcaVontade: 7,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };

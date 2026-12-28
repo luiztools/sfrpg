@@ -55,7 +55,7 @@ function ArjunSF6() {
         Honra: 6,
         Chi: 7,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Livre",
         Posto: 8
     };

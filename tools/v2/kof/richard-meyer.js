@@ -117,7 +117,7 @@ function RichardMeyerKoF() {
         Honra: 3,
         Chi: 2,
         ForcaVontade: 6,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Tradicional",
         Posto: 6
     };

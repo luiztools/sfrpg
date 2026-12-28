@@ -56,7 +56,7 @@ function TJComboKI() {
         Honra: 5,
         Chi: 5,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };

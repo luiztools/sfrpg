@@ -65,7 +65,7 @@ function Drake() {
         Honra: 3,
         Chi: 1,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Duelistas",
         Posto: 6
     };

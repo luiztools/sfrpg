@@ -49,7 +49,7 @@ function WangKohSan() {
         Combos: "Movimento para Hundred Hand Slap para Hundred Hand Slap (Dizzy); Foot Sweep para Air Smash; Jab para Strong para Head Butt (Dizzy)",
         Gloria: 0,
         Honra: 0,
-        Chi: 5,
+        Chi: 3,
         ForcaVontade: 9,
         Saude: 15,
         Divisao: "Livre",

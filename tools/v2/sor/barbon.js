@@ -58,7 +58,7 @@ function Barbon() {
         Honra: 1,
         Chi: 2,
         ForcaVontade: 6,
-        Saude: 16,
+        Saude: 15,
         Divisao: "Livre",
         Posto: 4
     };

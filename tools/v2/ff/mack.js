@@ -61,7 +61,7 @@
         Honra: 6,
         Chi: 2,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 18,
         Divisao: "Duelistas",
         Posto: 7
     };

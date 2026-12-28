@@ -1,6 +1,6 @@
 function HisakoKI() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Espectro", 5);
+    antecedentes[0] = newCaracteristica("Criatura Sobrenatural", 5);
     antecedentes[1] = newCaracteristica("Sensei", 3);
 
     const tecnicas = [];
@@ -68,7 +68,7 @@ function HisakoKI() {
 
 function ShinHisakoKI() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Espectro", 5);
+    antecedentes[0] = newCaracteristica("Criatura Sobrenatural", 5);
     antecedentes[1] = newCaracteristica("Sensei", 3);
 
     const tecnicas = [];

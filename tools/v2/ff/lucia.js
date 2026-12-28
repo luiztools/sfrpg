@@ -63,9 +63,9 @@ function Lucia() {
         Combos: "Movimento para Elbow Smash; Gekiro para Roundhouse (Flaming); Jab para Strong para Throw (Dizzy);",
         Gloria: 4,
         Honra: 4,
-        Chi: 7,
+        Chi: 4,
         ForcaVontade: 8,
-        Saude: 18,
+        Saude: 17,
         Divisao: "Estilo Livre",
         Posto: 6
     };
@@ -76,9 +76,9 @@ function LuciaSF5() {
     const lucia = Lucia();
     lucia.Cronica = "Street Fighter V";
     lucia.Vigor = 4;
-    lucia.Saude = 20;
+    lucia.Saude = 19;
     lucia.ForcaVontade = 9;
-    lucia.Chi = 8;
+    lucia.Chi = 7;
     lucia.Combos += "Bloqueio para Lightning Leg (Dizzy);"
     lucia.Forca = 4;
     lucia.Soco = 5;

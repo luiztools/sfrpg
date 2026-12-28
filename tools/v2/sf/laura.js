@@ -55,7 +55,7 @@ function Laura() {
         Honra: 7,
         Chi: 6,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Estilo Livre",
         Posto: 8
     };

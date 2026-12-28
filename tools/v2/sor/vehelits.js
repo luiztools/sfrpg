@@ -50,9 +50,9 @@ function Vehelits() {
         Combos: "Head Butt para Bite",
         Gloria: 1,
         Honra: 0,
-        Chi: 4,
+        Chi: 2,
         ForcaVontade: 6,
-        Saude: 18,
+        Saude: 15,
         Divisao: "Duelistas",
         Posto: 4
     };

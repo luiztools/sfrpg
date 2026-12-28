@@ -64,7 +64,7 @@ function OchaMaro() {
         Combos: "Leque Jab para Foot Sweep para Leque Fierce (Dizzy), Jumping Short para Leque Jumping Fierce para Brain Cracker, Bloqueio para Leque Fierce para Leque Fierce (Dizzy), Jumping Short para Leque Strong para Back Roll Throw, Aparar para Leque Fierce para Leque Strong (Dizzy)",
         Gloria: 7,
         Honra: 5,
-        Chi: 10,
+        Chi: 8,
         ForcaVontade: 8,
         Saude: 19,
         Divisao: "Duelistas",

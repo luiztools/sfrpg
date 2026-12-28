@@ -67,7 +67,7 @@ function Shiva() {
         Honra: 4,
         Chi: 7,
         ForcaVontade: 6,
-        Saude: 19,
+        Saude: 18,
         Divisao: "Livre",
         Posto: 7
     };

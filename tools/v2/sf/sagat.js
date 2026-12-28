@@ -119,7 +119,7 @@ function SagatZ3() {
         Combos: "Fireball para Dragon Punch; Tiger Knee para Elbow Smash; Jump + Roundhouse para Double Hit Kick (Dizzy);",
         Gloria: 8,
         Honra: 0,
-        Chi: 10,
+        Chi: 7,
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Estilo Livre",
@@ -252,7 +252,7 @@ function SagatSF6() {
         Gloria: 10,
         Honra: 3,
         Chi: 10,
-        ForcaVontade: 10,
+        ForcaVontade: 9,
         Saude: 20,
         Divisao: "Estilo Livre",
         Posto: 9

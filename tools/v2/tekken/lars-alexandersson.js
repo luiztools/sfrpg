@@ -53,7 +53,7 @@ function LarsTk4() {
         Combos: "Double Hit Punch para Elbow Smash para Hyper Tackle (Dizzy), Lunging Punch para Dashing Punch, Flying Knee Thrust para Power Uppercut (Dizzy), Esquives para Cartwheel Kick, Double Hit Kick para Backflip Kick",
         Gloria: 6,
         Honra: 8,
-        Chi: 6,
+        Chi: 5,
         ForcaVontade: 9,
         Saude: 17,
         Divisao: "Livre",
@@ -67,7 +67,7 @@ function LarsTk8() {
     personagem.Esportes = 6;
     personagem.Gloria = 7;
     personagem.Honra = 9;
-    personagem.Chi = 7;
+    personagem.Chi = 6;
     personagem.ForcaVontade = 10;
     personagem.Saude = 19;
     personagem.Posto = 8;

@@ -44,8 +44,8 @@ function LeeSF1() {
         Gloria: 6,
         Honra: 5,
         Chi: 6,
-        ForcaVontade: 7,
-        Saude: 18,
+        ForcaVontade: 6,
+        Saude: 17,
         Divisao: "Tradicional",
         Posto: 6
     };

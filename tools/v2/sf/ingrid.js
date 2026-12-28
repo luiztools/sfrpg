@@ -50,7 +50,7 @@ function IngridSF6() {
         Gloria: 3,
         Honra: 7,
         Chi: 10,
-        ForcaVontade: 10,
+        ForcaVontade: 8,
         Saude: 20,
         Divisao: "Livre",
         Posto: 9

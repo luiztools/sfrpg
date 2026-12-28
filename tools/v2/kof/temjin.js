@@ -50,7 +50,7 @@ function Temjin() {
         Combos: "Strong para Roundhouse para Fierce (Dizzy)",
         Gloria: 4,
         Honra: 2,
-        Chi: 7,
+        Chi: 5,
         ForcaVontade: 7,
         Saude: 17,
         Divisao: "Livre",

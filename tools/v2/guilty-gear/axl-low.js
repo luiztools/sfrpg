@@ -59,7 +59,7 @@ function AxlLowGG() {
         Honra: 6,
         Chi: 7,
         ForcaVontade: 6,
-        Saude: 19,
+        Saude: 18,
         Divisao: "Duelistas",
         Posto: 7
     };
@@ -124,7 +124,7 @@ function AxlLowGGGG1() {
         ManobrasEspeciais: "Throw, Suplex, Chi Push, Psychokinetic Channeling, Buffalo Punch, Foot Sweep, Power Up",
         Gloria: 3,
         Honra: 6,
-        Chi: 7,
+        Chi: 6,
         ForcaVontade: 6,
         Saude: 15,
         Divisao: "Duelistas",

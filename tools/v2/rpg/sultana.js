@@ -51,7 +51,7 @@ function Sultana() {
         Combos: "Energy Reflection para Fireball (dizzy), Slide Kick para Soul Spiral (dizzy), Short para Soul Throw, Short para Short (dizzy); Bloqueio para Fireball",
         Gloria: 10,
         Honra: 4,
-        Chi: 10,
+        Chi: 8,
         ForcaVontade: 6,
         Saude: 18,
         Divisao: "Estilo Livre",

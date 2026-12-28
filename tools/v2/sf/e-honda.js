@@ -237,8 +237,8 @@ function EHondaSF6() {
         Combos: "Jump + Fierce para Strong para Fierce (Dizzy); Jump + Strong para Hundred Hand Slap (Dizzy); Air Smash para Knee Basher (Dizzy); Face Slam para Air Smash (Dizzy);",
         Gloria: 10,
         Honra: 10,
-        Chi: 10,
-        ForcaVontade: 10,
+        Chi: 9,
+        ForcaVontade: 9,
         Saude: 20,
         Divisao: "Tradicional",
         Posto: 9

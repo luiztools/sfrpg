@@ -57,9 +57,9 @@ function DrSimonFessenden() {
         Combos: "Bloqueio para Tearing Bite (Dizzy), Bloqueio para Bear Hug para Ripping Bite (Dizzy)",
         Gloria: 5,
         Honra: 0,
-        Chi: 9,
+        Chi: 8,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Livre",
         Posto: 8
     };

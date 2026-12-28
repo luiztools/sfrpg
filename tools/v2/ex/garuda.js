@@ -57,7 +57,7 @@ function GarudaEX() {
         Combos: "Ashura Senku para Dragon Punch; Double Hit Kick para Hyper Tackle (Dizzy); Throw para Hyper Tackle (Dizzy)",
         Gloria: 8,
         Honra: 0,
-        Chi: 10,
+        Chi: 8,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",

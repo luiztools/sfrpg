@@ -59,9 +59,9 @@ function AnitaDS() {
         Combos: "Psychic Vise para Chi Pusht para Movimento; Chi Push para Movimento para Chi Push; Bloqueio para Shock Treatment para Movimento",
         Gloria: 5,
         Honra: 10,
-        Chi: 10,
-        ForcaVontade: 6,
-        Saude: 10,
+        Chi: 7,
+        ForcaVontade: 5,
+        Saude: 11,
         Divisao: "Livre",
         Posto: 6
     };

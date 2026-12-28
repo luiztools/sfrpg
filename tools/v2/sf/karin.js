@@ -115,7 +115,7 @@ function KarinSF5() {
         Honra: 4,
         Chi: 4,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Tradicional",
         Posto: 8
     };

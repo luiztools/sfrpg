@@ -66,7 +66,7 @@ function MrBig() {
         Honra: 0,
         Chi: 5,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 18,
         Divisao: "Duelistas",
         Posto: 7
     };
@@ -141,7 +141,7 @@ function BigAoF() {
         Honra: 0,
         Chi: 4,
         ForcaVontade: 6,
-        Saude: 18,
+        Saude: 17,
         Divisao: "Duelistas",
         Posto: 6
     };

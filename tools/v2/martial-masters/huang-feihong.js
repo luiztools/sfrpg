@@ -54,9 +54,9 @@ function HuangFeihong() {
         Combos: "Jumping Forward para Double Hit Kick para Roundhouse (Dizzy), Flying Thrust Kick para Ax Kick para Air Smash (Dizzy), Buffalo Punch para Fierce para Shock Treatment (Dizzy)",
         Gloria: 8,
         Honra: 8,
-        Chi: 8,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 7,
+        ForcaVontade: 9,
+        Saude: 19,
         Divisao: "Livre",
         Posto: 8
     };

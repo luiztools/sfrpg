@@ -50,8 +50,8 @@ function KimKungFuDoFighting() {
         Combos: "Flash Kick para Flash Kick para Flash Kick, Bloqueio para Flash Kick",
         Gloria: 2,
         Honra: 1,
-        Chi: 6,
-        ForcaVontade: 6,
+        Chi: 2,
+        ForcaVontade: 5,
         Saude: 10,
         Divisao: "",
         Posto: 1

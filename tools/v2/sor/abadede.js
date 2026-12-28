@@ -64,9 +64,9 @@ function Abadede() {
         Combos: "",
         Gloria: 3,
         Honra: 0,
-        Chi: 2,
-        ForcaVontade: 8,
-        Saude: 20,
+        Chi: 1,
+        ForcaVontade: 6,
+        Saude: 14,
         Divisao: "Livre",
         Posto: 3
     };
@@ -138,9 +138,9 @@ function AbadedeSoR4() {
         Combos: "Bloqueio para Throw",
         Gloria: 3,
         Honra: 0,
-        Chi: 3,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 1,
+        ForcaVontade: 7,
+        Saude: 15,
         Divisao: "Livre",
         Posto: 4
     };

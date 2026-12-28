@@ -63,7 +63,7 @@ function Kikucho() {
         Gloria: 3,
         Honra: 4,
         Chi: 3,
-        ForcaVontade: 6,
+        ForcaVontade: 5,
         Saude: 15,
         Divisao: "Duelistas",
         Posto: 4

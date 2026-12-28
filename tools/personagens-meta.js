@@ -455,7 +455,7 @@ const personagensMeta = {
 	"jamie": { Nome: "Jamie Siu", Pais: "EUA (Metro City)", Estilo: "Kung Fu", Posto: 8, Ofc: false, Ficha: "sf/jamie" },
 	"janne": { Nome: "Jeanne \"Janne\" D'Arc", Pais: "França", Estilo: "Medieval Europeu", Posto: 6, Ofc: false, Ficha: "world-heroes/janne" },
 	"jaq": { Nome: "Jaq", Pais: "EUA", Estilo: "Luta-Livre Nativo Americana", Posto: 6, Ofc: true, Ficha: "rpg/jaq" },
-	"jarek": { Nome: "Jarek", Pais: "Desconhecido", Estilo: "Aikidô", Posto: 9, Ofc: false, Ficha: "mk/jarek" },
+	"jarek": { Nome: "Jarek", Pais: "Desconhecido", Estilo: "Kung Fu (Dragão)", Posto: 9, Ofc: false, Ficha: "mk/jarek" },
 	"jax": { Nome: "Jackson \"Jax\" Briggs", Pais: "EUA", Estilo: "Forças Especiais", Posto: 9, Ofc: false, Ficha: "mk/jax" },
 	"jean-kujo": { Nome: "Jean Kujo", Pais: "França", Estilo: "Karatê Shotokan", Posto: 7, Ofc: false, Ficha: "virtua-fighter/jean-kujo" },
 	"jean-lemonte": { Nome: "Jean LeMonte", Pais: "Bélgica", Estilo: "Majestic Crow Kung Fu", Posto: 3, Ofc: true, Ficha: "rpg/jean-lemonte" },

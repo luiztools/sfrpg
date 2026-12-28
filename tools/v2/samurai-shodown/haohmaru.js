@@ -59,7 +59,7 @@ function Haohmaru() {
         Combos: "Espada Strong para Espada Fierce para Criminal Upper (Dizzy), Foot Sweep para Dragon Punch, Espada Fierce para Dragon Punch (Dizzy), Aparar para Espada Jab para Flaming Dragon Punch, Bloqueio para Flaming Dragon Punch (Dizzy)",
         Gloria: 7,
         Honra: 8,
-        Chi: 9,
+        Chi: 8,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",

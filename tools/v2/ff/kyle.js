@@ -54,8 +54,8 @@ function KyleStreetwise() {
         Combos: "Jab para Throw, Jab para Strong para Fierce (Dizzy)",
         Gloria: 2,
         Honra: 3,
-        Chi: 3,
-        ForcaVontade: 8,
+        Chi: 2,
+        ForcaVontade: 6,
         Saude: 13,
         Divisao: "Livre",
         Posto: 4

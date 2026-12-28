@@ -52,8 +52,8 @@ function MilliaRageGG() {
         Gloria: 2,
         Honra: 6,
         Chi: 8,
-        ForcaVontade: 8,
-        Saude: 19,
+        ForcaVontade: 6,
+        Saude: 18,
         Divisao: "Livre",
         Posto: 7
     };
@@ -113,7 +113,7 @@ function MilliaRageGGGG1() {
         Gloria: 2,
         Honra: 6,
         Chi: 7,
-        ForcaVontade: 7,
+        ForcaVontade: 5,
         Saude: 14,
         Divisao: "Livre",
         Posto: 6

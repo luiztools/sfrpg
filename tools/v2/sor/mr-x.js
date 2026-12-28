@@ -72,7 +72,7 @@ function MrX() {
         Honra: 0,
         Chi: 2,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };
@@ -152,7 +152,7 @@ function MrXSoR4() {
         Honra: 0,
         Chi: 2,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 18,
         Divisao: "Livre",
         Posto: 7
     };

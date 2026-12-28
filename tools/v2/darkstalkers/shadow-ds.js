@@ -53,9 +53,9 @@ function ShadowDS() {
         Combos: "",
         Gloria: 3,
         Honra: 0,
-        Chi: 10,
+        Chi: 4,
         ForcaVontade: 10,
-        Saude: 19,
+        Saude: 18,
         Divisao: "Duelistas",
         Posto: 7
     };

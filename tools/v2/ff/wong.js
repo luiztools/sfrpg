@@ -58,7 +58,7 @@ function Wong() {
         Honra: 3,
         Chi: 4,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Estilo Livre",
         Posto: 6
     };

@@ -52,7 +52,7 @@ function KageMaru() {
         Honra: 4,
         Chi: 5,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Livre",
         Posto: 8
     };

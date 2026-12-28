@@ -57,7 +57,7 @@ function Callman() {
         Honra: 3,
         Chi: 2,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Estilo Livre",
         Posto: 6
     };

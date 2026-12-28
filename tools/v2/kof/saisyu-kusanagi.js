@@ -56,7 +56,7 @@ function SaisyuKusanagi() {
         Combos: "Flaming Fist Fierce para Flaming Dragon Punch; Flaming Fist Jab para Flaming Fist Strong para Flaming Fist Fierce (Dizzy); Flying Tackle para Elemental Rage; Short para Strong para Flaming Dragon Punch",
         Gloria: 0,
         Honra: 8,
-        Chi: 10,
+        Chi: 9,
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",

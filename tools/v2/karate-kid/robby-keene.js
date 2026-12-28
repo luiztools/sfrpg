@@ -53,7 +53,7 @@ function RobbyKeeneKarateKid() {
         Honra: 3,
         Chi: 3,
         ForcaVontade: 4,
-        Saude: 10,
+        Saude: 11,
         Divisao: "Tradicional",
         Posto: 2
     };

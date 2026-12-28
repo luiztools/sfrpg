@@ -72,7 +72,7 @@ function SteveTk8() {
     personagem.Gloria = 2;
     personagem.Honra = 6;
     personagem.Saude = 18;
-    personagem.Chi = 8;
+    personagem.Chi = 6;
     personagem.ForcaVontade = 8;
     personagem.Posto = 7;
     return personagem;

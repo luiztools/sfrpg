@@ -54,8 +54,8 @@ function Tiger() {
         Gloria: 7,
         Honra: 7,
         Chi: 6,
-        ForcaVontade: 10,
-        Saude: 20,
+        ForcaVontade: 8,
+        Saude: 18,
         Divisao: "Livre",
         Posto: 7
     };

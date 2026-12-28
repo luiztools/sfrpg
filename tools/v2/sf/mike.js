@@ -44,9 +44,9 @@ function MikeSF1() {
         Combos: "Jab para Power Uppercut (Dizzy), Jab para Jab (Dizzy)",
         Gloria: 4,
         Honra: 1,
-        Chi: 2,
-        ForcaVontade: 9,
-        Saude: 18,
+        Chi: 1,
+        ForcaVontade: 7,
+        Saude: 15,
         Divisao: "Tradicional",
         Posto: 4
     };

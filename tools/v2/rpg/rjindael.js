@@ -42,7 +42,7 @@ function Rjindael() {
         Gloria: 6,
         Honra: 1,
         Chi: 5,
-        ForcaVontade: 10,
+        ForcaVontade: 9,
         Saude: 18,
         Divisao: "Tradicional",
         Posto: 7

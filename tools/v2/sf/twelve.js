@@ -51,7 +51,7 @@ function TwelveSF3() {
         Combos: "Ghost Form para Hyper Fist (Dizzy), Power Uppercut para Vertical Rolling Attack (Dizzy), Flying Thrust Kick para Slide Kick para Air Smash (Dizzy)",
         Gloria: 5,
         Honra: 2,
-        Chi: 9,
+        Chi: 8,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",

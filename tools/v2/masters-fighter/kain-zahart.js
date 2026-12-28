@@ -64,9 +64,9 @@ function KainZahart() {
         Combos: "Dragon Punch para Shoot Upper (Dizzy), Strong para Forward para Shoot Upper (Dizzy)",
         Gloria: 0,
         Honra: 0,
-        Chi: 10,
-        ForcaVontade: 10,
-        Saude: 19,
+        Chi: 6,
+        ForcaVontade: 8,
+        Saude: 18,
         Divisao: "Livre",
         Posto: 7
     };

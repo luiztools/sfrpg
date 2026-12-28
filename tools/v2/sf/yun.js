@@ -53,7 +53,7 @@ function YunSF4() {
         Honra: 6,
         Chi: 7,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Tradicional",
         Posto: 8
     };

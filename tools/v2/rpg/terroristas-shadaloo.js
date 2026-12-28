@@ -61,7 +61,7 @@ function BorisMaksim() {
         Gloria: 8,
         Honra: 2,
         Chi: 6,
-        ForcaVontade: 10,
+        ForcaVontade: 8,
         Saude: 15,
         Divisao: "Livre",
         Posto: 7
@@ -126,9 +126,9 @@ function KassiaSvetlana() {
         Combos: "Backflip Kick para Flying Heel Stomp para Flash Kick (Dizzy)",
         Gloria: 6,
         Honra: 1,
-        Chi: 4,
-        ForcaVontade: 10,
-        Saude: 10,
+        Chi: 2,
+        ForcaVontade: 6,
+        Saude: 11,
         Divisao: "Duelistas",
         Posto: 4
     };
@@ -199,9 +199,9 @@ function AlexeiSmirnov() {
         Combos: "Bloqueio para Dislocate Limb (Dizzy), Bloqueio para Spinning Pile Driver (Dizzy)",
         Gloria: 3,
         Honra: 0,
-        Chi: 4,
-        ForcaVontade: 10,
-        Saude: 10,
+        Chi: 2,
+        ForcaVontade: 8,
+        Saude: 11,
         Divisao: "Livre",
         Posto: 5
     };

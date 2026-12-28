@@ -55,7 +55,7 @@ function INoGGXX() {
         Gloria: 4,
         Honra: 0,
         Chi: 10,
-        ForcaVontade: 9,
+        ForcaVontade: 8,
         Saude: 20,
         Divisao: "Livre",
         Posto: 9,
@@ -120,7 +120,7 @@ function INoGGXXGG1() {
         Honra: 0,
         Chi: 8,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Livre",
         Posto: 8,
     };

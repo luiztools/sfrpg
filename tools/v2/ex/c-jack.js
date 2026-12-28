@@ -58,7 +58,7 @@ function CrackerJackEX() {
         Gloria: 7,
         Honra: 2,
         Chi: 5,
-        ForcaVontade: 10,
+        ForcaVontade: 9,
         Saude: 17,
         Divisao: "Duelistas",
         Posto: 7

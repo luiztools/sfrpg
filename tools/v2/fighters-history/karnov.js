@@ -62,9 +62,9 @@ function Karnov() {
         Combos: "Jumping Strong para Flying Kick (Dizzy), Flight para Yoga Flame (Dizzy)",
         Gloria: 10,
         Honra: 5,
-        Chi: 10,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 8,
+        ForcaVontade: 6,
+        Saude: 18,
         Divisao: "Livre",
         Posto: 7
     };

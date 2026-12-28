@@ -68,7 +68,7 @@ function Foxy() {
         Honra: 1,
         Chi: 1,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };

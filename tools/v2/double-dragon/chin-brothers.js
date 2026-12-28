@@ -52,8 +52,8 @@ function ChinSinmei() {
         Gloria: 3,
         Honra: 4,
         Chi: 7,
-        ForcaVontade: 6,
-        Saude: 18,
+        ForcaVontade: 3,
+        Saude: 16,
         Divisao: "Livre",
         Posto: 5
     };
@@ -121,7 +121,7 @@ function ChinSeimei() {
         Honra: 4,
         Chi: 6,
         ForcaVontade: 6,
-        Saude: 19,
+        Saude: 17,
         Divisao: "Duelistas",
         Posto: 6
     };
@@ -193,7 +193,7 @@ function ChinTaimei() {
         Gloria: 3,
         Honra: 3,
         Chi: 4,
-        ForcaVontade: 5,
+        ForcaVontade: 3,
         Saude: 14,
         Divisao: "Duelistas",
         Posto: 3

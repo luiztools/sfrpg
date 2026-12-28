@@ -65,7 +65,7 @@ function Facao() {
         Honra: 1,
         Chi: 2,
         ForcaVontade: 8,
-        Saude: 18,
+        Saude: 17,
         Divisao: "Duelistas",
         Posto: 6
     };

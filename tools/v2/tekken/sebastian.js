@@ -56,7 +56,7 @@ function SebastianTk4() {
         Gloria: 1,
         Honra: 5,
         Chi: 3,
-        ForcaVontade: 8,
+        ForcaVontade: 7,
         Saude: 15,
         Divisao: "Livre",
         Posto: 5

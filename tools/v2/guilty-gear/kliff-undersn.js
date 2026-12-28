@@ -60,7 +60,7 @@ function KliffUndersnGG() {
         ManobrasEspeciais: "Sonic Boom, Jump, Hundred Hand Slap, Power Uppercut, Flying Body Spear, Power Up",
         Gloria: 7,
         Honra: 8,
-        Chi: 8,
+        Chi: 6,
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Duelistas",

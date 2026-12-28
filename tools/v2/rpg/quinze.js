@@ -52,7 +52,7 @@ function QuinzeKiet() {
         Combos: "Hurricane Kick para Foot Sweep, Jab para Improved Fireball (Dizzy), Short para Short para Short (Dizzy)",
         Gloria: 7,
         Honra: 9,
-        Chi: 9,
+        Chi: 7,
         ForcaVontade: 9,
         Saude: 18,
         Divisao: "Estilo Livre",

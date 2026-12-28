@@ -42,9 +42,9 @@
         Combos: "Hundred Hand Slap para Foot Sweep; Jab para Throw (Dizzy);",
         Gloria: 5,
         Honra: 10,
-        Chi: 8,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 7,
+        ForcaVontade: 7,
+        Saude: 18,
         Divisao: "Estilo Livre",
         Posto: 7
     };

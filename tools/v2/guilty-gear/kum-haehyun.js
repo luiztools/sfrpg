@@ -51,7 +51,7 @@ function HaehyunXrd() {
         Combos: "Slide Kick para Dragon Punch, Power Uppercut para Flash Kick (Dizzy), Fireball para Dive Kick",
         Gloria: 4,
         Honra: 5,
-        Chi: 9,
+        Chi: 8,
         ForcaVontade: 8,
         Saude: 19,
         Divisao: "Livre",

@@ -119,7 +119,7 @@ function TerrySF6() {
         Combos: "Flying Knee Thrust para Monkey Grab Punch (Dizzy); Flying Knee Thrust para Burn Knuckle (Dizzy); Fireball para Wheel Kick; Triple Strike para Gekiro (Dizzy); Burn Knuckle para Energy Ball",
         Gloria: 8,
         Honra: 9,
-        Chi: 10,
+        Chi: 8,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",

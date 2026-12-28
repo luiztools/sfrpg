@@ -49,7 +49,7 @@ function OgreTk3() {
         Combos: "Double Hit Punch para Reaping Palm (Dizzy), Elbow Smash 2x para Tiger Knee (Dizzy), Ax Kick para Lightning Leg, Bloqueio para Block And Grab para Power Bomb, Spinning Foot Sweep para Hyper Tackle",
         Gloria: 8,
         Honra: 0,
-        Chi: 10,
+        Chi: 8,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",

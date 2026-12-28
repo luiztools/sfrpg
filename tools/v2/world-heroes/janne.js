@@ -60,7 +60,7 @@ function Janne() {
         Combos: "Jumping Forward para Buffalo Punch para Power Uppercut, Espada Fierce para Slide Kick para Espada Fierce (Dizzy), Fireball para Power Uppercut para Fireball (Dizzy)",
         Gloria: 6,
         Honra: 6,
-        Chi: 6,
+        Chi: 4,
         ForcaVontade: 8,
         Saude: 17,
         Divisao: "Duelistas",

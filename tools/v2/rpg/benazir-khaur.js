@@ -52,8 +52,8 @@
         Gloria: 3,
         Honra: 3,
         Chi: 4,
-        ForcaVontade: 6,
-        Saude: 10,
+        ForcaVontade: 3,
+        Saude: 11,
         Divisao: "Nenhuma",
         Posto: 2
     };

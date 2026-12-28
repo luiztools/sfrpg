@@ -131,7 +131,7 @@ function KietSFAlpha() {
         Gloria: 4,
         Honra: 4,
         Chi: 2,
-        ForcaVontade: 8,
+        ForcaVontade: 6,
         Saude: 14,
         Divisao: "Tradicional",
         Posto: 4
@@ -205,7 +205,7 @@ function KietSF2() {
         Honra: 6,
         Chi: 2,
         ForcaVontade: 9,
-        Saude: 18,
+        Saude: 17,
         Divisao: "Tradicional",
         Posto: 6
     };

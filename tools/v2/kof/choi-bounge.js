@@ -75,7 +75,7 @@ function ChoiBounge() {
         Honra: 1,
         Chi: 4,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 18,
         Divisao: "Duelistas",
         Posto: 7
     };

@@ -50,7 +50,7 @@ function JohnnySun() {
         Gloria: 4,
         Honra: 0,
         Chi: 4,
-        ForcaVontade: 8,
+        ForcaVontade: 6,
         Saude: 16,
         Divisao: "Livre",
         Posto: 5

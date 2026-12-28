@@ -225,7 +225,7 @@ function ZangiefSF6() {
         Combos: "Jump + Short para Jump para Pile Driver (Dizzy); Jump + Strong para Foot Sweep; Jump + Strong para Turbo Spinning Clothesline (Dizzy); Bloqueio para Siberian Suplex; Bloqueio para Spinning Pile Driver;",
         Gloria: 10,
         Honra: 9,
-        Chi: 10,
+        Chi: 8,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Tradicional",

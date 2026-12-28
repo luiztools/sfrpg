@@ -55,7 +55,7 @@ function Blast() {
         Combos: "Shockwave para Slide Kick (Dizzy), Bloqueio para Foot Sweep",
         Gloria: 6,
         Honra: 3,
-        Chi: 4,
+        Chi: 2,
         ForcaVontade: 6,
         Saude: 14,
         Divisao: "Livre",

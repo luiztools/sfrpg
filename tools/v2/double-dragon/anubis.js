@@ -61,7 +61,7 @@ function Anubis() {
         Gloria: 4,
         Honra: 2,
         Chi: 6,
-        ForcaVontade: 7,
+        ForcaVontade: 4,
         Saude: 15,
         Divisao: "Duelistas",
         Posto: 5

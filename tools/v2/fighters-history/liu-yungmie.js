@@ -57,9 +57,9 @@ function LiuYungmie() {
         Combos: "Jumping Forward para Somersault Kick (Dizzy)",
         Gloria: 6,
         Honra: 8,
-        Chi: 6,
+        Chi: 5,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

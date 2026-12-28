@@ -65,7 +65,7 @@ function CharlieZ3() {
         Combos: "Bloqueio para Flash Kick; Bloqueio para Foot Sweep; Bloqueio para Knee Basher (Dizzy); Flying Knee Thrust para Spinning Back Fist",
         Gloria: 7,
         Honra: 8,
-        Chi: 8,
+        Chi: 6,
         ForcaVontade: 10,
         Saude: 18,
         Divisao: "Estilo Livre",

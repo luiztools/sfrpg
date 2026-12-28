@@ -59,7 +59,7 @@ function KooboEBaabo() {
         Combos: "Flying Heel Stomp para Multiple Stomp, Bastão Improvisado Strong para Power Uppercut",
         Gloria: 1,
         Honra: 0,
-        Chi: 4,
+        Chi: 3,
         ForcaVontade: 5,
         Saude: 15,
         Divisao: "Duelistas",

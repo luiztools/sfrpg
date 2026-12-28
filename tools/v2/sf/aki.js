@@ -54,9 +54,9 @@ function AKISF6() {
         Combos: "Jab para Strong para Fierce (Dizzy); Fireball para Drunken Monkey Roll para Forward (Dizzy); Drunken Monkey Roll para Ducking Fierce; Handstand Kick para Envelop (Dizzy); Drunken Monkey Roll para Bear Hug",
         Gloria: 7,
         Honra: 1,
-        Chi: 9,
-        ForcaVontade: 9,
-        Saude: 20,
+        Chi: 8,
+        ForcaVontade: 8,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };

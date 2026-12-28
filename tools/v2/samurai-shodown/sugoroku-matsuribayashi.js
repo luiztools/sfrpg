@@ -67,9 +67,9 @@ function SugorokuMatsuribayashi() {
         Combos: "Flying Head Butt para Spinning Clothesline para Back Breaker, San He para Buffalo Punch para Throw (Dizzy), Movimento para Hyper Tackle para Air Smash, Bloqueio para Throw para Flying Head Butt, Aparar para Back Breaker para Throw (Dizzy)",
         Gloria: 8,
         Honra: 5,
-        Chi: 8,
+        Chi: 7,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };

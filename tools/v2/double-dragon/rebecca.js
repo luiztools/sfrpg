@@ -63,7 +63,7 @@ function Rebecca() {
         Honra: 8,
         Chi: 8,
         ForcaVontade: 6,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };

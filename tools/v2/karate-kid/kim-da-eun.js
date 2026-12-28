@@ -53,7 +53,7 @@ function KimDaEun() {
         Gloria: 4,
         Honra: 2,
         Chi: 3,
-        ForcaVontade: 9,
+        ForcaVontade: 7,
         Saude: 13,
         Divisao: "Tradicional",
         Posto: 5

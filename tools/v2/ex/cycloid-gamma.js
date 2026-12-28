@@ -52,9 +52,9 @@ function CycloidGammaEX() {
         Combos: "Head Butt para Flying Body Spear (Dizzy); Scissor Kick para Forward Slide Kick (Dizzy); Ax Kick para Turn Punch (Dizzy)",
         Gloria: 3,
         Honra: 0,
-        Chi: 10,
+        Chi: 6,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };

@@ -77,7 +77,7 @@ function RogerJrTk8() {
     personagem.Gloria = 4;
     personagem.Honra = 4;
     personagem.Chi = 3;
-    personagem.ForcaVontade = 10;
+    personagem.ForcaVontade = 9;
     personagem.Saude = 17;
     personagem.Soco = 5;
     personagem.Bloqueio = 4;

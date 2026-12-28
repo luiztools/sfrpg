@@ -62,7 +62,7 @@ function LiuYunfei() {
         Combos: "Push para Espada Jumping Strong para Espada Fierce (Dizzy), Vacuum para Dragon Punch para Criminal Upper, Espada Jumping Fierce para Stepping Front Kick para Dim Mak, Jumping Forward para Dim Mak para Leech (Dizzy), Aparar para Espada Jumping Jab para Dragon Punch",
         Gloria: 8,
         Honra: 7,
-        Chi: 10,
+        Chi: 9,
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Duelistas",

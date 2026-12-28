@@ -416,6 +416,8 @@ const armas = {
 	"Bokken": { Tec: "Espada", Vel: 1, Dano: 3, Mov: 0, Estr: 2, Durab: 4, Sis: "" },
 	"Bumerangue": { Tec: "Soco/Bastão", Vel: 2, Dano: 1, Mov: "Nenhum", Estr: 4, Durab: 6, Sis: "Bumerangue de lâmina afiada usado de perto, na mão. Empunhadura: Uma Mão." },
 	"Bumerangue Arremessado": { Tec: "Arremesso", Vel: 0, Dano: 0, Mov: 0, Alc: "Força+Arremesso", Sis: "Volta ao dono, exceto em falha crítica" },
+	"Bumerangue Afiado": { Tec: "Faca", Vel: 2, Dano: 1, Mov: "Nenhum", Estr: 4, Durab: 6, Sis: "Bumerangue de lâmina cortante usado de perto, na mão. Dano por Corte. Empunhadura: Uma Mão." },
+	"Bumerangue Afiado Arremessado": { Tec: "Arremesso", Vel: 0, Dano: 0, Mov: 0, Alc: "Força+Arremesso", Sis: "Dano por Corte. Volta ao dono, exceto em falha crítica" },
 	"Iô-Iô": { Tec: "Arremesso", Vel: 0, Dano: 0, Mov: 0, Alc: "Força", Sis: "Volta ao dono" },
 	"Cassetete": { Tec: "Bastão", Vel: 1, Dano: 0, Mov: 1, Estr: 3, Durab: 8, Sis: "" },
 	"Canivete": { Tec: "Faca", Vel: 2, Dano: 2, Mov: 0, Estr: 3, Durab: 4, Sis: "Empunhadura: Uma Mão." },
@@ -1455,7 +1457,7 @@ function aplicarBuff(npc, parametro) {
 }
 
 //antecedentes únicos: afetam manobras (prepareNpc) e as regras de criação do XP (calcXP, em scripts.js; só o primeiro da ficha)
-const antecedentesUnicos = ["Híbrido Animal", "Elemental", "Irmão das Sombras", "Espectro", "Herança de Clã", "Cibernético", "Tarkatan", "Shokan", "Centaurian", "Paranormal", "Fúria Assassina", "Despertar", "Sub-Elemental", "Criatura Sobrenatural"];
+const antecedentesUnicos = ["Híbrido Animal", "Elemental", "Herança de Clã", "Cibernético", "Tarkatan", "Shokan", "Centaurian", "Paranormal", "Fúria Assassina", "Despertar", "Sub-Elemental", "Criatura Sobrenatural"];
 
 function prepareNpc(npc) {
 	//injetando atributos novos no objeto principal
@@ -1487,7 +1489,6 @@ function prepareNpc(npc) {
 	});
 
 	//corrigindo nomes
-	if (npc["Irmãos das Sombras"] > npc["Irmão das Sombras"]) npc["Irmão das Sombras"] = npc["Irmãos das Sombras"];
 	if (npc["Herança do Clã"] > npc["Herança de Clã"]) npc["Herança de Clã"] = npc["Herança do Clã"];
 	if (npc["Centaurean"] > npc["Centaurian"]) npc["Centaurian"] = npc["Centaurean"];
 	//Vantagem Elemental (post artefato): campo ArtefatosElementais { "<nome do item>": "<elemento>" } da ficha; cada nível do
@@ -1500,7 +1501,6 @@ function prepareNpc(npc) {
 
 	//compensando antecedentes equivalentes
 	if (npc["Tarkatan"]) npc["Híbrido Animal"] = npc["Tarkatan"];
-	if (npc["Irmão das Sombras"]) npc["Herança de Clã"] = npc["Irmão das Sombras"];
 	if (npc["Centaurian"]) npc["Híbrido Animal"] = npc["Centaurian"];
 	if (npc["Shokan"]) npc["Híbrido Animal"] = npc["Shokan"];
 	//Criatura Sobrenatural 3+ usa o antecedente no dano das manobras de Híbrido Animal, como os Híbridos (post criatura-sobrenatural)
@@ -2419,10 +2419,10 @@ function calculaPCManobra(manobra, npc) {
 	}
 
 	let total = base;
-	//Knockdown, Knockback, Move Depois e Atordoa pontuam juntos uma vez só (+1), mesmo que a manobra tenha mais de um deles
-	const afastamento = ["Knockdown", "Knockback", "Move Depois", "Atordoa"];
-	total += vantagens.filter(v => BONUS_HITS[v] === undefined && !afastamento.includes(v)).reduce((a, v) => a + valorVantagem(v), 0);
-	if (vantagens.some(v => afastamento.includes(v))) total += 1;
+	//Knockdown, Atordoa (2 PC), Knockback, Move Depois e Anti-Aérea (1 PC) são um grupo: pontua só a de maior valor
+	const afastamento = { "Knockdown": 2, "Atordoa": 2, "Knockback": 1, "Move Depois": 1, "Anti-Aérea": 1 };
+	total += vantagens.filter(v => BONUS_HITS[v] === undefined && afastamento[v] === undefined).reduce((a, v) => a + valorVantagem(v), 0);
+	total += Math.max(0, ...vantagens.map(v => afastamento[v] || 0));
 	total -= desvantagens.reduce((a, d) => a + (d === "Pode ser Esquivada" ? hitsEsquiva : valorDesvantagem(d)), 0);
 	//apresamentos ignoram bloqueio (quem tem a vantagem "Ignora Bloqueio" ou "Absorção" já somou esse ponto)
 	if (/apresamento/i.test(manobra.Tec) && !ehPassivaPC(manobra) && !vantagens.includes("Ignora Bloqueio") && !vantagens.includes("Absorção"))

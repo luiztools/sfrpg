@@ -56,7 +56,7 @@ function Bratken() {
         Honra: 0,
         Chi: 1,
         ForcaVontade: 6,
-        Saude: 20,
+        Saude: 15,
         Divisao: "Livre",
         Posto: 4
     };

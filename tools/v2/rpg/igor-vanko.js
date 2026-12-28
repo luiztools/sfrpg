@@ -51,8 +51,8 @@
         Combos: "Bloqueio para Head Bite; Punch Defense para Ear Pop; Kick Defense para Wounded Knee;",
         Gloria: 6,
         Honra: 1,
-        Chi: 2,
-        ForcaVontade: 9,
+        Chi: 1,
+        ForcaVontade: 7,
         Saude: 14,
         Divisao: "Tradicional",
         Posto: 4

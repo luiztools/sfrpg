@@ -46,7 +46,7 @@
         Combos: "Fireball para Dragon Punch; Tiger Knee para Elbow Smash;",
         Gloria: 2,
         Honra: 6,
-        Chi: 6,
+        Chi: 3,
         ForcaVontade: 7,
         Saude: 15,
         Divisao: "Estilo Livre",

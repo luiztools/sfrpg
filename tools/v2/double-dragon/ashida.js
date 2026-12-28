@@ -53,9 +53,9 @@ function Ashida() {
         Combos: "Knife Hand Strike para Power Uppercut, Throw para Foot Sweep",
         Gloria: 5,
         Honra: 4,
-        Chi: 6,
-        ForcaVontade: 8,
-        Saude: 18,
+        Chi: 5,
+        ForcaVontade: 7,
+        Saude: 17,
         Divisao: "Tradicional",
         Posto: 6
     };

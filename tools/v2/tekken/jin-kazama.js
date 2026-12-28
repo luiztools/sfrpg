@@ -70,8 +70,8 @@ function JinTk4() {
     personagem.Esportes = 4;
     personagem.Gloria = 7;
     personagem.Honra = 9;
-    personagem.Chi = 8;
-    personagem.ForcaVontade = 10;
+    personagem.Chi = 7;
+    personagem.ForcaVontade = 9;
     personagem.Saude = 19;
     personagem.Posto = 8;
     personagem.Antecedentes = [newCaracteristica("Aliados", 1), newCaracteristica("Contatos", 2), newCaracteristica("Fúria Assassina (Devil)", 5), newCaracteristica("Recursos", 2), newCaracteristica("Sensei", 5)];
@@ -83,7 +83,7 @@ function JinTk8() {
     personagem.Cronica = "Tekken 8";
     personagem.Bloqueio = 5;
     personagem.Gloria = 8;
-    personagem.Chi = 9;
+    personagem.Chi = 8;
     personagem.ForcaVontade = 10;
     personagem.Saude = 20;
     personagem.Posto = 9;
@@ -101,7 +101,7 @@ function DevilJin() {
     personagem.Divisao = "Duelistas";
     personagem.Apresamento = 5;
     personagem.Bloqueio = 5;
-    personagem.Chi = 10;
+    personagem.Chi = 8;
     personagem.Forca = 6;
     personagem.Destreza = 6;
     personagem.Vigor = 6;

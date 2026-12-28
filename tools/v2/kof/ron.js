@@ -56,9 +56,9 @@ function Ron() {
         Combos: "Hundred Shots para Dim Mak (Dizzy); Cobra Charm para Drain; Entrancing Cobra para Absorb Soul (Dizzy)",
         Gloria: 8,
         Honra: 0,
-        Chi: 10,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 8,
+        ForcaVontade: 8,
+        Saude: 19,
         Divisao: "Livre",
         Posto: 8
     };

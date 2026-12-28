@@ -57,9 +57,9 @@ function ChozenToguchiKarateKid() {
         Combos: "Foot Sweep para Ax Kick (Dizzy), Haymaker para Knife Hand Strike",
         Gloria: 4,
         Honra: 0,
-        Chi: 3,
+        Chi: 2,
         ForcaVontade: 6,
-        Saude: 16,
+        Saude: 15,
         Divisao: "Tradicional",
         Posto: 4
     };

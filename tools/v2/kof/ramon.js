@@ -59,7 +59,7 @@ function Ramon() {
         Honra: 5,
         Chi: 1,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Livre",
         Posto: 8
     };

@@ -64,8 +64,8 @@
         Gloria: 5,
         Honra: 7,
         Chi: 7,
-        ForcaVontade: 8,
-        Saude: 20,
+        ForcaVontade: 7,
+        Saude: 18,
         Divisao: "Duelistas",
         Posto: 7
     };

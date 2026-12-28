@@ -65,9 +65,9 @@ function TatsunosukeSakamoto() {
         Combos: "Espada Strong para Espada Strong para Buffalo Punch (Dizzy), Fireball para Fireball (Dizzy), Jump para Espada Strong para Espada Fierce (Dizzy)",
         Gloria: 7,
         Honra: 1,
-        Chi: 10,
+        Chi: 7,
         ForcaVontade: 3,
-        Saude: 20,
+        Saude: 16,
         Divisao: "Duelistas",
         Posto: 5
     };

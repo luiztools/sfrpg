@@ -52,8 +52,8 @@ function MiguelDiazKarateKid() {
         Combos: "Foot Sweep para Double Hit Kick",
         Gloria: 1,
         Honra: 2,
-        Chi: 3,
-        ForcaVontade: 7,
+        Chi: 1,
+        ForcaVontade: 6,
         Saude: 11,
         Divisao: "Tradicional",
         Posto: 2

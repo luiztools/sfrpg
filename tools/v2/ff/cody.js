@@ -139,7 +139,7 @@ function CodySF4() {
         Honra: 3,
         Chi: 6,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };

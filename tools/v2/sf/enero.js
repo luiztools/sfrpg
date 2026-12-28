@@ -55,8 +55,8 @@ function EneroSFZ3() {
         Combos: "",
         Gloria: 1,
         Honra: 0,
-        Chi: 2,
-        ForcaVontade: 7,
+        Chi: 1,
+        ForcaVontade: 6,
         Saude: 12,
         Divisao: "Tradicional",
         Posto: 1
@@ -121,8 +121,8 @@ function EneroSF5() {
         Combos: "",
         Gloria: 2,
         Honra: 0,
-        Chi: 2,
-        ForcaVontade: 7,
+        Chi: 1,
+        ForcaVontade: 6,
         Saude: 12,
         Divisao: "Tradicional",
         Posto: 1

@@ -62,7 +62,7 @@ function Willy() {
         Combos: "Double Hit Punch para Power Uppercut, Throw para Throw",
         Gloria: 5,
         Honra: 0,
-        Chi: 3,
+        Chi: 2,
         ForcaVontade: 8,
         Saude: 15,
         Divisao: "Livre",

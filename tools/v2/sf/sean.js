@@ -52,9 +52,9 @@ function SeanSF3() {
         Combos: "Jab para Dragon Punch (Dizzy), Hurricane Kick para Dragon Punch (Dizzy), Flying Tackle para Brain Cracker",
         Gloria: 4,
         Honra: 7,
-        Chi: 6,
-        ForcaVontade: 8,
-        Saude: 20,
+        Chi: 5,
+        ForcaVontade: 7,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

@@ -49,9 +49,9 @@ function PotemkinGG() {
         Combos: "Jab para Jab para Jab (Dizzy), Jab para Head Butt para Back Breaker (Dizzy), Jab para Shockwave (Dizzy), Jab para Foot Sweep para Suplex (Dizzy)",
         Gloria: 4,
         Honra: 7,
-        Chi: 8,
+        Chi: 7,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Livre",
         Posto: 8
     };
@@ -108,9 +108,9 @@ function PotemkinGGGG1() {
         Combos: "Jab para Jab para Jab (Dizzy), Jab para Head Butt para Back Breaker (Dizzy), Jab para Shockwave, Jab para Foot Sweep para Suplex (Dizzy)",
         Gloria: 4,
         Honra: 7,
-        Chi: 7,
+        Chi: 5,
         ForcaVontade: 9,
-        Saude: 19,
+        Saude: 18,
         Divisao: "Livre",
         Posto: 7
     };

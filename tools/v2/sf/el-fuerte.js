@@ -52,7 +52,7 @@ function ElFuerte() {
         Honra: 7,
         Chi: 2,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 18,
         Divisao: "Guerreiros Mundiais",
         Posto: 7
     };

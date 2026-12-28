@@ -59,9 +59,9 @@ function T660() {
         Combos: "Garra Fierce para Garra Fierce (Dizzy), Rolling Attack para Garra Fierce (Dizzy)",
         Gloria: 0,
         Honra: 0,
-        Chi: 10,
+        Chi: 5,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Duelistas",
         Posto: 6
     };

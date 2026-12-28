@@ -52,7 +52,7 @@ function SkullomaniaEX() {
         Combos: "Ax Kick para Thunderstrike (Dizzy); Backflip para Slide Kick; Head Butt para Flying Body Spear (Dizzy)",
         Gloria: 7,
         Honra: 5,
-        Chi: 8,
+        Chi: 6,
         ForcaVontade: 8,
         Saude: 17,
         Divisao: "Livre",

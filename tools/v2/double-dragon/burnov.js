@@ -54,7 +54,7 @@ function Burnov() {
         Honra: 1,
         Chi: 7,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 18,
         Divisao: "Livre",
         Posto: 7
     };
@@ -116,9 +116,9 @@ function Burnov88() {
         Combos: "Double Hit Punch para Head Butt Grab Attack, Bloqueio para Suplex",
         Gloria: 6,
         Honra: 1,
-        Chi: 3,
+        Chi: 1,
         ForcaVontade: 7,
-        Saude: 17,
+        Saude: 15,
         Divisao: "Livre",
         Posto: 4
     };

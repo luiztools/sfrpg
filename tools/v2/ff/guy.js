@@ -52,7 +52,7 @@ function GuyFF1() {
         Gloria: 1,
         Honra: 4,
         Chi: 5,
-        ForcaVontade: 7,
+        ForcaVontade: 3,
         Saude: 12,
         Divisao: "Tradicional",
         Posto: 4

@@ -123,8 +123,8 @@ function FaustGGX() {
         Gloria: 3,
         Honra: 4,
         Chi: 6,
-        ForcaVontade: 9,
-        Saude: 19,
+        ForcaVontade: 8,
+        Saude: 18,
         Divisao: "Duelistas",
         Posto: 7,
     };

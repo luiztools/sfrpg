@@ -173,9 +173,9 @@ function PrincessNoiram() {
         Combos: "Fireball para Fireball, Repeating Fireball para Improved Fireball",
         Gloria: 3,
         Honra: 0,
-        Chi: 10,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 9,
+        ForcaVontade: 7,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };

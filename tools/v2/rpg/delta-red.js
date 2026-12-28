@@ -66,7 +66,7 @@
         Honra: 2,
         Chi: 2,
         ForcaVontade: 5,
-        Saude: 10,
+        Saude: 11,
         Divisao: "Duelistas",
         Posto: 3
     };
@@ -143,7 +143,7 @@ function Lita() {
         Honra: 3,
         Chi: 1,
         ForcaVontade: 4,
-        Saude: 10,
+        Saude: 11,
         Divisao: "Duelistas",
         Posto: 2
     };

@@ -49,9 +49,9 @@ function Samchay() {
         Combos: "Elbow Smash para Flying Knee Thrust (Dizzy), Tiger Knee para Roundhouse para Knee Basher (Dizzy)",
         Gloria: 6,
         Honra: 8,
-        Chi: 6,
+        Chi: 4,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

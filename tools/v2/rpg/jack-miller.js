@@ -39,8 +39,8 @@ function JackMiller() {
         Gloria: 6,
         Honra: 6,
         Chi: 7,
-        ForcaVontade: 10,
-        Saude: 20,
+        ForcaVontade: 9,
+        Saude: 19,
         Divisao: "Estilo Livre",
         Posto: 8,
         Linguistica: 2

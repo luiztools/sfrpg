@@ -53,7 +53,7 @@ function JamieSF6() {
         Honra: 7,
         Chi: 6,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Livre",
         Posto: 8
     };

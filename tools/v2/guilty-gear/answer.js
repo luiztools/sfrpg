@@ -58,7 +58,7 @@ function AnswerXrd() {
         Combos: "Yoga Teleport para Knife Hand Strike, Slide Kick para Power Uppercut (Dizzy)",
         Gloria: 3,
         Honra: 5,
-        Chi: 8,
+        Chi: 6,
         ForcaVontade: 8,
         Saude: 17,
         Divisao: "Duelistas",

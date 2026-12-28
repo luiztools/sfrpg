@@ -49,8 +49,8 @@ function ChatchaiKungFuDoFighting() {
         Combos: "Elbow Smash para Tiger Knee",
         Gloria: 2,
         Honra: 1,
-        Chi: 3,
-        ForcaVontade: 10,
+        Chi: 2,
+        ForcaVontade: 5,
         Saude: 10,
         Divisao: "Livre",
         Posto: 1

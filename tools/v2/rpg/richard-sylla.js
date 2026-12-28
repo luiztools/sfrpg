@@ -54,7 +54,7 @@ function RichardSylla() {
         Honra: 8,
         Chi: 3,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 18,
         Divisao: "Tradicional",
         Posto: 7
     };

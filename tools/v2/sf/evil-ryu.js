@@ -49,8 +49,8 @@ function RyuSF4() {
         Combos: "Hurricane Kick para Foot Sweep, Jab para Improved Fireball (Dizzy), Short para Short para Short (Dizzy), Improved Fireball para Dragon Punch (Dizzy)",
         Gloria: 0,
         Honra: 0,
-        Chi: 10,
-        ForcaVontade: 10,
+        Chi: 9,
+        ForcaVontade: 9,
         Saude: 20,
         Divisao: "Estilo Livre",
         Posto: 9
@@ -168,8 +168,8 @@ function RyuSF5() {
         Combos: "Hurricane Kick para Foot Sweep, Jab para Improved Fireball (Dizzy), Short para Short para Short (Dizzy), Improved Fireball para Dragon Punch (Dizzy)",
         Gloria: 0,
         Honra: 0,
-        Chi: 10,
-        ForcaVontade: 10,
+        Chi: 9,
+        ForcaVontade: 9,
         Saude: 20,
         Divisao: "Estilo Livre",
         Posto: 9

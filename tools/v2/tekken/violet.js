@@ -91,8 +91,8 @@ function VioletTk8() {
     personagem.Chute = 7;
     personagem.Gloria = 7;
     personagem.Honra = 7;
-    personagem.Chi = 7;
-    personagem.ForcaVontade = 9;
+    personagem.Chi = 6;
+    personagem.ForcaVontade = 8;
     personagem.Saude = 18;
     personagem.Soco = 5;
     personagem.Apresamento = 5;

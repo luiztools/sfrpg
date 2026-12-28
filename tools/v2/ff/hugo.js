@@ -56,7 +56,7 @@ function HugoSF4() {
         Honra: 5,
         Chi: 7,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Tradicional",
         Posto: 8
     };
@@ -119,7 +119,7 @@ function HugoFF() {
         Honra: 3,
         Chi: 2,
         ForcaVontade: 8,
-        Saude: 18,
+        Saude: 16,
         Divisao: "Tradicional",
         Posto: 5
     };

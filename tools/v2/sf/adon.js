@@ -117,7 +117,7 @@ function AdonSF4() {
         Honra: 4,
         Chi: 5,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 18,
         Divisao: "Tradicional",
         Posto: 7
     };

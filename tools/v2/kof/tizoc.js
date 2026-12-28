@@ -75,9 +75,9 @@ function TizocGarou() {
         Combos: "Jump para Elbow Smash; Fierce para Fierce para Fierce; Flying Tackle para Air Smash",
         Gloria: 8,
         Honra: 7,
-        Chi: 5,
+        Chi: 4,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 18,
         Divisao: "Livre",
         Posto: 7
     };

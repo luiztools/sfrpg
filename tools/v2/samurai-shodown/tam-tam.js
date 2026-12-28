@@ -60,7 +60,7 @@ function TamTam() {
         Combos: "Espada Jumping Fierce para Spinning Back Fist, Espada Jumping Fierce para Inferno Strike (Dizzy), Aparar para Hurricane Kick para Inferno Strike (Dizzy)",
         Gloria: 5,
         Honra: 6,
-        Chi: 9,
+        Chi: 8,
         ForcaVontade: 8,
         Saude: 19,
         Divisao: "Duelistas",

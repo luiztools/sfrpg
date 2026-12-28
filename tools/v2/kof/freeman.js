@@ -74,8 +74,8 @@ function FreemanGarou() {
         Gloria: 8,
         Honra: 2,
         Chi: 8,
-        ForcaVontade: 8,
-        Saude: 19,
+        ForcaVontade: 6,
+        Saude: 18,
         Divisao: "Livre",
         Posto: 7
     };

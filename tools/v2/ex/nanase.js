@@ -133,8 +133,8 @@ function SananeFEX() {
         Gloria: 5,
         Honra: 8,
         Chi: 7,
-        ForcaVontade: 10,
-        Saude: 20,
+        ForcaVontade: 9,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };

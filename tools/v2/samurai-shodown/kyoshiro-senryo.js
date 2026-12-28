@@ -61,7 +61,7 @@ function KyoshiroSenryo() {
         Combos: "Fireball para Jumping Lança Strong para Lança Strong (Dizzy), Jumping Lança Strong para Air Hurricane Kick para Lança Fierce (Dizzy), Jumping Forward para Lança Strong para Brain Cracker, Aparar para Jumping Lança Strong para Lança Fierce, Esquives para Yoga Flame para Yoga Flame",
         Gloria: 7,
         Honra: 6,
-        Chi: 10,
+        Chi: 8,
         ForcaVontade: 8,
         Saude: 19,
         Divisao: "Duelistas",

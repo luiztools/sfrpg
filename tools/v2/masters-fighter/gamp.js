@@ -60,9 +60,9 @@ function Gamp() {
         Combos: "Scissor Kick para Scissor Kick (Dizzy), Throw para Lightning Bolt",
         Gloria: 5,
         Honra: 5,
-        Chi: 7,
+        Chi: 5,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

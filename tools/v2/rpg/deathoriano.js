@@ -52,9 +52,9 @@ function Deathoriano() {
         Combos: "Jumping Forward para Cannon Drill para Slide Kick (Dizzy)",
         Gloria: 0,
         Honra: 0,
-        Chi: 10,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 8,
+        ForcaVontade: 6,
+        Saude: 18,
         Divisao: "Livre",
         Posto: 7
     };

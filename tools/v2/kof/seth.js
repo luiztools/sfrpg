@@ -59,7 +59,7 @@ function SethKoF() {
         Honra: 6,
         Chi: 5,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Livre",
         Posto: 8
     };

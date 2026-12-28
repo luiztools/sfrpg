@@ -52,7 +52,7 @@ function QSF3() {
         Combos: "Head Butt para Power Uppercut para Back Breaker (Dizzy), Bloqueio para Triple Strike para Throw (Dizzy), Shock Treatment para Slide Kick (Dizzy)",
         Gloria: 7,
         Honra: 4,
-        Chi: 10,
+        Chi: 9,
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Duelistas",

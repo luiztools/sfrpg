@@ -54,7 +54,7 @@ function SethSF4() {
         Combos: "Tanden Vortex para Chi Push; Dragon Punch para Yoga Teleport para Spinning Pile Driver; Yoga Teleport para Spinning Pile Driver; Jump + Roundhouse para Power Uppercut para Lightning Leg (dizzy); Tanden Vortex para Lightning Leg (dizzy)",
         Gloria: 9,
         Honra: 1,
-        Chi: 10,
+        Chi: 8,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Estilo Livre",

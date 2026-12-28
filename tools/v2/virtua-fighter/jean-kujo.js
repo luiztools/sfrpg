@@ -58,7 +58,7 @@ function JeanKujo() {
         Honra: 2,
         Chi: 5,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 18,
         Divisao: "Livre",
         Posto: 7
     };

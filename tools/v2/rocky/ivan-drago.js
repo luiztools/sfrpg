@@ -107,8 +107,8 @@ function DragoCyber() {
         Gloria: 4,
         Honra: 0,
         Chi: 1,
-        ForcaVontade: 10,
-        Saude: 20,
+        ForcaVontade: 6,
+        Saude: 13,
         Divisao: "Tradicional",
         Posto: 2
     };

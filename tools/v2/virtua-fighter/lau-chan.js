@@ -53,8 +53,8 @@ function LauChan() {
         Gloria: 4,
         Honra: 6,
         Chi: 5,
-        ForcaVontade: 10,
-        Saude: 20,
+        ForcaVontade: 9,
+        Saude: 18,
         Divisao: "Livre",
         Posto: 7
     };

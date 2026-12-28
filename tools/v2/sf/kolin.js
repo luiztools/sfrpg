@@ -52,7 +52,7 @@ function Kolin() {
         Honra: 6,
         Chi: 8,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Estilo Livre",
         Posto: 8
     };

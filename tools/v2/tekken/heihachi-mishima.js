@@ -94,8 +94,8 @@ function HeihachiTekken4() {
     personagem.Esportes = 5;
     personagem.Gloria = 9;
     personagem.Honra = 4;
-    personagem.Chi = 10;
-    personagem.ForcaVontade = 10;
+    personagem.Chi = 9;
+    personagem.ForcaVontade = 9;
     personagem.Saude = 20;
     personagem.Foco = 5;
     personagem.Posto = 9;
@@ -107,8 +107,8 @@ function HeihachiTk8() {
     const personagem = HeihachiTekken4();
     personagem.Cronica = "Tekken 8";
     personagem.Gloria = 10;
-    personagem.Chi = 10;
-    personagem.ForcaVontade = 10;
+    personagem.Chi = 9;
+    personagem.ForcaVontade = 9;
     personagem.Saude = 20;
     personagem.Posto = 9;
     personagem.Antecedentes = [newCaracteristica("Aliados", 1), newCaracteristica("Apoio", 1), newCaracteristica("Contatos", 3), newCaracteristica("Arena", 4), newCaracteristica("Recursos", 2), newCaracteristica("Fama", 5)];

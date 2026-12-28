@@ -56,8 +56,8 @@ function TakaArashi() {
         Gloria: 6,
         Honra: 3,
         Chi: 4,
-        ForcaVontade: 10,
-        Saude: 20,
+        ForcaVontade: 8,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

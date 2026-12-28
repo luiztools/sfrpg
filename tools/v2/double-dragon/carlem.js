@@ -55,7 +55,7 @@ function Carlem() {
         Honra: 1,
         Chi: 5,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 18,
         Divisao: "Livre",
         Posto: 7
     };

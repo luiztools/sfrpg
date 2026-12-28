@@ -50,7 +50,7 @@ function Kato() {
         Combos: "Jab para Strong para Fierce (Dizzy)",
         Gloria: 1,
         Honra: 2,
-        Chi: 2,
+        Chi: 1,
         ForcaVontade: 6,
         Saude: 10,
         Divisao: "Livre",

@@ -73,7 +73,7 @@ function GrantGarou() {
         Combos: "Head Butt para Fireball para Jumping Shoulder Butt",
         Gloria: 10,
         Honra: 5,
-        Chi: 10,
+        Chi: 8,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",

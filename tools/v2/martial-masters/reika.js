@@ -51,9 +51,9 @@ function Reika() {
         Combos: "Double Dread Kick para Scissor Kick (Dizzy), Rekka Ken para Throw para Air Smash (Dizzy)",
         Gloria: 6,
         Honra: 8,
-        Chi: 9,
+        Chi: 6,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 18,
         Divisao: "Livre",
         Posto: 7
     };

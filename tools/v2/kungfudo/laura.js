@@ -50,7 +50,7 @@ function LauraKungFuDoFighting() {
         Gloria: 2,
         Honra: 1,
         Chi: 2,
-        ForcaVontade: 6,
+        ForcaVontade: 5,
         Saude: 10,
         Divisao: "",
         Posto: 1

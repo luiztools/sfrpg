@@ -50,7 +50,7 @@ function Rufus() {
         Honra: 6,
         Chi: 4,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 18,
         Divisao: "Guerreiros Mundiais",
         Posto: 7
     };

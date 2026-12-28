@@ -51,8 +51,8 @@
         Combos: "Bloqueio para Cobra Charm; Yoga Teleport para Soul Spiral (Dizzy)",
         Gloria: 5,
         Honra: 0,
-        Chi: 9,
-        ForcaVontade: 8,
+        Chi: 6,
+        ForcaVontade: 4,
         Saude: 14,
         Divisao: "Estilo Livre",
         Posto: 5

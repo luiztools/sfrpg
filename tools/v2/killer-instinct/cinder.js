@@ -54,7 +54,7 @@ function CinderKI() {
         Honra: 3,
         Chi: 8,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Livre",
         Posto: 8
     };

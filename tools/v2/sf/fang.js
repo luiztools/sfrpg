@@ -55,9 +55,9 @@ function Fang() {
         Combos: "Short para Foot Sweep; Acid Breath para Acid Breath; Air Smash para Air Smash (dizzy); Punch Defense para B. Roll Throw",
         Gloria: 7,
         Honra: 0,
-        Chi: 10,
+        Chi: 9,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Estilo Livre",
         Posto: 8
     };

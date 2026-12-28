@@ -52,7 +52,7 @@ function TaiYuan() {
         Gloria: 1,
         Honra: 0,
         Chi: 3,
-        ForcaVontade: 6,
+        ForcaVontade: 4,
         Saude: 8,
         Divisao: 'Nenhuma',
         Posto: 1

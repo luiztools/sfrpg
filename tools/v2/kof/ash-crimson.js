@@ -53,9 +53,9 @@ function AshCrimson() {
         Combos: "Elemental Explosion para Hyper Tackle (Dizzy); Fireball para Fireball (Dizzy); Elemental Rage para Elemental Explosion (Dizzy); Short para Roundhouse para Flash Kick; Flash Kick para Somersault Kick (Dizzy)",
         Gloria: 8,
         Honra: 4,
-        Chi: 10,
+        Chi: 8,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Livre",
         Posto: 8
     };

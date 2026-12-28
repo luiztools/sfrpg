@@ -56,7 +56,7 @@ function ChristieTk4() {
         Combos: "Double Hit Kick para Spinning Foot Sweep para Cartwheel Kick, Cartwheel Kick para Tumbling Attack, Double Hit Kick para Handstand Kick para Rhino Horn, Bloqueio para Take Down para Backflip Kick",
         Gloria: 2,
         Honra: 2,
-        Chi: 6,
+        Chi: 4,
         ForcaVontade: 8,
         Saude: 17,
         Divisao: "Livre",

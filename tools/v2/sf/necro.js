@@ -50,9 +50,9 @@ function NecroSF3() {
         Combos: "Suplex para Shock Treatment, Jab para Short para Strong (Dizzy), Throw para Forward para Flying Body Spear (Dizzy), Short para Foot Sweep (Dizzy)",
         Gloria: 5,
         Honra: 5,
-        Chi: 8,
+        Chi: 7,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };

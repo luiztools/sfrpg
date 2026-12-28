@@ -65,7 +65,7 @@ function Kang() {
         Combos: "Bloqueio para Lightning Leg (Dizzy); Bloqueio para Knee Basher; Double Dread Kick para Lightning Leg (Dizzy)",
         Gloria: 1,
         Honra: 6,
-        Chi: 4,
+        Chi: 3,
         ForcaVontade: 7,
         Saude: 14,
         Divisao: "Tradicional",

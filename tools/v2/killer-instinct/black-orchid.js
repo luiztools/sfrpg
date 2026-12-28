@@ -61,9 +61,9 @@ function BlackOrchidKI() {
         Combos: "Hyper Tackle para Double Hit Kick para Spinning Clothesline (Dizzy); Handstand Kick para Wheel Kick para Spinning Clothesline (Dizzy); Sonic Boom para Hyper Tackle",
         Gloria: 8,
         Honra: 7,
-        Chi: 10,
+        Chi: 6,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };

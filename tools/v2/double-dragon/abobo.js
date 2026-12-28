@@ -52,9 +52,9 @@ function Abobo() {
         Combos: "Pile Driver para Pile Driver para Throw (Dizzy), Shockwave para Shockwave para Shockwave, Movimento para Buffalo Punch",
         Gloria: 8,
         Honra: 1,
-        Chi: 6,
+        Chi: 4,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

@@ -54,9 +54,9 @@ function BenimaruNikaido() {
         Combos: "Sonic Scythe para Flying Body Spear (Dizzy); Jumping Forward para Lightning Bolt; Double Hit Kick para Flash Kick (Dizzy)",
         Gloria: 7,
         Honra: 6,
-        Chi: 8,
+        Chi: 7,
         ForcaVontade: 7,
-        Saude: 19,
+        Saude: 18,
         Divisao: "Livre",
         Posto: 7
     };

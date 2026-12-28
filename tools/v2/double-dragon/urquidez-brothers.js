@@ -53,7 +53,7 @@ function UrquidezBrothers() {
         Honra: 3,
         Chi: 6,
         ForcaVontade: 6,
-        Saude: 18,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

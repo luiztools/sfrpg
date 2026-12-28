@@ -52,8 +52,8 @@ function Miyagi() {
         Combos: "Punch Defense para Flamingo Roundhouse, Deflecting Punch para Knife Hand Strike (Dizzy), Kick Defense para Foot Sweep",
         Gloria: 1,
         Honra: 8,
-        Chi: 10,
-        ForcaVontade: 10,
+        Chi: 3,
+        ForcaVontade: 9,
         Saude: 16,
         Divisao: "Tradicional",
         Posto: 6

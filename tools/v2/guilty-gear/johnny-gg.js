@@ -59,7 +59,7 @@ function JohnnyGG() {
         Combos: "Espada Jab para Hirazuki (Dizzy)",
         Gloria: 4,
         Honra: 6,
-        Chi: 8,
+        Chi: 6,
         ForcaVontade: 8,
         Saude: 17,
         Divisao: "Duelistas",

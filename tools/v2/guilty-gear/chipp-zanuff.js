@@ -58,7 +58,7 @@ function ChippZanuffGG() {
         Gloria: 3,
         Honra: 6,
         Chi: 9,
-        ForcaVontade: 8,
+        ForcaVontade: 7,
         Saude: 18,
         Divisao: "Duelistas",
         Posto: 8

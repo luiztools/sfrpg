@@ -106,7 +106,7 @@ function AngelTk4() {
         Combos: "Double Hit Punch para Double Hit Punch para Power Uppercut, Double Hit Punch para Double Hit Kick para Dragon Punch (Dizzy), Double Hit Kick para Slide Kick, Spinning Back Fist para Lightning (Dizzy), Slide Kick para Lightning, Deflecting Punch para Throw para Foot Sweep (Dizzy)",
         Gloria: 6,
         Honra: 10,
-        Chi: 10,
+        Chi: 8,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",

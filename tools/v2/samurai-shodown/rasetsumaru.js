@@ -54,7 +54,7 @@ function Rasetsumaru() {
         Combos: "Espada Strong para Espada Fierce para Criminal Upper (Dizzy), Foot Sweep para Espada Fierce (Dizzy), Espada Fierce para Dragon Punch (Dizzy), Buffalo Punch para Espada Jab para Dragon Punch (Dizzy)",
         Gloria: 7,
         Honra: 2,
-        Chi: 9,
+        Chi: 8,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",

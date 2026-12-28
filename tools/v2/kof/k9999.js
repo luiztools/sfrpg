@@ -52,7 +52,7 @@ function K9999() {
         Combos: "Jumping Forward para Rekka Ken para Slide Kick; Rekka Ken para Knife Hand Strike para Elemental Explosion; Fireball para Repeating Fireball (Dizzy); Fireball para Extendible Limbs para Extendible Limbs (Dizzy)",
         Gloria: 6,
         Honra: 1,
-        Chi: 10,
+        Chi: 8,
         ForcaVontade: 10,
         Saude: 19,
         Divisao: "Livre",

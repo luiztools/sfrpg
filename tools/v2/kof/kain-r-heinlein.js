@@ -75,7 +75,7 @@ function KainGarou() {
         Combos: "Jumping Shoulder Butt para Jab para Flaming Fist; Jumping Shoulder Butt para Roundhouse para Flaming Heel; Buffalo Punch para Flying Fireball; Flash Kick para Widowmaker; Bloqueio para Flying Fireball (Dizzy)",
         Gloria: 8,
         Honra: 4,
-        Chi: 10,
+        Chi: 8,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",

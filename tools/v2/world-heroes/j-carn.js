@@ -50,7 +50,7 @@ function JCarn() {
         Combos: "Jump + Strong para Buffalo Punch para Final Wave, Bloqueio para Neck Choke para Buffalo Punch (Dizzy)",
         Gloria: 8,
         Honra: 4,
-        Chi: 8,
+        Chi: 6,
         ForcaVontade: 6,
         Saude: 17,
         Divisao: "Livre",

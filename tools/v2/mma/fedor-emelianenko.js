@@ -50,7 +50,7 @@
         Honra: 7,
         Chi: 1,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Tradicional",
         Posto: 8
     };

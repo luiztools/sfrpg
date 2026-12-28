@@ -60,7 +60,7 @@ function ViceTerhune() {
         Gloria: 3,
         Honra: 0,
         Chi: 3,
-        ForcaVontade: 8,
+        ForcaVontade: 4,
         Saude: 12,
         Divisao: "Livre",
         Posto: 3

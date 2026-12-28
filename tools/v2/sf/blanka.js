@@ -52,9 +52,9 @@ function BlankaZ3() {
         Combos: "Jump + Strong para Head Bite; Jump + Fierce para Strong para Foot Sweep; Jump + Forward para Shock Treatment; Bloqueio para Backflip Kick",
         Gloria: 7,
         Honra: 7,
-        Chi: 8,
+        Chi: 6,
         ForcaVontade: 8,
-        Saude: 19,
+        Saude: 18,
         Divisao: "Estilo Livre",
         Posto: 7
     };
@@ -241,8 +241,8 @@ function BlankaSF6() {
         Combos: "Jump + Strong para Head Bite; Jump + Fierce para Strong para Foot Sweep; Jump + Forward para Shock Treatment; Bloqueio para Backflip Kick",
         Gloria: 9,
         Honra: 9,
-        Chi: 10,
-        ForcaVontade: 10,
+        Chi: 9,
+        ForcaVontade: 9,
         Saude: 20,
         Divisao: "Estilo Livre",
         Posto: 9

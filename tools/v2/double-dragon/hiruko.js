@@ -60,8 +60,8 @@ function Hiruko() {
         Combos: "Fireball para Fireball, Foot Sweep para Improved Fireball",
         Gloria: 3,
         Honra: 0,
-        Chi: 9,
-        ForcaVontade: 9,
+        Chi: 8,
+        ForcaVontade: 6,
         Saude: 18,
         Divisao: "Duelistas",
         Posto: 7

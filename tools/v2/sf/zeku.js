@@ -56,7 +56,7 @@ function ZekuOld() {
         Gloria: 7,
         Honra: 10,
         Chi: 10,
-        ForcaVontade: 9,
+        ForcaVontade: 8,
         Saude: 20,
         Divisao: "Estilo Livre",
         Posto: 9
@@ -122,7 +122,7 @@ function ZekuYoung() {
         Gloria: 7,
         Honra: 10,
         Chi: 10,
-        ForcaVontade: 9,
+        ForcaVontade: 8,
         Saude: 20,
         Divisao: "Estilo Livre",
         Posto: 9

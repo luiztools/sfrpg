@@ -50,7 +50,7 @@ function MikeKungFuDoFighting() {
         Combos: "",
         Gloria: 3,
         Honra: 0,
-        Chi: 2,
+        Chi: 1,
         ForcaVontade: 6,
         Saude: 10,
         Divisao: "",

@@ -50,7 +50,7 @@ function JoeSF1() {
         Honra: 1,
         Chi: 3,
         ForcaVontade: 9,
-        Saude: 18,
+        Saude: 17,
         Divisao: "Tradicional",
         Posto: 6
     };

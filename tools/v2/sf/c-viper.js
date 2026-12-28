@@ -60,9 +60,9 @@ function CViper() {
         Combos: "Psychokinetic + Strong para Forward para Psychokinetic + Strong (Dizzy); Shockwave para Jump + Psychokinetic + Forward (Dizzy)",
         Gloria: 7,
         Honra: 4,
-        Chi: 8,
+        Chi: 6,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };

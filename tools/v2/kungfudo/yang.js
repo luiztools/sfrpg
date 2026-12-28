@@ -50,7 +50,7 @@ function YangKungFuDoFighting() {
         Combos: "Bloqueio para Repeating Fireball",
         Gloria: 2,
         Honra: 1,
-        Chi: 4,
+        Chi: 2,
         ForcaVontade: 5,
         Saude: 10,
         Divisao: "",

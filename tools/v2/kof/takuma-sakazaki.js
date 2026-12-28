@@ -53,9 +53,9 @@ function TakumaSakazaki() {
         Combos: "Jab para Fierce; Jab para Fierce para Power Uppercut (Dizzy); Movimento para Hyper Fist para Improved Fireball (Dizzy)",
         Gloria: 8,
         Honra: 7,
-        Chi: 9,
+        Chi: 7,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Livre",
         Posto: 8
     };

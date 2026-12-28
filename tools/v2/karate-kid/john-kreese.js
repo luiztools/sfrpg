@@ -59,8 +59,8 @@ function JohnKreeseKarateKid() {
         Combos: "Foot Sweep para Ax Kick (Dizzy), Wounded Knee para Ax Kick (Dizzy), Wounded Knee para Knife Hand Strike (Dizzy), Haymaker para Back Roll Throw",
         Gloria: 6,
         Honra: 1,
-        Chi: 3,
-        ForcaVontade: 10,
+        Chi: 2,
+        ForcaVontade: 8,
         Saude: 15,
         Divisao: "Tradicional",
         Posto: 5

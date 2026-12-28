@@ -58,9 +58,9 @@ function KWashi() {
         Combos: "",
         Gloria: 4,
         Honra: 0,
-        Chi: 8,
+        Chi: 1,
         ForcaVontade: 7,
-        Saude: 18,
+        Saude: 15,
         Divisao: "Duelistas",
         Posto: 4
     };

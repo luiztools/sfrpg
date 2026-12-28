@@ -60,9 +60,9 @@ function ZazieMuhaba() {
         Combos: "Esquives para Power Up para Power Uppercut (Dizzy), Jumping Short para Power Up para Double Hit Kick (Dizzy)",
         Gloria: 6,
         Honra: 8,
-        Chi: 9,
+        Chi: 7,
         ForcaVontade: 5,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

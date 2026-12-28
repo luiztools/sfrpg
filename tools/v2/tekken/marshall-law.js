@@ -84,8 +84,8 @@ function LawTk4() {
     personagem.Combos = "Double Hit Punch para Double Hit Punch para Fierce, Double Hit Kick para Double Hit Kick para Roundhouse, Bloqueio para Brain Cracker para Foot Sweep, Bloqueio para Psychokinetic Channeling, Flash Kick para Flash Kick para Flash Kick";
     personagem.Gloria = 8;
     personagem.Honra = 8;
-    personagem.Chi = 9;
-    personagem.ForcaVontade = 9;
+    personagem.Chi = 8;
+    personagem.ForcaVontade = 8;
     personagem.Saude = 19;
     personagem.Posto = 8;
     personagem.NovasPericias = [newCaracteristica("Performance", 4)];
@@ -99,8 +99,8 @@ function LawTk8() {
     personagem.Chute = 7;
     personagem.Gloria = 9;
     personagem.Honra = 9;
-    personagem.Chi = 10;
-    personagem.ForcaVontade = 10;
+    personagem.Chi = 9;
+    personagem.ForcaVontade = 9;
     personagem.Saude = 20;
     personagem.Posto = 9;
     return personagem;

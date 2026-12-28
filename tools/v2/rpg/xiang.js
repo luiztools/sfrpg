@@ -62,8 +62,8 @@
         Gloria: 3,
         Honra: 4,
         Chi: 3,
-        ForcaVontade: 9,
-        Saude: 19,
+        ForcaVontade: 7,
+        Saude: 16,
         Divisao: "Livre",
         Posto: 5
     };
@@ -134,8 +134,8 @@ function XiangSFAlpha() {
         Gloria: 2,
         Honra: 3,
         Chi: 3,
-        ForcaVontade: 7,
-        Saude: 15,
+        ForcaVontade: 4,
+        Saude: 14,
         Divisao: "Livre",
         Posto: 3
     };

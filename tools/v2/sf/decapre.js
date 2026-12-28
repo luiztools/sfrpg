@@ -65,7 +65,7 @@ function DecapreSF5() {
         Gloria: 6,
         Honra: 0,
         Chi: 10,
-        ForcaVontade: 10,
+        ForcaVontade: 8,
         Saude: 20,
         Divisao: "Duelistas",
         Posto: 9

@@ -64,9 +64,9 @@ function TestamentGG() {
         Combos: "Lança Jab para Lança Jab para Lança Jab (Dizzy)",
         Gloria: 4,
         Honra: 0,
-        Chi: 10,
-        ForcaVontade: 8,
-        Saude: 20,
+        Chi: 9,
+        ForcaVontade: 7,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };

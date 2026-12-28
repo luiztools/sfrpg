@@ -60,7 +60,7 @@ function Falke() {
         Gloria: 6,
         Honra: 7,
         Chi: 10,
-        ForcaVontade: 9,
+        ForcaVontade: 8,
         Saude: 20,
         Divisao: "Duelistas",
         Posto: 9

@@ -68,7 +68,7 @@ function ChinGentsai() {
         Combos: "Fierce para Double Hit Kick (Dizzy); Drunken Monkey Roll para Lunging Punch; Jumping Short para Fierce para Yoga Flame (Dizzy)",
         Gloria: 6,
         Honra: 7,
-        Chi: 10,
+        Chi: 9,
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Duelistas",

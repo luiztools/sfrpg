@@ -52,9 +52,9 @@ function MarisaSF6() {
         Combos: "Flying Knee Thrust para Widowmaker (Dizzy); Bloqueio para Brain Cracker; Lunging Punch para Haymaker (Dizzy); Bloqueio para Wounded Knee",
         Gloria: 7,
         Honra: 7,
-        Chi: 6,
+        Chi: 4,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 18,
         Divisao: "Livre",
         Posto: 7
     };

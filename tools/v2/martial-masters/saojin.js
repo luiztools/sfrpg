@@ -63,7 +63,7 @@ function Saojin() {
         Honra: 8,
         Chi: 5,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 18,
         Divisao: "Duelistas",
         Posto: 7
     };

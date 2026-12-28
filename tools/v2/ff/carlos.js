@@ -129,9 +129,9 @@ function CarlosSF6() {
         Combos: "Jab para Strong para Roundhouse (Dizzy); Jab para Strong para Back Roll Throw (Dizzy); Bloqueio para Spinning Clothesline (Dizzy)",
         Gloria: 7,
         Honra: 6,
-        Chi: 8,
-        ForcaVontade: 9,
-        Saude: 20,
+        Chi: 6,
+        ForcaVontade: 8,
+        Saude: 18,
         Divisao: "Duelistas",
         Posto: 7
     };

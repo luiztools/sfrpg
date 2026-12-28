@@ -49,9 +49,9 @@ function GlaciusKI() {
         Combos: "Pool para Power Uppercut para Double Hit Kick (Dizzy); Drench para Pool para Double Hit Kick (Dizzy); Pool para Double Hit Kick para Power Uppercut (Dizzy)",
         Gloria: 5,
         Honra: 8,
-        Chi: 10,
+        Chi: 8,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Livre",
         Posto: 8
     };

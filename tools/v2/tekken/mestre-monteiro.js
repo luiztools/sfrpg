@@ -54,8 +54,8 @@ function MonteiroTekken4() {
         Combos: "Double Hit Kick para Spinning Foot Sweep para Cartwheel Kick; Cartwheel Kick para Tumbling Attack; Double Hit Kick para Handstand Kick para Rhino Horn;",
         Gloria: 1,
         Honra: 5,
-        Chi: 7,
-        ForcaVontade: 6,
+        Chi: 2,
+        ForcaVontade: 5,
         Saude: 12,
         Divisao: "Tradicional",
         Posto: 2

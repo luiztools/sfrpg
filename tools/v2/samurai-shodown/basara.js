@@ -59,9 +59,9 @@ function Basara() {
         Combos: "Psychic Vise para Double Hit Punch para Leech (Dizzy), Chicote Jumping Fierce para Chicote Fierce para Chicote Fierce (Dizzy), Deaths Visage para Chicote Fierce para Slide Kick (Dizzy)",
         Gloria: 6,
         Honra: 4,
-        Chi: 10,
+        Chi: 7,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };

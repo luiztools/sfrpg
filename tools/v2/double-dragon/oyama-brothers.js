@@ -52,7 +52,7 @@ function OyamaBrothers() {
         Honra: 6,
         Chi: 5,
         ForcaVontade: 6,
-        Saude: 18,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

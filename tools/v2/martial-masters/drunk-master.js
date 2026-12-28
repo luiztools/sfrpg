@@ -51,9 +51,9 @@ function DrunkMaster() {
         Combos: "Spinning Back Fist para Haymaker para Buffalo Punch (Dizzy), Drunken Monkey Roll para Lunging Punch para Buffalo Punch (Dizzy), Wall Spring para Ducking Fierce para Lunging Punch (Dizzy)",
         Gloria: 7,
         Honra: 7,
-        Chi: 8,
-        ForcaVontade: 8,
-        Saude: 20,
+        Chi: 7,
+        ForcaVontade: 7,
+        Saude: 18,
         Divisao: "Livre",
         Posto: 7
     };

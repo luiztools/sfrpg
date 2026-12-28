@@ -66,9 +66,9 @@ function Black() {
         Combos: "Bloqueio para Energy Ball; Bloqueio para Turbo Spinning Clothesline para Foot Sweep (Dizzy)",
         Gloria: 5,
         Honra: 3,
-        Chi: 7,
+        Chi: 6,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };

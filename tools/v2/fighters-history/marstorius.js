@@ -60,9 +60,9 @@ function Marstorius() {
         Combos: "Dashing Punch para Siberian Suplex (Dizzy)",
         Gloria: 9,
         Honra: 5,
-        Chi: 4,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 3,
+        ForcaVontade: 9,
+        Saude: 17,
         Divisao: "Tradicional",
         Posto: 6
     };

@@ -60,7 +60,7 @@ function Thanatos() {
         Combos: "Flying Head Butt para Power Uppercut (Dizzy), Bloqueio para Foot Sweep",
         Gloria: 6,
         Honra: 4,
-        Chi: 6,
+        Chi: 3,
         ForcaVontade: 5,
         Saude: 15,
         Divisao: "Duelistas",

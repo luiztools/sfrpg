@@ -50,7 +50,7 @@ function GiovannaGGS() {
         Combos: "Slide Kick para Flash Kick (Dizzy), Short para Forward",
         Gloria: 3,
         Honra: 6,
-        Chi: 8,
+        Chi: 6,
         ForcaVontade: 8,
         Saude: 18,
         Divisao: "Duelistas",

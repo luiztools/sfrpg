@@ -61,7 +61,7 @@ function BosconovitchTk3() {
         Honra: 3,
         Chi: 1,
         ForcaVontade: 6,
-        Saude: 8,
+        Saude: 11,
         Divisao: "Livre",
         Posto: 2
     };

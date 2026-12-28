@@ -70,8 +70,8 @@ function KazuyaTk4() {
     personagem.Cronica = "Tekken 4";
     personagem.Gloria = 9;
     personagem.Honra = 6;
-    personagem.Chi = 10;
-    personagem.ForcaVontade = 10;
+    personagem.Chi = 7;
+    personagem.ForcaVontade = 9;
     personagem.Saude = 19;
     personagem.Foco = 5;
     personagem.Posto = 8;
@@ -95,6 +95,8 @@ function KazuyaTk8() {
     personagem.Posto = 9;
     personagem.Antecedentes = [newCaracteristica("Aliados", 2), newCaracteristica("Contatos", 5), newCaracteristica("Fúria Assassina (Devil)", 5), newCaracteristica("Recursos", 5), newCaracteristica("Staff", 5), newCaracteristica("Sensei", 5), newCaracteristica("Apoio", 5), newCaracteristica("Fama", 5)];
     personagem.Lideranca = 5;
+    personagem.Chi = 8;
+    personagem.ForcaVontade = 10;
     return personagem;
 }
 
@@ -110,6 +112,8 @@ function DevilKazuya() {
     personagem.Divisao = "Duelistas";
     personagem.Antecedentes = [newCaracteristica("Aliados", 2), newCaracteristica("Contatos", 2), newCaracteristica("Recursos", 2), newCaracteristica("Sensei", 5), newCaracteristica("Criatura Sobrenatural", 5), newCaracteristica("Apoio", 3)];
     personagem.Apresamento = 5;
+    personagem.Chi = 8;
+    personagem.ForcaVontade = 10;
     return personagem;
 }
 

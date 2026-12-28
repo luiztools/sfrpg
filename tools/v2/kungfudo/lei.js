@@ -50,8 +50,8 @@ function LeiKungFuDoFighting() {
         Combos: "",
         Gloria: 3,
         Honra: 0,
-        Chi: 6,
-        ForcaVontade: 7,
+        Chi: 3,
+        ForcaVontade: 4,
         Saude: 10,
         Divisao: "",
         Posto: 1

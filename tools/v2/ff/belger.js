@@ -61,7 +61,7 @@ function Belger() {
         Gloria: 3,
         Honra: 0,
         Chi: 1,
-        ForcaVontade: 10,
+        ForcaVontade: 6,
         Saude: 10,
         Divisao: "Duelistas",
         Posto: 1

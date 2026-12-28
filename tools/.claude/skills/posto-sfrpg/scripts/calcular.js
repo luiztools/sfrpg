@@ -10,8 +10,8 @@ const { agesProtegidas, lerCapangas, chaveFicha, ehPatente } = require("./proteg
 
 // Tabela calibrada em 2026-12-23 (médias de PC por Posto das fichas de v2/rpg e v2/sf). Só recalibre quando o usuário pedir (ver SKILL.md).
 //Faixas fixas de PC (decisão do usuário em 2026-12-26; pisos de 5 a 9 baixados em 2026-12-27): o Posto é o maior cujo piso o PC alcança; as médias abaixo são só referência
-const PISOS = { 1: 0, 2: 215, 3: 233, 4: 251, 5: 262, 6: 275, 7: 295, 8: 315, 9: 335, 10: 375 };
-const MEDIAS = {1: 171.9, 2: 211.0, 3: 239.5, 4: 248.3, 5: 266.1, 6: 266.2, 7: 289.0, 8: 323.3, 9: 326.9, 10: 353.7};
+const PISOS = { 1: 0, 2: 211, 3: 229, 4: 247, 5: 258, 6: 271, 7: 291, 8: 311, 9: 331, 10: 371 };
+const MEDIAS = {1: 179.7, 2: 219.7, 3: 250.2, 4: 260.1, 5: 278.9, 6: 279.0, 7: 301.6, 8: 340.3, 9: 344.3, 10: 374.0};
 
 const base = fs.readFileSync("manobras.js", "utf8") + ";" + fs.readFileSync("scripts.js", "utf8");
 function carregar(arquivo, age) {

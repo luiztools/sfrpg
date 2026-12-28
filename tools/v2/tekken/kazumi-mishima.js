@@ -63,7 +63,10 @@ function KazumiTk4() {
     antecedentes[3] = newCaracteristica("Recursos", 4);
     antecedentes[4] = newCaracteristica("Sensei", 5);
     antecedentes[5] = newCaracteristica("Mascote", 4);
-    return KazumiBase("Kazumi Mishima", antecedentes, manobrasKazumi);
+    const personagem = KazumiBase("Kazumi Mishima", antecedentes, manobrasKazumi);
+    personagem.Chi = 6;
+    personagem.ForcaVontade = 8;
+    return personagem;
 }
 
 function DevilKazumi() {
@@ -79,9 +82,9 @@ function DevilKazumi() {
     personagem.Divisao = "Duelistas";
     personagem.Bloqueio = 5;
     personagem.Esportes = 5;
-    personagem.Chi = 10;
-    personagem.ForcaVontade = 10;
-    personagem.Saude = 20;
+    personagem.Chi = 7;
+    personagem.ForcaVontade = 9;
+    personagem.Saude = 19;
     personagem.Posto = 8;
     return personagem;
 }

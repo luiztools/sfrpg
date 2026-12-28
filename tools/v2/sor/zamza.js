@@ -61,7 +61,7 @@ function Zamza() {
         Honra: 0,
         Chi: 1,
         ForcaVontade: 6,
-        Saude: 18,
+        Saude: 15,
         Divisao: "Duelistas",
         Posto: 4
     };
@@ -130,7 +130,7 @@ function ZamzaSoR4() {
         Honra: 0,
         Chi: 1,
         ForcaVontade: 6,
-        Saude: 18,
+        Saude: 16,
         Divisao: "Duelistas",
         Posto: 5
     };

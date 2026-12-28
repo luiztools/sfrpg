@@ -48,9 +48,9 @@
         Combos: "Throw para Fireball (dizzy), Slide Kick para Neck Choke (dizzy), Short para Slide Kick",
         Gloria: 8,
         Honra: 1,
-        Chi: 10,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 8,
+        ForcaVontade: 6,
+        Saude: 18,
         Divisao: "Estilo Livre",
         Posto: 7
     };

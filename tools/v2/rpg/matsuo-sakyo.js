@@ -46,7 +46,7 @@ function MatsuoSakyo() {
         Gloria: 7,
         Chi: 5,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 19,
         Posto: 8
     };
     return personagem;

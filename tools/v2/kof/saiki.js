@@ -53,7 +53,7 @@ function Saiki() {
         Combos: "Flash Kick para Yoga Teleport para Haymaker; Flash Kick para Yoga Teleport para Hurricane Kick (Dizzy); Power Kick para Yoga Teleport; Jump para Yoga Teleport para Roundhouse",
         Gloria: 7,
         Honra: 0,
-        Chi: 10,
+        Chi: 8,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",

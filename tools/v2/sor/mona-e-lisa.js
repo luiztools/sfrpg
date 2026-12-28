@@ -58,7 +58,7 @@ function Mona() {
         Honra: 0,
         Chi: 2,
         ForcaVontade: 6,
-        Saude: 16,
+        Saude: 15,
         Divisao: "Livre",
         Posto: 4
     };
@@ -124,7 +124,7 @@ function Lisa() {
         Honra: 0,
         Chi: 2,
         ForcaVontade: 6,
-        Saude: 16,
+        Saude: 15,
         Divisao: "Livre",
         Posto: 4
     };
@@ -185,7 +185,7 @@ function MonaSoR1() {
         Honra: 0,
         Chi: 2,
         ForcaVontade: 5,
-        Saude: 15,
+        Saude: 14,
         Divisao: "Livre",
         Posto: 3
     };
@@ -246,7 +246,7 @@ function LisaSoR1() {
         Honra: 0,
         Chi: 2,
         ForcaVontade: 5,
-        Saude: 15,
+        Saude: 14,
         Divisao: "Livre",
         Posto: 3
     };

@@ -59,7 +59,7 @@ function TakuyaKitazawa() {
         Honra: 6,
         Chi: 7,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 18,
         Divisao: "Tradicional",
         Posto: 7
     };

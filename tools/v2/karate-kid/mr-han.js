@@ -52,8 +52,8 @@ function MrHan() {
         Combos: "Deflecting Punch para Foot Sweep, Punch Defense para Hundred Hand Slap",
         Gloria: 1,
         Honra: 8,
-        Chi: 10,
-        ForcaVontade: 10,
+        Chi: 6,
+        ForcaVontade: 6,
         Saude: 16,
         Divisao: "Tradicional",
         Posto: 6

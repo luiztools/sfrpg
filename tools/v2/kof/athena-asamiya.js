@@ -63,7 +63,7 @@ function AthenaAsamiya() {
         Honra: 8,
         Chi: 10,
         ForcaVontade: 6,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Livre",
         Posto: 8
     };

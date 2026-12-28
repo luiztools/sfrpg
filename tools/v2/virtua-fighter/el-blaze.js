@@ -57,7 +57,7 @@ function ElBlaze() {
         Honra: 3,
         Chi: 1,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 18,
         Divisao: "Livre",
         Posto: 7
     };

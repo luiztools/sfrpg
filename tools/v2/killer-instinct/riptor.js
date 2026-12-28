@@ -56,7 +56,7 @@ function RiptorKI() {
         Honra: 2,
         Chi: 7,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };

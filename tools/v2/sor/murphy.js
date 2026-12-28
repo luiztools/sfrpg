@@ -73,7 +73,7 @@ function Murphy() {
         Combos: "Double Hit Punch para Power Uppercut",
         Gloria: 2,
         Honra: 3,
-        Chi: 2,
+        Chi: 1,
         ForcaVontade: 6,
         Saude: 12,
         Divisao: "Livre",

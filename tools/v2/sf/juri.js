@@ -52,7 +52,7 @@ function JuriSF5() {
         Combos: "Forward para Fireball; Fireball para Hurricane Kick (dizzy); Handstand Kick para Hurricane Kick; Double Hit Kick para Fireball para Hurricane Kick (dizzy); Gekiro para Hurricane Kick (dizzy)",
         Gloria: 6,
         Honra: 1,
-        Chi: 10,
+        Chi: 8,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Estilo Livre",
@@ -116,7 +116,7 @@ function JuriSF4() {
         Honra: 0,
         Chi: 5,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Estilo Livre",
         Posto: 8
     };
@@ -177,7 +177,7 @@ function JuriSF6() {
         Combos: "Forward para Fireball; Fireball para Hurricane Kick (dizzy); Handstand Kick para Hurricane Kick; Double Hit Kick para Fireball para Hurricane Kick (dizzy); Gekiro para Hurricane Kick (dizzy)",
         Gloria: 6,
         Honra: 1,
-        Chi: 10,
+        Chi: 8,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Estilo Livre",

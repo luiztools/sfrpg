@@ -49,7 +49,7 @@ function KairiEX() {
         Combos: "Flying Knee Thrust para Dragon Punch; Flying Knee Thrust para Hurricane Kick (Dizzy); Back Roll Throw para Instant Hell Murder",
         Gloria: 7,
         Honra: 4,
-        Chi: 8,
+        Chi: 7,
         ForcaVontade: 9,
         Saude: 19,
         Divisao: "Livre",

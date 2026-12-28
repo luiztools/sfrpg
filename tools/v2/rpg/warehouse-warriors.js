@@ -229,7 +229,7 @@ function Laverne() {
         Gloria: 4,
         Honra: 1,
         Chi: 1,
-        ForcaVontade: 10,
+        ForcaVontade: 7,
         Saude: 15,
         Divisao: "Livre",
         Posto: 4

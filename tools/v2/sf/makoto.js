@@ -56,9 +56,9 @@ function MakotoSF4() {
         Combos: "Fierce para Double Dread Kick; Power Uppercut para Throw; Triple Strike para Neck Choke (Dizzy)",
         Gloria: 5,
         Honra: 9,
-        Chi: 9,
+        Chi: 8,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Tradicional",
         Posto: 8
     };

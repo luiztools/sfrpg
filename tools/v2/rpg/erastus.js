@@ -53,9 +53,9 @@
         Combos: "Bloqueio para Back Breaker para Bear Hug (Dizzy);",
         Gloria: 7,
         Honra: 7,
-        Chi: 4,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 3,
+        ForcaVontade: 9,
+        Saude: 17,
         Divisao: "Tradicional",
         Posto: 6
     };

@@ -59,7 +59,7 @@ function Shiki() {
         Combos: "Shockwave para Alacer Wrist para Flying Thrust Kick (Dizzy), Shoot Upper para Faca Jab para Flying Body Spear, Faca Jumping Strong para Faca Fierce (Dizzy), Flying Body Spear para Double Hit Punch para Faca Fierce",
         Gloria: 8,
         Honra: 5,
-        Chi: 9,
+        Chi: 8,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",

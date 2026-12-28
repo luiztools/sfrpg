@@ -56,9 +56,9 @@ function FrancoFF() {
         Combos: "Jab para Strong para Dashing Punch (Dizzy); Short para Strong; Jab para Strong para Fierce (Dizzy); Strong para Fierce para Power Uppercut (Dizzy)",
         Gloria: 4,
         Honra: 5,
-        Chi: 5,
-        ForcaVontade: 9,
-        Saude: 18,
+        Chi: 4,
+        ForcaVontade: 8,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

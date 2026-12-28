@@ -54,7 +54,7 @@ function WuInSik() {
         Gloria: 3,
         Honra: 2,
         Chi: 6,
-        ForcaVontade: 7,
+        ForcaVontade: 4,
         Saude: 15,
         Divisao: "Livre",
         Posto: 5
@@ -116,8 +116,8 @@ function Anderson() {
         Combos: "Double Hit Kick para Spinning Clothesline",
         Gloria: 3,
         Honra: 2,
-        Chi: 8,
-        ForcaVontade: 8,
+        Chi: 6,
+        ForcaVontade: 4,
         Saude: 15,
         Divisao: "Livre",
         Posto: 5
@@ -179,8 +179,8 @@ function David() {
         Combos: "Jump para Flying Kick, Foot Sweep para Spinning Clothesline",
         Gloria: 3,
         Honra: 2,
-        Chi: 7,
-        ForcaVontade: 8,
+        Chi: 6,
+        ForcaVontade: 4,
         Saude: 15,
         Divisao: "Livre",
         Posto: 5
@@ -242,8 +242,8 @@ function Yang() {
         Combos: "Double Hit Punch para Spinning Clothesline, Ashura Senku para Foot Sweep",
         Gloria: 3,
         Honra: 2,
-        Chi: 8,
-        ForcaVontade: 8,
+        Chi: 6,
+        ForcaVontade: 4,
         Saude: 15,
         Divisao: "Livre",
         Posto: 5

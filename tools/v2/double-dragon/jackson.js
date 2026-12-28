@@ -55,7 +55,7 @@ function Jackson() {
         Honra: 0,
         Chi: 1,
         ForcaVontade: 7,
-        Saude: 18,
+        Saude: 16,
         Divisao: "Livre",
         Posto: 5
     };

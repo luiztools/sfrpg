@@ -53,7 +53,7 @@ function JeffryMcWild() {
         Honra: 3,
         Chi: 1,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };
@@ -114,7 +114,7 @@ function JeffryMcWildVF4() {
         Honra: 2,
         Chi: 1,
         ForcaVontade: 9,
-        Saude: 18,
+        Saude: 16,
         Divisao: "Livre",
         Posto: 5
     };
@@ -175,7 +175,7 @@ function JeffryMcWildVF3() {
         Honra: 1,
         Chi: 1,
         ForcaVontade: 7,
-        Saude: 16,
+        Saude: 15,
         Divisao: "Livre",
         Posto: 4
     };

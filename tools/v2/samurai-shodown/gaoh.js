@@ -61,7 +61,7 @@ function Gaoh() {
         Combos: "Ground Fireball para Dashing Blade, Dashing Blade para Foot Sweep para Buffalo Punch, Head Butt para Head Butt Hold, Lança Jumping Jab para Movimento para Hundred Hand Slap para Lança Fierce, Bloqueio para Lança Fierce, Bloqueio para Movimento para Hundred Hand Slap",
         Gloria: 7,
         Honra: 8,
-        Chi: 10,
+        Chi: 8,
         ForcaVontade: 10,
         Saude: 18,
         Divisao: "Duelistas",

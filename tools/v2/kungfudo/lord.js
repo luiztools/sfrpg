@@ -49,8 +49,8 @@ function LordKungFuDoFighting() {
         Combos: "Fireball para Fireball",
         Gloria: 3,
         Honra: 0,
-        Chi: 10,
-        ForcaVontade: 3,
+        Chi: 5,
+        ForcaVontade: 2,
         Saude: 10,
         Divisao: "",
         Posto: 1

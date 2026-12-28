@@ -126,7 +126,7 @@ function SlayerGGXXGG1() {
         Honra: 6,
         Chi: 7,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Livre",
         Posto: 8,
     };

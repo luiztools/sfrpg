@@ -58,7 +58,7 @@ function Freddie() {
         Honra: 0,
         Chi: 2,
         ForcaVontade: 8,
-        Saude: 18,
+        Saude: 16,
         Divisao: "Livre",
         Posto: 5
     };

@@ -171,7 +171,7 @@ function ElenaSF6() {
         Honra: 7,
         Chi: 7,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Tradicional",
         Posto: 8
     };

@@ -54,7 +54,7 @@ function Rashid() {
         Honra: 7,
         Chi: 9,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Estilo Livre",
         Posto: 8
     };
@@ -115,8 +115,8 @@ function RashidSF6() {
         Combos: "Dive Kick para Flying Thrust Kick (Dizzy); Wall Spring + Short para Flying Thrust Kick (Dizzy); Turbo Spinning Clothesline para Fierce (Dizzy); Bloqueio para Flying Thrust Kick; Bloqueio para Air Blast; Bloqueio para Criminal Upper",
         Gloria: 6,
         Honra: 7,
-        Chi: 10,
-        ForcaVontade: 10,
+        Chi: 9,
+        ForcaVontade: 9,
         Saude: 20,
         Divisao: "Estilo Livre",
         Posto: 9

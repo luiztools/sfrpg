@@ -671,7 +671,7 @@ function calcPC(char) {
      *            Buffs e passivas (isBuffPassiva) somam o PC sempre, fora do limite de 10, mas o Chi e a FdV delas entram no total
      * Combos = soma os 'para', '2x', '3x' (vale 2) e os dizzy (maiúsculo ou minúsculo) dos combos de maior PC
      *          até 10 manobras executadas (11 aceito); os demais são ignorados (calcComboPC)
-     * FdV e Chi = soma x1 (peso 1)
+     * FdV e Chi = soma x2 (peso 2)
      * Artefato = 1 por ponto de cada item (as manobras que só o item dá não contam)
      * Armas = cada arma da ficha (Armas) soma Vel + Dano + Mov (ABS no lugar do Dano em armaduras e escudos), mínimo 1 PC (pcArmasFicha)
      * Saúde = soma x2 (peso 2)
@@ -728,7 +728,7 @@ function calcPC(char) {
     });
     const manPC = buffPC + melhorConjuntoManobras(disputam, chiBuffs, fdvBuffs);
     const comboPC = calcComboPC(char.Combos);
-    const fdvChiPC = (char.ForcaVontade || 0) + (char.Chi || 0);//peso 1
+    const fdvChiPC = ((char.ForcaVontade || 0) + (char.Chi || 0)) * 2;//peso 2
     const saudePC = (char.Saude || 0) * 2;//peso 2
 
     //só Fúria Assassina soma (1 PC); Elemental, Cibernético, Criatura Sobrenatural e Híbrido Animal entram no lugar
@@ -1032,10 +1032,6 @@ function GeraLinkValido(titulo) {
         //a equipe S.I.N. ("sin" é a desambiguação)
         "sin": "sin-sf",
         "devil-gene": "furia-assassina#devil-gene",
-        //antecedentes de Netherrealm
-        "espectro": "netherrealm#espectros",
-        "irmao-das-sombras": "netherrealm#irmaos-das-sombras",
-        "irmaos-das-sombras": "netherrealm#irmaos-das-sombras",
         //manobras básicas de Híbrido Animal
         "bite": "hibrido-animal#manobras-basicas",
         "claw": "hibrido-animal#manobras-basicas",

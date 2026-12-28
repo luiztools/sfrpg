@@ -53,7 +53,7 @@ function LiXiangfei() {
         Honra: 5,
         Chi: 1,
         ForcaVontade: 5,
-        Saude: 18,
+        Saude: 16,
         Divisao: "Livre",
         Posto: 5
     };
@@ -116,7 +116,7 @@ function LiXiangfeiKof() {
         Honra: 6,
         Chi: 2,
         ForcaVontade: 6,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

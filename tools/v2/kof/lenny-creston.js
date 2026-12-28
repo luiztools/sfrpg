@@ -59,7 +59,7 @@ function LennyCreston() {
         Honra: 0,
         Chi: 2,
         ForcaVontade: 9,
-        Saude: 18,
+        Saude: 17,
         Divisao: "Duelistas",
         Posto: 6
     };

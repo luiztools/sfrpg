@@ -46,7 +46,7 @@ function SayidJarrah() {
         Combos: "Jump + Jab para Arm Wrist Lock (Dizzy)",
         Gloria: 2,
         Honra: 4,
-        Chi: 2,
+        Chi: 1,
         ForcaVontade: 6,
         Saude: 12,
         Divisao: "Tradicional",

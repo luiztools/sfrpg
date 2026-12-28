@@ -53,7 +53,7 @@ function JohnnyLawrenceKarateKid() {
         Combos: "Foot Sweep para Double Hit Kick (Dizzy)",
         Gloria: 2,
         Honra: 1,
-        Chi: 3,
+        Chi: 2,
         ForcaVontade: 5,
         Saude: 12,
         Divisao: "Tradicional",
@@ -116,9 +116,9 @@ function JohnnyLawrenceCobraKai() {
         Combos: "Haymaker para Knife Hand Strike (Dizzy), Wounded Knee para Ax Kick (Dizzy), Double Hit Kick para Foot Sweep",
         Gloria: 4,
         Honra: 2,
-        Chi: 3,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 2,
+        ForcaVontade: 8,
+        Saude: 16,
         Divisao: "Tradicional",
         Posto: 5
     };

@@ -111,7 +111,7 @@ function Gandara() {
         Combos: "Fierce para Head Butt, Buffalo Punch para Throw, Fierce para Fierce (Dizzy)",
         Gloria: 3,
         Honra: 0,
-        Chi: 4,
+        Chi: 3,
         ForcaVontade: 5,
         Saude: 15,
         Divisao: "Duelistas",

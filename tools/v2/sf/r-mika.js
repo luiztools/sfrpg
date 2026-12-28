@@ -108,7 +108,7 @@ function RMikaSF5() {
         Honra: 4,
         Chi: 2,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Tradicional",
         Posto: 6
     };

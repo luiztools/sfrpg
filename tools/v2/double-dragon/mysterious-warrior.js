@@ -109,9 +109,9 @@ function Doppelganger() {
         Combos: "",
         Gloria: 0,
         Honra: 0,
-        Chi: 8,
+        Chi: 2,
         ForcaVontade: 8,
-        Saude: 18,
+        Saude: 16,
         Divisao: "Livre",
         Posto: 5
     };

@@ -54,7 +54,7 @@ function ToryNicholsKarateKid() {
         Honra: 2,
         Chi: 2,
         ForcaVontade: 5,
-        Saude: 10,
+        Saude: 11,
         Divisao: "Tradicional",
         Posto: 2,
         PriorizaSociais: true

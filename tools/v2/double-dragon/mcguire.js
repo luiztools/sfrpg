@@ -55,7 +55,7 @@ function McGuire() {
         Honra: 0,
         Chi: 1,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

@@ -53,9 +53,9 @@ function MarionetteDS() {
         Combos: "",
         Gloria: 0,
         Honra: 0,
-        Chi: 10,
+        Chi: 6,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };

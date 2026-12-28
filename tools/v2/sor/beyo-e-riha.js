@@ -130,7 +130,7 @@ function Riha() {
         Combos: "Double Dread Kick para Fire Strike, Short para Heat Wave",
         Gloria: 2,
         Honra: 1,
-        Chi: 7,
+        Chi: 6,
         ForcaVontade: 6,
         Saude: 15,
         Divisao: "Duelistas",

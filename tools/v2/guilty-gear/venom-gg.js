@@ -60,7 +60,7 @@ function VenomGG() {
         Combos: "Bastão Jab para Double Hit Punch (Dizzy)",
         Gloria: 2,
         Honra: 3,
-        Chi: 8,
+        Chi: 6,
         ForcaVontade: 8,
         Saude: 17,
         Divisao: "Duelistas",

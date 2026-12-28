@@ -57,9 +57,9 @@ function ChizuruKagura() {
         Combos: "Jab para Jab para Jab (Dizzy); Foot Sweep para Dragon Punch (Dizzy); Throw para Turbo Spinning Clothesline (Dizzy)",
         Gloria: 5,
         Honra: 10,
-        Chi: 10,
-        ForcaVontade: 9,
-        Saude: 20,
+        Chi: 9,
+        ForcaVontade: 7,
+        Saude: 19,
         Divisao: "Livre",
         Posto: 8
     };

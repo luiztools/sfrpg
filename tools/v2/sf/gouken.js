@@ -50,7 +50,7 @@ function GoukenSF4() {
         Combos: "Throw para Dragon Punch; Throw para Bushin Sempu Kyaku (Dizzy); Fireball para Fireball para Fireball (Dizzy), Reaping Palm para Reaping Palm",
         Gloria: 6,
         Honra: 10,
-        Chi: 10,
+        Chi: 8,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Estilo Livre",

@@ -63,9 +63,9 @@ function RayMcDougal() {
         Combos: "Dashing Punch para Hyper Tackle (Dizzy)",
         Gloria: 7,
         Honra: 6,
-        Chi: 9,
-        ForcaVontade: 8,
-        Saude: 20,
+        Chi: 5,
+        ForcaVontade: 7,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

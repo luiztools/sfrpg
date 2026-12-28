@@ -57,8 +57,8 @@
         Combos: '',
         Gloria: 2,
         Honra: 0,
-        Chi: 3,
-        ForcaVontade: 6,
+        Chi: 2,
+        ForcaVontade: 5,
         Saude: 13,
         Divisao: "Tradicional",
         Posto: 2

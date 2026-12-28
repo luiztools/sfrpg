@@ -64,9 +64,9 @@ function BaikenGG() {
         Combos: "Espada Jab para Rekka Ken para Ax Kick (Dizzy)",
         Gloria: 3,
         Honra: 4,
-        Chi: 8,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 7,
+        ForcaVontade: 9,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };

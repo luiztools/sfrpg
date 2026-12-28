@@ -54,9 +54,9 @@
         Combos: "Jab para Strong para Forward (Dizzy), Jab para Strong para Flying Knee Thrust (Dizzy), Short para Suplex",
         Gloria: 6,
         Honra: 7,
-        Chi: 10,
+        Chi: 6,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 18,
         Divisao: "Duelistas",
         Posto: 7
     };

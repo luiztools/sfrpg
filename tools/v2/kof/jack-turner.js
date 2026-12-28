@@ -54,7 +54,7 @@ function JackTurner() {
         Honra: 2,
         Chi: 4,
         ForcaVontade: 7,
-        Saude: 18,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

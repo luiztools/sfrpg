@@ -54,9 +54,9 @@ function Dean() {
         Combos: "Jab para Strong para Fierce (Dizzy); Shock Treatment para Storm Hammer (Dizzy)",
         Gloria: 8,
         Honra: 5,
-        Chi: 8,
+        Chi: 4,
         ForcaVontade: 8,
-        Saude: 18,
+        Saude: 17,
         Divisao: "Estilo Livre",
         Posto: 6
     };

@@ -1,6 +1,6 @@
 function FantasmaSamurai() {
     const antecedentes = [];
-    antecedentes[0] = newCaracteristica("Espectro", 3);
+    antecedentes[0] = newCaracteristica("Criatura Sobrenatural", 3);
     const tecnicas = [];
     tecnicas[0] = newCaracteristica("Lança", 5);
     const armas = [];
@@ -51,8 +51,8 @@ function FantasmaSamurai() {
         Combos: "Yoga Teleport para Naginata Fierce",
         Gloria: 0,
         Honra: 0,
-        Chi: 10,
-        ForcaVontade: 10,
+        Chi: 3,
+        ForcaVontade: 7,
         Saude: 15,
         Divisao: "Duelistas",
         Posto: 5

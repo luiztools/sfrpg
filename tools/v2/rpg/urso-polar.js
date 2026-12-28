@@ -46,7 +46,7 @@ function UrsoPolar() {
         Honra: 0,
         Chi: 1,
         ForcaVontade: 3,
-        Saude: 14,
+        Saude: 12,
         Divisao: "Livre",
         Posto: 1
     };

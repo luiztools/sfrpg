@@ -55,7 +55,7 @@ function Kodani() {
         Honra: 3,
         Chi: 3,
         ForcaVontade: 8,
-        Saude: 19,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

@@ -53,7 +53,7 @@ function Juli() {
         Honra: 1,
         Chi: 4,
         ForcaVontade: 7,
-        Saude: 18,
+        Saude: 17,
         Posto: 6
     };
     return calcPC(juli);

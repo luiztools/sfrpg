@@ -49,9 +49,9 @@ function CycloidBetaEX() {
         Combos: "Jumping Roundhouse para Tameshiwari (Dizzy); Hurricane Kick para Shoot Upper (Dizzy); Bloqueio para Knee Basher",
         Gloria: 3,
         Honra: 0,
-        Chi: 10,
+        Chi: 6,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };

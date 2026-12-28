@@ -54,9 +54,9 @@ function BillGardes() {
         Combos: "Bloqueio para Buffalo Punch (Dizzy), Throw para Jumping Shoulder Butt (Dizzy), Short para Soccer Kick",
         Gloria: 8,
         Honra: 1,
-        Chi: 5,
+        Chi: 3,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

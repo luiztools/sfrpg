@@ -49,8 +49,8 @@ function WilliamsOperacaoDragao() {
         Gloria: 3,
         Honra: 4,
         Chi: 3,
-        ForcaVontade: 7,
-        Saude: 16,
+        ForcaVontade: 5,
+        Saude: 15,
         Divisao: "Livre",
         Posto: 4
     };

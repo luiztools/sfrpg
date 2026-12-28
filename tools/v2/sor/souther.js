@@ -62,7 +62,7 @@ function Souther() {
         Honra: 0,
         Chi: 1,
         ForcaVontade: 5,
-        Saude: 15,
+        Saude: 14,
         Divisao: "Duelistas",
         Posto: 3
     };

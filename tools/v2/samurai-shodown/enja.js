@@ -51,9 +51,9 @@ function Enja() {
         Combos: "Spinning Back Fist para Elbow Smash para Elemental Rage, Jab para Double Hit Knee para Buffalo Punch (Dizzy), Spontaneous Combustion para Yoga Teleport para Yoga Flame, Jumping Jab para Fire Strike para Yoga Flame (Dizzy), Jumping Jab para Fierce para Fire Strike",
         Gloria: 7,
         Honra: 4,
-        Chi: 10,
+        Chi: 8,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Livre",
         Posto: 8
     };

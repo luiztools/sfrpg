@@ -262,7 +262,7 @@ function TungFuRueJovemKoF() {
         Combos: "Haymaker para Energy Ball para Dashing Punch; Roundhouse para Multiple Stomp; San He para Widowmaker (Dizzy); San He para Turbo Spinning Clothesline (Dizzy); Bloqueio para Dashing Punch; Bloqueio para Energy Ball; Bloqueio para Multiple Stomp",
         Gloria: 4,
         Honra: 10,
-        Chi: 10,
+        Chi: 8,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",

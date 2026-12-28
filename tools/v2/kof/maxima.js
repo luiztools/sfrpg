@@ -66,7 +66,7 @@ function Maxima() {
         Honra: 5,
         Chi: 1,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };

@@ -115,9 +115,9 @@ function AndyKoF() {
         Combos: "Hyper Tackle para Power Uppercut para Energy Ball (Dizzy); Short para Foot Sweep para Flying Body Spear; Jumping Forward para Strong para Hundred Shots (Dizzy); Jumping Forward para Handstand Kick para Hyper Tackle; Bloqueio para Hundred Shots; Bloqueio para Energy Ball; Bloqueio para Flying Body Spear",
         Gloria: 6,
         Honra: 8,
-        Chi: 10,
-        ForcaVontade: 8,
-        Saude: 20,
+        Chi: 9,
+        ForcaVontade: 7,
+        Saude: 19,
         Divisao: "Livre",
         Posto: 8
     };

@@ -57,7 +57,7 @@ function IoriYagami() {
         Combos: "Fireball para Fireball para Ice Blast (Dizzy); Double Hit Punch para Widowmaker (Dizzy); Push para Double Hit Punch para Widowmaker (Dizzy); Flying Tackle para Elemental Rage; Push para Flying Tackle para Elemental Rage; Double Hit Punch para Elemental Rage",
         Gloria: 9,
         Honra: 4,
-        Chi: 9,
+        Chi: 8,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",

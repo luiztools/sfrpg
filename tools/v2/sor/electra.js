@@ -72,7 +72,7 @@ function Electra() {
         Combos: "Chicote Elétrico Jab para Chicote Elétrico Strong",
         Gloria: 2,
         Honra: 0,
-        Chi: 6,
+        Chi: 3,
         ForcaVontade: 5,
         Saude: 15,
         Divisao: "Duelistas",

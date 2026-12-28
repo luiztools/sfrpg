@@ -120,7 +120,7 @@ function Unknown() {
     jun.Gloria = 6;
     jun.Honra = 0;
     jun.Chi = 10;
-    jun.ForcaVontade = 10;
+    jun.ForcaVontade = 8;
     jun.Saude = 20;
     jun.Divisao = "Duelistas";
     jun.Bloqueio = 5;

@@ -49,7 +49,7 @@ function TaroKungFuDoFighting() {
         Combos: "Haymaker para Haymaker para Widowmaker (Dizzy), Bloqueio para Widowmaker, Bloqueio para Haymaker, Bloqueio para Fierce",
         Gloria: 1,
         Honra: 2,
-        Chi: 6,
+        Chi: 5,
         ForcaVontade: 2,
         Saude: 10,
         Divisao: "",

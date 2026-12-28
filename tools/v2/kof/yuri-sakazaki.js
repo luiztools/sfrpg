@@ -69,7 +69,7 @@ function YuriKoF() {
     personagem.Honra += 1;
     personagem.Chi = 7;
     personagem.ForcaVontade = 8;
-    personagem.Saude = 20;
+    personagem.Saude = 19;
     personagem.Posto += 1;
     return personagem;
 }

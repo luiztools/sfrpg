@@ -53,8 +53,8 @@ function Botan() {
         Combos: "Bloqueio para Scissor Kick para Ducking Fierce (Dizzy); Jab para Psychic Vise; Double Hit Kick para Telekinesis",
         Gloria: 4,
         Honra: 1,
-        Chi: 8,
-        ForcaVontade: 8,
+        Chi: 7,
+        ForcaVontade: 5,
         Saude: 15,
         Divisao: "Livre",
         Posto: 6

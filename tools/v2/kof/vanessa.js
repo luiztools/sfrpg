@@ -56,7 +56,7 @@ function Vanessa() {
         Honra: 6,
         Chi: 4,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Livre",
         Posto: 8
     };

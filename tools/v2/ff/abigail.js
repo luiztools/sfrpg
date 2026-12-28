@@ -47,9 +47,9 @@ function AbigailSF5() {
         Combos: "Flying Tackle para Throw; Hyper Fist para Power Uppercut (Dizzy); Jab para Jab (Dizy); Bloqueio para Air Smash (Dizzy); Tumbling Attack para Foot Sweep",
         Gloria: 6,
         Honra: 0,
-        Chi: 7,
+        Chi: 5,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 18,
         Divisao: "Tradicional",
         Posto: 7
     };
@@ -106,9 +106,9 @@ function AbigailFF1() {
         Combos: "Bloqueio para Air Smash",
         Gloria: 4,
         Honra: 0,
-        Chi: 5,
-        ForcaVontade: 9,
-        Saude: 18,
+        Chi: 2,
+        ForcaVontade: 8,
+        Saude: 16,
         Divisao: "Tradicional",
         Posto: 5
     };

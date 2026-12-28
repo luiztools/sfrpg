@@ -52,7 +52,7 @@ function MikeBarnes() {
         Combos: "Wounded Knee para Knee Basher, Brain Cracker para Elbow Smash",
         Gloria: 4,
         Honra: 2,
-        Chi: 3,
+        Chi: 2,
         ForcaVontade: 5,
         Saude: 14,
         Divisao: "Tradicional",

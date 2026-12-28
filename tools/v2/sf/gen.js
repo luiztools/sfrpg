@@ -53,8 +53,8 @@ function GenSF4() {
         Combos: "Dim Mak (Ansatsuken); Hundred Hand Slap (Ansatsuken); Drunken Monkey Roll para Hundred Hand Slap (Dizzy), Hundred Hand Slap para Dim Mak (Dizzy), Jab para Jab para Short (Dizzy), Bloqueio para Dim Mak",
         Gloria: 10,
         Honra: 4,
-        Chi: 10,
-        ForcaVontade: 10,
+        Chi: 9,
+        ForcaVontade: 9,
         Saude: 20,
         Divisao: "Tradicional",
         Posto: 9

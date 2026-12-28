@@ -49,8 +49,8 @@ function Juan() {
         Combos: "Bloqueio para Backflip Kick; Movimento para Cartwheel Kick para Dragon Punch (Dizzy), Bloqueio para Throw para Pin (Dizzy)",
         Gloria: 5,
         Honra: 7,
-        Chi: 5,
-        ForcaVontade: 10,
+        Chi: 3,
+        ForcaVontade: 9,
         Saude: 15,
         Divisao: "Estilo Livre",
         Posto: 6

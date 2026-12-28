@@ -62,7 +62,7 @@ function KazukiKazama() {
         Gloria: 7,
         Honra: 6,
         Chi: 10,
-        ForcaVontade: 10,
+        ForcaVontade: 8,
         Saude: 20,
         Divisao: "Duelistas",
         Posto: 9

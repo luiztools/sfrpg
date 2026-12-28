@@ -50,9 +50,9 @@ function Tyrog() {
         Combos: "Bloqueio para Head Bite (Dizzy), Cobra Charm para Acid Breath (Dizzy)",
         Gloria: 2,
         Honra: 0,
-        Chi: 9,
+        Chi: 7,
         ForcaVontade: 5,
-        Saude: 18,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

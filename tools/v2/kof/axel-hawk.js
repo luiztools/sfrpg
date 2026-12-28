@@ -54,7 +54,7 @@ function AxelFF() {
         Honra: 2,
         Chi: 3,
         ForcaVontade: 8,
-        Saude: 18,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

@@ -123,7 +123,7 @@ function Maju() {
         Honra: 0,
         Chi: 8,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };

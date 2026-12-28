@@ -61,7 +61,7 @@ function RagnaGGS() {
         Combos: "Dashing Punch para Dragon Punch (Dizzy), Espada Strong para Shockwave",
         Gloria: 6,
         Honra: 4,
-        Chi: 9,
+        Chi: 8,
         ForcaVontade: 10,
         Saude: 19,
         Divisao: "Duelistas",

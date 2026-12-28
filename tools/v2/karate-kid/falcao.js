@@ -51,7 +51,7 @@ function HawkKarateKid() {
         Combos: "Jab para Haymaker",
         Gloria: 2,
         Honra: 1,
-        Chi: 3,
+        Chi: 2,
         ForcaVontade: 5,
         Saude: 10,
         Divisao: "Tradicional",

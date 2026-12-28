@@ -115,8 +115,8 @@ function SakuraSF4() {
         Gloria: 4,
         Honra: 7,
         Chi: 5,
-        ForcaVontade: 10,
-        Saude: 20,
+        ForcaVontade: 9,
+        Saude: 18,
         Divisao: "Estilo Livre",
         Posto: 7
     };

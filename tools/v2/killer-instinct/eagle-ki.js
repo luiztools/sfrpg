@@ -63,7 +63,7 @@ function EagleKI() {
         Honra: 7,
         Chi: 4,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };

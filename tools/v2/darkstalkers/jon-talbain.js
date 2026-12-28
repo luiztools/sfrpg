@@ -129,7 +129,7 @@ function TalbainHumano() {
         Combos: "Fireball para Flash Kick",
         Gloria: 3,
         Honra: 10,
-        Chi: 7,
+        Chi: 5,
         ForcaVontade: 7,
         Saude: 16,
         Divisao: "Duelistas",

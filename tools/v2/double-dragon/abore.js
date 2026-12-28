@@ -53,9 +53,9 @@ function Abore() {
         Combos: "Knife Hand Strike para Power Uppercut, Movimento para Hyper Tackle",
         Gloria: 4,
         Honra: 1,
-        Chi: 2,
-        ForcaVontade: 8,
-        Saude: 19,
+        Chi: 1,
+        ForcaVontade: 7,
+        Saude: 15,
         Divisao: "Livre",
         Posto: 4
     };

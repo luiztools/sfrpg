@@ -40,7 +40,7 @@ function BrockLesnar() {
         Honra: 1,
         Chi: 1,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Estilo Livre",
         Posto: 8
     };

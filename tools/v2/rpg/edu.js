@@ -124,7 +124,7 @@ function EduSFAlpha() {
         Combos: "Bloqueio para Tumbling Attack (Dizzy); Roundhouse para Movimento; Bloqueio para Gekiro;",
         Gloria: 6,
         Honra: 4,
-        Chi: 3,
+        Chi: 2,
         ForcaVontade: 6,
         Saude: 15,
         Divisao: "Tradicional",
@@ -197,7 +197,7 @@ function EduSF2() {
         Honra: 6,
         Chi: 4,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 18,
         Divisao: "Tradicional",
         Posto: 7
     };

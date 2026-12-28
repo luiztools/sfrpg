@@ -50,8 +50,8 @@ function LeeKungFuDoFighting() {
         Combos: "Bloqueio para Double Dread Kick, Bloqueio para Roundhouse",
         Gloria: 0,
         Honra: 3,
-        Chi: 6,
-        ForcaVontade: 7,
+        Chi: 2,
+        ForcaVontade: 5,
         Saude: 10,
         Divisao: "",
         Posto: 1

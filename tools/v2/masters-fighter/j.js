@@ -65,8 +65,8 @@ function J() {
         Gloria: 8,
         Honra: 3,
         Chi: 4,
-        ForcaVontade: 9,
-        Saude: 20,
+        ForcaVontade: 8,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

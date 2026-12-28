@@ -61,9 +61,9 @@ function ElisabethBlanctorche() {
         Combos: "Elemental Stride para Power Uppercut (Dizzy); Haymaker para Power Uppercut (Dizzy); Elemental Stride para Criminal Upper para Elemental Rage; Jumping Forward para Sonic Boom para Criminal Upper",
         Gloria: 5,
         Honra: 9,
-        Chi: 8,
+        Chi: 6,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 18,
         Divisao: "Duelistas",
         Posto: 7
     };

@@ -62,7 +62,7 @@ function Stray() {
         Honra: 3,
         Chi: 1,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Estilo Livre",
         Posto: 6
     };

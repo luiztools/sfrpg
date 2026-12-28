@@ -658,7 +658,6 @@ const MANOBRAS_EN = {
 		"Clone de Kitana": "Kitana's clone",
 		"Clã Desconhecido": "Unknown Clan",
 		"Clã Hagakure": "Hagakure Clan",
-		"Clã Irmãos das Sombras": "Brotherhood of Shadows Clan",
 		"Clã Kusanagi": "Kusanagi Clan",
 		"Clã Lin Kuei": "Lin Kuei Clan",
 		"Clã Lin-Kuei": "Lin Kuei Clan",
@@ -1051,7 +1050,6 @@ const MANOBRAS_EN = {
 		"Espadachim mascarado": "Masked swordsman",
 		"Espadas, Machados e Lanças": "Swords, Axes and Spears",
 		"Especialista em bonsai": "Bonsai expert",
-		"Espectro": "Specter",
 		"Espingarda": "Shotgun",
 		"Espingarda de Caça": "Hunting Shotgun",
 		"Espiã": "Spy",
@@ -1520,7 +1518,6 @@ const MANOBRAS_EN = {
 		"Irmã caçula": "Youngest sister",
 		"Irmã em busca da família": "Sister searching for her family",
 		"Irmã gêmea da chefe do Grupo Okada": "Twin sister of the Okada Group boss",
-		"Irmão das Sombras": "Brother of Shadows",
 		"Irmãos Jin": "Jin Brothers",
 		"Irmãos campeões de artes marciais": "Martial arts champion brothers",
 		"Irmãos mestres de Karatê": "Karate master brothers",
@@ -3087,6 +3084,18 @@ const MANOBRAS_EN = {
 		"Armadura pesada (o-yoroi) de nobres e da cavalaria, com placas de metal; equivale à cota de malha pesada.": "Heavy armor (o-yoroi) of nobles and cavalry, with metal plates; equivalent to heavy chain mail.",
 		"Placas metálicas articuladas sobre cota de malha e couro, de cavaleiros e nobres.": "Articulated metal plates over chain mail and leather, of knights and nobles.",
 		"Básica com escudo": "Basic with shield",
-		"Básica com escudo. Interrupção. +2 Vel próx. turno. Impede KD.": "Basic with shield. Abort Maneuver. +2 Speed next turn. Prevents KD."
+		"Básica com escudo. Interrupção. +2 Vel próx. turno. Impede KD.": "Basic with shield. Abort Maneuver. +2 Speed next turn. Prevents KD.",
+		"Demônia assassina": "Demon assassin",
+		"Mecha branca no cabelo": "White streak in the hair",
+		"Lâminas bumerangue em punho": "Boomerang blades in hand",
+		"Faíscas azuis na lâmina": "Blue sparks on the blade",
+		"Espada Laser": "Laser Sword",
+		"Netherrealm": "Netherrealm",
+		"MK Mythologies: Sub-Zero": "MK Mythologies: Sub-Zero",
+		"Irmandade das Sombras": "Brotherhood of Shadow",
+		"Bumerangue Afiado": "Bladed Boomerang",
+		"Bumerangue Afiado Arremessado": "Thrown Bladed Boomerang",
+		"Bumerangue de lâmina cortante usado de perto, na mão. Dano por Corte. Empunhadura: Uma Mão.": "Bladed boomerang used up close, in hand. Cutting damage. Grip: One-Handed.",
+		"Dano por Corte. Volta ao dono, exceto em falha crítica": "Cutting damage. Returns to its owner, except on a botch"
 	}
 };

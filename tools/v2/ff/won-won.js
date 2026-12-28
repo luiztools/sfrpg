@@ -63,7 +63,7 @@ function WonWon() {
         Honra: 1,
         Chi: 3,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 16,
         Divisao: "Duelistas",
         Posto: 5
     };

@@ -56,7 +56,7 @@ function GoroDaimon() {
         Honra: 8,
         Chi: 4,
         ForcaVontade: 10,
-        Saude: 19,
+        Saude: 18,
         Divisao: "Livre",
         Posto: 7
     };

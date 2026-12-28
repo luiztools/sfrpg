@@ -54,8 +54,8 @@ function LiliTk4() {
         Combos: "Esquives para Handstand Kick, Double Hit Kick para Foot Sweep, Foot Sweep para Flying Heel Stomp, Stepping Front Kick para Soccer Kick, Double Hit Kick para Cartwheel Kick (Dizzy)",
         Gloria: 2,
         Honra: 4,
-        Chi: 4,
-        ForcaVontade: 8,
+        Chi: 3,
+        ForcaVontade: 7,
         Saude: 14,
         Divisao: "Livre",
         Posto: 5
@@ -72,6 +72,8 @@ function LiliTk8() {
     personagem.Gloria = 3;
     personagem.Saude = 17;
     personagem.Posto = 6;
+    personagem.Chi = 4;
+    personagem.ForcaVontade = 8;
     return personagem;
 }
 

@@ -52,7 +52,7 @@ function AxelStone() {
         Gloria: 2,
         Honra: 1,
         Chi: 1,
-        ForcaVontade: 10,
+        ForcaVontade: 7,
         Saude: 12,
         Divisao: "Livre",
         Posto: 4
@@ -113,7 +113,7 @@ function RoboAxel() {
         Honra: 0,
         Chi: 1,
         ForcaVontade: 5,
-        Saude: 17,
+        Saude: 16,
         Divisao: "Duelistas",
         Posto: 5
     };
@@ -173,7 +173,7 @@ function AxelSoR4() {
         Gloria: 2,
         Honra: 1,
         Chi: 1,
-        ForcaVontade: 10,
+        ForcaVontade: 9,
         Saude: 12,
         Divisao: "Livre",
         Posto: 5

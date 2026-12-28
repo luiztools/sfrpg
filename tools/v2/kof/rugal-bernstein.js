@@ -61,7 +61,7 @@ function Rugal() {
         Combos: "Strong para Forward para Fireball; Flying Tackle para Face Slam (Dizzy); Forward para Buffalo Punch (Dizzy); Somersault Kick para Wheel Kick (Dizzy)",
         Gloria: 9,
         Honra: 0,
-        Chi: 10,
+        Chi: 8,
         ForcaVontade: 10,
         Saude: 18,
         Divisao: "Duelistas",

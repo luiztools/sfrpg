@@ -62,7 +62,7 @@ function Morgan() {
         Honra: 0,
         Chi: 1,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 16,
         Divisao: "Livre",
         Posto: 5
     };
@@ -125,7 +125,7 @@ function Morgue() {
         Honra: 0,
         Chi: 1,
         ForcaVontade: 2,
-        Saude: 18,
+        Saude: 12,
         Divisao: "Livre",
         Posto: 1
     };

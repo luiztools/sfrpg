@@ -74,7 +74,7 @@ function HokutomaruGarou() {
         Gloria: 5,
         Honra: 5,
         Chi: 6,
-        ForcaVontade: 7,
+        ForcaVontade: 6,
         Saude: 14,
         Divisao: "Duelistas",
         Posto: 6

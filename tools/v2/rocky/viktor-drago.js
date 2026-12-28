@@ -56,7 +56,7 @@ function ViktorDrago() {
         Gloria: 6,
         Honra: 3,
         Chi: 1,
-        ForcaVontade: 9,
+        ForcaVontade: 7,
         Saude: 14,
         Divisao: "Tradicional",
         Posto: 4

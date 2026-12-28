@@ -113,7 +113,7 @@ function AlfredKoF() {
         Honra: 6,
         Chi: 3,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

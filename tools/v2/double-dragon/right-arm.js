@@ -53,7 +53,7 @@ function RightArm() {
         Gloria: 3,
         Honra: 1,
         Chi: 5,
-        ForcaVontade: 6,
+        ForcaVontade: 5,
         Saude: 16,
         Divisao: "Livre",
         Posto: 5

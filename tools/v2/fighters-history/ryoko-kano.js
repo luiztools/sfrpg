@@ -56,8 +56,8 @@ function RyokoKano() {
         Gloria: 8,
         Honra: 6,
         Chi: 5,
-        ForcaVontade: 8,
-        Saude: 20,
+        ForcaVontade: 7,
+        Saude: 17,
         Divisao: "Tradicional",
         Posto: 6
     };

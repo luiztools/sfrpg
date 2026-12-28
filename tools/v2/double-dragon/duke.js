@@ -117,7 +117,7 @@ function DukeSDD() {
         Gloria: 6,
         Honra: 0,
         Chi: 7,
-        ForcaVontade: 9,
+        ForcaVontade: 7,
         Saude: 17,
         Divisao: "Livre",
         Posto: 7

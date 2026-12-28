@@ -61,8 +61,8 @@
         Gloria: 0,
         Honra: 3,
         Chi: 1,
-        ForcaVontade: 8,
-        Saude: 20,
+        ForcaVontade: 7,
+        Saude: 15,
         Divisao: "Tradicional",
         Posto: 4
     };

@@ -56,7 +56,7 @@ function Jake() {
         Honra: 0,
         Chi: 3,
         ForcaVontade: 9,
-        Saude: 19,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

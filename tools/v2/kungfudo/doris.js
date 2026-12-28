@@ -48,7 +48,7 @@ function DorisKungFuDoFighting() {
         Combos: "",
         Gloria: 2,
         Honra: 1,
-        Chi: 6,
+        Chi: 5,
         ForcaVontade: 2,
         Saude: 10,
         Divisao: "",

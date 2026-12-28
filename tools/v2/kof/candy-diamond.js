@@ -58,7 +58,7 @@ function CandyDiamond() {
         Honra: 2,
         Chi: 3,
         ForcaVontade: 9,
-        Saude: 19,
+        Saude: 18,
         Divisao: "Duelistas",
         Posto: 7
     };

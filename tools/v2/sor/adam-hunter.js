@@ -51,7 +51,7 @@ function AdamHunter() {
         Combos: "Knee Basher para Elbow Smash (Dizzy), Jab para Hyper Fist",
         Gloria: 0,
         Honra: 3,
-        Chi: 2,
+        Chi: 1,
         ForcaVontade: 7,
         Saude: 12,
         Divisao: "Livre",

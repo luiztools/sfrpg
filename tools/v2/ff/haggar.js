@@ -67,8 +67,8 @@ function HaggarFF3() {
         Gloria: 8,
         Honra: 6,
         Chi: 3,
-        ForcaVontade: 10,
-        Saude: 20,
+        ForcaVontade: 9,
+        Saude: 17,
         Divisao: "Tradicional",
         Posto: 6
     };
@@ -142,7 +142,7 @@ function Haggar() {
         Gloria: 5,
         Honra: 3,
         Chi: 1,
-        ForcaVontade: 9,
+        ForcaVontade: 7,
         Saude: 14,
         Divisao: "Tradicional",
         Posto: 4

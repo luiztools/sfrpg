@@ -55,7 +55,7 @@ function Rera() {
         Gloria: 8,
         Honra: 4,
         Chi: 7,
-        ForcaVontade: 10,
+        ForcaVontade: 9,
         Saude: 19,
         Divisao: "Duelistas",
         Posto: 8

@@ -58,7 +58,7 @@ function ZappaGGXX() {
         Combos: "Espada Jab para Dashing Blade, Fireball para Shock Treatment (Dizzy)",
         Gloria: 1,
         Honra: 3,
-        Chi: 8,
+        Chi: 7,
         ForcaVontade: 7,
         Saude: 16,
         Divisao: "Duelistas",

@@ -62,7 +62,7 @@ function SolBadguyGG() {
         Combos: "Jumping Short para Short, Battojutsu + Dragon Punch para Dragon Punch (Dizzy), Improved Fireball para Foot Sweep para Suplex (Dizzy)",
         Gloria: 4,
         Honra: 3,
-        Chi: 10,
+        Chi: 8,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Duelistas",

@@ -72,7 +72,7 @@ function WangTk4() {
     personagem.Combos = "Jab para Elbow Smash para Reaping Palm (Dizzy), Wounded Knee para Spinning Back Fist, Monkey Grab Punch para Jumping Shoulder Butt, Bloqueio para Back Roll Throw";
     personagem.Gloria = 3;
     personagem.Honra = 7;
-    personagem.ForcaVontade = 9;
+    personagem.ForcaVontade = 6;
     personagem.Saude = 18;
     personagem.Soco = 5;
     personagem.Posto = 7;

@@ -62,8 +62,8 @@ function LadyOkada() {
         Combos: "Foot Sweep para Spinning Knuckle",
         Gloria: 4,
         Honra: 5,
-        Chi: 5,
-        ForcaVontade: 7,
+        Chi: 3,
+        ForcaVontade: 5,
         Saude: 15,
         Divisao: "Duelistas",
         Posto: 4

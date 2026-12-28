@@ -52,9 +52,9 @@ function MakotoMizoguchi() {
         Combos: "Jumping Strong para Double Hit Kick para Spin Kick (Dizzy), Elbow Smash para Power Uppercut (Dizzy)",
         Gloria: 8,
         Honra: 6,
-        Chi: 6,
-        ForcaVontade: 8,
-        Saude: 20,
+        Chi: 5,
+        ForcaVontade: 7,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

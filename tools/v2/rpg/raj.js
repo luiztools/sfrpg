@@ -130,7 +130,7 @@ function RajSFAlpha() {
         Gloria: 4,
         Honra: 4,
         Chi: 10,
-        ForcaVontade: 3,
+        ForcaVontade: 2,
         Saude: 14,
         Divisao: "Livre",
         Posto: 4
@@ -206,8 +206,8 @@ function RajSF2() {
         Gloria: 5,
         Honra: 5,
         Chi: 10,
-        ForcaVontade: 3,
-        Saude: 18,
+        ForcaVontade: 2,
+        Saude: 15,
         Divisao: "Livre",
         Posto: 4
     };

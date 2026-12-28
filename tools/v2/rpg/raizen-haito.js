@@ -52,7 +52,7 @@ function RaizenHaito() {
         Combos: "",
         Gloria: 0,
         Honra: 3,
-        Chi: 8,
+        Chi: 4,
         ForcaVontade: 3,
         Saude: 10,
         Divisao: "Nenhuma",

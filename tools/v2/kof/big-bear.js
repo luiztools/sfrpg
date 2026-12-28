@@ -119,7 +119,7 @@ function BigBearKoF() {
         Honra: 5,
         Chi: 4,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

@@ -53,8 +53,8 @@ function Amon() {
         Gloria: 7,
         Honra: 8,
         Chi: 8,
-        ForcaVontade: 8,
-        Saude: 20,
+        ForcaVontade: 6,
+        Saude: 18,
         Divisao: "Livre",
         Posto: 7
     };

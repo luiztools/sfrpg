@@ -56,8 +56,8 @@ function RBear() {
         Gloria: 2,
         Honra: 1,
         Chi: 1,
-        ForcaVontade: 7,
-        Saude: 18,
+        ForcaVontade: 6,
+        Saude: 14,
         Divisao: "Livre",
         Posto: 3
     };

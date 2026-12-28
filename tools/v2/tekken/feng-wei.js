@@ -65,8 +65,8 @@ function FengTk8() {
     personagem.Cronica = "Tekken 8";
     personagem.Bloqueio = 5;
     personagem.Gloria = 7;
-    personagem.Chi = 7;
-    personagem.ForcaVontade = 10;
+    personagem.Chi = 5;
+    personagem.ForcaVontade = 9;
     personagem.Saude = 18;
     personagem.Chute = 5;
     personagem.Apresamento = 4;

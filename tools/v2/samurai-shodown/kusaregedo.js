@@ -51,7 +51,7 @@ function Kusaregedo() {
         Honra: 3,
         Chi: 9,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };

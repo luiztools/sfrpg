@@ -52,9 +52,9 @@ function AlexSF5() {
         Combos: "Flying Body Spear para Power Bomb (Dizzy); Jumping Shoulder Butt para Flying Body Spear (Dizzy); Power Uppercut para Haymaker (Dizzy);",
         Gloria: 9,
         Honra: 7,
-        Chi: 7,
+        Chi: 6,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Tradicional",
         Posto: 8
     };
@@ -115,9 +115,9 @@ function AlexSF6() {
         Combos: "Flying Body Spear para Power Bomb (Dizzy); Jumping Shoulder Butt para Flying Body Spear (Dizzy); Power Uppercut para Haymaker (Dizzy); Bloqueio para Air Throw; Bloqueio para Power Bomb; Bloqueio para Flying Body Spear",
         Gloria: 9,
         Honra: 7,
-        Chi: 7,
+        Chi: 6,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Tradicional",
         Posto: 8
     };

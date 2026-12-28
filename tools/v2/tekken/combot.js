@@ -52,9 +52,9 @@ function CombotTk4() {
         Combos: "",
         Gloria: 0,
         Honra: 0,
-        Chi: 10,
-        ForcaVontade: 10,
-        Saude: 10,
+        Chi: 3,
+        ForcaVontade: 9,
+        Saude: 11,
         Divisao: "Duelistas",
         Posto: 6
     };

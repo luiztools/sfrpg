@@ -54,7 +54,7 @@ function DarunEX() {
         Gloria: 8,
         Honra: 6,
         Chi: 2,
-        ForcaVontade: 10,
+        ForcaVontade: 8,
         Saude: 16,
         Divisao: "Livre",
         Posto: 5

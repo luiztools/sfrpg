@@ -59,9 +59,9 @@ function KangTeKong() {
         Combos: "Double Hit Punch para Flash Kick (Dizzy), Forward para Forward para Forward (Dizzy)",
         Gloria: 10,
         Honra: 10,
-        Chi: 10,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 6,
+        ForcaVontade: 8,
+        Saude: 18,
         Divisao: "Tradicional",
         Posto: 7
     };

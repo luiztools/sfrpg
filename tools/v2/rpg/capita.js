@@ -60,7 +60,7 @@
         Combos: "Aparar para Bastão Fierce para Bastão Fierce; Slide Kick para Double Dread Kick para Ice Blast (dizzy)",
         Gloria: 4,
         Honra: 2,
-        Chi: 6,
+        Chi: 2,
         ForcaVontade: 6,
         Saude: 14,
         Divisao: "Tradicional",

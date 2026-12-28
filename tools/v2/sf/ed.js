@@ -52,9 +52,9 @@ function EdSF5() {
         Combos: "Criminal Upper para Fireball para Power Uppercut; Punch Defense para Fierce (dizzy), Flash Kick para Burn Knuckle",
         Gloria: 6,
         Honra: 3,
-        Chi: 9,
+        Chi: 7,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Estilo Livre",
         Posto: 8
     };
@@ -114,9 +114,9 @@ function EdSF6() {
         Combos: "Criminal Upper para Fireball para Power Uppercut; Punch Defense para Fierce (dizzy), Flash Kick para Burn Knuckle; Telekinesis para Hyper Fist (dizzy)",
         Gloria: 6,
         Honra: 3,
-        Chi: 10,
-        ForcaVontade: 10,
-        Saude: 20,
+        Chi: 7,
+        ForcaVontade: 9,
+        Saude: 19,
         Divisao: "Estilo Livre",
         Posto: 8
     };

@@ -54,7 +54,7 @@ function MrDeath() {
         Combos: "Ice Blast para Repeating Fireball (Dizzy), Ice Blast para Multiple Stomp (Dizzy), Forward para Forward (Dizzy)",
         Gloria: 10,
         Honra: 0,
-        Chi: 10,
+        Chi: 8,
         ForcaVontade: 10,
         Saude: 20,
         Divisao: "Livre",

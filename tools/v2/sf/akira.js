@@ -54,7 +54,7 @@ function Akira() {
         Honra: 5,
         Chi: 6,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Estilo Livre",
         Posto: 8
     };

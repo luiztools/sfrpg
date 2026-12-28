@@ -60,8 +60,8 @@ function JagoKI() {
         Combos: "Wheel Kick para Stepping Front Kick para Dragon Punch (Dizzy); Wheel Kick para Espada Strong para Espada Fierce (Dizzy); Fireball para Wheel Kick (Dizzy)",
         Gloria: 7,
         Honra: 10,
-        Chi: 10,
-        ForcaVontade: 10,
+        Chi: 9,
+        ForcaVontade: 9,
         Saude: 20,
         Divisao: "Duelistas",
         Posto: 9

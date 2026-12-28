@@ -57,9 +57,9 @@ function Chris() {
         Combos: "Flaming Fist Fierce para Flaming Dragon Punch (Dizzy); Jab para Jab para Haymaker (Dizzy); Jumping Forward para Strong para Haymaker (Dizzy)",
         Gloria: 5,
         Honra: 4,
-        Chi: 10,
+        Chi: 9,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Livre",
         Posto: 8
     };

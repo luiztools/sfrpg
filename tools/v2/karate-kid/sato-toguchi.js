@@ -53,9 +53,9 @@ function SatoToguchi() {
         Combos: "Foot Sweep para Wounded Knee, Haymaker para Knife Hand Strike (Dizzy)",
         Gloria: 4,
         Honra: 2,
-        Chi: 4,
-        ForcaVontade: 9,
-        Saude: 19,
+        Chi: 2,
+        ForcaVontade: 8,
+        Saude: 16,
         Divisao: "Tradicional",
         Posto: 5
     };

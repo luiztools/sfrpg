@@ -54,7 +54,7 @@ function Zan() {
         Combos: "Brain Cracker para Shock Treatment",
         Gloria: 1,
         Honra: 3,
-        Chi: 3,
+        Chi: 2,
         ForcaVontade: 6,
         Saude: 12,
         Divisao: "Duelistas",

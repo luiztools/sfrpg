@@ -59,7 +59,7 @@ function Diva() {
         Combos: "Double Dread Kick para Chicote Elétrico Fierce, Short para Shock Treatment",
         Gloria: 2,
         Honra: 1,
-        Chi: 4,
+        Chi: 3,
         ForcaVontade: 5,
         Saude: 12,
         Divisao: "Duelistas",

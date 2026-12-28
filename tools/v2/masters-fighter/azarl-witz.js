@@ -65,7 +65,7 @@ function AzarlWitz() {
         Honra: 1,
         Chi: 1,
         ForcaVontade: 4,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

@@ -62,7 +62,7 @@ function LilySF6() {
         Honra: 3,
         Chi: 7,
         ForcaVontade: 7,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Duelistas",
         Posto: 8
     };

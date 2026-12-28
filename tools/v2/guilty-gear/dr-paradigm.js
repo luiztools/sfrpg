@@ -59,7 +59,7 @@ function DrParadigmGG2() {
         Gloria: 3,
         Honra: 5,
         Chi: 8,
-        ForcaVontade: 7,
+        ForcaVontade: 6,
         Saude: 16,
         Divisao: "Livre",
         Posto: 7,

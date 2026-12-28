@@ -49,8 +49,8 @@ function LukeSun() {
         Gloria: 1,
         Honra: 2,
         Chi: 3,
-        ForcaVontade: 8,
-        Saude: 16,
+        ForcaVontade: 5,
+        Saude: 15,
         Divisao: "Livre",
         Posto: 4
     };

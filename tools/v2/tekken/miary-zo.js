@@ -58,7 +58,7 @@ function MiaryZoTk8() {
         Combos: "Esquives para Handstand Kick, Monkey Grab Punch para Horn (Dizzy), Foot Sweep para Upper Tail Strike, Double Hit Kick para Cartwheel Kick (Dizzy), Jab para Strong para Power Uppercut (Dizzy)",
         Gloria: 3,
         Honra: 6,
-        Chi: 7,
+        Chi: 5,
         ForcaVontade: 7,
         Saude: 16,
         Divisao: "Duelistas",

@@ -53,7 +53,7 @@ function DinoAlossauro() {
         Honra: 0,
         Chi: 1,
         ForcaVontade: 2,
-        Saude: 15,
+        Saude: 13,
         Divisao: "Livre",
         Posto: 2
     };
@@ -236,7 +236,7 @@ function DinoPaquicefalossauro() {
         Honra: 0,
         Chi: 1,
         ForcaVontade: 2,
-        Saude: 15,
+        Saude: 12,
         Divisao: "Livre",
         Posto: 1
     };
@@ -297,7 +297,7 @@ function DinoParassauro() {
         Honra: 0,
         Chi: 1,
         ForcaVontade: 2,
-        Saude: 13,
+        Saude: 12,
         Divisao: "Livre",
         Posto: 1
     };
@@ -419,7 +419,7 @@ function DinoEstegossauro() {
         Honra: 0,
         Chi: 1,
         ForcaVontade: 2,
-        Saude: 13,
+        Saude: 12,
         Divisao: "Livre",
         Posto: 1
     };
@@ -480,7 +480,7 @@ function DinoTiranossauroRex() {
         Honra: 0,
         Chi: 1,
         ForcaVontade: 2,
-        Saude: 16,
+        Saude: 12,
         Divisao: "Livre",
         Posto: 1
     };
@@ -541,7 +541,7 @@ function DinoTriceratope() {
         Honra: 0,
         Chi: 1,
         ForcaVontade: 2,
-        Saude: 13,
+        Saude: 12,
         Divisao: "Livre",
         Posto: 1
     };

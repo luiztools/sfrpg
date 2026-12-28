@@ -62,7 +62,7 @@ function KyKiskeGG() {
         Combos: "Slide Kick para Espada Jab, Espada Jab para Forward Flip Knee (Dizzy)",
         Gloria: 7,
         Honra: 8,
-        Chi: 10,
+        Chi: 8,
         ForcaVontade: 10,
         Saude: 19,
         Divisao: "Duelistas",

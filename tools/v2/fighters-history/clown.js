@@ -60,9 +60,9 @@ function Clown() {
         Combos: "Forward para Rolling Attack (Dizzy)",
         Gloria: 9,
         Honra: 5,
-        Chi: 7,
+        Chi: 6,
         ForcaVontade: 6,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

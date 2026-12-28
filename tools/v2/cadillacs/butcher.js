@@ -59,8 +59,8 @@ function Butcher() {
         Combos: "",
         Gloria: 3,
         Honra: 0,
-        Chi: 3,
-        ForcaVontade: 8,
+        Chi: 2,
+        ForcaVontade: 6,
         Saude: 15,
         Divisao: "Duelistas",
         Posto: 4

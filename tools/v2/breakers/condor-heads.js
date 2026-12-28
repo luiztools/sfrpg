@@ -53,7 +53,7 @@ function CondorBreakers() {
         Honra: 9,
         Chi: 5,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Livre",
         Posto: 8
     };

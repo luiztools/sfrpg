@@ -52,9 +52,9 @@ function Eddie() {
         Combos: "Bloqueio para Wounded Knee para Double Hit Knee, Double Hit Kick para Double Hit Knee para Flash Kick (Dizzy), Sonic Boom para Power Uppercut para Power Uppercut",
         Gloria: 7,
         Honra: 9,
-        Chi: 7,
+        Chi: 4,
         ForcaVontade: 8,
-        Saude: 20,
+        Saude: 17,
         Divisao: "Livre",
         Posto: 6
     };

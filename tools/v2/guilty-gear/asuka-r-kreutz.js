@@ -52,7 +52,7 @@ function AsukaKreutzGGS() {
         Gloria: 7,
         Honra: 5,
         Chi: 10,
-        ForcaVontade: 10,
+        ForcaVontade: 8,
         Saude: 19,
         Divisao: "Livre",
         Posto: 9,

@@ -54,7 +54,7 @@ function Ash() {
         Honra: 0,
         Chi: 2,
         ForcaVontade: 6,
-        Saude: 17,
+        Saude: 15,
         Divisao: "Livre",
         Posto: 4
     };

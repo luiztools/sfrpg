@@ -58,7 +58,7 @@ function KyoKusanagi() {
         Combos: "Flying Tackle para Elemental Rage; Flaming Fist Jab para Flaming Fist Strong para Flaming Fist Strong (Dizzy); Flaming Fist Jab para Flaming Fist Strong para Flaming Fist Roundhouse (Dizzy); Flaming Fist Jab para Flaming Fist Strong para Flaming Dragon Punch (Dizzy)",
         Gloria: 9,
         Honra: 7,
-        Chi: 10,
+        Chi: 9,
         ForcaVontade: 9,
         Saude: 20,
         Divisao: "Livre",

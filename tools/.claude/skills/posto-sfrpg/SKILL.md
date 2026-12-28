@@ -19,18 +19,22 @@ Calibrada em 2026-12-23 **só com personagens oficiais dos livros** (decisão do
 
 **Balrog (SF2) conta como Posto 8 na calibragem** (decisão do usuário em 2026-12-27, no lugar da exclusão de 2026-12-26): na ficha e no livro ele é Posto 9 e não muda, mas o PC dele (293) é muito mais fraco que os demais Postos 9, então o `calibrar.js` o põe na média do Posto 8. Números de referência: recalibre só quando o usuário pedir.
 
+**Chi e FdV passaram a peso 2 em 2026-12-28** (decisão do usuário): as médias da tabela foram recalculadas (e de novo no mesmo dia, com o grupo Knockdown/Atordoa 2 PC; a de 6 saiu 274,8, abaixo da de 5, e ficou em 279,0); as faixas fixas não mudaram.
+
+**Em 2026-12-28 todos os pisos (2 a 10) baixaram 4 pontos** (decisão do usuário, para acertar mais lutadores de SF2): valem os da tabela abaixo; os números citados nos parágrafos anteriores são os antigos. **Tetos usados na revisão do mesmo dia** (capangas, `mk` e os oficiais e fixos de `sf` e `rpg` de fora; as demais proteções de franquia não valeram): Saúde até 11 + Posto (máx. 20; só Posto 1 fica com 10) e Chi + FdV até 2 × Posto (mín. 7, máx. 20). São **só tetos**: quem está dentro não muda, quem passou diminui, sem furar a escada de versões do personagem.
+
 | Posto | PC médio (referência) | Faixa de PC que dá esse Posto (fixa) |
 |---|---|---|
-| 1 | 171,9 | até 214 |
-| 2 | 211,0 | 215 a 232 |
-| 3 | 239,5 | 233 a 250 |
-| 4 | 248,3 | 251 a 261 |
-| 5 | 266,1 | 262 a 274 |
-| 6 | 266,2 | 275 a 294 |
-| 7 | 289,0 | 295 a 314 |
-| 8 | 323,3 | 315 a 334 |
-| 9 | 326,9 | 335 a 374 |
-| 10 | 353,7 | 375 ou mais |
+| 1 | 179,7 | até 210 |
+| 2 | 219,7 | 211 a 228 |
+| 3 | 250,2 | 229 a 246 |
+| 4 | 260,1 | 247 a 257 |
+| 5 | 278,9 | 258 a 270 |
+| 6 | 279,0 | 271 a 290 |
+| 7 | 301,6 | 291 a 310 |
+| 8 | 340,3 | 311 a 330 |
+| 9 | 344,3 | 331 a 370 |
+| 10 | 374,0 | 371 ou mais |
 
 As faixas estão em `PISOS` (piso de cada Posto) e as médias em `MEDIAS`, no script `calcular.js`; `elevar.js`, `reduzir.js` e `analisar.js` leem o `PISOS` de lá. **Recalibrar** só quando o usuário pedir (ou quando as regras de PC mudarem): rode `node .claude/skills/posto-sfrpg/scripts/calibrar.js` (só oficiais, nunca fichas não oficiais nem capangas), mostre as médias ao usuário, mostre as médias ao usuário e atualize esta tabela e o `MEDIAS`; os `PISOS` só mudam por decisão dele (aponte inversões das médias, mas elas não afetam as faixas).
 

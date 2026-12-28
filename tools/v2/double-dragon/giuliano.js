@@ -61,7 +61,7 @@ function Giuliano() {
         Honra: 3,
         Chi: 3,
         ForcaVontade: 6,
-        Saude: 19,
+        Saude: 17,
         Divisao: "Duelistas",
         Posto: 6
     };

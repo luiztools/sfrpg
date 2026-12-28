@@ -58,7 +58,7 @@ function Helio() {
         Honra: 9,
         Chi: 3,
         ForcaVontade: 10,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Tradicional",
         Posto: 8
     };

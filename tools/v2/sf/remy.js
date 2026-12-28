@@ -51,9 +51,9 @@ function RemySF3() {
         Combos: "Fierce para Flash Kick (Dizzy), Forward para Sonic Boom, Jumping Fierce para Sonic Boom para Flash Kick (Dizzy)",
         Gloria: 6,
         Honra: 4,
-        Chi: 8,
+        Chi: 7,
         ForcaVontade: 9,
-        Saude: 20,
+        Saude: 19,
         Divisao: "Livre",
         Posto: 8
     };

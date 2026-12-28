@@ -58,9 +58,9 @@ function LongWay() {
         Combos: "Triple Strike para Elbow Smash para Flash Kick (Dizzy), Double Hit Punch para Final Wave",
         Gloria: 6,
         Honra: 4,
-        Chi: 8,
+        Chi: 4,
         ForcaVontade: 6,
-        Saude: 20,
+        Saude: 16,
         Divisao: "Livre",
         Posto: 5
     };
