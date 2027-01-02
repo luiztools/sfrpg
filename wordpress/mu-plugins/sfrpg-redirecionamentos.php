@@ -9,6 +9,12 @@ Deploy: enviar por FTP para public/wp-content/mu-plugins/ (mu-plugin, carrega so
 function sfrpg_redirecionamentos_secoes() {
     return array(
         'combate-submarino' => array('homens-ra', 'combate-submarino'),
+        // duplas de Slam Masters (campo Time das fichas)
+        'hyper-cannons' => array('slam-masters', 'duplas'),
+        'exotic-warriors' => array('slam-masters', 'duplas'),
+        'deadly-brothers' => array('slam-masters', 'duplas'),
+        'knuckle-busters' => array('slam-masters', 'duplas'),
+        'silent-assassins' => array('slam-masters', 'duplas'),
     );
 }
 
