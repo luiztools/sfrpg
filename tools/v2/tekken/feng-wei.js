@@ -60,22 +60,5 @@ function FengTk4() {
     };
 }
 
-function FengTk8() {
-    const personagem = FengTk4();
-    personagem.Cronica = "Tekken 8";
-    personagem.Bloqueio = 5;
-    personagem.Gloria = 7;
-    personagem.Chi = 5;
-    personagem.ForcaVontade = 9;
-    personagem.Saude = 18;
-    personagem.Chute = 5;
-    personagem.Apresamento = 4;
-    personagem.Posto = 7;
-    personagem.Antecedentes = [newCaracteristica("Contatos", 2), newCaracteristica("Fama", 2), newCaracteristica("Recursos", 1), newCaracteristica("Apoio", 2)];
-    return personagem;
-}
-
-let npc;
-if (getParameterByName('age') === 'tk8') npc = FengTk8();
-else npc = FengTk4();
+let npc = FengTk4();
 npc = calcPC(npc);

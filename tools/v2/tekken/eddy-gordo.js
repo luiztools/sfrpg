@@ -78,25 +78,7 @@ function EddyTk4() {
     return personagem;
 }
 
-function EddyTk8() {
-    const personagem = EddyTk4();
-    personagem.Cronica = "Tekken 8";
-    personagem.Chute = 7;
-    personagem.Esportes = 6;
-    personagem.Gloria = 8;
-    personagem.Honra = 7;
-    personagem.Chi = 5;
-    personagem.ForcaVontade = 10;
-    personagem.Saude = 19;
-    personagem.Posto = 8;
-    personagem.Antecedentes = [newCaracteristica("Contatos", 3), newCaracteristica("Recursos", 5), newCaracteristica("Sensei", 3), newCaracteristica("Aliados", 3)];
-    delete personagem.NovosTalentos;
-    personagem.Lideranca = 2;
-    return personagem;
-}
-
 let npc;
 if (getParameterByName('age') === 'tk3') npc = EddyTk3();
-else if (getParameterByName('age') === 'tk8') npc = EddyTk8();
 else npc = EddyTk4();
 npc = calcPC(npc);

@@ -62,22 +62,5 @@ function LiliTk4() {
     };
 }
 
-function LiliTk8() {
-    const personagem = LiliTk4();
-    personagem.Cronica = "Tekken 8";
-    personagem.Antecedentes[0] = newCaracteristica("Aliados", 2);
-    personagem.Antecedentes[3] = newCaracteristica("Fama", 3);
-    personagem.Bloqueio = 3;
-    personagem.Esportes = 5;
-    personagem.Gloria = 3;
-    personagem.Saude = 17;
-    personagem.Posto = 6;
-    personagem.Chi = 4;
-    personagem.ForcaVontade = 8;
-    return personagem;
-}
-
-let npc;
-if (getParameterByName('age') === 'tk8') npc = LiliTk8();
-else npc = LiliTk4();
+let npc = LiliTk4();
 npc = calcPC(npc);

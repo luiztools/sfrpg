@@ -307,7 +307,7 @@ function Jack7() {
     return personagem;
 }
 
-function JackTk8() {
+function Jack8() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 3);
     antecedentes[1] = newCaracteristica("Apoio", 5);
@@ -375,9 +375,9 @@ if (age === 'jack') npc = Jack1();
 else if (age === 'pjack') npc = PJack();
 else if (age === 'tk1' || age === 'jack2') npc = JackTk1();
 else if (age === 'tk3' || age === 'gunjack') npc = GunJackTk3();
-else if (age === 'jack4') npc = Jack4();
 else if (age === 'jack5') npc = Jack5();
 else if (age === 'jack6') npc = Jack6();
-else if (age === 'tk8' || age === 'jack8') npc = JackTk8();
-else npc = Jack7();
+else if (age === 'jack8') npc = Jack8();
+else if (age === 'tk4' || age === 'jack7') npc = Jack7();
+else npc = Jack4(); // padrão: Jack-4 (age=jack4), o de produção em massa
 npc = calcPC(npc);

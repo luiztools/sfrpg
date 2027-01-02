@@ -64,21 +64,5 @@ function DragunovTk4() {
     };
 }
 
-function DragunovTk8() {
-    const personagem = DragunovTk4();
-    personagem.Cronica = "Tekken 8";
-    personagem.Antecedentes[4] = newCaracteristica("Fama", 1);
-    personagem.Soco = 4;
-    personagem.Chute = 4;
-    personagem.Bloqueio = 4;
-    personagem.Gloria = 6;
-    personagem.Saude = 18;
-    personagem.Posto = 8;
-    personagem.NovasTecnicas.find(t => t.Nome === "Armas de Fogo").Valor = 4;
-    return personagem;
-}
-
-let npc;
-if (getParameterByName('age') === 'tk8') npc = DragunovTk8();
-else npc = DragunovTk4();
+let npc = DragunovTk4();
 npc = calcPC(npc);

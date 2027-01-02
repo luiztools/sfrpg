@@ -102,25 +102,8 @@ function LeiTk4() {
     return personagem;
 }
 
-function LeiTk8() {
-    const personagem = LeiTk4();
-    personagem.Cronica = "Tekken 8";
-    personagem.Bloqueio = 6;
-    personagem.ManobrasEspeciais = "Jump, Kippup, Breakfall, Ground Fighting, Backflip, Kick Roll, Drunken Monkey Roll, Flamingo Stance, Hundred Shots, Lunging Punch, Reaping Palm, Rekka Ken, Spin Kick, Spinning Back Fist, Double Hit Kick, Handstand Kick, Cartwheel Kick, Foot Sweep, Throw, Punch Defense, Kick Defense, Deflecting Punch, Cross Counter, Psychokinetic Channeling";
-    personagem.Combos = "Jab para Rekka Ken para Rekka Ken (Dizzy); Short para Spin Kick para Foot Sweep; Drunken Monkey Roll para Lunging Punch; Deflecting Punch para Hundred Shots; Kick Roll para Handstand Kick; Punch Defense para Cross Counter";
-    personagem.Gloria = 7;
-    personagem.Honra = 9;
-    personagem.Chi = 7;
-    personagem.ForcaVontade = 10;
-    personagem.Saude = 20;
-    personagem.Posto = 9;
-    personagem.Antecedentes = [newCaracteristica("Aliados", 3), newCaracteristica("Apoio", 4), newCaracteristica("Contatos", 5), newCaracteristica("Fama", 4), newCaracteristica("Recursos", 2)];
-    return personagem;
-}
-
 let npc;
 if (getParameterByName('age') === 'tk1') npc = LeiTk1();
 else if (getParameterByName('age') === 'tk3') npc = LeiTk3();
-else if (getParameterByName('age') === 'tk8') npc = LeiTk8();
 else npc = LeiTk4();
 npc = calcPC(npc);

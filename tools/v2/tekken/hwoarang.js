@@ -80,27 +80,8 @@ function HwoarangTk4() {
     return personagem;
 }
 
-function HwoarangTk8() {
-    const personagem = HwoarangTk4();
-    personagem.Cronica = "Tekken 8";
-    personagem.Chute = 8;
-    personagem.Apresamento = 4;
-    personagem.Esportes = 5;
-    personagem.Gloria = 7;
-    personagem.Honra = 7;
-    personagem.Chi = 4;
-    personagem.ForcaVontade = 9;
-    personagem.Saude = 19;
-    personagem.Posto = 8;
-    personagem.Antecedentes = [newCaracteristica("Apoio", 1), newCaracteristica("Contatos", 3), newCaracteristica("Recursos", 3), newCaracteristica("Sensei", 3), newCaracteristica("Aliados", 3), newCaracteristica("Fama", 2)];
-    delete personagem.Equipe;
-    personagem.Lideranca = 3;
-    return personagem;
-}
-
 let npc;
 if (getParameterByName('age') === 'tk3') npc = HwoarangTk3();
-else if (getParameterByName('age') === 'tk8') npc = HwoarangTk8();
 else npc = HwoarangTk4();
 
 npc = calcPC(npc);

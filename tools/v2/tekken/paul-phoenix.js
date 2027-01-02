@@ -96,24 +96,8 @@ function PaulTk4() {
     return personagem;
 }
 
-function PaulTk8() {
-    const personagem = PaulTk4();
-    personagem.Cronica = "Tekken 8";
-    personagem.Soco = 6;
-    personagem.Chute = 5;
-    personagem.Gloria = 10;
-    personagem.Honra = 8;
-    personagem.Chi = 7;
-    personagem.ForcaVontade = 10;
-    personagem.Saude = 20;
-    personagem.Posto = 9;
-    personagem.Antecedentes = [newCaracteristica("Aliados", 2), newCaracteristica("Contatos", 2), newCaracteristica("Fama", 3), newCaracteristica("Recursos", 1), newCaracteristica("Sensei", 3)];
-    return personagem;
-}
-
 let npc;
 if (getParameterByName('age') === 'tk3') npc = PaulTk3();
 else if (getParameterByName('age') === 'tk1') npc = PaulTk1();
-else if (getParameterByName('age') === 'tk8') npc = PaulTk8();
 else npc = PaulTk4();
 npc = calcPC(npc);

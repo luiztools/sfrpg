@@ -66,24 +66,5 @@ function LidiaTk4() {
     };
 }
 
-function LidiaTk8() {
-    const personagem = LidiaTk4();
-    personagem.Cronica = "Tekken 8";
-    personagem.Chute = 6;
-    personagem.ManobrasEspeciais += ", Lightning Leg";
-    personagem.Combos += ", Knife Hand Strike para Shuto para Power Kick";
-    personagem.Gloria = 6;
-    personagem.Honra = 9;
-    personagem.Saude = 18;
-    personagem.Posto = 8;
-    personagem.Apresamento = 3;
-    personagem.Bloqueio = 5;
-    personagem.Esportes = 4;
-    personagem.Antecedentes = [newCaracteristica("Aliados", 4), newCaracteristica("Apoio", 5), newCaracteristica("Contatos", 5), newCaracteristica("Fama", 5), newCaracteristica("Recursos", 4), newCaracteristica("Staff", 3)];
-    return personagem;
-}
-
-let npc;
-if (getParameterByName('age') === 'tk8') npc = LidiaTk8();
-else npc = LidiaTk4();
+let npc = LidiaTk4();
 npc = calcPC(npc);

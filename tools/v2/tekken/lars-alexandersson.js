@@ -61,21 +61,5 @@ function LarsTk4() {
     };
 }
 
-function LarsTk8() {
-    const personagem = LarsTk4();
-    personagem.Cronica = "Tekken 8";
-    personagem.Esportes = 6;
-    personagem.Gloria = 7;
-    personagem.Honra = 9;
-    personagem.Chi = 6;
-    personagem.ForcaVontade = 10;
-    personagem.Saude = 19;
-    personagem.Posto = 8;
-    personagem.Antecedentes = [newCaracteristica("Aliados", 4), newCaracteristica("Apoio", 4), newCaracteristica("Contatos", 4), newCaracteristica("Recursos", 2)];
-    return personagem;
-}
-
-let npc;
-if (getParameterByName('age') === 'tk8') npc = LarsTk8();
-else npc = LarsTk4();
+let npc = LarsTk4();
 npc = calcPC(npc);

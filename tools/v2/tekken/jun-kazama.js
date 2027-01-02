@@ -75,7 +75,7 @@ function JunTk1() {
     return jun;
 }
 
-function JunTk8() {
+function JunTk4() {
     const jun = JunBase("Tekken 8", "Guardiã da linhagem Kazama");
     jun.Investigacao = 2;
     jun.Misterios = 5;
@@ -91,7 +91,7 @@ function JunTk8() {
 // Parte da versão Tekken 8; a Criatura Sobrenatural substitui os outros antecedentes e, como
 // em Devil Jinpachi (possessão, sem garras nem presas), ela não tem as básicas de Híbrido Animal.
 function Unknown() {
-    const jun = JunTk8();
+    const jun = JunTk4();
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Criatura Sobrenatural", 5);
     jun.Nome = "Unknown";
@@ -135,5 +135,5 @@ function Unknown() {
 let npc;
 if (getParameterByName('age') === 'tk1') npc = JunTk1();
 else if (getParameterByName('age') === 'unknown') npc = Unknown();
-else npc = JunTk8();
+else npc = JunTk4();
 npc = calcPC(npc);

@@ -71,23 +71,5 @@ function ShaheenTk4() {
     };
 }
 
-function ShaheenTk8() {
-    const personagem = ShaheenTk4();
-    personagem.Cronica = "Tekken 8";
-    personagem.Antecedentes[0] = newCaracteristica("Aliados", 3);
-    personagem.ManobrasEspeciais += ", Spinning Knuckle, Dashing Punch";
-    personagem.Combos += ", Spinning Foot Sweep para Dashing Punch";
-    personagem.Gloria = 4;
-    personagem.Honra = 7;
-    personagem.Posto = 8;
-    personagem.Soco = 4;
-    personagem.Bloqueio = 4;
-    personagem.Esportes = 5;
-    personagem.Saude = 18;
-    return personagem;
-}
-
-let npc;
-if (getParameterByName('age') === 'tk8') npc = ShaheenTk8();
-else npc = ShaheenTk4();
+let npc = ShaheenTk4();
 npc = calcPC(npc);

@@ -21,7 +21,7 @@ function AlisaTk4() {
         Jogador: "NPC",
         Assinatura: "Inclina a cabeça, sorri com doçura e diz: \"Iniciando modo de combate.\"",
         Conceito: "Androide em busca de humanidade",
-        Cronica: "Tekken 6",
+        Cronica: "Tekken 8",
         Equipe: "Mishima Zaibatsu",
         Forca: 3,
         Destreza: 5,
@@ -36,17 +36,17 @@ function AlisaTk4() {
         Interrogacao: 1,
         Intimidacao: 1,
         Perspicacia: 2,
-        Manha: 0,
+        Manha: 1,
         Labia: 1,
         LutaCega: 2,
         Conducao: 1,
         Lideranca: 0,
         Seguranca: 3,
-        Furtividade: 2,
+        Furtividade: 3,
         Sobrevivencia: 2,
         Arena: 1,
         Computador: 4,
-        Investigacao: 2,
+        Investigacao: 3,
         Medicina: 2,
         Misterios: 0,
         Estilos: 3,
@@ -54,7 +54,7 @@ function AlisaTk4() {
         Antecedentes: antecedentes,
         Soco: 3,
         Chute: 4,
-        Bloqueio: 2,
+        Bloqueio: 3,
         Apresamento: 2,
         Esportes: 5,
         Foco: 0,
@@ -63,31 +63,15 @@ function AlisaTk4() {
         DuasArmas: true,
         ManobrasEspeciais: "Jump, Kippup, Breakfall, Throw, Flight, Cannon Drill, Extendible Limbs, Fireball, Psychokinetic Channeling, Double Hit Kick, Cartwheel Kick, Handstand Kick, Backflip Kick, Stepping Front Kick, Foot Sweep, Dive Kick",
         Combos: "Cannon Drill para Serra Elétrica Fierce, Double Hit Kick para Cartwheel Kick (Dizzy), Foot Sweep para Dive Kick, Serra Elétrica Jab para Serra Elétrica Strong, Backflip Kick para Fireball",
-        Gloria: 1,
+        Gloria: 2,
         Honra: 5,
-        Chi: 2,
+        Chi: 3,
         ForcaVontade: 6,
-        Saude: 15,
+        Saude: 18,
         Divisao: "Duelistas",
-        Posto: 6
+        Posto: 7
     };
 }
 
-function AlisaTk8() {
-    const personagem = AlisaTk4();
-    personagem.Cronica = "Tekken 8";
-    personagem.Manha = 1;
-    personagem.Furtividade = 3;
-    personagem.Investigacao = 3;
-    personagem.Bloqueio = 3;
-    personagem.Gloria = 2;
-    personagem.Chi = 3;
-    personagem.Saude = 18;
-    personagem.Posto = 7;
-    return personagem;
-}
-
-let npc;
-if (getParameterByName('age') === 'tk8') npc = AlisaTk8();
-else npc = AlisaTk4();
+let npc = AlisaTk4();
 npc = calcPC(npc);

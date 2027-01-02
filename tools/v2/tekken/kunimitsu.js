@@ -89,34 +89,7 @@ function KunimitsuIITk4() {
     return personagem;
 }
 
-function KunimitsuIITk8() {
-    const personagem = KunimitsuIITk4();
-    personagem.Cronica = "Tekken 8";
-    personagem.Manha = 3;
-    personagem.Labia = 4;
-    personagem.Investigacao = 3;
-    personagem.NovasTecnicas = [newCaracteristica("Faca", 5), newCaracteristica("Espada", 5), newCaracteristica("Arremesso", 4)];
-    personagem.NovasPericias = [newCaracteristica("Disfarce", 3)];
-    personagem.Armas = ["Faca","Ninjato","Kunai Arremessada"];
-    personagem.Combos = "Double Hit Punch para Double Hit Kick (dizzy), Faca Jab para Power Uppercut, Shrouded Moon para Espada Fierce (dizzy), Shrouded Moon para Slide Kick para Foot Sweep, Kunai Arremessada para Yoga Flame";
-    personagem.Gloria = 5;
-    personagem.Honra = 4;
-    personagem.Chi = 8;
-    personagem.ForcaVontade = 8;
-    personagem.Saude = 20;
-    personagem.Soco = 4;
-    personagem.Chute = 5;
-    personagem.Bloqueio = 4;
-    personagem.Apresamento = 4;
-    personagem.Esportes = 5;
-    personagem.Posto = 9;
-    personagem.DuasArmas = true;
-    personagem.Antecedentes = [newCaracteristica("Aliados", 1), newCaracteristica("Contatos", 2), newCaracteristica("Herança de Clã", 3), newCaracteristica("Recursos", 1), newCaracteristica("Fama", 2), newCaracteristica("Apoio", 2)];
-    return personagem;
-}
-
 let npc;
 if (getParameterByName('age') === 'tk1') npc = KunimitsuITk1();
-else if (getParameterByName('age') === 'tk8') npc = KunimitsuIITk8();
 else npc = KunimitsuIITk4();
 npc = calcPC(npc);

@@ -122,27 +122,7 @@ function ArmorKingIITk4() {
     };
 }
 
-function ArmorKingIITk8() {
-    const personagem = ArmorKingIITk4();
-    personagem.Cronica = "Tekken 8";
-    personagem.Posto = 9;
-    personagem.Vigor = 6;
-    personagem.Investigacao = 3;
-    personagem.Antecedentes[0] = newCaracteristica("Contatos", 2);
-    personagem.Antecedentes[5] = newCaracteristica("Elemental (Fogo)", 3);
-    personagem.Apresamento = 7;
-    personagem.ManobrasEspeciais += ", Blind, Flaming Fist, Fire Strike";
-    personagem.Combos += ", Blind para Power Bomb, Hyper Tackle para Fire Strike";
-    personagem.Gloria = 8;
-    personagem.Honra = 3;
-    personagem.Chi = 6;
-    personagem.ForcaVontade = 10;
-    personagem.Saude = 20;
-    return personagem;
-}
-
 let npc;
-if (getParameterByName('age') === 'tk4') npc = ArmorKingIITk4();
-else if (getParameterByName('age') === 'tk8') npc = ArmorKingIITk8();
-else npc = ArmorKingTk1();
+if (getParameterByName('age') === 'tk1') npc = ArmorKingTk1();
+else npc = ArmorKingIITk4();
 npc = calcPC(npc);

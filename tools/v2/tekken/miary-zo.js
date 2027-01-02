@@ -1,4 +1,4 @@
-function MiaryZoTk8() {
+function MiaryZoTk4() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 2);
     antecedentes[1] = newCaracteristica("Híbrido Animal", 3);
@@ -66,5 +66,5 @@ function MiaryZoTk8() {
     };
 }
 
-let npc = MiaryZoTk8();
+let npc = MiaryZoTk4();
 npc = calcPC(npc);

@@ -71,23 +71,7 @@ function PandaTk4() {
     return personagem;
 }
 
-function PandaTk8() {
-    const personagem = PandaTk4();
-    personagem.Cronica = "Tekken 8";
-    personagem.Soco = 5;
-    personagem.Chute = 5;
-    personagem.Gloria = 5;
-    personagem.Honra = 5;
-    personagem.ForcaVontade = 5;
-    personagem.Saude = 17;
-    personagem.Apresamento = 5;
-    personagem.Bloqueio = 5;
-    personagem.Posto = 6;
-    return personagem;
-}
-
 let npc;
 if (getParameterByName('age') === 'tk3') npc = PandaTk3();
-else if (getParameterByName('age') === 'tk8') npc = PandaTk8();
 else npc = PandaTk4();
 npc = calcPC(npc);

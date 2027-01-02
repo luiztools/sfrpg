@@ -58,21 +58,6 @@ function BobTk4() {
     };
 }
 
-function BobTk8() {
-    const personagem = BobTk4();
-    personagem.Cronica = "Tekken 8";
-    personagem.Soco = 6;
-    personagem.Gloria = 6;
-    personagem.Honra = 7;
-    personagem.Chi = 4;
-    personagem.ForcaVontade = 9;
-    personagem.Saude = 18;
-    personagem.Apresamento = 4;
-    personagem.Posto = 7;
-    personagem.Antecedentes = [newCaracteristica("Contatos", 3), newCaracteristica("Fama", 4), newCaracteristica("Recursos", 4), newCaracteristica("Apoio", 2)];
-    return personagem;
-}
-
 function SlimBob() {
     const personagem = BobTk4();
     personagem.Nome = "Slim Bob";
@@ -91,6 +76,5 @@ function SlimBob() {
 
 let npc;
 if (getParameterByName('age') === 'slim') npc = SlimBob();
-else if (getParameterByName('age') === 'tk8') npc = BobTk8();
 else npc = BobTk4();
 npc = calcPC(npc);

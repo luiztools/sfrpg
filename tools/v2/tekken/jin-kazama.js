@@ -78,20 +78,6 @@ function JinTk4() {
     return personagem;
 }
 
-function JinTk8() {
-    const personagem = JinTk4();
-    personagem.Cronica = "Tekken 8";
-    personagem.Bloqueio = 5;
-    personagem.Gloria = 8;
-    personagem.Chi = 8;
-    personagem.ForcaVontade = 10;
-    personagem.Saude = 20;
-    personagem.Posto = 9;
-    personagem.Antecedentes = [newCaracteristica("Aliados", 4), newCaracteristica("Contatos", 4), newCaracteristica("Fúria Assassina (Devil)", 5), newCaracteristica("Recursos", 3), newCaracteristica("Sensei", 5), newCaracteristica("Apoio", 3), newCaracteristica("Fama", 4)];
-    personagem.Lideranca = 4;
-    return personagem;
-}
-
 function DevilJin() {
     const personagem = JinTk4();
     personagem.Nome = "Devil Jin";
@@ -114,6 +100,5 @@ function DevilJin() {
 let npc;
 if (getParameterByName('age') === 'tk3') npc = JinTk3();
 else if (getParameterByName('age') === 'devil') npc = DevilJin();
-else if (getParameterByName('age') === 'tk8') npc = JinTk8();
 else npc = JinTk4();
 npc = calcPC(npc);

@@ -14,7 +14,7 @@ function AsukaTk4() {
         Jogador: "NPC",
         Assinatura: "Bate a poeira das mãos e diz \"Ninguém mexe com Osaka!\"",
         Conceito: "Justiceira de bairro",
-        Cronica: "Tekken 5",
+        Cronica: "Tekken 8",
         Forca: 3,
         Destreza: 5,
         Vigor: 4,
@@ -41,42 +41,25 @@ function AsukaTk4() {
         Investigacao: 2,
         Medicina: 2,
         Misterios: 1,
-        Estilos: 3,
+        Estilos: 4,
         Antecedentes: antecedentes,
         Soco: 4,
         Chute: 4,
-        Bloqueio: 4,
-        Apresamento: 3,
-        Esportes: 3,
+        Bloqueio: 5,
+        Apresamento: 4,
+        Esportes: 4,
         Foco: 0,
         ManobrasEspeciais: "Jump, Kippup, Throw, Punch Defense, Kick Defense, Deflecting Punch, Block And Grab, Arm Wrist Lock, Cross Counter, Esquives, Knife Hand Strike, Double Hit Punch, Foot Sweep, Double Hit Kick, Stepping Front Kick, Lightning Leg",
         Combos: "Punch Defense para Arm Wrist Lock, Kick Defense para Block And Grab, Esquives para Cross Counter, Double Hit Punch para Knife Hand Strike para Foot Sweep, Double Hit Kick para Lightning Leg (Dizzy)",
-        Gloria: 3,
-        Honra: 6,
+        Gloria: 4,
+        Honra: 7,
         Chi: 5,
-        ForcaVontade: 6,
-        Saude: 14,
+        ForcaVontade: 8,
+        Saude: 18,
         Divisao: "Livre",
-        Posto: 6
+        Posto: 7
     };
 }
 
-function AsukaTk8() {
-    const personagem = AsukaTk4();
-    personagem.Cronica = "Tekken 8";
-    personagem.Estilos = 4;
-    personagem.Bloqueio = 5;
-    personagem.Apresamento = 4;
-    personagem.Esportes = 4;
-    personagem.Gloria = 4;
-    personagem.Honra = 7;
-    personagem.ForcaVontade = 8;
-    personagem.Saude = 18;
-    personagem.Posto = 7;
-    return personagem;
-}
-
-let npc;
-if (getParameterByName('age') === 'tk8') npc = AsukaTk8();
-else npc = AsukaTk4();
+let npc = AsukaTk4();
 npc = calcPC(npc);

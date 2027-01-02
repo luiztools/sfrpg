@@ -63,25 +63,5 @@ function LeroyTk4() {
     };
 }
 
-function LeroyTk8() {
-    const personagem = LeroyTk4();
-    personagem.Cronica = "Tekken 8";
-    personagem.Percepcao = 6;
-    personagem.Bloqueio = 7;
-    personagem.ManobrasEspeciais += ", Dashing Punch, Spinning Back Fist";
-    personagem.Combos += ", Dashing Punch para Hundred Hand Slap";
-    personagem.Gloria = 5;
-    personagem.Honra = 8;
-    personagem.Chi = 6;
-    personagem.Saude = 18;
-    personagem.Posto = 8;
-    personagem.Chute = 3;
-    personagem.Esportes = 4;
-    personagem.Antecedentes = [newCaracteristica("Contatos", 3), newCaracteristica("Mascote", 1), newCaracteristica("Recursos", 3), newCaracteristica("Fama", 2)];
-    return personagem;
-}
-
-let npc;
-if (getParameterByName('age') === 'tk8') npc = LeroyTk8();
-else npc = LeroyTk4();
+let npc = LeroyTk4();
 npc = calcPC(npc);

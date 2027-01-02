@@ -13,11 +13,11 @@ function FahkumramTk4() {
         Estilo: "Thai Kickboxe",
         Escola: "Exército Tailandês",
         Jogador: "NPC",
-        Assinatura: "Faz o Wai Kru antes da luta e encara o oponente do alto, em silêncio",
-        Conceito: "Herói nacional coagido",
-        Cronica: "Tekken 7",
+        Assinatura: "Abre os braços como as asas de Garuda e avança sobre o oponente",
+        Conceito: "Avatar de Garuda",
+        Cronica: "Tekken 8",
         Forca: 5,
-        Destreza: 4,
+        Destreza: 5,
         Vigor: 5,
         Carisma: 3,
         Manipulacao: 2,
@@ -41,50 +41,27 @@ function FahkumramTk4() {
         Computador: 0,
         Investigacao: 0,
         Medicina: 2,
-        Misterios: 1,
+        Misterios: 2,
         Estilos: 3,
         Antecedentes: antecedentes,
         NovosTalentos: talentos,
-        Soco: 3,
+        Soco: 4,
         Chute: 5,
-        Bloqueio: 4,
+        Bloqueio: 5,
         Apresamento: 4,
-        Esportes: 3,
-        Foco: 0,
-        ManobrasEspeciais: "Jump, Kippup, Throw, Elbow Smash, Power Uppercut, Jumping Shoulder Butt, Foot Sweep, Wounded Knee, Stepping Front Kick, Wheel Kick, Ax Kick, Power Kick, Tiger Knee, Double Hit Knee, Flying Knee Thrust, Clinch, Neck Choke, Knee Basher, Kick Defense, Maka Wara",
-        Combos: "Wounded Knee para Power Kick, Elbow Smash 2x para Tiger Knee (Dizzy), Clinch para Knee Basher (Dizzy), Stepping Front Kick para Jumping Shoulder Butt",
-        Gloria: 6,
-        Honra: 5,
-        Chi: 3,
+        Esportes: 4,
+        Foco: 1,
+        ManobrasEspeciais: "Jump, Kippup, Throw, Elbow Smash, Power Uppercut, Jumping Shoulder Butt, Foot Sweep, Wounded Knee, Stepping Front Kick, Wheel Kick, Ax Kick, Power Kick, Tiger Knee, Double Hit Knee, Flying Knee Thrust, Clinch, Neck Choke, Knee Basher, Kick Defense, Maka Wara, Reverse Frontal Kick, Cross Counter, Power Up",
+        Combos: "Wounded Knee para Power Kick, Elbow Smash 2x para Tiger Knee (Dizzy), Clinch para Knee Basher (Dizzy), Stepping Front Kick para Jumping Shoulder Butt, Power Up para Reverse Frontal Kick, Bloqueio para Cross Counter",
+        Gloria: 7,
+        Honra: 4,
+        Chi: 4,
         ForcaVontade: 8,
         Saude: 16,
         Divisao: "Livre",
-        Posto: 6
+        Posto: 7
     };
 }
 
-function FahkumramTk8() {
-    const personagem = FahkumramTk4();
-    personagem.Conceito = "Avatar de Garuda";
-    personagem.Cronica = "Tekken 8";
-    personagem.Assinatura = "Abre os braços como as asas de Garuda e avança sobre o oponente";
-    personagem.Destreza = 5;
-    personagem.Bloqueio = 5;
-    personagem.Misterios = 2;
-    personagem.ManobrasEspeciais += ", Reverse Frontal Kick, Cross Counter, Power Up";
-    personagem.Combos += ", Power Up para Reverse Frontal Kick, Bloqueio para Cross Counter";
-    personagem.Gloria = 7;
-    personagem.Honra = 4;
-    personagem.Chi = 4;
-    personagem.ForcaVontade = 8;
-    personagem.Posto = 7;
-    personagem.Foco = 1;
-    personagem.Soco = 4;
-    personagem.Esportes = 4;
-    return personagem;
-}
-
-let npc;
-if (getParameterByName('age') === 'tk8') npc = FahkumramTk8();
-else npc = FahkumramTk4();
+let npc = FahkumramTk4();
 npc = calcPC(npc);

@@ -81,25 +81,6 @@ function KazuyaTk4() {
     return personagem;
 }
 
-function KazuyaTk8() {
-    const personagem = KazuyaTk4();
-    personagem.Cronica = "Tekken 8";
-    personagem.Forca = 6;
-    personagem.Destreza = 6;
-    personagem.Vigor = 6;
-    personagem.Soco = 7;
-    personagem.Chute = 7;
-    personagem.Bloqueio = 6;
-    personagem.Esportes = 6;
-    personagem.Gloria = 10;
-    personagem.Posto = 9;
-    personagem.Antecedentes = [newCaracteristica("Aliados", 2), newCaracteristica("Contatos", 5), newCaracteristica("Fúria Assassina (Devil)", 5), newCaracteristica("Recursos", 5), newCaracteristica("Staff", 5), newCaracteristica("Sensei", 5), newCaracteristica("Apoio", 5), newCaracteristica("Fama", 5)];
-    personagem.Lideranca = 5;
-    personagem.Chi = 8;
-    personagem.ForcaVontade = 10;
-    return personagem;
-}
-
 function DevilKazuya() {
     const personagem = KazuyaTk4();
     personagem.Nome = "Devil Kazuya";
@@ -120,6 +101,5 @@ function DevilKazuya() {
 let npc;
 if (getParameterByName('age') === 'tk1') npc = KazuyaTk1();
 else if (getParameterByName('age') === 'devil') npc = DevilKazuya();
-else if (getParameterByName('age') === 'tk8') npc = KazuyaTk8();
 else npc = KazuyaTk4();
 npc = calcPC(npc);

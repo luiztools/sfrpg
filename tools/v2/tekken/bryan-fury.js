@@ -74,27 +74,7 @@ function BryanTk4() {
     return personagem;
 }
 
-function BryanTk8() {
-    const personagem = BryanTk4();
-    personagem.Conceito = "Arauto do Caos";
-    personagem.Cronica = "Tekken 8";
-    personagem.Sobrevivencia = 4;
-    personagem.Antecedentes[0] = newCaracteristica("Cibernético", 5);
-    personagem.Antecedentes[2] = newCaracteristica("Fama", 3);
-    personagem.Esportes = 2;
-    personagem.ManobrasEspeciais = "Jump, Kippup, Dashing Punch, Jet Uppercut, Machine Gun Blow, Elbow Smash, Foot Sweep, Stepping Front Kick, Ax Kick, Double Hit Knee, Flying Knee Thrust, Clinch, Knee Basher, Throw, Toughskin, San He, Cross Counter";
-    personagem.Combos = "Elbow Smash para Dashing Punch, Foot Sweep para Jet Uppercut (Dizzy), Machine Gun Blow para Jet Uppercut (Dizzy), Clinch para Knee Basher (Dizzy), Double Hit Knee para Elbow Smash, Bloqueio para Cross Counter";
-    personagem.Gloria = 6;
-    personagem.Saude = 17;
-    personagem.ForcaVontade = 7;
-    personagem.Posto = 8;
-    personagem.NovasTecnicas = [newCaracteristica("Armas de Fogo", 3)];
-    personagem.Armas = ["Escopeta","Submetralhadora","Bazuca"];
-    return personagem;
-}
-
 let npc;
 if (getParameterByName('age') === 'tk3') npc = BryanTk3();
-else if (getParameterByName('age') === 'tk8') npc = BryanTk8();
 else npc = BryanTk4();
 npc = calcPC(npc);

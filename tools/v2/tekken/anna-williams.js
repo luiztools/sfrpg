@@ -103,26 +103,8 @@ function AnnaTk4() {
     return personagem;
 }
 
-function AnnaTk8() {
-    const personagem = AnnaTk4();
-    personagem.Assinatura = "Apoia a bazuca no ombro e manda um beijo";
-    personagem.Cronica = "Tekken 8";
-    personagem.Intimidacao = 3;
-    personagem.Labia = 4;
-    personagem.NovasTecnicas[0] = newCaracteristica("Armas de Fogo", 4);
-    personagem.Gloria = 8;
-    personagem.ForcaVontade = 9;
-    personagem.Saude = 20;
-    personagem.Posto = 9;
-    personagem.Armas = ["Bazuca"];
-    personagem.Antecedentes = [newCaracteristica("Aliados", 2), newCaracteristica("Apoio", 1), newCaracteristica("Contatos", 3), newCaracteristica("Recursos", 4)];
-    personagem.NovasTecnicas.find(t => t.Nome === "Armas de Fogo").Valor = 5;
-    return personagem;
-}
-
 let npc;
 if (getParameterByName('age') === 'tk3') npc = AnnaTk3();
 else if (getParameterByName('age') === 'tk1') npc = AnnaTk1();
-else if (getParameterByName('age') === 'tk8') npc = AnnaTk8();
 else npc = AnnaTk4();
 npc = calcPC(npc);

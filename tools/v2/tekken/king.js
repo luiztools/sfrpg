@@ -145,26 +145,8 @@ function KingTk4() {
     return personagem;
 }
 
-function KingTk8() {
-    const personagem = KingTk4();
-    personagem.Cronica = "Tekken 8";
-    personagem.Apresamento = 8;
-    personagem.Gloria = 10;
-    personagem.Honra = 8;
-    personagem.Chi = 5;
-    personagem.ForcaVontade = 10;
-    personagem.Saude = 20;
-    personagem.Soco = 5;
-    personagem.Chute = 5;
-    personagem.Posto = 9;
-    personagem.Antecedentes = [newCaracteristica("Contatos", 4), newCaracteristica("Arena", 3), newCaracteristica("Empresário", 3), newCaracteristica("Fama", 3), newCaracteristica("Recursos", 5), newCaracteristica("Staff", 5), newCaracteristica("Apoio", 2)];
-    personagem.Lideranca = 4;
-    return personagem;
-}
-
 let npc;
 if (getParameterByName('age') === 'tk1') npc = KingITk1();
 else if (getParameterByName('age') === 'tk3') npc = KingTk3();
-else if (getParameterByName('age') === 'tk8') npc = KingTk8();
 else npc = KingTk4();
 npc = calcPC(npc);

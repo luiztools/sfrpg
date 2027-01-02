@@ -85,25 +85,7 @@ function VioletTk4() {
     return personagem;
 }
 
-function VioletTk8() {
-    const personagem = VioletTk4();
-    personagem.Cronica = "Tekken 8";
-    personagem.Chute = 7;
-    personagem.Gloria = 7;
-    personagem.Honra = 7;
-    personagem.Chi = 6;
-    personagem.ForcaVontade = 8;
-    personagem.Saude = 18;
-    personagem.Soco = 5;
-    personagem.Apresamento = 5;
-    personagem.Bloqueio = 5;
-    personagem.Posto = 7;
-    personagem.Antecedentes = [newCaracteristica("Arena", 2), newCaracteristica("Contatos", 4), newCaracteristica("Fama", 3), newCaracteristica("Recursos", 5), newCaracteristica("Apoio", 3), newCaracteristica("Staff", 3), newCaracteristica("Aliados", 3)];
-    return personagem;
-}
-
 let npc;
 if (getParameterByName('age') === 'tk1') npc = LeeChaolanTk1();
-else if (getParameterByName('age') === 'tk8') npc = VioletTk8();
 else npc = VioletTk4();
 npc = calcPC(npc);

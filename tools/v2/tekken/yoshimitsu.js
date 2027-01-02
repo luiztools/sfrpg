@@ -107,25 +107,8 @@ function YoshimitsuTk4() {
     return personagem;
 }
 
-function YoshimitsuTk8() {
-    const personagem = YoshimitsuTk4();
-    personagem.Cronica = "Tekken 8";
-    personagem.Bloqueio = 5;
-    personagem.Esportes = 5;
-    personagem.Gloria = 7;
-    personagem.Honra = 7;
-    personagem.Chi = 9;
-    personagem.ForcaVontade = 9;
-    personagem.Saude = 20;
-    personagem.Soco = 5;
-    personagem.Posto = 9;
-    personagem.Antecedentes = [newCaracteristica("Aliados", 3), newCaracteristica("Contatos", 2), newCaracteristica("Herança de Clã", 4), newCaracteristica("Fama", 3), newCaracteristica("Recursos", 1), newCaracteristica("Staff", 4), newCaracteristica("Sensei", 3)];
-    return personagem;
-}
-
 let npc;
 if (getParameterByName('age') === 'tk3') npc = YoshimitsuTk3();
 else if (getParameterByName('age') === 'tk1') npc = YoshimitsuTk1();
-else if (getParameterByName('age') === 'tk8') npc = YoshimitsuTk8();
 else npc = YoshimitsuTk4();
 npc = calcPC(npc);

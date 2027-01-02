@@ -4,6 +4,7 @@ function LeoTk4() {
     antecedentes[1] = newCaracteristica("Recursos", 2);
     antecedentes[2] = newCaracteristica("Fama", 1);
     antecedentes[3] = newCaracteristica("Sensei", 3);
+    antecedentes[4] = newCaracteristica("Aliados", 1);
 
     return {
         Nome: "Leo Kliesen",
@@ -12,7 +13,7 @@ function LeoTk4() {
         Jogador: "NPC",
         Assinatura: "Ajusta as luvas, firma os pés numa base baixa e diz: \"Eu só quero a verdade.\"",
         Conceito: "Investigador em busca do assassino da mãe",
-        Cronica: "Tekken 6",
+        Cronica: "Tekken 8",
         Forca: 4,
         Destreza: 5,
         Vigor: 3,
@@ -43,37 +44,21 @@ function LeoTk4() {
         Antecedentes: antecedentes,
         Soco: 5,
         Chute: 3,
-        Bloqueio: 3,
-        Apresamento: 2,
-        Esportes: 3,
+        Bloqueio: 4,
+        Apresamento: 3,
+        Esportes: 4,
         Foco: 1,
         ManobrasEspeciais: "Jump, Kippup, Breakfall, Throw, Punch Defense, Deflecting Punch, Esquives, Flamingo Stance, Elbow Smash, Houzantou, Senkju Tai, Shikan Ken, Power Uppercut, Reaping Palm, Hyper Tackle, Rekka Ken, Knee Basher, Foot Sweep",
         Combos: "Jab para Elbow Smash para Houzantou (Dizzy), Shikan Ken para Power Uppercut, Elbow Smash para Senkju Tai (Dizzy), Deflecting Punch para Reaping Palm, Esquives para Hyper Tackle",
-        Gloria: 2,
-        Honra: 5,
+        Gloria: 3,
+        Honra: 6,
         Chi: 4,
         ForcaVontade: 7,
-        Saude: 15,
+        Saude: 18,
         Divisao: "Livre",
-        Posto: 6
+        Posto: 7
     };
 }
 
-function LeoTk8() {
-    const personagem = LeoTk4();
-    personagem.Cronica = "Tekken 8";
-    personagem.Antecedentes[4] = newCaracteristica("Aliados", 1);
-    personagem.Bloqueio = 4;
-    personagem.Apresamento = 3;
-    personagem.Esportes = 4;
-    personagem.Gloria = 3;
-    personagem.Honra = 6;
-    personagem.Saude = 18;
-    personagem.Posto = 7;
-    return personagem;
-}
-
-let npc;
-if (getParameterByName('age') === 'tk8') npc = LeoTk8();
-else npc = LeoTk4();
+let npc = LeoTk4();
 npc = calcPC(npc);

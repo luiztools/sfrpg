@@ -84,25 +84,8 @@ function KumaTk4() {
     return personagem;
 }
 
-function KumaTk8() {
-    const personagem = KumaTk4();
-    personagem.Cronica = "Tekken 8";
-    personagem.Soco = 5;
-    personagem.Gloria = 6;
-    personagem.Honra = 5;
-    personagem.Chi = 4;
-    personagem.ForcaVontade = 5;
-    personagem.Saude = 17;
-    personagem.Chute = 5;
-    personagem.Apresamento = 5;
-    personagem.Bloqueio = 5;
-    personagem.Posto = 6;
-    return personagem;
-}
-
 let npc;
 if (getParameterByName('age') === 'tk1') npc = KumaTk1();
 else if (getParameterByName('age') === 'tk3') npc = KumaTk3();
-else if (getParameterByName('age') === 'tk8') npc = KumaTk8();
 else npc = KumaTk4();
 npc = calcPC(npc);

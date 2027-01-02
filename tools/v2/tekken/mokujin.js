@@ -66,10 +66,6 @@ function MokujinTk3() {
 function MokujinTk4() {
     const personagem = MokujinTk3();
     personagem.Cronica = "Tekken 5";
-    personagem.Chi = 5;
-    personagem.ForcaVontade = 9;
-    personagem.Saude = 18;
-    personagem.Posto = 7;
     return personagem;
 }
 

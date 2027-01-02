@@ -60,22 +60,5 @@ function ZafinaTk4() {
     };
 }
 
-function ZafinaTk8() {
-    const personagem = ZafinaTk4();
-    personagem.Cronica = "Tekken 8";
-    personagem.Antecedentes = [newCaracteristica("Aliados", 3), newCaracteristica("Contatos", 1), newCaracteristica("Recursos", 1), newCaracteristica("Paranormal", 2)];
-    personagem.Bloqueio = 4;
-    personagem.Esportes = 6;
-    personagem.Gloria = 3;
-    personagem.Honra = 7;
-    personagem.Chi = 7;
-    personagem.ForcaVontade = 7;
-    personagem.Saude = 18;
-    personagem.Posto = 8;
-    return personagem;
-}
-
-let npc;
-if (getParameterByName('age') === 'tk8') npc = ZafinaTk8();
-else npc = ZafinaTk4();
+let npc = ZafinaTk4();
 npc = calcPC(npc);

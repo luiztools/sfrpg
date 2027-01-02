@@ -1,4 +1,4 @@
-function ReinaTk8() {
+function ReinaTk4() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 2);
     antecedentes[1] = newCaracteristica("Contatos", 2);
@@ -61,5 +61,5 @@ function ReinaTk8() {
     };
 }
 
-let npc = ReinaTk8();
+let npc = ReinaTk4();
 npc = calcPC(npc);

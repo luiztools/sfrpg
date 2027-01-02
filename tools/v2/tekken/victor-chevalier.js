@@ -1,4 +1,4 @@
-function VictorTk8() {
+function VictorTk4() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Aliados", 4);
     antecedentes[1] = newCaracteristica("Apoio", 5);
@@ -84,5 +84,5 @@ function VictorTk8() {
     };
 }
 
-let npc = VictorTk8();
+let npc = VictorTk4();
 npc = calcPC(npc);

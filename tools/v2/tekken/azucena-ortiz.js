@@ -1,4 +1,4 @@
-function AzucenaTk8() {
+function AzucenaTk4() {
     const antecedentes = [];
     antecedentes[0] = newCaracteristica("Apoio", 2);
     antecedentes[1] = newCaracteristica("Contatos", 3);
@@ -72,5 +72,5 @@ function AzucenaTk8() {
     };
 }
 
-let npc = AzucenaTk8();
+let npc = AzucenaTk4();
 npc = calcPC(npc);

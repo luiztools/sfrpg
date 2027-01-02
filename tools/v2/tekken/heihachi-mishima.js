@@ -103,22 +103,9 @@ function HeihachiTekken4() {
     return personagem;
 }
 
-function HeihachiTk8() {
-    const personagem = HeihachiTekken4();
-    personagem.Cronica = "Tekken 8";
-    personagem.Gloria = 10;
-    personagem.Chi = 9;
-    personagem.ForcaVontade = 9;
-    personagem.Saude = 20;
-    personagem.Posto = 9;
-    personagem.Antecedentes = [newCaracteristica("Aliados", 1), newCaracteristica("Apoio", 1), newCaracteristica("Contatos", 3), newCaracteristica("Arena", 4), newCaracteristica("Recursos", 2), newCaracteristica("Fama", 5)];
-    return personagem;
-}
-
 let npc;
 if (getParameterByName('age') === 'tk3') npc = HeihachiTk3();
 else if (getParameterByName('age') === 'tk1') npc = HeihachiTk1();
-else if (getParameterByName('age') === 'tk8') npc = HeihachiTk8();
 else npc = HeihachiTekken4();
 
 npc = calcPC(npc);

@@ -107,26 +107,8 @@ function NinaTk4() {
     return personagem;
 }
 
-function NinaTk8() {
-    const personagem = NinaTk4();
-    personagem.Assinatura = "Ajeita os óculos escuros e vira as costas sem dizer nada";
-    personagem.Cronica = "Tekken 8";
-    personagem.Intimidacao = 4;
-    personagem.Labia = 0;
-    personagem.NovasTecnicas[0] = newCaracteristica("Armas de Fogo", 5);
-    personagem.ManobrasEspeciais = "Double Hit Punch, Double Hit Kick, Spinning Back Fist, Foot Sweep, Spinning Foot Sweep, Backflip Kick, Knee Basher, Deflecting Punch, Punch Defense, Cross Counter, Block And Grab, Dislocate Limb, Choke Throw, Back Roll Throw, Sleeper, Grappling Defense, Throw, Esquives, Empty Step, Jump, Kippup";
-    personagem.Gloria = 8;
-    personagem.ForcaVontade = 9;
-    personagem.Saude = 20;
-    personagem.Posto = 9;
-    personagem.Armas = ["Pistola"];
-    personagem.Antecedentes = [newCaracteristica("Aliados", 1), newCaracteristica("Apoio", 4), newCaracteristica("Contatos", 4), newCaracteristica("Recursos", 4)];
-    return personagem;
-}
-
 let npc;
 if (getParameterByName('age') === 'tk3') npc = NinaTk3();
 else if (getParameterByName('age') === 'tk1') npc = NinaTk1();
-else if (getParameterByName('age') === 'tk8') npc = NinaTk8();
 else npc = NinaTk4();
 npc = calcPC(npc);

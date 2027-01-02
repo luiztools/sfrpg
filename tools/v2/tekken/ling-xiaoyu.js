@@ -77,24 +77,7 @@ function XiaoyuTk4() {
     return personagem;
 }
 
-function XiaoyuTk8() {
-    const personagem = XiaoyuTk4();
-    personagem.Cronica = "Tekken 8";
-    personagem.Esportes = 7;
-    personagem.Gloria = 7;
-    personagem.Honra = 7;
-    personagem.Chi = 9;
-    personagem.ForcaVontade = 9;
-    personagem.Saude = 20;
-    personagem.Apresamento = 5;
-    personagem.Bloqueio = 5;
-    personagem.Posto = 9;
-    personagem.Antecedentes = [newCaracteristica("Aliados", 5), newCaracteristica("Contatos", 2), newCaracteristica("Fama", 1), newCaracteristica("Recursos", 2), newCaracteristica("Mascote", 5), newCaracteristica("Sensei", 3)];
-    return personagem;
-}
-
 let npc;
-if (getParameterByName('age') === 'tk8') npc = XiaoyuTk8();
-else if (getParameterByName('age') === 'tk3') npc = XiaoyuTk3();
+if (getParameterByName('age') === 'tk3') npc = XiaoyuTk3();
 else npc = XiaoyuTk4();
 npc = calcPC(npc);

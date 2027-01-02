@@ -60,25 +60,5 @@ function SteveTk4() {
     };
 }
 
-function SteveTk8() {
-    const personagem = SteveTk4();
-    personagem.Cronica = "Tekken 8";
-    personagem.Antecedentes[0] = newCaracteristica("Aliados", 3);
-    personagem.Antecedentes[1] = newCaracteristica("Contatos", 3);
-    personagem.Antecedentes[3] = newCaracteristica("Recursos", 3);
-    personagem.Bloqueio = 5;
-    personagem.Apresamento = 4;
-    personagem.Esportes = 5;
-    personagem.Gloria = 2;
-    personagem.Honra = 6;
-    personagem.Saude = 18;
-    personagem.Chi = 6;
-    personagem.ForcaVontade = 8;
-    personagem.Posto = 7;
-    return personagem;
-}
-
-let npc;
-if (getParameterByName('age') === 'tk8') npc = SteveTk8();
-else npc = SteveTk4();
+let npc = SteveTk4();
 npc = calcPC(npc);
